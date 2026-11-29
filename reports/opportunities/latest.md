@@ -1,39 +1,39 @@
 # New Keyword Opportunity Ledger (V3)
 
-- Updated (UTC): 2026-11-28T22:06:04.469785+00:00
+- Updated (UTC): 2026-11-29T02:59:37.245422+00:00
 - Historical candidates: 8250
-- Newly recorded from pending: 141
+- Newly recorded from pending: 0
 - Awaiting 7/14/30-day evidence review: 7129
 - WARNING: Trending queries are not verified buyer demand, paid sales, or ranking opportunities.
 - This report does NOT confirm the 24h/72h trends or SERP window; those require dated external evidence.
 
 ## Recent tracked queries (not build recommendations)
 
-- a dictionary of color combinations [Global] — discovered — first 2026-11-29, last 2026-11-29
-- abb optimizer [Global] — discovered — first 2026-11-29, last 2026-11-29
-- agit kabayel kampf welcher sender [Global] — discovered — first 2026-11-29, last 2026-11-29
-- agit kabayel welcher sender [Global] — discovered — first 2026-11-29, last 2026-11-29
-- ahara dashboard [Global] — discovered — first 2026-11-29, last 2026-11-29
-- ai emma [Global] — discovered — first 2026-11-29, last 2026-11-29
-- air compressor black friday [Global] — discovered — first 2026-11-29, last 2026-11-29
-- allegri simulator [Global] — discovered — first 2026-11-29, last 2026-11-29
-- android developer verifier nedir [Global] — discovered — first 2026-11-29, last 2026-11-29
+- mapping creator [Global] — discovered — first 2026-11-29, last 2026-11-29
+- microcenter [Global] — discovered — first 2026-11-29, last 2026-11-29
+- home alone music composer [Global] — discovered — first 2026-11-29, last 2026-11-29
+- escort radar detector [Global] — discovered — first 2026-11-29, last 2026-11-29
 - aws eventbridge scheduler [Global] — discovered — first 2026-11-29, last 2026-11-29
-- bass pro first responder discount [Global] — discovered — first 2026-11-29, last 2026-11-29
-- battery color live [Global] — discovered — first 2026-11-29, last 2026-11-29
-- beepbox [Global] — discovered — first 2026-11-29, last 2026-11-29
+- unit of magnetic flux density [Global] — discovered — first 2026-11-29, last 2026-11-29
+- used car evaluator [Global] — discovered — first 2026-11-29, last 2026-11-29
+- youtube convert mp3 player [Global] — discovered — first 2026-11-29, last 2026-11-29
+- kids metal detector [Global] — discovered — first 2026-11-29, last 2026-11-29
+- steam awards 2026 [Global] — discovered — first 2026-11-29, last 2026-11-29
+- constructor kids [Global] — discovered — first 2026-11-29, last 2026-11-29
+- nfl dfs optimizer [Global] — discovered — first 2026-11-29, last 2026-11-29
+- rrb clerk admit card 2026 [Global] — discovered — first 2026-11-29, last 2026-11-29
 - bet calculator [Global] — discovered — first 2026-11-29, last 2026-11-29
-- black friday air compressor deals [Global] — discovered — first 2026-11-29, last 2026-11-29
+- creator hub pubg [Global] — discovered — first 2026-11-29, last 2026-11-29
+- itch.io gore [Global] — discovered — first 2026-11-29, last 2026-11-29
 - blade runner 2099 music composer [Global] — discovered — first 2026-11-29, last 2026-11-29
-- briggs and stratton storm responder 6250 [Global] — discovered — first 2026-11-29, last 2026-11-29
-- broncos game today [Global] — discovered — first 2026-11-29, last 2026-11-29
-- carmina burana composer [Global] — discovered — first 2026-11-29, last 2026-11-29
-- cff explorer [Global] — discovered — first 2026-11-29, last 2026-11-29
-- chess analyzer free [Global] — discovered — first 2026-11-29, last 2026-11-29
-- cm solar scheme punjab gov pk [Global] — discovered — first 2026-11-29, last 2026-11-29
-- coach bags [Global] — discovered — first 2026-11-29, last 2026-11-29
-- cocrea world sprunked [Global] — discovered — first 2026-11-29, last 2026-11-29
-- common tie pattern nyt [Global] — discovered — first 2026-11-29, last 2026-11-29
+- online casino ohne oasis 🇩🇪 charlescasinos.sbs [Global] — discovered — first 2026-11-29, last 2026-11-29
+- online casino 🇩🇪 stefancasino.one [Global] — discovered — first 2026-11-29, last 2026-11-29
+- tunebat analyzer [Global] — discovered — first 2026-11-29, last 2026-11-29
+- air compressor black friday [Global] — discovered — first 2026-11-29, last 2026-11-29
+- juststream figma site [Global] — discovered — first 2026-11-29, last 2026-11-29
+- agit kabayel welcher sender [Global] — discovered — first 2026-11-29, last 2026-11-29
+- music for airports composer brian [Global] — discovered — first 2026-11-29, last 2026-11-29
+- rrb po mains exam pattern [Global] — discovered — first 2026-11-29, last 2026-11-29
 
 ## Due for follow-up
 
