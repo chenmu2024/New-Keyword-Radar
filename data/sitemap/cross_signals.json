@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "window_start": "2026-11-23",
+  "date": "2026-11-30",
+  "window_start": "2026-11-24",
   "source_count": 135,
   "queue_count": 12000,
   "ignored_unverifiable_proofs": 0,
@@ -8,22 +8,14 @@
     "games": [
       {
         "query": "race rocket arena car extreme",
-        "independent_websites": 4,
-        "date_span_days": 3,
+        "independent_websites": 3,
+        "date_span_days": 1,
         "priority": "high",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 2,
         "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 4,
+        "seven_calendar_day_total": 3,
         "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/race%3A-rocket-arena-car-extreme/",
-            "first_seen": "2026-11-23",
-            "observed_query": "race: rocket arena car extreme",
-            "source_category": "games"
-          },
           {
             "source_id": "gamenora-en",
             "website": "gamenora.com",
@@ -118,42 +110,6 @@
             "url": "https://www.y8.com/games/mannequin_mall_escape_before_dawn",
             "first_seen": "2026-11-29",
             "observed_query": "mannequin mall escape before dawn",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "voxplode destruction sim",
-        "independent_websites": 3,
-        "date_span_days": 6,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/voxplode-destruction-sim",
-            "first_seen": "2026-11-23",
-            "observed_query": "voxplode destruction sim",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/voxplode%3A-destruction-sim/",
-            "first_seen": "2026-11-28",
-            "observed_query": "voxplode: destruction sim",
-            "source_category": "games"
-          },
-          {
-            "source_id": "crazygames-br",
-            "website": "crazygames.com",
-            "url": "https://www.crazygames.com/br/game/voxplode-destruction-sim",
-            "first_seen": "2026-11-29",
-            "observed_query": "voxplode destruction sim",
             "source_category": "games"
           }
         ]
@@ -271,34 +227,6 @@
         ]
       },
       {
-        "query": "paintball squad",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/paintball-squad/",
-            "first_seen": "2026-11-23",
-            "observed_query": "paintball squad",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/paintball-squad",
-            "first_seen": "2026-11-23",
-            "observed_query": "paintball squad",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "stickman archery",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -327,34 +255,6 @@
         ]
       },
       {
-        "query": "tennis bots",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/tennis-bots/",
-            "first_seen": "2026-11-23",
-            "observed_query": "tennis bots",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/tennis_bots",
-            "first_seen": "2026-11-23",
-            "observed_query": "tennis bots",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "turbo colis",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -378,34 +278,6 @@
             "url": "https://www.y8.com/games/turbo_colis",
             "first_seen": "2026-11-26",
             "observed_query": "turbo colis",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "vectatanks",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/vectatanks",
-            "first_seen": "2026-11-23",
-            "observed_query": "vectatanks",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/vectatanks",
-            "first_seen": "2026-11-23",
-            "observed_query": "vectatanks",
             "source_category": "games"
           }
         ]
@@ -467,34 +339,6 @@
         ]
       },
       {
-        "query": "butterfly inc",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/butterfly-inc",
-            "first_seen": "2026-11-23",
-            "observed_query": "butterfly inc",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/butterfly_inc",
-            "first_seen": "2026-11-24",
-            "observed_query": "butterfly inc",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "custom diy phone case maker",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -523,34 +367,6 @@
         ]
       },
       {
-        "query": "eggcavation",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/eggcavation",
-            "first_seen": "2026-11-23",
-            "observed_query": "eggcavation",
-            "source_category": "games"
-          },
-          {
-            "source_id": "crazygames-es",
-            "website": "crazygames.com",
-            "url": "https://www.crazygames.com/es/game/eggcavation",
-            "first_seen": "2026-11-24",
-            "observed_query": "eggcavation",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "escape chase",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -574,34 +390,6 @@
             "url": "https://playgama.com/game/escape-chase",
             "first_seen": "2026-11-27",
             "observed_query": "escape chase",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "gobble pit",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/gobble-pit/",
-            "first_seen": "2026-11-23",
-            "observed_query": "gobble pit",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/gobble-pit",
-            "first_seen": "2026-11-24",
-            "observed_query": "gobble pit",
             "source_category": "games"
           }
         ]
@@ -663,63 +451,7 @@
         ]
       },
       {
-        "query": "picklepop",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/picklepop",
-            "first_seen": "2026-11-23",
-            "observed_query": "picklepop",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/picklepop",
-            "first_seen": "2026-11-24",
-            "observed_query": "picklepop",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "taller smash",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/taller_smash",
-            "first_seen": "2026-11-23",
-            "observed_query": "taller smash",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/taller-smash",
-            "first_seen": "2026-11-24",
-            "observed_query": "taller smash",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "tumblephant",
+        "query": "voxplode destruction sim",
         "independent_websites": 2,
         "date_span_days": 1,
         "priority": "medium",
@@ -731,17 +463,17 @@
           {
             "source_id": "gamedistribution-games",
             "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/tumblephant/",
-            "first_seen": "2026-11-23",
-            "observed_query": "tumblephant",
+            "url": "https://gamedistribution.com/games/voxplode%3A-destruction-sim/",
+            "first_seen": "2026-11-28",
+            "observed_query": "voxplode: destruction sim",
             "source_category": "games"
           },
           {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/tumblephant",
-            "first_seen": "2026-11-24",
-            "observed_query": "tumblephant",
+            "source_id": "crazygames-br",
+            "website": "crazygames.com",
+            "url": "https://www.crazygames.com/br/game/voxplode-destruction-sim",
+            "first_seen": "2026-11-29",
+            "observed_query": "voxplode destruction sim",
             "source_category": "games"
           }
         ]
@@ -831,7 +563,7 @@
         ]
       },
       {
-        "query": "oliva restaurant game",
+        "query": "infernal tenants",
         "independent_websites": 2,
         "date_span_days": 2,
         "priority": "medium",
@@ -843,17 +575,17 @@
           {
             "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/oliva-restaurant-game",
-            "first_seen": "2026-11-23",
-            "observed_query": "oliva restaurant game",
+            "url": "https://www.gamepix.com/play/infernal-tenants",
+            "first_seen": "2026-11-24",
+            "observed_query": "infernal tenants",
             "source_category": "games"
           },
           {
             "source_id": "y8-en",
             "website": "y8.com",
-            "url": "https://www.y8.com/games/oliva_restaurant_game",
-            "first_seen": "2026-11-25",
-            "observed_query": "oliva restaurant game",
+            "url": "https://www.y8.com/games/infernal-tenants",
+            "first_seen": "2026-11-26",
+            "observed_query": "infernal tenants",
             "source_category": "games"
           }
         ]
@@ -943,62 +675,6 @@
         ]
       },
       {
-        "query": "saws deungon escapes",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/saws_deungon_escapes",
-            "first_seen": "2026-11-23",
-            "observed_query": "saws deungon escapes",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/saws-deungon-escapes",
-            "first_seen": "2026-11-25",
-            "observed_query": "saws deungon escapes",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "steal an egg pet run",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/steal-an-egg-pet-run",
-            "first_seen": "2026-11-23",
-            "observed_query": "steal an egg pet run",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/steal-an-egg--pet-run",
-            "first_seen": "2026-11-25",
-            "observed_query": "steal an egg pet run",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "strataburn",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -1083,6 +759,34 @@
         ]
       },
       {
+        "query": "widget works",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamepix-en",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/play/widget-works",
+            "first_seen": "2026-11-24",
+            "observed_query": "widget works",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/widget_works",
+            "first_seen": "2026-11-26",
+            "observed_query": "widget works",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "arrow gallery",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -1106,34 +810,6 @@
             "url": "https://playgama.com/game/arrow-gallery",
             "first_seen": "2026-11-27",
             "observed_query": "arrow gallery",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "infernal tenants",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/infernal-tenants",
-            "first_seen": "2026-11-23",
-            "observed_query": "infernal tenants",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/infernal-tenants",
-            "first_seen": "2026-11-26",
-            "observed_query": "infernal tenants",
             "source_category": "games"
           }
         ]
@@ -1223,9 +899,9 @@
         ]
       },
       {
-        "query": "widget works",
+        "query": "blockcraft shooter 2027",
         "independent_websites": 2,
-        "date_span_days": 3,
+        "date_span_days": 4,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -1233,75 +909,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/widget-works",
-            "first_seen": "2026-11-23",
-            "observed_query": "widget works",
-            "source_category": "games"
-          },
-          {
             "source_id": "y8-en",
             "website": "y8.com",
-            "url": "https://www.y8.com/games/widget_works",
+            "url": "https://www.y8.com/games/blockcraft_shooter_2027",
             "first_seen": "2026-11-26",
-            "observed_query": "widget works",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "atreus warborn",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/atreus-warborn",
-            "first_seen": "2026-11-23",
-            "observed_query": "atreus warborn",
+            "observed_query": "blockcraft shooter 2027",
             "source_category": "games"
           },
           {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/atreus-warborn",
-            "first_seen": "2026-11-27",
-            "observed_query": "atreus warborn",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "brick arrow escape puzzle",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/brick-arrow-escape-puzzle",
-            "first_seen": "2026-11-23",
-            "observed_query": "brick arrow escape puzzle",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/brick_arrow_escape_puzzle",
-            "first_seen": "2026-11-27",
-            "observed_query": "brick arrow escape puzzle",
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/blockcraft-shooter-2027/",
+            "first_seen": "2026-11-30",
+            "observed_query": "blockcraft shooter 2027",
             "source_category": "games"
           }
         ]
@@ -1330,34 +950,6 @@
             "url": "https://playgama.com/game/crystal-workshop",
             "first_seen": "2026-11-28",
             "observed_query": "crystal workshop",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "fangs in the shade",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/fangs-in-the-shade",
-            "first_seen": "2026-11-23",
-            "observed_query": "fangs in the shade",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/fangs_in_the_shade",
-            "first_seen": "2026-11-27",
-            "observed_query": "fangs in the shade",
             "source_category": "games"
           }
         ]
@@ -1419,146 +1011,6 @@
         ]
       },
       {
-        "query": "ink pots",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/ink-pots",
-            "first_seen": "2026-11-23",
-            "observed_query": "ink pots",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/ink_pots",
-            "first_seen": "2026-11-27",
-            "observed_query": "ink pots",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "inkwater",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/inkwater",
-            "first_seen": "2026-11-23",
-            "observed_query": "inkwater",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/inkwater",
-            "first_seen": "2026-11-27",
-            "observed_query": "inkwater",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "jumpy tails",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/jumpy_tails",
-            "first_seen": "2026-11-23",
-            "observed_query": "jumpy tails",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/jumpy-tails",
-            "first_seen": "2026-11-27",
-            "observed_query": "jumpy tails",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "orbit forge",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/orbit-forge",
-            "first_seen": "2026-11-23",
-            "observed_query": "orbit forge",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/orbit-forge",
-            "first_seen": "2026-11-27",
-            "observed_query": "orbit forge",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "saltness light",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/saltness-light",
-            "first_seen": "2026-11-23",
-            "observed_query": "saltness light",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/saltness_light",
-            "first_seen": "2026-11-27",
-            "observed_query": "saltness light",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "save the fireball",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -1587,62 +1039,6 @@
         ]
       },
       {
-        "query": "sky whale stack",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/sky-whale-stack",
-            "first_seen": "2026-11-23",
-            "observed_query": "sky whale stack",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/sky_whale_stack",
-            "first_seen": "2026-11-27",
-            "observed_query": "sky whale stack",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "sortica winter",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/sortica-winter/",
-            "first_seen": "2026-11-23",
-            "observed_query": "sortica winter",
-            "source_category": "games"
-          },
-          {
-            "source_id": "bgames-en",
-            "website": "bgames.com",
-            "url": "https://www.bgames.com/game/sortica-winter/",
-            "first_seen": "2026-11-27",
-            "observed_query": "sortica winter",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "swat ops bodycamera",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -1666,286 +1062,6 @@
             "url": "https://www.gamenora.com/game/swat-ops-bodycamera/",
             "first_seen": "2026-11-28",
             "observed_query": "swat ops bodycamera",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "wirewords",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/wirewords",
-            "first_seen": "2026-11-23",
-            "observed_query": "wirewords",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/wirewords",
-            "first_seen": "2026-11-27",
-            "observed_query": "wirewords",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "cookie heist",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/cookie-heist",
-            "first_seen": "2026-11-23",
-            "observed_query": "cookie heist",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/cookie_heist",
-            "first_seen": "2026-11-28",
-            "observed_query": "cookie heist",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "kingdom realms tower defense",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/kingdom-realms-tower-defense",
-            "first_seen": "2026-11-23",
-            "observed_query": "kingdom realms tower defense",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/kingdom-realms-tower-defense",
-            "first_seen": "2026-11-28",
-            "observed_query": "kingdom realms tower defense",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "lunar sweepers moon dust simulator",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/lunar-sweepers-moon-dust-simulator",
-            "first_seen": "2026-11-23",
-            "observed_query": "lunar sweepers moon dust simulator",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/lunar-sweepers-moon-dust-simulator",
-            "first_seen": "2026-11-28",
-            "observed_query": "lunar sweepers moon dust simulator",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "magical forest mahjong",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/magical-forest-mahjong/",
-            "first_seen": "2026-11-23",
-            "observed_query": "magical forest mahjong",
-            "source_category": "games"
-          },
-          {
-            "source_id": "bgames-en",
-            "website": "bgames.com",
-            "url": "https://www.bgames.com/game/magical-forest-mahjong/",
-            "first_seen": "2026-11-28",
-            "observed_query": "magical forest mahjong",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "sacha and the strawberry patch demo",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/sacha-and-the-strawberry-patch-demo",
-            "first_seen": "2026-11-23",
-            "observed_query": "sacha and the strawberry patch demo",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/sacha_and_the_strawberry_patch_demo",
-            "first_seen": "2026-11-28",
-            "observed_query": "sacha and the strawberry patch demo",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "water park simulator",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/water-park-simulator",
-            "first_seen": "2026-11-23",
-            "observed_query": "water park simulator",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/water-park-simulator",
-            "first_seen": "2026-11-28",
-            "observed_query": "water park simulator",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "white cloud the oblivion surveyor",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/white-cloud-the-oblivion-surveyor",
-            "first_seen": "2026-11-23",
-            "observed_query": "white cloud the oblivion surveyor",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/white_cloud_the_oblivion_surveyor",
-            "first_seen": "2026-11-28",
-            "observed_query": "white cloud the oblivion surveyor",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "city manager",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/city-manager",
-            "first_seen": "2026-11-23",
-            "observed_query": "city manager",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/city_manager",
-            "first_seen": "2026-11-29",
-            "observed_query": "city manager",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "relic storm",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/relic-storm",
-            "first_seen": "2026-11-23",
-            "observed_query": "relic storm",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/relic_storm",
-            "first_seen": "2026-11-29",
-            "observed_query": "relic storm",
             "source_category": "games"
           }
         ]
@@ -2025,42 +1141,6 @@
         ]
       },
       {
-        "query": "wiro ai",
-        "independent_websites": 3,
-        "date_span_days": 1,
-        "priority": "high",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/wiro-ai",
-            "first_seen": "2026-11-23",
-            "observed_query": "wiro ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/wiro-ai/",
-            "first_seen": "2026-11-24",
-            "observed_query": "wiro ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/wiro-ai",
-            "first_seen": "2026-11-24",
-            "observed_query": "wiro ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "cloudmail",
         "independent_websites": 3,
         "date_span_days": 2,
@@ -2093,42 +1173,6 @@
             "first_seen": "2026-11-28",
             "observed_query": "cloudmail",
             "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "plango",
-        "independent_websites": 3,
-        "date_span_days": 2,
-        "priority": "high",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/plango",
-            "first_seen": "2026-11-23",
-            "observed_query": "plango",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/plango",
-            "first_seen": "2026-11-25",
-            "observed_query": "plango",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/plango",
-            "first_seen": "2026-11-25",
-            "observed_query": "plango",
-            "source_category": "saas"
           }
         ]
       },
@@ -2169,7 +1213,7 @@
         ]
       },
       {
-        "query": "domainrating",
+        "query": "spron",
         "independent_websites": 3,
         "date_span_days": 5,
         "priority": "medium",
@@ -2179,100 +1223,28 @@
         "seven_calendar_day_total": 3,
         "evidence": [
           {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/domainrating",
-            "first_seen": "2026-11-23",
-            "observed_query": "domainrating",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "indietools-products",
-            "website": "indietools.app",
-            "url": "https://www.indietools.app/products/domainrating",
-            "first_seen": "2026-11-24",
-            "observed_query": "domainrating",
-            "source_category": "saas"
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/spron",
+            "first_seen": "2026-11-25",
+            "observed_query": "spron",
+            "source_category": "ai"
           },
           {
             "source_id": "aitoolboard-tools",
             "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/domainrating",
+            "url": "https://aitoolboard.com/tools/spron",
             "first_seen": "2026-11-28",
-            "observed_query": "domainrating",
+            "observed_query": "spron",
             "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "mytpen",
-        "independent_websites": 3,
-        "date_span_days": 5,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/mytpen",
-            "first_seen": "2026-11-23",
-            "observed_query": "mytpen",
-            "source_category": "saas"
           },
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mytpen",
-            "first_seen": "2026-11-26",
-            "observed_query": "mytpen",
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/spron",
+            "first_seen": "2026-11-30",
+            "observed_query": "spron",
             "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/mytpen",
-            "first_seen": "2026-11-28",
-            "observed_query": "mytpen",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "waifu",
-        "independent_websites": 3,
-        "date_span_days": 5,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/waifu",
-            "first_seen": "2026-11-23",
-            "observed_query": "waifu",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/waifu",
-            "first_seen": "2026-11-27",
-            "observed_query": "waifu",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/waifu",
-            "first_seen": "2026-11-28",
-            "observed_query": "waifu",
-            "source_category": "ai"
           }
         ]
       },
@@ -2501,34 +1473,6 @@
         ]
       },
       {
-        "query": "inplaystream",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/inplaystream/",
-            "first_seen": "2026-11-23",
-            "observed_query": "inplaystream",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/inplaystream",
-            "first_seen": "2026-11-23",
-            "observed_query": "inplaystream",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "layersplit",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -2725,6 +1669,34 @@
         ]
       },
       {
+        "query": "plango",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/plango",
+            "first_seen": "2026-11-25",
+            "observed_query": "plango",
+            "source_category": "ai"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/plango",
+            "first_seen": "2026-11-25",
+            "observed_query": "plango",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "reversegrowth",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -2748,34 +1720,6 @@
             "url": "https://www.saasworthy.com/product/reversegrowth",
             "first_seen": "2026-11-28",
             "observed_query": "reversegrowth",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "shopify products scraper",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "apify-actors-z",
-            "website": "apify.com",
-            "url": "https://apify.com/pagecraft/shopify-products-scraper",
-            "first_seen": "2026-11-23",
-            "observed_query": "shopify products scraper",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/shopify-products-scraper/",
-            "first_seen": "2026-11-23",
-            "observed_query": "shopify products scraper",
             "source_category": "saas"
           }
         ]
@@ -2865,6 +1809,34 @@
         ]
       },
       {
+        "query": "wiro ai",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/wiro-ai/",
+            "first_seen": "2026-11-24",
+            "observed_query": "wiro ai",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/wiro-ai",
+            "first_seen": "2026-11-24",
+            "observed_query": "wiro ai",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "yoairap",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -2893,34 +1865,6 @@
         ]
       },
       {
-        "query": "ai agents marketplace",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/ai-agents-marketplace",
-            "first_seen": "2026-11-23",
-            "observed_query": "ai agents marketplace",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/ai-agents-marketplace",
-            "first_seen": "2026-11-24",
-            "observed_query": "ai agents marketplace",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "ai trend video",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -2945,34 +1889,6 @@
             "first_seen": "2026-11-28",
             "observed_query": "ai trend video",
             "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "aipptorg",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/aipptorg",
-            "first_seen": "2026-11-23",
-            "observed_query": "aipptorg",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "indietools-products",
-            "website": "indietools.app",
-            "url": "https://www.indietools.app/products/aipptorg",
-            "first_seen": "2026-11-24",
-            "observed_query": "aipptorg",
-            "source_category": "saas"
           }
         ]
       },
@@ -3113,34 +2029,6 @@
             "first_seen": "2026-11-27",
             "observed_query": "bedrock data",
             "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "best places to work",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/best-places-to-work",
-            "first_seen": "2026-11-23",
-            "observed_query": "best places to work",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/best-places-to-work",
-            "first_seen": "2026-11-24",
-            "observed_query": "best places to work",
-            "source_category": "saas"
           }
         ]
       },
@@ -3425,34 +2313,6 @@
         ]
       },
       {
-        "query": "notaryhub",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/notaryhub",
-            "first_seen": "2026-11-23",
-            "observed_query": "notaryhub",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/notaryhub",
-            "first_seen": "2026-11-24",
-            "observed_query": "notaryhub",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "oldphotolive ai",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -3565,34 +2425,6 @@
         ]
       },
       {
-        "query": "puresound",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/puresound",
-            "first_seen": "2026-11-23",
-            "observed_query": "puresound",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/puresound",
-            "first_seen": "2026-11-24",
-            "observed_query": "puresound",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "rainbowpetai",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -3645,34 +2477,6 @@
             "first_seen": "2026-11-28",
             "observed_query": "rapframe",
             "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "reelary",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "pitchwall-products",
-            "website": "pitchwall.co",
-            "url": "https://pitchwall.co/product/reelary",
-            "first_seen": "2026-11-23",
-            "observed_query": "reelary",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/reelary",
-            "first_seen": "2026-11-24",
-            "observed_query": "reelary",
-            "source_category": "saas"
           }
         ]
       },
@@ -3756,62 +2560,6 @@
             "url": "https://productperch.com/products/sheet-music-to-midi/",
             "first_seen": "2026-11-29",
             "observed_query": "sheet music to midi",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "shuttio",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/shuttio",
-            "first_seen": "2026-11-23",
-            "observed_query": "shuttio",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/shuttio",
-            "first_seen": "2026-11-24",
-            "observed_query": "shuttio",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "supermailbox",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/supermailbox",
-            "first_seen": "2026-11-23",
-            "observed_query": "supermailbox",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/supermailbox",
-            "first_seen": "2026-11-24",
-            "observed_query": "supermailbox",
             "source_category": "saas"
           }
         ]
@@ -3901,34 +2649,6 @@
         ]
       },
       {
-        "query": "ttapi",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/ttapi",
-            "first_seen": "2026-11-23",
-            "observed_query": "ttapi",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/ttapi",
-            "first_seen": "2026-11-24",
-            "observed_query": "ttapi",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "viralmeme ai",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -3953,6 +2673,34 @@
             "first_seen": "2026-11-29",
             "observed_query": "viralmeme ai",
             "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "waifu",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "indieneed-products",
+            "website": "indieneed.com",
+            "url": "https://www.indieneed.com/products/waifu",
+            "first_seen": "2026-11-27",
+            "observed_query": "waifu",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "aitoolboard-tools",
+            "website": "aitoolboard.com",
+            "url": "https://aitoolboard.com/tools/waifu",
+            "first_seen": "2026-11-28",
+            "observed_query": "waifu",
+            "source_category": "ai"
           }
         ]
       },
@@ -4036,62 +2784,6 @@
             "url": "https://toolveyor.com/betaneon",
             "first_seen": "2026-11-28",
             "observed_query": "betaneon",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "botroost",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/botroost",
-            "first_seen": "2026-11-23",
-            "observed_query": "botroost",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/botroost",
-            "first_seen": "2026-11-25",
-            "observed_query": "botroost",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "chat with work",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/chat-with-work",
-            "first_seen": "2026-11-23",
-            "observed_query": "chat with work",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/chat-with-work",
-            "first_seen": "2026-11-25",
-            "observed_query": "chat with work",
             "source_category": "ai"
           }
         ]
@@ -4209,7 +2901,7 @@
         ]
       },
       {
-        "query": "hydrilla",
+        "query": "mytpen",
         "independent_websites": 2,
         "date_span_days": 2,
         "priority": "medium",
@@ -4219,47 +2911,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/hydrilla",
-            "first_seen": "2026-11-23",
-            "observed_query": "hydrilla",
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/mytpen",
+            "first_seen": "2026-11-26",
+            "observed_query": "mytpen",
             "source_category": "saas"
           },
           {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/hydrilla",
-            "first_seen": "2026-11-25",
-            "observed_query": "hydrilla",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "motionflare",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/motionflare",
-            "first_seen": "2026-11-23",
-            "observed_query": "motionflare",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/motionflare",
-            "first_seen": "2026-11-25",
-            "observed_query": "motionflare",
+            "source_id": "aitoolboard-tools",
+            "website": "aitoolboard.com",
+            "url": "https://aitoolboard.com/tools/mytpen",
+            "first_seen": "2026-11-28",
+            "observed_query": "mytpen",
             "source_category": "ai"
           }
         ]
@@ -4288,34 +2952,6 @@
             "url": "https://www.uneed.best/tool/oginify",
             "first_seen": "2026-11-27",
             "observed_query": "oginify",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "optilens",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/optilens",
-            "first_seen": "2026-11-23",
-            "observed_query": "optilens",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/optilens",
-            "first_seen": "2026-11-25",
-            "observed_query": "optilens",
             "source_category": "saas"
           }
         ]
@@ -4429,34 +3065,6 @@
             "first_seen": "2026-11-26",
             "observed_query": "smart design inspector",
             "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "spikely",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/spikely",
-            "first_seen": "2026-11-23",
-            "observed_query": "spikely",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/spikely",
-            "first_seen": "2026-11-25",
-            "observed_query": "spikely",
-            "source_category": "ai"
           }
         ]
       },
@@ -4741,34 +3349,6 @@
         ]
       },
       {
-        "query": "cafy careers",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/cafy-careers",
-            "first_seen": "2026-11-23",
-            "observed_query": "cafy careers",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "pitchwall-products",
-            "website": "pitchwall.co",
-            "url": "https://pitchwall.co/product/cafy-careers",
-            "first_seen": "2026-11-26",
-            "observed_query": "cafy careers",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "clonecut",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -4821,34 +3401,6 @@
             "first_seen": "2026-11-28",
             "observed_query": "code by ai",
             "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "courant mail",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/courant-mail",
-            "first_seen": "2026-11-23",
-            "observed_query": "courant mail",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/courant-mail",
-            "first_seen": "2026-11-26",
-            "observed_query": "courant mail",
-            "source_category": "saas"
           }
         ]
       },
@@ -5133,34 +3685,6 @@
         ]
       },
       {
-        "query": "spron",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/spron",
-            "first_seen": "2026-11-25",
-            "observed_query": "spron",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/spron",
-            "first_seen": "2026-11-28",
-            "observed_query": "spron",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
         "query": "sumkittool",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -5353,6 +3877,34 @@
             "first_seen": "2026-11-28",
             "observed_query": "desearch",
             "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "domainrating",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "indietools-products",
+            "website": "indietools.app",
+            "url": "https://www.indietools.app/products/domainrating",
+            "first_seen": "2026-11-24",
+            "observed_query": "domainrating",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "aitoolboard-tools",
+            "website": "aitoolboard.com",
+            "url": "https://aitoolboard.com/tools/domainrating",
+            "first_seen": "2026-11-28",
+            "observed_query": "domainrating",
+            "source_category": "ai"
           }
         ]
       },
@@ -5691,596 +4243,19 @@
             "source_category": "ai"
           }
         ]
-      },
-      {
-        "query": "ai birthday video generator",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "railway-templates",
-            "website": "railway.com",
-            "url": "https://railway.com/deploy/ai-birthday-video-generator",
-            "first_seen": "2026-11-23",
-            "observed_query": "ai birthday video generator",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/ai-birthday-video-generator",
-            "first_seen": "2026-11-28",
-            "observed_query": "ai birthday video generator",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "ai pop video",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/ai-pop-video/",
-            "first_seen": "2026-11-23",
-            "observed_query": "ai pop video",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/ai-pop-video",
-            "first_seen": "2026-11-28",
-            "observed_query": "ai pop video",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "aisong ai song cover generator",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/aisong-ai-song-cover-generator",
-            "first_seen": "2026-11-23",
-            "observed_query": "aisong ai song cover generator",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/aisong-ai-song-cover-generator",
-            "first_seen": "2026-11-28",
-            "observed_query": "aisong ai song cover generator",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "aszendent berechnen",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/aszendent-berechnen",
-            "first_seen": "2026-11-23",
-            "observed_query": "aszendent berechnen",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/aszendent-berechnen",
-            "first_seen": "2026-11-28",
-            "observed_query": "aszendent berechnen",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "audio transcriber",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "apify-actors-z",
-            "website": "apify.com",
-            "url": "https://apify.com/parseforge/audio-transcriber",
-            "first_seen": "2026-11-23",
-            "observed_query": "audio transcriber",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/audio-transcriber",
-            "first_seen": "2026-11-28",
-            "observed_query": "audio transcriber",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "callforme",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/callforme",
-            "first_seen": "2026-11-23",
-            "observed_query": "callforme",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/callforme",
-            "first_seen": "2026-11-28",
-            "observed_query": "callforme",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "clarpex ai",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/clarpex-ai",
-            "first_seen": "2026-11-23",
-            "observed_query": "clarpex ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/clarpex-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "clarpex ai",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "cueston",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/cueston",
-            "first_seen": "2026-11-23",
-            "observed_query": "cueston",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/cueston",
-            "first_seen": "2026-11-28",
-            "observed_query": "cueston",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "froging ai",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/froging-ai/",
-            "first_seen": "2026-11-23",
-            "observed_query": "froging ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/froging-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "froging ai",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "lanesra ai",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/lanesra-ai",
-            "first_seen": "2026-11-23",
-            "observed_query": "lanesra ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/lanesra-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "lanesra ai",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "lovspark",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/lovspark",
-            "first_seen": "2026-11-23",
-            "observed_query": "lovspark",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/lovspark",
-            "first_seen": "2026-11-28",
-            "observed_query": "lovspark",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "markin",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/markin",
-            "first_seen": "2026-11-23",
-            "observed_query": "markin",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/markin",
-            "first_seen": "2026-11-28",
-            "observed_query": "markin",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "molyin",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/molyin/",
-            "first_seen": "2026-11-23",
-            "observed_query": "molyin",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/molyin",
-            "first_seen": "2026-11-28",
-            "observed_query": "molyin",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "no scrubs dance ai",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/no-scrubs-dance-ai/",
-            "first_seen": "2026-11-23",
-            "observed_query": "no scrubs dance ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/no-scrubs-dance-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "no scrubs dance ai",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "questry ai",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/questry-ai",
-            "first_seen": "2026-11-23",
-            "observed_query": "questry ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/questry-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "questry ai",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "reelboop",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "toolfound-products",
-            "website": "toolfound.com",
-            "url": "https://toolfound.com/tool/reelboop",
-            "first_seen": "2026-11-23",
-            "observed_query": "reelboop",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "toolveyor-tools",
-            "website": "toolveyor.com",
-            "url": "https://toolveyor.com/reelboop",
-            "first_seen": "2026-11-28",
-            "observed_query": "reelboop",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "scribvoice",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/scribvoice",
-            "first_seen": "2026-11-23",
-            "observed_query": "scribvoice",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/scribvoice",
-            "first_seen": "2026-11-28",
-            "observed_query": "scribvoice",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "verateca",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/verateca",
-            "first_seen": "2026-11-23",
-            "observed_query": "verateca",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/verateca",
-            "first_seen": "2026-11-28",
-            "observed_query": "verateca",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "voicefleet",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "pitchwall-products",
-            "website": "pitchwall.co",
-            "url": "https://pitchwall.co/product/voicefleet",
-            "first_seen": "2026-11-23",
-            "observed_query": "voicefleet",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/voicefleet",
-            "first_seen": "2026-11-28",
-            "observed_query": "voicefleet",
-            "source_category": "ai"
-          }
-        ]
       }
     ],
     "tools": [],
     "functions": []
   },
   "group_counts": {
-    "games": 68,
-    "products": 150,
+    "games": 37,
+    "products": 112,
     "tools": 0,
     "functions": 0
   },
   "by_type": {
     "games": [
-      {
-        "query": "race rocket arena car extreme",
-        "independent_websites": 4,
-        "date_span_days": 3,
-        "priority": "high",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 4,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/race%3A-rocket-arena-car-extreme/",
-            "first_seen": "2026-11-23",
-            "observed_query": "race: rocket arena car extreme",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamenora-en",
-            "website": "gamenora.com",
-            "url": "https://www.gamenora.com/game/race-rocket-arena-car-extreme/",
-            "first_seen": "2026-11-25",
-            "observed_query": "race rocket arena car extreme",
-            "source_category": "games"
-          },
-          {
-            "source_id": "jogos360-br",
-            "website": "jogos360.com.br",
-            "url": "https://www.jogos360.com.br/race_rocket_arena_car_extreme.html",
-            "first_seen": "2026-11-25",
-            "observed_query": "race rocket arena car extreme",
-            "source_category": "games"
-          },
-          {
-            "source_id": "1001games-en",
-            "website": "1001games.com",
-            "url": "https://www.1001games.com/race/race-rocket-arena-car-extreme",
-            "first_seen": "2026-11-26",
-            "observed_query": "race rocket arena car extreme",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
       {
         "query": "lambs apart",
         "independent_websites": 3,
@@ -6319,6 +4294,43 @@
         "cross_signal_origin": "games"
       },
       {
+        "query": "race rocket arena car extreme",
+        "independent_websites": 3,
+        "date_span_days": 1,
+        "priority": "high",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "gamenora-en",
+            "website": "gamenora.com",
+            "url": "https://www.gamenora.com/game/race-rocket-arena-car-extreme/",
+            "first_seen": "2026-11-25",
+            "observed_query": "race rocket arena car extreme",
+            "source_category": "games"
+          },
+          {
+            "source_id": "jogos360-br",
+            "website": "jogos360.com.br",
+            "url": "https://www.jogos360.com.br/race_rocket_arena_car_extreme.html",
+            "first_seen": "2026-11-25",
+            "observed_query": "race rocket arena car extreme",
+            "source_category": "games"
+          },
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/race/race-rocket-arena-car-extreme",
+            "first_seen": "2026-11-26",
+            "observed_query": "race rocket arena car extreme",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
         "query": "mannequin mall escape before dawn",
         "independent_websites": 3,
         "date_span_days": 4,
@@ -6350,43 +4362,6 @@
             "url": "https://www.y8.com/games/mannequin_mall_escape_before_dawn",
             "first_seen": "2026-11-29",
             "observed_query": "mannequin mall escape before dawn",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "voxplode destruction sim",
-        "independent_websites": 3,
-        "date_span_days": 6,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/voxplode-destruction-sim",
-            "first_seen": "2026-11-23",
-            "observed_query": "voxplode destruction sim",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/voxplode%3A-destruction-sim/",
-            "first_seen": "2026-11-28",
-            "observed_query": "voxplode: destruction sim",
-            "source_category": "games"
-          },
-          {
-            "source_id": "crazygames-br",
-            "website": "crazygames.com",
-            "url": "https://www.crazygames.com/br/game/voxplode-destruction-sim",
-            "first_seen": "2026-11-29",
-            "observed_query": "voxplode destruction sim",
             "source_category": "games"
           }
         ],
@@ -6480,35 +4455,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "butterfly inc",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/butterfly-inc",
-            "first_seen": "2026-11-23",
-            "observed_query": "butterfly inc",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/butterfly_inc",
-            "first_seen": "2026-11-24",
-            "observed_query": "butterfly inc",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "continental order",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -6596,35 +4542,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "eggcavation",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/eggcavation",
-            "first_seen": "2026-11-23",
-            "observed_query": "eggcavation",
-            "source_category": "games"
-          },
-          {
-            "source_id": "crazygames-es",
-            "website": "crazygames.com",
-            "url": "https://www.crazygames.com/es/game/eggcavation",
-            "first_seen": "2026-11-24",
-            "observed_query": "eggcavation",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "ellies thanksgiving feast party",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -6683,9 +4600,9 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "gobble pit",
+        "query": "infernal tenants",
         "independent_websites": 2,
-        "date_span_days": 1,
+        "date_span_days": 2,
         "priority": "medium",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -6693,19 +4610,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/gobble-pit/",
-            "first_seen": "2026-11-23",
-            "observed_query": "gobble pit",
+            "source_id": "gamepix-en",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/play/infernal-tenants",
+            "first_seen": "2026-11-24",
+            "observed_query": "infernal tenants",
             "source_category": "games"
           },
           {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/gobble-pit",
-            "first_seen": "2026-11-24",
-            "observed_query": "gobble pit",
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/infernal-tenants",
+            "first_seen": "2026-11-26",
+            "observed_query": "infernal tenants",
             "source_category": "games"
           }
         ],
@@ -6828,64 +4745,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "oliva restaurant game",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/oliva-restaurant-game",
-            "first_seen": "2026-11-23",
-            "observed_query": "oliva restaurant game",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/oliva_restaurant_game",
-            "first_seen": "2026-11-25",
-            "observed_query": "oliva restaurant game",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "paintball squad",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/paintball-squad/",
-            "first_seen": "2026-11-23",
-            "observed_query": "paintball squad",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/paintball-squad",
-            "first_seen": "2026-11-23",
-            "observed_query": "paintball squad",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "paper bike race motocross",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -6909,35 +4768,6 @@
             "url": "https://www.minijuegos.com/juego/paper-bike-race-motocross",
             "first_seen": "2026-11-27",
             "observed_query": "paper bike race motocross",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "picklepop",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/picklepop",
-            "first_seen": "2026-11-23",
-            "observed_query": "picklepop",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/picklepop",
-            "first_seen": "2026-11-24",
-            "observed_query": "picklepop",
             "source_category": "games"
           }
         ],
@@ -6996,64 +4826,6 @@
             "url": "https://www.1001games.com/think/santa-vs-thief",
             "first_seen": "2026-11-26",
             "observed_query": "santa vs thief",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "saws deungon escapes",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/saws_deungon_escapes",
-            "first_seen": "2026-11-23",
-            "observed_query": "saws deungon escapes",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/saws-deungon-escapes",
-            "first_seen": "2026-11-25",
-            "observed_query": "saws deungon escapes",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "steal an egg pet run",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/steal-an-egg-pet-run",
-            "first_seen": "2026-11-23",
-            "observed_query": "steal an egg pet run",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/steal-an-egg--pet-run",
-            "first_seen": "2026-11-25",
-            "observed_query": "steal an egg pet run",
             "source_category": "games"
           }
         ],
@@ -7176,93 +4948,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "taller smash",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/taller_smash",
-            "first_seen": "2026-11-23",
-            "observed_query": "taller smash",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/taller-smash",
-            "first_seen": "2026-11-24",
-            "observed_query": "taller smash",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "tennis bots",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/tennis-bots/",
-            "first_seen": "2026-11-23",
-            "observed_query": "tennis bots",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/tennis_bots",
-            "first_seen": "2026-11-23",
-            "observed_query": "tennis bots",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "tumblephant",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/tumblephant/",
-            "first_seen": "2026-11-23",
-            "observed_query": "tumblephant",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/tumblephant",
-            "first_seen": "2026-11-24",
-            "observed_query": "tumblephant",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "turbo colis",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -7292,29 +4977,58 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "vectatanks",
+        "query": "voxplode destruction sim",
         "independent_websites": 2,
-        "date_span_days": 0,
+        "date_span_days": 1,
         "priority": "medium",
         "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/voxplode%3A-destruction-sim/",
+            "first_seen": "2026-11-28",
+            "observed_query": "voxplode: destruction sim",
+            "source_category": "games"
+          },
+          {
+            "source_id": "crazygames-br",
+            "website": "crazygames.com",
+            "url": "https://www.crazygames.com/br/game/voxplode-destruction-sim",
+            "first_seen": "2026-11-29",
+            "observed_query": "voxplode destruction sim",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "widget works",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
         "three_calendar_day_peak": 2,
         "seven_calendar_day_total": 2,
         "evidence": [
           {
             "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/vectatanks",
-            "first_seen": "2026-11-23",
-            "observed_query": "vectatanks",
+            "url": "https://www.gamepix.com/play/widget-works",
+            "first_seen": "2026-11-24",
+            "observed_query": "widget works",
             "source_category": "games"
           },
           {
             "source_id": "y8-en",
             "website": "y8.com",
-            "url": "https://www.y8.com/games/vectatanks",
-            "first_seen": "2026-11-23",
-            "observed_query": "vectatanks",
+            "url": "https://www.y8.com/games/widget_works",
+            "first_seen": "2026-11-26",
+            "observed_query": "widget works",
             "source_category": "games"
           }
         ],
@@ -7379,7 +5093,7 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "atreus warborn",
+        "query": "blockcraft shooter 2027",
         "independent_websites": 2,
         "date_span_days": 4,
         "priority": "watch",
@@ -7389,106 +5103,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/atreus-warborn",
-            "first_seen": "2026-11-23",
-            "observed_query": "atreus warborn",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/atreus-warborn",
-            "first_seen": "2026-11-27",
-            "observed_query": "atreus warborn",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "brick arrow escape puzzle",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/brick-arrow-escape-puzzle",
-            "first_seen": "2026-11-23",
-            "observed_query": "brick arrow escape puzzle",
-            "source_category": "games"
-          },
-          {
             "source_id": "y8-en",
             "website": "y8.com",
-            "url": "https://www.y8.com/games/brick_arrow_escape_puzzle",
-            "first_seen": "2026-11-27",
-            "observed_query": "brick arrow escape puzzle",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "city manager",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/city-manager",
-            "first_seen": "2026-11-23",
-            "observed_query": "city manager",
+            "url": "https://www.y8.com/games/blockcraft_shooter_2027",
+            "first_seen": "2026-11-26",
+            "observed_query": "blockcraft shooter 2027",
             "source_category": "games"
           },
           {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/city_manager",
-            "first_seen": "2026-11-29",
-            "observed_query": "city manager",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "cookie heist",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/cookie-heist",
-            "first_seen": "2026-11-23",
-            "observed_query": "cookie heist",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/cookie_heist",
-            "first_seen": "2026-11-28",
-            "observed_query": "cookie heist",
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/blockcraft-shooter-2027/",
+            "first_seen": "2026-11-30",
+            "observed_query": "blockcraft shooter 2027",
             "source_category": "games"
           }
         ],
@@ -7518,35 +5145,6 @@
             "url": "https://playgama.com/game/crystal-workshop",
             "first_seen": "2026-11-28",
             "observed_query": "crystal workshop",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "fangs in the shade",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/fangs-in-the-shade",
-            "first_seen": "2026-11-23",
-            "observed_query": "fangs in the shade",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/fangs_in_the_shade",
-            "first_seen": "2026-11-27",
-            "observed_query": "fangs in the shade",
             "source_category": "games"
           }
         ],
@@ -7611,209 +5209,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "infernal tenants",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/infernal-tenants",
-            "first_seen": "2026-11-23",
-            "observed_query": "infernal tenants",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/infernal-tenants",
-            "first_seen": "2026-11-26",
-            "observed_query": "infernal tenants",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "ink pots",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/ink-pots",
-            "first_seen": "2026-11-23",
-            "observed_query": "ink pots",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/ink_pots",
-            "first_seen": "2026-11-27",
-            "observed_query": "ink pots",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "inkwater",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/inkwater",
-            "first_seen": "2026-11-23",
-            "observed_query": "inkwater",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/inkwater",
-            "first_seen": "2026-11-27",
-            "observed_query": "inkwater",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "jumpy tails",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/jumpy_tails",
-            "first_seen": "2026-11-23",
-            "observed_query": "jumpy tails",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/jumpy-tails",
-            "first_seen": "2026-11-27",
-            "observed_query": "jumpy tails",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "kingdom realms tower defense",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/kingdom-realms-tower-defense",
-            "first_seen": "2026-11-23",
-            "observed_query": "kingdom realms tower defense",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/kingdom-realms-tower-defense",
-            "first_seen": "2026-11-28",
-            "observed_query": "kingdom realms tower defense",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "lunar sweepers moon dust simulator",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/lunar-sweepers-moon-dust-simulator",
-            "first_seen": "2026-11-23",
-            "observed_query": "lunar sweepers moon dust simulator",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/lunar-sweepers-moon-dust-simulator",
-            "first_seen": "2026-11-28",
-            "observed_query": "lunar sweepers moon dust simulator",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "magical forest mahjong",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/magical-forest-mahjong/",
-            "first_seen": "2026-11-23",
-            "observed_query": "magical forest mahjong",
-            "source_category": "games"
-          },
-          {
-            "source_id": "bgames-en",
-            "website": "bgames.com",
-            "url": "https://www.bgames.com/game/magical-forest-mahjong/",
-            "first_seen": "2026-11-28",
-            "observed_query": "magical forest mahjong",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "open floor plan",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -7837,35 +5232,6 @@
             "url": "https://www.y8.com/games/open_floor_plan",
             "first_seen": "2026-11-29",
             "observed_query": "open floor plan",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "orbit forge",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/orbit-forge",
-            "first_seen": "2026-11-23",
-            "observed_query": "orbit forge",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/orbit-forge",
-            "first_seen": "2026-11-27",
-            "observed_query": "orbit forge",
             "source_category": "games"
           }
         ],
@@ -7901,93 +5267,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "relic storm",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/relic-storm",
-            "first_seen": "2026-11-23",
-            "observed_query": "relic storm",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/relic_storm",
-            "first_seen": "2026-11-29",
-            "observed_query": "relic storm",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "sacha and the strawberry patch demo",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/sacha-and-the-strawberry-patch-demo",
-            "first_seen": "2026-11-23",
-            "observed_query": "sacha and the strawberry patch demo",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/sacha_and_the_strawberry_patch_demo",
-            "first_seen": "2026-11-28",
-            "observed_query": "sacha and the strawberry patch demo",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "saltness light",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/saltness-light",
-            "first_seen": "2026-11-23",
-            "observed_query": "saltness light",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/saltness_light",
-            "first_seen": "2026-11-27",
-            "observed_query": "saltness light",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "save the fireball",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -8011,64 +5290,6 @@
             "url": "https://gamedistribution.com/games/save-the-fireball/",
             "first_seen": "2026-11-28",
             "observed_query": "save the fireball",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "sky whale stack",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/sky-whale-stack",
-            "first_seen": "2026-11-23",
-            "observed_query": "sky whale stack",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/sky_whale_stack",
-            "first_seen": "2026-11-27",
-            "observed_query": "sky whale stack",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "sortica winter",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/sortica-winter/",
-            "first_seen": "2026-11-23",
-            "observed_query": "sortica winter",
-            "source_category": "games"
-          },
-          {
-            "source_id": "bgames-en",
-            "website": "bgames.com",
-            "url": "https://www.bgames.com/game/sortica-winter/",
-            "first_seen": "2026-11-27",
-            "observed_query": "sortica winter",
             "source_category": "games"
           }
         ],
@@ -8104,35 +5325,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "water park simulator",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/water-park-simulator",
-            "first_seen": "2026-11-23",
-            "observed_query": "water park simulator",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/water-park-simulator",
-            "first_seen": "2026-11-28",
-            "observed_query": "water park simulator",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "water sort color puzzle",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -8160,249 +5352,9 @@
           }
         ],
         "cross_signal_origin": "games"
-      },
-      {
-        "query": "white cloud the oblivion surveyor",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/white-cloud-the-oblivion-surveyor",
-            "first_seen": "2026-11-23",
-            "observed_query": "white cloud the oblivion surveyor",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/white_cloud_the_oblivion_surveyor",
-            "first_seen": "2026-11-28",
-            "observed_query": "white cloud the oblivion surveyor",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "widget works",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/widget-works",
-            "first_seen": "2026-11-23",
-            "observed_query": "widget works",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/widget_works",
-            "first_seen": "2026-11-26",
-            "observed_query": "widget works",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "wirewords",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/wirewords",
-            "first_seen": "2026-11-23",
-            "observed_query": "wirewords",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/wirewords",
-            "first_seen": "2026-11-27",
-            "observed_query": "wirewords",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
       }
     ],
     "saas": [
-      {
-        "query": "wiro ai",
-        "independent_websites": 3,
-        "date_span_days": 1,
-        "priority": "high",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/wiro-ai",
-            "first_seen": "2026-11-23",
-            "observed_query": "wiro ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/wiro-ai/",
-            "first_seen": "2026-11-24",
-            "observed_query": "wiro ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/wiro-ai",
-            "first_seen": "2026-11-24",
-            "observed_query": "wiro ai",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "ai agents marketplace",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/ai-agents-marketplace",
-            "first_seen": "2026-11-23",
-            "observed_query": "ai agents marketplace",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/ai-agents-marketplace",
-            "first_seen": "2026-11-24",
-            "observed_query": "ai agents marketplace",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "aipptorg",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/aipptorg",
-            "first_seen": "2026-11-23",
-            "observed_query": "aipptorg",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "indietools-products",
-            "website": "indietools.app",
-            "url": "https://www.indietools.app/products/aipptorg",
-            "first_seen": "2026-11-24",
-            "observed_query": "aipptorg",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "best places to work",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/best-places-to-work",
-            "first_seen": "2026-11-23",
-            "observed_query": "best places to work",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/best-places-to-work",
-            "first_seen": "2026-11-24",
-            "observed_query": "best places to work",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "botroost",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/botroost",
-            "first_seen": "2026-11-23",
-            "observed_query": "botroost",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/botroost",
-            "first_seen": "2026-11-25",
-            "observed_query": "botroost",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
       {
         "query": "cloudmail",
         "independent_websites": 2,
@@ -8427,35 +5379,6 @@
             "url": "https://saascity.io/live/cloudmail",
             "first_seen": "2026-11-26",
             "observed_query": "cloudmail",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "domainrating",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/domainrating",
-            "first_seen": "2026-11-23",
-            "observed_query": "domainrating",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "indietools-products",
-            "website": "indietools.app",
-            "url": "https://www.indietools.app/products/domainrating",
-            "first_seen": "2026-11-24",
-            "observed_query": "domainrating",
             "source_category": "saas"
           }
         ],
@@ -8520,35 +5443,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "inplaystream",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/inplaystream/",
-            "first_seen": "2026-11-23",
-            "observed_query": "inplaystream",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/inplaystream",
-            "first_seen": "2026-11-23",
-            "observed_query": "inplaystream",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "magicvio",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -8601,35 +5495,6 @@
             "url": "https://startupbase.io/products/ninni-tales",
             "first_seen": "2026-11-29",
             "observed_query": "ninni tales",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "notaryhub",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/notaryhub",
-            "first_seen": "2026-11-23",
-            "observed_query": "notaryhub",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/notaryhub",
-            "first_seen": "2026-11-24",
-            "observed_query": "notaryhub",
             "source_category": "saas"
           }
         ],
@@ -8723,35 +5588,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "optilens",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/optilens",
-            "first_seen": "2026-11-23",
-            "observed_query": "optilens",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/optilens",
-            "first_seen": "2026-11-25",
-            "observed_query": "optilens",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "pageree",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -8839,93 +5675,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "puresound",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/puresound",
-            "first_seen": "2026-11-23",
-            "observed_query": "puresound",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/puresound",
-            "first_seen": "2026-11-24",
-            "observed_query": "puresound",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "reelary",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "pitchwall-products",
-            "website": "pitchwall.co",
-            "url": "https://pitchwall.co/product/reelary",
-            "first_seen": "2026-11-23",
-            "observed_query": "reelary",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/reelary",
-            "first_seen": "2026-11-24",
-            "observed_query": "reelary",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "shuttio",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/shuttio",
-            "first_seen": "2026-11-23",
-            "observed_query": "shuttio",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/shuttio",
-            "first_seen": "2026-11-24",
-            "observed_query": "shuttio",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "slashlink",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -8978,35 +5727,6 @@
             "url": "https://www.uneed.best/tool/smart-design-inspector",
             "first_seen": "2026-11-26",
             "observed_query": "smart design inspector",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "supermailbox",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/supermailbox",
-            "first_seen": "2026-11-23",
-            "observed_query": "supermailbox",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/supermailbox",
-            "first_seen": "2026-11-24",
-            "observed_query": "supermailbox",
             "source_category": "saas"
           }
         ],
@@ -9071,35 +5791,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "ttapi",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/ttapi",
-            "first_seen": "2026-11-23",
-            "observed_query": "ttapi",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/ttapi",
-            "first_seen": "2026-11-24",
-            "observed_query": "ttapi",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "vcarda",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -9152,6 +5843,35 @@
             "url": "https://smollaunch.com/products/vibe-prospecting",
             "first_seen": "2026-11-24",
             "observed_query": "vibe prospecting",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "wiro ai",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/wiro-ai/",
+            "first_seen": "2026-11-24",
+            "observed_query": "wiro ai",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/wiro-ai",
+            "first_seen": "2026-11-24",
+            "observed_query": "wiro ai",
             "source_category": "saas"
           }
         ],
@@ -9216,35 +5936,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "cafy careers",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/cafy-careers",
-            "first_seen": "2026-11-23",
-            "observed_query": "cafy careers",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "pitchwall-products",
-            "website": "pitchwall.co",
-            "url": "https://pitchwall.co/product/cafy-careers",
-            "first_seen": "2026-11-26",
-            "observed_query": "cafy careers",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "clapclip ai",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -9274,64 +5965,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "courant mail",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/courant-mail",
-            "first_seen": "2026-11-23",
-            "observed_query": "courant mail",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/courant-mail",
-            "first_seen": "2026-11-26",
-            "observed_query": "courant mail",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "mytpen",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/mytpen",
-            "first_seen": "2026-11-23",
-            "observed_query": "mytpen",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mytpen",
-            "first_seen": "2026-11-26",
-            "observed_query": "mytpen",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "palingo",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -9355,35 +5988,6 @@
             "url": "https://www.uneed.best/tool/palingo",
             "first_seen": "2026-11-29",
             "observed_query": "palingo",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "waifu",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/waifu",
-            "first_seen": "2026-11-23",
-            "observed_query": "waifu",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/waifu",
-            "first_seen": "2026-11-27",
-            "observed_query": "waifu",
             "source_category": "saas"
           }
         ],
@@ -9891,17 +6495,17 @@
     "brazil": []
   },
   "by_type_counts": {
-    "games": 68,
-    "saas": 39,
+    "games": 37,
+    "saas": 22,
     "ai": 17,
     "calculators": 0,
     "files": 0,
     "developer": 0,
     "brazil": 0
   },
-  "delta_ledger_count": 15984,
+  "delta_ledger_count": 12556,
   "delta_ledger_limit": 30000,
-  "generated_at": "2026-11-29T18:55:36.637033+08:00",
+  "generated_at": "2026-11-30T05:54:42.550609+08:00",
   "coverage": {
     "games": {
       "configured_sources": 33,
@@ -9911,20 +6515,20 @@
       "baselines": 0,
       "delta_scans": 29,
       "failed": 4,
-      "new_urls": 68,
+      "new_urls": 4,
       "over_scan_cap": 0,
       "failed_sources": [
         {
-          "source_id": "armorgames-en",
+          "source_id": "gamesgames-en",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source_id": "agame-en",
           "error": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source_id": "gamecomets-en",
           "error": "HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "source_id": "gamenora-en",
-          "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
         },
         {
           "source_id": "girlsgogames-en",
@@ -9940,7 +6544,7 @@
       "baselines": 0,
       "delta_scans": 19,
       "failed": 1,
-      "new_urls": 111,
+      "new_urls": 15,
       "over_scan_cap": 0,
       "failed_sources": [
         {
@@ -9957,25 +6561,21 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 188,
-      "over_scan_cap": 45,
+      "new_urls": 9,
+      "over_scan_cap": 0,
       "failed_sources": []
     },
     "calculators": {
       "configured_sources": 15,
       "configured_domains": 15,
       "reported": 15,
-      "successful": 13,
+      "successful": 14,
       "baselines": 0,
-      "delta_scans": 13,
-      "failed": 2,
-      "new_urls": 11,
+      "delta_scans": 14,
+      "failed": 1,
+      "new_urls": 0,
       "over_scan_cap": 0,
       "failed_sources": [
-        {
-          "source_id": "calculatorsio-tools",
-          "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-        },
         {
           "source_id": "metricconversions-tools",
           "error": "ValueError: More sitemap files than safety cap; increase deliberately"
@@ -9986,17 +6586,13 @@
       "configured_sources": 20,
       "configured_domains": 20,
       "reported": 20,
-      "successful": 17,
+      "successful": 18,
       "baselines": 0,
-      "delta_scans": 17,
-      "failed": 3,
+      "delta_scans": 18,
+      "failed": 2,
       "new_urls": 0,
       "over_scan_cap": 0,
       "failed_sources": [
-        {
-          "source_id": "tinywow-tools",
-          "error": "TimeoutError: The read operation timed out"
-        },
         {
           "source_id": "convertio-tools",
           "error": "HTTPError: HTTP Error 404: Not Found"
@@ -10015,7 +6611,7 @@
       "baselines": 0,
       "delta_scans": 17,
       "failed": 0,
-      "new_urls": 12,
+      "new_urls": 22,
       "over_scan_cap": 0,
       "failed_sources": []
     },
