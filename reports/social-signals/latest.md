@@ -1,6 +1,6 @@
-# V4 Social signal discovery — 2026-11-28T22:08:11.937083+00:00
+# V4 Social signal discovery — 2026-11-29T03:44:06.991598+00:00
 
-- Unique links this run: 54, newly seen: 16, history: 2500
+- Unique links this run: 57, newly seen: 30, history: 2500
 - IMPORTANT: Candidate links are leads only; neither user demand, SEO volume nor payment is verified.
 
 ## Source health
@@ -12,7 +12,7 @@
 - producthunt: ok (6)
 - huggingface: ok (6)
 - bluesky: ok (6) — Direct public post text, not verified customer payment or SEO demand.
-- mastodon: ok (1) — Direct public post text, not verified customer payment or SEO demand.
+- mastodon: ok (4) — Direct public post text, not verified customer payment or SEO demand.
 - hackernews_ask: ok (6) — Official Ask HN public posts; question text is not verified paid demand.
 - youtube_channel: not_configured (0)
 - existing_free_intelligence_bridge: ok (29)
@@ -20,43 +20,43 @@
 
 ## Links (not validated project opportunities)
 
-- [overads.io](https://www.producthunt.com/products/overads-io) — producthunt — direct_public_feed
-- [NOVA](https://www.producthunt.com/products/nova-26) — producthunt — direct_public_feed
-- [Cognition SWE-2.1](https://www.producthunt.com/products/cognition-swe-2-1) — producthunt — direct_public_feed
-- [DearDarling](https://www.producthunt.com/products/deardarling) — producthunt — direct_public_feed
-- [airoom](https://www.producthunt.com/products/airoom) — producthunt — direct_public_feed
 - [gutcheck](https://www.producthunt.com/products/gutcheck-2) — producthunt — direct_public_feed
-- [Alfred02OS/alfred-voz](https://huggingface.co/spaces/Alfred02OS/alfred-voz) — huggingface — direct_public_api
-- [w4kari/GAIA-SmolAgent](https://huggingface.co/spaces/w4kari/GAIA-SmolAgent) — huggingface — direct_public_api
-- [esauromano/lexgro](https://huggingface.co/spaces/esauromano/lexgro) — huggingface — direct_public_api
-- [BekNova/transcribeher](https://huggingface.co/spaces/BekNova/transcribeher) — huggingface — direct_public_api
-- [arenascout/agent-arena-live-board](https://huggingface.co/spaces/arenascout/agent-arena-live-board) — huggingface — direct_public_api
-- [dom-coombs/CISC121_Project_Scholarship_Shortlist](https://huggingface.co/spaces/dom-coombs/CISC121_Project_Scholarship_Shortlist) — huggingface — direct_public_api
-- [Para eso necesito ver el código porque es la herramienta. Si no veo el código, no sé si lo está haciendo bien o si lo puede hacer mejor. Las reglas se las salta. Prefiere repetir](https://bsky.app/profile/xurxodev.com/post/3n3afedi6ic26) — bluesky — direct_public_post
-- [Yo he escrito un PFC, un TFM, una tesis y una docena de artículos científicos. Diría que como herramienta es válida. Mejorable como cualquiera, pero cumplió su propósito. No necesi](https://bsky.app/profile/felixstdp.bsky.social/post/3n2m73jw4ac2m) — bluesky — direct_public_post
-- [Antes de recomendarte una solución, necesito saber esto. Muchos negocios compran la herramienta antes de entender el problema. 3 preguntas clave: tiempo, clientes, tareas a mano.](https://bsky.app/profile/byledifj.bsky.social/post/3mzx5g3lf5u25) — bluesky — direct_public_post
-- [Con dinero de la empresa. Vamos, que no le pido herramienta al jefe, compro lo que necesito y le paso la factura.](https://bsky.app/profile/infilanak.satan.social/post/3mzizkmmrz22e) — bluesky — direct_public_post
-- [Si os dijera que estoy pensando compartir la herramienta que he creado autores ¿Qué os parecería? Estoy pensando en dejársela probar a algunas personas para comprobar que lo que a](https://bsky.app/profile/piramidedeespejo.bsky.social/post/3mzboeus6ik2a) — bluesky — direct_public_post
-- [Yo no necesito valoración sobre el tamaño de mi "herramienta" está muy bien, no he tenido quejas ni las tengo yo.. hay quien dice que es grande, para mí es medio normal, también es](https://bsky.app/profile/brokench.bsky.social/post/3mz3trit4622f) — bluesky — direct_public_post
-- [Here's a preview for my next typing mini-game. Try it out and let me know what you think! https:// lzon.ca/posts/blog/000096-quot e-typing-game/ # IndieWeb # PersonalWeb # Blog # G](https://mastodon.social/@lzon/117695714736240660) — mastodon — direct_public_post
+- [Cognition SWE-2.1](https://www.producthunt.com/products/cognition-swe-2-1) — producthunt — direct_public_feed
+- [GrayPass](https://www.producthunt.com/products/graypass) — producthunt — direct_public_feed
+- [Tano](https://www.producthunt.com/products/tano) — producthunt — direct_public_feed
+- [RetainIQ](https://www.producthunt.com/products/retainiq-2) — producthunt — direct_public_feed
+- [Superrelay](https://www.producthunt.com/products/superrelay) — producthunt — direct_public_feed
+- [raymondsmasom/strideswise](https://huggingface.co/spaces/raymondsmasom/strideswise) — huggingface — direct_public_api
+- [LiamVisionary/hivemindos-proven-tools](https://huggingface.co/spaces/LiamVisionary/hivemindos-proven-tools) — huggingface — direct_public_api
+- [Salahuddin1234/audio-to-audio-models-on-the-hub](https://huggingface.co/spaces/Salahuddin1234/audio-to-audio-models-on-the-hub) — huggingface — direct_public_api
+- [Simi-labs/BoredVibe](https://huggingface.co/spaces/Simi-labs/BoredVibe) — huggingface — direct_public_api
+- [Imrplatinum/promo-ai-studio](https://huggingface.co/spaces/Imrplatinum/promo-ai-studio) — huggingface — direct_public_api
+- [realaicheck/class-quality-demo](https://huggingface.co/spaces/realaicheck/class-quality-demo) — huggingface — direct_public_api
+- [www.researchgate.net/publication/... www.researchgate.net/publication/... antifantasy2.blog01.linkclub.jp/xml-rss.php?itemid=265904 www.researchgate.net/profile/Mako...](https://bsky.app/profile/mackuro.bsky.social/post/3n3g7zxlskk2k) — bluesky — direct_public_post
+- [If you need a tool for mapping and adding notes, I have created Estrelas. It's something I always wanted. I'm not sure most people would need something like it, but I find it use](https://bsky.app/profile/pthor.bsky.social/post/3n3g7e6c3ik2i) — bluesky — direct_public_post — intent keyword found
+- [My $6k/year professional subscription for my AI bot that has given me a promotion and two raises in the last 6 mos disagrees. It makes my work better. Work smarter. It’s just a](https://bsky.app/profile/obxrdu.bsky.social/post/3n3g37klisk2k) — bluesky — direct_public_post — intent keyword found
+- [No, those people need a different tool to be turned off permanently. 😉](https://bsky.app/profile/joromac.bsky.social/post/3n3g2nifak22g) — bluesky — direct_public_post — intent keyword found
+- [Here's another quick reminder on gas shutoff, important during a serious earthquake. Keep in mind, you will need a tool handy. Don't be scared, be prepared! #Earthquake](https://bsky.app/profile/scottculkin.bsky.social/post/3n3fzqhdwnk2j) — bluesky — direct_public_post — intent keyword found
+- [Refs need love too.](https://bsky.app/profile/knaas.bsky.social/post/3n3fyj4nbns2f) — bluesky — direct_public_post
+- [I got a watch that stops time ⏱️ Here's how I made this AI short drama (Japanese video, English subtitles): https:// youtu.be/JdonMO6kZg8 Sponsored by Higgsfield. Video made with A](https://mastodon.social/@OKIHIRO/117697445953155835) — mastodon — direct_public_post
+- [3 Videosly features worth knowing 1️⃣ Video series on autopilot 2️⃣ Any format 3️⃣ A content calendar Which one first? 👇 Want Videosly at a low price? Message RankMarket 👇 # Videos](https://mastodon.social/@rankmarket99/117693953175198170) — mastodon — direct_public_post
+- [Free 3 AI videos a day # aivideo # aimovie https:// creativemindsai.pixloger.com/t ools/pixeldojo-ai/](https://mastodon.social/@pixloger/117689298082998173) — mastodon — direct_public_post
+- [An AI video in 3 steps Step 1: pick a source. Step 2: visuals and voice. Step 3: subtitles and edits. Save this 📌 Want Videosly at a low price? Message RankMarket 👇 # Videosly # Ra](https://mastodon.social/@rankmarket99/117688998897935678) — mastodon — direct_public_post
 - [Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?](https://news.ycombinator.com/item?id=50630809) — hackernews_ask — direct_public_post
 - [Tell HN: Happy Thanksgiving](https://news.ycombinator.com/item?id=50655664) — hackernews_ask — direct_public_post
 - [Tell HN: Lots of Ask HNs again](https://news.ycombinator.com/item?id=50649864) — hackernews_ask — direct_public_post
+- [Ask HN: Why haven't LLMs made any CS breakthroughs?](https://news.ycombinator.com/item?id=50680919) — hackernews_ask — direct_public_post
 - [Ask HN: Who is still worried about copyright issues with AI generated code?](https://news.ycombinator.com/item?id=50678283) — hackernews_ask — direct_public_post
 - [Tell HN: 0 Purchases This Thanks Giving](https://news.ycombinator.com/item?id=50677833) — hackernews_ask — direct_public_post
-- [Which city do you live in?](https://news.ycombinator.com/item?id=50677564) — hackernews_ask — direct_public_post
-- [Gap audit: Windows Harness/Jev Notepad verification](https://github.com/Treystu/harness/issues/684) — github_issue — direct_public_issue_api
-- [[PTYSD-NATIVE OpenCode dispatch and receipts](https://github.com/PT-Original-Point/ptysd-autonomous-factory/issues/407) — github_issue — direct_public_issue_api
-- [Verdict board 3 (continues #3686)](https://github.com/najathakram/routeflow/issues/4456) — github_issue — direct_public_issue_api
-- [Resuelve notas de crédito por línea de origen](https://github.com/cacao-accounting/cacao-accounting/issues/1424) — github_issue — direct_public_issue_api
-- [Invoice OCR API for Logistics Expense Tracking Automation](https://news.ycombinator.com/item?id=47362152) — hackernews_ask — indexed_public_post_excerpt
-- [Invoice OCR API for Automated GST Data Extraction in India](https://news.ycombinator.com/item?id=47348462) — hackernews_ask — indexed_public_post_excerpt
-- [FinCrew: Multi-Agent AI Financial Intelligence](https://news.ycombinator.com/item?id=47148718) — hackernews_ask — indexed_public_post_excerpt
-- [Tell HN: AI coding is sexy, but accounting is the real low-hanging target](https://news.ycombinator.com/item?id=46238354) — hackernews_ask — indexed_public_post_excerpt
-- [Crew line: builder account (from Nov 24)](https://github.com/lamontaes/Political-Game-Git/issues/10377) — github_issue — direct_public_issue_api
-- [[A2→A3[RESEARCH-ONLY 2026-11-04 Chat discovery shortlist — verified public sources / pending native intake](https://github.com/wscha231/r1000-quant-engine/issues/719) — github_issue — direct_public_issue_api
-- [Launch epic: dazl launch gates G1-G4 and launch-keep issues](https://github.com/gagan114662/dazl/issues/2020) — github_issue — direct_public_issue_api
 - [🧭 AGENT BOARD: claim, update, pause and finish here (all agents, all TAKATAK repos)](https://github.com/takatakca/foodhubca/issues/105) — github_issue — direct_public_issue_api
+- [V1 lane coordination thread (continuation of #80)](https://github.com/KEYFLOWOS/KEYFLOWOS/issues/273) — github_issue — direct_public_issue_api
+- [Revenue reset: prioritize verified cashflow over infrastructure](https://github.com/me-fake-you/clearsheet-offers/issues/3) — github_issue — direct_public_issue_api
+- [Owner goals: dial in the main Budget page (waterfall, future periods, savings, bills, sorting)](https://github.com/Atlas-Financal/Atlas-Financial/issues/821) — github_issue — direct_public_issue_api
 - [Ask HN: Are we putting pricing on things too quickly?](https://news.ycombinator.com/item?id=47220001) — hackernews_ask — indexed_public_post_excerpt
 - [Zero-Knowledge Privacy Infrastructure for Solana](https://news.ycombinator.com/item?id=46854817) — hackernews_ask — indexed_public_post_excerpt
 - [I built an AI health scanner for dogs would love your feedback](https://news.ycombinator.com/item?id=44838374) — hackernews_ask — indexed_public_post_excerpt — intent keyword found
+- [Idea – machine learning algorithm that browses the web?](https://news.ycombinator.com/item?id=38569843) — hackernews_ask — indexed_public_post_excerpt — intent keyword found
+- [[IMP 23/39[MA-21 Make AI/navigation/collision query contexts explicit](https://github.com/JEschete/VS-NativePort/issues/57) — github_issue — direct_public_issue_api
+- [Vision: know its person across days, never invent a person, turn to the voice](https://github.com/autonomous-ai/lampOS/issues/8971) — github_issue — direct_public_issue_api
+- [Thoughts on Nvidia from a Investors Perspective](https://news.ycombinator.com/item?id=50619492) — hackernews_ask — indexed_public_post_excerpt
+- [Ask HN: Building KasirCepat, an offline-first POS for Indonesia](https://news.ycombinator.com/item?id=49692067) — hackernews_ask — indexed_public_post_excerpt
