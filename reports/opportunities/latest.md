@@ -1,8 +1,8 @@
 # New Keyword Opportunity Ledger (V3)
 
-- Updated (UTC): 2026-11-29T02:59:37.245422+00:00
-- Historical candidates: 8250
-- Newly recorded from pending: 0
+- Updated (UTC): 2026-11-29T15:27:37.867689+00:00
+- Historical candidates: 8314
+- Newly recorded from pending: 64
 - Awaiting 7/14/30-day evidence review: 7129
 - WARNING: Trending queries are not verified buyer demand, paid sales, or ranking opportunities.
 - This report does NOT confirm the 24h/72h trends or SERP window; those require dated external evidence.
