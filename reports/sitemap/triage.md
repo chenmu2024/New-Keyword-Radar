@@ -4,49 +4,49 @@
 not Google Trends validation, not Semrush Volume/KD/CPC, and not revenue evidence.
 Raw queue and all main radar settings remain unchanged.
 
-- Sitemap feeds succeeded: 127/135
-- URLs newly observed in the latest scan: 83
-- Candidate URL rows extracted in latest scan: 80
-- First-time keyword/geo research leads: 72
-- Previously removed URLs resurfacing: 3
+- Sitemap feeds succeeded: 125/135
+- URLs newly observed in the latest scan: 390
+- Candidate URL rows extracted in latest scan: 342
+- First-time keyword/geo research leads: 314
+- Previously removed URLs resurfacing: 303
 - Accumulated queue: 12000
-- Human keyword/topic review: 2601
-- Game/general watchlist: 9267
-- Low-quality page-name noise: 132
+- Human keyword/topic review: 2578
+- Game/general watchlist: 9297
+- Low-quality page-name noise: 125
 - **Verified new keywords / search demand / business revenue: not established**
 
 ## Queue composition (by Sitemap source)
 
-- apify-actors-a: 352
-- apify-actors-z: 352
-- crazygames-br: 352
-- crazygames-en: 352
-- crazygames-es: 352
-- dangai-tools: 352
-- devhunt-tools: 351
-- fazier-launches: 351
-- gamepix-en: 351
-- gamepix-pt: 351
-- playgama-en: 351
-- producthunt-products: 351
-- productperch-products: 351
-- railway-templates: 351
-- saasworthy-products: 351
-- smollaunch-products: 351
-- startupbase-products: 351
-- toolveyor-tools: 351
-- uneed-products: 351
-- y8-en: 351
-- gamedistribution-games: 326
+- apify-actors-a: 344
+- apify-actors-z: 344
+- crazygames-br: 344
+- crazygames-en: 344
+- crazygames-es: 344
+- dangai-tools: 344
+- devhunt-tools: 344
+- fazier-launches: 344
+- gamepix-en: 344
+- gamepix-pt: 344
+- playgama-en: 344
+- producthunt-products: 344
+- productperch-products: 344
+- railway-templates: 344
+- saasworthy-products: 343
+- smollaunch-products: 343
+- startupbase-products: 343
+- toolveyor-tools: 343
+- uneed-products: 343
+- y8-en: 343
+- gamedistribution-games: 328
 - saascity-products: 304
+- aiagentstore-agents: 299
 - n8n-workflows: 290
-- indieneed-products: 277
+- indieneed-products: 288
+- aitoolnet-tools: 238
 - vercel-product-watch: 235
-- aitoolnet-tools: 231
 - aitoolboard-tools: 226
 - pitchwall-products: 217
 - futuretools-products: 214
-- aiagentstore-agents: 182
 - silvergames-en: 151
 - minijuegos-es: 138
 - openhunts-projects: 137
@@ -61,19 +61,20 @@ Raw queue and all main radar settings remain unchanged.
 - toolfound-products: 94
 - tooldirectory-ai-tools: 87
 - ezgif-tools: 69
-- aitoptools-tools: 58
+- aitoptools-tools: 60
 - pipedream-actions: 55
 - cokogames-es: 47
 - aitoolsdirectory-tools: 43
 - fridayhunt-projects: 43
 - netlify-product-watch: 40
+- poki-en: 37
 - gamearter-en: 36
-- poki-en: 36
 - replicate-models: 32
 - launchscaler-products: 30
 - yiv-games: 30
 - planetscale-changelog: 29
 - toolworthy-ai-tools: 25
+- numcalcx-tools: 24
 - aitoolhouse-tools: 23
 - onlinegames-en: 23
 - jogos360-br: 21
@@ -81,16 +82,15 @@ Raw queue and all main radar settings remain unchanged.
 - startupsfyi-products: 17
 - 1001games-en: 15
 - gamenora-en: 15
-- numcalcx-tools: 13
 - trigger-product: 13
 - activepieces-pieces: 12
 - ifttt-services: 12
 - kizi-en: 12
 - invertexto-br: 11
 - modal-changelog: 11
+- nextool-tools: 11
 - bgames-en: 10
 - gamegame-en: 10
-- nextool-tools: 10
 - tautil-br: 10
 - aixploria-tools: 9
 - aiagentslist-agents: 8
@@ -106,86 +106,106 @@ Raw queue and all main radar settings remain unchanged.
 
 ## Latest scan's leads (routing only)
 
-- [dufs on railway](https://railway.com/deploy/dufs-on-railway) — review / deployment-topic-not-search-demand; source=railway-templates
-- [openclaw private gateway openclaw private g 1](https://railway.com/deploy/openclaw-private-gateway--openclaw-private-g-1) — low / numbered-deploy-template; source=railway-templates
-- [nextjs 16](https://railway.com/deploy/nextjs-16) — low / numbered-deploy-template; source=railway-templates
-- [domain dns propagation checker](https://apify.com/adamplaenitz/domain-dns-propagation-checker) — review / tool-intent-wording-not-verified; source=apify-actors-a
-- [open graph image checker](https://apify.com/adamplaenitz/open-graph-image-checker) — review / tool-intent-wording-not-verified; source=apify-actors-a
-- [chrome web store scraper](https://apify.com/aboo.script/chrome-web-store-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [presidio pii redactor mcp](https://apify.com/alexi_fred/presidio-pii-redactor-mcp) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [google sheets sync](https://apify.com/abzalp/google-sheets-sync) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [tripadvisor places scraper](https://apify.com/alexmorain/tripadvisor-places-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [pinkoi scraper](https://apify.com/abotapi/pinkoi-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [jobstreet jobs scraper](https://apify.com/alexmorain/jobstreet-jobs-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [us local business leads](https://apify.com/ajaylohar/us-local-business-leads) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [luma events scraper](https://apify.com/alexmorain/luma-events-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [ai image upscaler](https://apify.com/abzalp/ai-image-upscaler) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [substack scraper](https://apify.com/alexmorain/substack-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [threads scraper](https://apify.com/alias_md5/threads-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [ats jobs scraper](https://apify.com/alias_md5/ats-jobs-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [google maps scraper](https://apify.com/aboo.script/google-maps-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [google finance scraper](https://apify.com/aboo.script/google-finance-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [google books scraper](https://apify.com/aboo.script/google-books-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [chrome web store reviews scraper](https://apify.com/aboo.script/chrome-web-store-reviews-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [website to markdown crawler](https://apify.com/alpine-labs/website-to-markdown-crawler) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [cdn hosting detector](https://apify.com/adamplaenitz/cdn-hosting-detector) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [website screenshot](https://apify.com/abzalp/website-screenshot) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [web screenshot visual api](https://apify.com/alias_md5/web-screenshot-visual-api) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [telegram scraper](https://apify.com/alias_md5/telegram-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [shopify tech gap finder](https://apify.com/0xmote/shopify-tech-gap-finder) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [website contact email finder](https://apify.com/ajaylohar/website-contact-email-finder) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [web markdown distiller](https://apify.com/alias_md5/web-markdown-distiller) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [linkedin jobs scraper](https://apify.com/alpine-labs/linkedin-jobs-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [apple podcasts scraper](https://apify.com/alexmorain/apple-podcasts-scraper) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [text readability scorer](https://apify.com/adamplaenitz/text-readability-scorer) — review / workflow-problem-not-search-demand; source=apify-actors-a
-- [rey 3919f956](https://futuretools.io/tools/rey-3919f956) — watch / generic-url-name-not-search-demand; source=futuretools-products
-- [excellent ec6e8803](https://futuretools.io/tools/excellent-ec6e8803) — watch / generic-url-name-not-search-demand; source=futuretools-products
-- [lazurio 5f5281ad](https://futuretools.io/tools/lazurio-5f5281ad) — watch / generic-url-name-not-search-demand; source=futuretools-products
-- [free bracket generator](https://devhunt.org/tool/free-bracket-generator) — review / tool-intent-wording-not-verified; source=devhunt-tools
-- [chatexport ai](https://devhunt.org/tool/chatexport-ai) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [meta ads mcp server by adkit](https://devhunt.org/tool/meta-ads-mcp-server-by-adkit) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [voiceact](https://devhunt.org/tool/voiceact) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [unified identity securing classic ai](https://devhunt.org/tool/unified-identity-securing-classic-ai) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [google ads mcp server by adkit](https://devhunt.org/tool/google-ads-mcp-server-by-adkit) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [seedance 30 ai](https://devhunt.org/tool/seedance-30-ai) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [watchfor](https://devhunt.org/tool/watchfor) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [termix](https://devhunt.org/tool/termix) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [tiktok ads mcp server by adkit](https://devhunt.org/tool/tiktok-ads-mcp-server-by-adkit) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [mercury cli](https://devhunt.org/tool/mercury-cli) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [hyperboiled](https://devhunt.org/tool/hyperboiled) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [strange quark project](https://devhunt.org/tool/strange-quark-project) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [folio wiki](https://devhunt.org/tool/folio-wiki) — watch / generic-url-name-not-search-demand; source=devhunt-tools
-- [fxgnosis forex simulator](https://fazier.com/launches/fxgnosis-forex-simulator) — review / tool-intent-wording-not-verified; source=fazier-launches
-- [free bracket generator](https://fazier.com/launches/free-bracket-generator) — review / tool-intent-wording-not-verified; source=fazier-launches
-- [repostit](https://toolfound.com/tool/repostit) — watch / generic-url-name-not-search-demand; source=toolfound-products
-- [millionaire ai video](https://toolfound.com/tool/millionaire-ai-video) — watch / generic-url-name-not-search-demand; source=toolfound-products
-- [photocraft guide](https://toolfound.com/tool/photocraft-guide) — watch / generic-url-name-not-search-demand; source=toolfound-products
-- [bottally](https://toolfound.com/tool/bottally) — watch / generic-url-name-not-search-demand; source=toolfound-products
-- [written vows wedding seating chart maker](https://toolfound.com/tool/written-vows-wedding-seating-chart-maker) — watch / generic-url-name-not-search-demand; source=toolfound-products
-- [virasim](https://toolfound.com/tool/virasim) — watch / generic-url-name-not-search-demand; source=toolfound-products
-- [3dstudioco ai render](https://saascity.io/live/3dstudioco-ai-render) — watch / generic-url-name-not-search-demand; source=saascity-products
-- [zentivue](https://saascity.io/live/zentivue) — watch / generic-url-name-not-search-demand; source=saascity-products
-- [jutalk](https://productperch.com/products/jutalk/) — watch / generic-url-name-not-search-demand; source=productperch-products
-- [reeltranscript](https://productperch.com/products/reeltranscript/) — watch / generic-url-name-not-search-demand; source=productperch-products
-- [realmrr](https://productperch.com/products/realmrr/) — watch / generic-url-name-not-search-demand; source=productperch-products
-- [remove background noise](https://productperch.com/products/remove-background-noise/) — watch / generic-url-name-not-search-demand; source=productperch-products
-- [sheafkit](https://productperch.com/products/sheafkit/) — watch / generic-url-name-not-search-demand; source=productperch-products
-- [songfox](https://productperch.com/products/songfox/) — watch / generic-url-name-not-search-demand; source=productperch-products
-- [flashdata google and youtube apis](https://productperch.com/products/flashdata-google-and-youtube-apis/) — watch / generic-url-name-not-search-demand; source=productperch-products
-- [tweenery](https://productperch.com/products/tweenery/) — watch / generic-url-name-not-search-demand; source=productperch-products
-- [screenpipe](https://aitoolsdirectory.com/tool/screenpipe) — watch / generic-url-name-not-search-demand; source=aitoolsdirectory-tools
-- [content audits](https://aiagentstore.ai/get-ai-agent/content-audits) — watch / generic-url-name-not-search-demand; source=aiagentstore-agents
-- [bulk editing](https://aiagentstore.ai/get-ai-agent/bulk-editing) — watch / generic-url-name-not-search-demand; source=aiagentstore-agents
-- [human review](https://aiagentstore.ai/get-ai-agent/human-review) — watch / generic-url-name-not-search-demand; source=aiagentstore-agents
-- [editorial workflow](https://aiagentstore.ai/get-ai-agent/editorial-workflow) — watch / generic-url-name-not-search-demand; source=aiagentstore-agents
-- [rizzprofile ai dating bio generator](https://dang.ai/tool/rizzprofile-ai-dating-bio-generator) — review / tool-intent-wording-not-verified; source=dangai-tools
-- [colorbyte ai ai coloring pages generator](https://dang.ai/tool/colorbyte-ai-ai-coloring-pages-generator) — review / tool-intent-wording-not-verified; source=dangai-tools
-- [rizznext ai dating reply generator](https://dang.ai/tool/rizznext-ai-dating-reply-generator) — review / tool-intent-wording-not-verified; source=dangai-tools
-- [margo ai character headcanon generator](https://dang.ai/tool/margo-ai-character-headcanon-generator) — review / tool-intent-wording-not-verified; source=dangai-tools
-- [grow with ghost ai sdr for linkedin outbound](https://dang.ai/tool/grow-with-ghost-ai-sdr-for-linkedin-outbound) — watch / generic-url-name-not-search-demand; source=dangai-tools
-- [agua i ching reading](https://dang.ai/tool/agua-i-ching-reading) — watch / generic-url-name-not-search-demand; source=dangai-tools
-- [steercamp ai agent workspace](https://dang.ai/tool/steercamp-ai-agent-workspace) — watch / generic-url-name-not-search-demand; source=dangai-tools
-- [ccusage](https://dang.ai/tool/ccusage) — watch / generic-url-name-not-search-demand; source=dangai-tools
+- [leaf cleanup simulator](https://www.crazygames.com/game/leaf-cleanup-simulator) — review / tool-intent-wording-not-verified; source=crazygames-en
+- [one bullet mvg](https://www.crazygames.com/game/one-bullet-mvg) — watch / game-title-not-search-demand; source=crazygames-en
+- [deep digger bac](https://www.crazygames.com/game/deep-digger-bac) — watch / game-title-not-search-demand; source=crazygames-en
+- [voxplode destruction sim](https://www.crazygames.com/game/voxplode-destruction-sim) — watch / game-title-not-search-demand; source=crazygames-en
+- [ragdoll overdrive jpt](https://www.crazygames.com/game/ragdoll-overdrive-jpt) — watch / game-title-not-search-demand; source=crazygames-en
+- [siege steel](https://www.crazygames.com/game/siege-steel) — watch / game-title-not-search-demand; source=crazygames-en
+- [kaiju grow](https://www.crazygames.com/game/kaiju-grow) — watch / game-title-not-search-demand; source=crazygames-en
+- [dragon fighters arena](https://www.crazygames.com/game/dragon-fighters-arena) — watch / game-title-not-search-demand; source=crazygames-en
+- [orc chase whj](https://www.crazygames.com/game/orc-chase-whj) — watch / game-title-not-search-demand; source=crazygames-en
+- [bolt bounty](https://www.crazygames.com/game/bolt-bounty) — watch / game-title-not-search-demand; source=crazygames-en
+- [leaf cleanup simulator](https://www.crazygames.com/br/game/leaf-cleanup-simulator) — review / tool-intent-wording-not-verified; source=crazygames-br
+- [dragon fighters arena](https://www.crazygames.com/br/game/dragon-fighters-arena) — watch / game-title-not-search-demand; source=crazygames-br
+- [voxplode destruction sim](https://www.crazygames.com/br/game/voxplode-destruction-sim) — watch / game-title-not-search-demand; source=crazygames-br
+- [bolt bounty](https://www.crazygames.com/br/game/bolt-bounty) — watch / game-title-not-search-demand; source=crazygames-br
+- [ragdoll overdrive jpt](https://www.crazygames.com/br/game/ragdoll-overdrive-jpt) — watch / game-title-not-search-demand; source=crazygames-br
+- [siege steel](https://www.crazygames.com/br/game/siege-steel) — watch / game-title-not-search-demand; source=crazygames-br
+- [orc chase whj](https://www.crazygames.com/br/game/orc-chase-whj) — watch / game-title-not-search-demand; source=crazygames-br
+- [deep digger bac](https://www.crazygames.com/br/game/deep-digger-bac) — watch / game-title-not-search-demand; source=crazygames-br
+- [kaiju grow](https://www.crazygames.com/br/game/kaiju-grow) — watch / game-title-not-search-demand; source=crazygames-br
+- [one bullet mvg](https://www.crazygames.com/br/game/one-bullet-mvg) — watch / game-title-not-search-demand; source=crazygames-br
+- [leaf cleanup simulator](https://www.crazygames.com/es/game/leaf-cleanup-simulator) — review / tool-intent-wording-not-verified; source=crazygames-es
+- [siege steel](https://www.crazygames.com/es/game/siege-steel) — watch / game-title-not-search-demand; source=crazygames-es
+- [voxplode destruction sim](https://www.crazygames.com/es/game/voxplode-destruction-sim) — watch / game-title-not-search-demand; source=crazygames-es
+- [bolt bounty](https://www.crazygames.com/es/game/bolt-bounty) — watch / game-title-not-search-demand; source=crazygames-es
+- [kaiju grow](https://www.crazygames.com/es/game/kaiju-grow) — watch / game-title-not-search-demand; source=crazygames-es
+- [ragdoll overdrive jpt](https://www.crazygames.com/es/game/ragdoll-overdrive-jpt) — watch / game-title-not-search-demand; source=crazygames-es
+- [deep digger bac](https://www.crazygames.com/es/game/deep-digger-bac) — watch / game-title-not-search-demand; source=crazygames-es
+- [orc chase whj](https://www.crazygames.com/es/game/orc-chase-whj) — watch / game-title-not-search-demand; source=crazygames-es
+- [dragon fighters arena](https://www.crazygames.com/es/game/dragon-fighters-arena) — watch / game-title-not-search-demand; source=crazygames-es
+- [one bullet mvg](https://www.crazygames.com/es/game/one-bullet-mvg) — watch / game-title-not-search-demand; source=crazygames-es
+- [snitch](https://railway.com/deploy/snitch) — review / deployment-topic-not-search-demand; source=railway-templates
+- [open ship](https://railway.com/deploy/open-ship) — review / deployment-topic-not-search-demand; source=railway-templates
+- [rabbitmq ha](https://railway.com/deploy/rabbitmq-ha) — review / deployment-topic-not-search-demand; source=railway-templates
+- [budibase low code](https://railway.com/deploy/budibase--low-code) — review / deployment-topic-not-search-demand; source=railway-templates
+- [postfalcon social media scheduler social media](https://railway.com/deploy/postfalcon-social-media-scheduler--social-media) — review / deployment-topic-not-search-demand; source=railway-templates
+- [jenkins 3](https://railway.com/deploy/jenkins-3) — low / numbered-deploy-template; source=railway-templates
+- [postgresql pgrust](https://railway.com/deploy/postgresql-pgrust) — review / deployment-topic-not-search-demand; source=railway-templates
+- [garmin mcp](https://railway.com/deploy/garmin-mcp) — review / deployment-topic-not-search-demand; source=railway-templates
+- [railway gitea bridge](https://railway.com/deploy/railway-gitea-bridge) — review / deployment-topic-not-search-demand; source=railway-templates
+- [nodejs express starter nodejs 26 express typescript starter](https://railway.com/deploy/nodejs-express-starter--nodejs-26-express-typescript-starter) — review / deployment-topic-not-search-demand; source=railway-templates
+- [9router server](https://railway.com/deploy/9router-server) — review / deployment-topic-not-search-demand; source=railway-templates
+- [curlr](https://www.producthunt.com/products/curlr) — review / product-content-not-search-demand; source=producthunt-products
+- [postmount](https://www.producthunt.com/products/postmount) — review / product-content-not-search-demand; source=producthunt-products
+- [rudimate](https://www.producthunt.com/products/rudimate) — review / product-content-not-search-demand; source=producthunt-products
+- [contentin](https://www.producthunt.com/products/contentin) — review / product-content-not-search-demand; source=producthunt-products
+- [skillland](https://www.producthunt.com/products/skillland) — review / product-content-not-search-demand; source=producthunt-products
+- [munito ai](https://www.producthunt.com/products/munito-ai) — review / product-content-not-search-demand; source=producthunt-products
+- [deskvac](https://www.producthunt.com/products/deskvac) — review / product-content-not-search-demand; source=producthunt-products
+- [nextcloud](https://www.producthunt.com/products/nextcloud) — review / product-content-not-search-demand; source=producthunt-products
+- [voice cursor](https://www.producthunt.com/products/voice-cursor) — review / product-content-not-search-demand; source=producthunt-products
+- [earth now](https://www.producthunt.com/products/earth-now) — review / product-content-not-search-demand; source=producthunt-products
+- [yalqen browser](https://www.producthunt.com/products/yalqen-browser) — review / product-content-not-search-demand; source=producthunt-products
+- [bobble do](https://www.producthunt.com/products/bobble-do) — review / product-content-not-search-demand; source=producthunt-products
+- [aide 4](https://www.producthunt.com/products/aide-4) — review / product-content-not-search-demand; source=producthunt-products
+- [mellow 9](https://www.producthunt.com/products/mellow-9) — review / product-content-not-search-demand; source=producthunt-products
+- [adsgroom](https://www.producthunt.com/products/adsgroom) — review / product-content-not-search-demand; source=producthunt-products
+- [dissnation](https://www.producthunt.com/products/dissnation) — review / product-content-not-search-demand; source=producthunt-products
+- [crownforge vision software 4k](https://www.y8.com/studios/crownforge-vision-software-4k) — watch / generic-url-name-not-search-demand; source=y8-en
+- [absurd alchemy](https://www.y8.com/games/absurd_alchemy) — watch / generic-url-name-not-search-demand; source=y8-en
+- [petal pour water sort puzzle](https://www.y8.com/games/petal_pour_water_sort_puzzle) — watch / generic-url-name-not-search-demand; source=y8-en
+- [mad sticks](https://www.y8.com/studios/mad-sticks) — watch / generic-url-name-not-search-demand; source=y8-en
+- [sushi tycoon](https://www.y8.com/games/sushi_tycoon) — watch / generic-url-name-not-search-demand; source=y8-en
+- [fruit merge drop watermelon quest](https://www.y8.com/games/fruit_merge_drop_watermelon_quest) — watch / generic-url-name-not-search-demand; source=y8-en
+- [creskio games](https://www.y8.com/studios/creskio-games) — watch / generic-url-name-not-search-demand; source=y8-en
+- [candy drop four](https://www.y8.com/games/candy_drop_four) — watch / generic-url-name-not-search-demand; source=y8-en
+- [open floor plan](https://www.y8.com/games/open_floor_plan) — watch / generic-url-name-not-search-demand; source=y8-en
+- [8baller](https://www.y8.com/studios/8baller) — watch / generic-url-name-not-search-demand; source=y8-en
+- [cikki saves christmas](https://www.y8.com/games/cikki_saves_christmas) — watch / generic-url-name-not-search-demand; source=y8-en
+- [dashz](https://www.y8.com/studios/dashz) — watch / generic-url-name-not-search-demand; source=y8-en
+- [tiny tomato](https://www.y8.com/studios/tiny-tomato) — watch / generic-url-name-not-search-demand; source=y8-en
+- [relic storm](https://www.y8.com/games/relic_storm) — watch / generic-url-name-not-search-demand; source=y8-en
+- [dress up diary](https://www.y8.com/games/dress_up_diary) — watch / generic-url-name-not-search-demand; source=y8-en
+- [colorful ice cream shop](https://www.y8.com/games/colorful_ice_cream_shop) — watch / generic-url-name-not-search-demand; source=y8-en
+- [lantern ferry](https://www.y8.com/games/lantern_ferry) — watch / generic-url-name-not-search-demand; source=y8-en
+- [crop circus](https://www.y8.com/games/crop_circus) — watch / generic-url-name-not-search-demand; source=y8-en
+- [can you dock](https://www.y8.com/games/can_you_dock) — watch / generic-url-name-not-search-demand; source=y8-en
+- [water sort color puzzle](https://www.y8.com/games/water_sort_-_color_puzzle_) — watch / generic-url-name-not-search-demand; source=y8-en
+- [hoop flick](https://www.y8.com/games/hoop_flick) — watch / generic-url-name-not-search-demand; source=y8-en
+- [only one can win](https://www.y8.com/games/only_one_can_win) — watch / generic-url-name-not-search-demand; source=y8-en
+- [jianghulin](https://www.y8.com/studios/jianghulin) — watch / generic-url-name-not-search-demand; source=y8-en
+- [apex rush](https://www.y8.com/games/apex_rush) — watch / generic-url-name-not-search-demand; source=y8-en
+- [block blitz falling block puzzle game](https://www.y8.com/games/block_blitz_-_falling_block_puzzle_game) — watch / generic-url-name-not-search-demand; source=y8-en
+- [pier pressure](https://www.y8.com/games/pier_pressure) — watch / generic-url-name-not-search-demand; source=y8-en
+- [dojo empire karate tycoon](https://www.y8.com/games/dojo_empire_karate_tycoon) — watch / generic-url-name-not-search-demand; source=y8-en
+- [redline riviera](https://www.y8.com/games/redline_riviera) — watch / generic-url-name-not-search-demand; source=y8-en
+- [mannequin mall escape before dawn](https://www.y8.com/games/mannequin_mall_escape_before_dawn) — watch / generic-url-name-not-search-demand; source=y8-en
+- [vigilia games](https://www.y8.com/studios/vigilia-games) — watch / generic-url-name-not-search-demand; source=y8-en
+- [city manager](https://www.y8.com/games/city_manager) — watch / generic-url-name-not-search-demand; source=y8-en
+- [mahjong oasis](https://www.y8.com/games/mahjong_oasis) — watch / generic-url-name-not-search-demand; source=y8-en
+- [candy devourer](https://playgama.com/game/candy-devourer) — watch / generic-url-name-not-search-demand; source=playgama-en
+- [real surgeon simulator game](https://www.bgames.com/game/real-surgeon-simulator-game/) — review / tool-intent-wording-not-verified; source=bgames-en
+- [strike zone](https://www.bgames.com/game/strike-zone/) — watch / generic-url-name-not-search-demand; source=bgames-en
+- [senpi ai](https://www.uneed.best/tool/senpi-ai) — watch / generic-url-name-not-search-demand; source=uneed-products
+- [corner cool](https://www.uneed.best/tool/corner-cool) — watch / generic-url-name-not-search-demand; source=uneed-products
+- [skinai](https://www.uneed.best/tool/skinai) — watch / generic-url-name-not-search-demand; source=uneed-products
+- [frontpulse](https://www.uneed.best/tool/frontpulse) — watch / generic-url-name-not-search-demand; source=uneed-products
+- [subcontractorproof](https://www.uneed.best/tool/subcontractorproof) — watch / generic-url-name-not-search-demand; source=uneed-products
+- [fileport](https://www.uneed.best/tool/fileport) — watch / generic-url-name-not-search-demand; source=uneed-products
+- [palingo](https://www.uneed.best/tool/palingo) — watch / generic-url-name-not-search-demand; source=uneed-products
+- [clousd](https://www.uneed.best/tool/clousd) — watch / generic-url-name-not-search-demand; source=uneed-products
 
 ## Source interpretation
 
