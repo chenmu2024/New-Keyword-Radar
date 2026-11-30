@@ -1,11 +1,11 @@
 # V4 exact query × social-source linkage
 
-- Generated: 2026-11-29T16:14:02.999545+00:00
-- Source last updated: 2026-11-29T16:14:02.999545+00:00
+- Generated: 2026-11-30T01:19:31.060587+00:00
+- Source last updated: 2026-11-30T01:19:31.060587+00:00
 - Trends archive: 2026-11-29 (74/74; complete=True)
 - Eligible multiword rising queries: 465
 - Cross-source matches within 72h review window: 0
-- Social current-run links: 58, prior recent sightings: 177
+- Social current-run links: 57, prior recent sightings: 165
 - Search archives examined: 2026-11-29, 2026-11-28
 - Direct-post question-derived QUERY HYPOTHESES: 1
 - Direct-post author self-reported payments (NOT processor verified): 0
