@@ -8,11 +8,11 @@
 日期精度仅为日历日，同日/连续3日不是严格24/72小时时间跨度。
 首次抓取建立基线，重新出现的旧URL不计新增。
 
-配置Sitemap来源：135；最新成功来源：127/135；数据生成：2026-11-30T05:54:42.550609+08:00；详细候选：12000；7日轻量URL证据：12556/30000。轻量证据可覆盖研究队列采样之外的URL，但仍受单源2500条/总量30000条安全上限。
+配置Sitemap来源：135；最新成功来源：127/135；数据生成：2026-11-30T20:12:15.053755+08:00；详细候选：12000；7日轻量URL证据：15607/30000。轻量证据可覆盖研究队列采样之外的URL，但仍受单源2500条/总量30000条安全上限。
 
 ## 游戏平台
 
-采集：29/33来源，配置根域 30，新建基线 0，失败 4，新增 URL 4，采样上限遗漏 0。
+采集：29/33来源，配置根域 30，新建基线 0，失败 4，新增 URL 68，采样上限遗漏 0。
 
 - **lambs apart**：不同根域 3 家；同一天峰值 1 家、连续3日 3 家、7日共 3 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - gamedistribution.com · gamedistribution-games · 2026-11-24 · https://gamedistribution.com/games/lambs-apart/ · 原词 lambs apart
@@ -52,8 +52,16 @@
 
 ## SaaS 产品发布目录
 
-采集：19/20来源，配置根域 20，新建基线 0，失败 1，新增 URL 15，采样上限遗漏 0。
+采集：19/20来源，配置根域 20，新建基线 0，失败 1，新增 URL 255，采样上限遗漏 0。
 
+- **magicvio**：不同根域 3 家；同一天峰值 1 家、连续3日 3 家、7日共 3 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - saascity.io · saascity-products · 2026-11-28 · https://saascity.io/live/magicvio · 原词 magicvio
+  - uneed.best · uneed-products · 2026-11-29 · https://www.uneed.best/tool/magicvio · 原词 magicvio
+  - openhunts.com · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/magicvio · 原词 magicvio
+- **deskhall**：不同根域 3 家；同一天峰值 2 家、连续3日 2 家、7日共 3 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - uneed.best · uneed-products · 2026-11-26 · https://www.uneed.best/tool/deskhall · 原词 deskhall
+  - indieneed.com · indieneed-products · 2026-11-30 · https://www.indieneed.com/products/deskhall · 原词 deskhall
+  - openhunts.com · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/deskhall · 原词 deskhall
 - **cloudmail**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - productperch.com · productperch-products · 2026-11-26 · https://productperch.com/products/cloudmail/ · 原词 cloudmail
   - saascity.io · saascity-products · 2026-11-26 · https://saascity.io/live/cloudmail · 原词 cloudmail
@@ -63,9 +71,6 @@
 - **genderswapapp**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - productperch.com · productperch-products · 2026-11-26 · https://productperch.com/products/genderswapapp/ · 原词 genderswapapp
   - fazier.com · fazier-launches · 2026-11-28 · https://fazier.com/launches/genderswapapp · 原词 genderswapapp
-- **magicvio**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - saascity.io · saascity-products · 2026-11-28 · https://saascity.io/live/magicvio · 原词 magicvio
-  - uneed.best · uneed-products · 2026-11-29 · https://www.uneed.best/tool/magicvio · 原词 magicvio
 - **ninni tales**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - uneed.best · uneed-products · 2026-11-28 · https://www.uneed.best/tool/ninni-tales · 原词 ninni tales
   - startupbase.io · startupbase-products · 2026-11-29 · https://startupbase.io/products/ninni-tales · 原词 ninni tales
@@ -81,15 +86,12 @@
 - **pageree**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - indietools.app · indietools-products · 2026-11-24 · https://www.indietools.app/products/pageree · 原词 pageree
   - productperch.com · productperch-products · 2026-11-24 · https://productperch.com/products/pageree/ · 原词 pageree
-- **picnext**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - smollaunch.com · smollaunch-products · 2026-11-24 · https://smollaunch.com/products/picnext · 原词 picnext
-  - uneed.best · uneed-products · 2026-11-24 · https://www.uneed.best/tool/picnext · 原词 picnext
 
 失败来源：microlaunch-products (TimeoutError: The read operation timed out)
 
 ## AI 工具和 Agent 目录
 
-采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 9，采样上限遗漏 0。
+采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 34，采样上限遗漏 0。
 
 - **bedrock data**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - futurepedia.io · futurepedia-tools · 2026-11-26 · https://www.futurepedia.io/tool/bedrock-data · 原词 bedrock data
@@ -132,7 +134,7 @@
 
 ## PDF / 文件 / 图片工具
 
-采集：18/20来源，配置根域 20，新建基线 0，失败 2，新增 URL 0，采样上限遗漏 0。
+采集：18/20来源，配置根域 20，新建基线 0，失败 2，新增 URL 76，采样上限遗漏 0。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
@@ -140,13 +142,13 @@
 
 ## 开发者和自动化
 
-采集：17/17来源，配置根域 15，新建基线 0，失败 0，新增 URL 22，采样上限遗漏 0。
+采集：17/17来源，配置根域 15，新建基线 0，失败 0，新增 URL 2637，采样上限遗漏 2386。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
 ## 巴西在线工具
 
-采集：10/10来源，配置根域 10，新建基线 0，失败 0，新增 URL 0，采样上限遗漏 0。
+采集：10/10来源，配置根域 10，新建基线 0，失败 0，新增 URL 1，采样上限遗漏 0。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
@@ -154,14 +156,20 @@
 
 ### 跨SaaS和AI的同名产品
 
+- magicvio：独立根域 4 家；类别 ai, saas
+  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/magicvio
+  - saas · saascity-products · 2026-11-28 · https://saascity.io/live/magicvio
+  - saas · uneed-products · 2026-11-29 · https://www.uneed.best/tool/magicvio
+  - saas · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/magicvio
+- deskhall：独立根域 4 家；类别 ai, saas
+  - saas · uneed-products · 2026-11-26 · https://www.uneed.best/tool/deskhall
+  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/deskhall
+  - saas · indieneed-products · 2026-11-30 · https://www.indieneed.com/products/deskhall
+  - saas · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/deskhall
 - free bracket generator：独立根域 3 家；类别 developer, saas
   - saas · startupbase-products · 2026-11-28 · https://startupbase.io/products/free-bracket-generator
   - developer · devhunt-tools · 2026-11-29 · https://devhunt.org/tool/free-bracket-generator
   - saas · fazier-launches · 2026-11-29 · https://fazier.com/launches/free-bracket-generator
-- magicvio：独立根域 3 家；类别 ai, saas
-  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/magicvio
-  - saas · saascity-products · 2026-11-28 · https://saascity.io/live/magicvio
-  - saas · uneed-products · 2026-11-29 · https://www.uneed.best/tool/magicvio
 - cloudmail：独立根域 3 家；类别 ai, saas
   - saas · productperch-products · 2026-11-26 · https://productperch.com/products/cloudmail/
   - saas · saascity-products · 2026-11-26 · https://saascity.io/live/cloudmail
@@ -170,6 +178,14 @@
   - saas · productperch-products · 2026-11-24 · https://productperch.com/products/codei-lab/
   - ai · toolveyor-tools · 2026-11-25 · https://toolveyor.com/codei-lab
   - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/codei-lab
+- flashloop：独立根域 3 家；类别 ai, developer, saas
+  - developer · devhunt-tools · 2026-11-25 · https://devhunt.org/tool/flashloop
+  - ai · aitoolnet-tools · 2026-11-29 · https://www.aitoolnet.com/flashloop
+  - saas · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/flashloop
+- flova ai：独立根域 3 家；类别 ai, saas
+  - saas · fazier-launches · 2026-11-25 · https://fazier.com/launches/flova-ai
+  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/flova-ai
+  - saas · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/flova-ai
 - spron：独立根域 3 家；类别 ai, saas
   - ai · aitoolnet-tools · 2026-11-25 · https://www.aitoolnet.com/spron
   - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/spron
@@ -180,15 +196,6 @@
 - ai visibility check：独立根域 2 家；类别 developer, saas
   - developer · apify-actors-z · 2026-11-24 · https://apify.com/operstack/ai-visibility-check
   - saas · smollaunch-products · 2026-11-24 · https://smollaunch.com/products/ai-visibility-check
-- best launch directories：独立根域 2 家；类别 ai, saas
-  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/best-launch-directories
-  - saas · fazier-launches · 2026-11-28 · https://fazier.com/launches/best-launch-directories
-- doodara：独立根域 2 家；类别 ai, saas
-  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/doodara
-  - saas · productperch-products · 2026-11-28 · https://productperch.com/products/doodara/
-- flux3max io：独立根域 2 家；类别 ai, saas
-  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/flux3max-io
-  - saas · productperch-products · 2026-11-28 · https://productperch.com/products/flux3max-io/
 
 ### 跨类别同向文件转换
 

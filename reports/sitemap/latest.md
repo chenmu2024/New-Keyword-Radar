@@ -1,34 +1,34 @@
 # Sitemap delta research — 2026-11-30
 
-Cross-site signature ledger: 12556/30000 last-seven-day URL proof records; 49 new light-weight proofs; 0 still omitted by per-source safety limit.
+Cross-site signature ledger: 15607/30000 last-seven-day URL proof records; 3051 new light-weight proofs; 0 still omitted by per-source safety limit.
 Unverified leads only. Baseline URL snapshots are NOT discoveries.
-Sources succeeded: 127/135; new URLs: 50; candidate URL leads: 49; first-time keyword/geo research leads: 45; reappeared URLs: 2; retained queue: 12000. Neither URL changes nor leads establish search demand.
+Sources succeeded: 127/135; new URLs: 3071; candidate URL leads: 665; first-time keyword/geo research leads: 621; reappeared URLs: 106; retained queue: 12000. Neither URL changes nor leads establish search demand.
 
 ## Sources
 
-- crazygames-en: delta; 0 new URLs; 5613 pages; removed 1; reappeared 0; candidate scan cap skipped 0
-- crazygames-br: delta; 0 new URLs; 5613 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- crazygames-es: delta; 0 new URLs; 5613 pages; removed 1; reappeared 0; candidate scan cap skipped 0
-- gamepix-en: delta; 0 new URLs; 21993 pages; removed 59; reappeared 0; candidate scan cap skipped 0
+- crazygames-en: delta; 11 new URLs; 5623 pages; removed 1; reappeared 0; candidate scan cap skipped 0
+- crazygames-br: delta; 11 new URLs; 5623 pages; removed 1; reappeared 0; candidate scan cap skipped 0
+- crazygames-es: delta; 11 new URLs; 5623 pages; removed 1; reappeared 0; candidate scan cap skipped 0
+- gamepix-en: delta; 0 new URLs; 22052 pages; removed 0; reappeared 59; candidate scan cap skipped 0
 - gamepix-pt: delta; 0 new URLs; 22052 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - minijuegos-es: delta; 0 new URLs; 27654 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - friv-en: delta; 0 new URLs; 1183 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - calculator-soup: delta; 0 new URLs; 507 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - vercel-product-watch: delta; 0 new URLs; 2789 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- n8n-workflows: delta; 0 new URLs; 14528 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- railway-templates: delta; 13 new URLs; 8470 pages; removed 8; reappeared 0; candidate scan cap skipped 0
+- n8n-workflows: delta; 8 new URLs; 14130 pages; removed 406; reappeared 0; candidate scan cap skipped 0
+- railway-templates: delta; 0 new URLs; 8470 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - railway-changelog: delta; 0 new URLs; 318 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- apify-actors-a: delta; 0 new URLs; 6028 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- apify-actors-z: delta; 0 new URLs; 6207 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- futurepedia-tools: delta; 0 new URLs; 2491 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- apify-actors-a: delta; 142 new URLs; 6017 pages; removed 180; reappeared 27; candidate scan cap skipped 22
+- apify-actors-z: delta; 2485 new URLs; 6657 pages; removed 2035; reappeared 0; candidate scan cap skipped 2364
+- futurepedia-tools: delta; 3 new URLs; 2491 pages; removed 3; reappeared 0; candidate scan cap skipped 0
 - netlify-product-watch: delta; 0 new URLs; 798 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - onlinetools-br: delta; 0 new URLs; 145 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - producthunt-products: delta; 0 new URLs; 22116 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- y8-en: delta; 0 new URLs; 32583 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- y8-en: delta; 30 new URLs; 32613 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - silvergames-en: delta; 0 new URLs; 7488 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - kizi-en: delta; 0 new URLs; 6030 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - onlinegames-en: delta; 0 new URLs; 1310 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- playgama-en: delta; 0 new URLs; 1568 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- playgama-en: delta; 0 new URLs; 1568 pages; removed 14; reappeared 14; candidate scan cap skipped 0
 - gamearter-en: delta; 0 new URLs; 2362 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamesgames-en: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 403: Forbidden
 - agame-en: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 403: Forbidden
@@ -36,18 +36,18 @@ Sources succeeded: 127/135; new URLs: 50; candidate URL leads: 49; first-time ke
 - famobi-en: delta; 0 new URLs; 0 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamezop-en: delta; 0 new URLs; 264 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - bgames-en: delta; 0 new URLs; 4541 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- playhop-en: delta; 0 new URLs; 20733 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- playhop-en: delta; 1 new URLs; 20729 pages; removed 5; reappeared 0; candidate scan cap skipped 0
 - gamecomets-en: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 403: Forbidden
 - gamenora-en: delta; 0 new URLs; 3722 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - 1001games-en: delta; 0 new URLs; 2428 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - toolify-products: delta; 0 new URLs; 2000 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- futuretools-products: delta; 3 new URLs; 4656 pages; removed 1; reappeared 0; candidate scan cap skipped 0
-- uneed-products: delta; 0 new URLs; 12132 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- poki-en: delta; 0 new URLs; 1527 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- gamedistribution-games: delta; 4 new URLs; 31039 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- futuretools-products: delta; 0 new URLs; 4656 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- uneed-products: delta; 22 new URLs; 12144 pages; removed 11; reappeared 1; candidate scan cap skipped 0
+- poki-en: delta; 1 new URLs; 1528 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- gamedistribution-games: delta; 1 new URLs; 31040 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamepost-games: delta; 0 new URLs; 12229 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- devhunt-tools: delta; 9 new URLs; 7176 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- fazier-launches: delta; 1 new URLs; 10599 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- devhunt-tools: delta; 0 new URLs; 7176 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- fazier-launches: delta; 68 new URLs; 10667 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - aiapps-tools: delta; 0 new URLs; 2093 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - findmyaitool-tools: delta; 0 new URLs; 500 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - aixploria-tools: delta; 0 new URLs; 31 pages; removed 0; reappeared 0; candidate scan cap skipped 0
@@ -63,7 +63,7 @@ Sources succeeded: 127/135; new URLs: 50; candidate URL leads: 49; first-time ke
 - girlsgogames-en: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; URLError: <urlopen error timed out>
 - cokogames-es: delta; 0 new URLs; 2361 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - jogos360-br: delta; 0 new URLs; 2137 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- yiv-games: delta; 0 new URLs; 5624 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- yiv-games: delta; 2 new URLs; 5626 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamegame-en: delta; 0 new URLs; 1883 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamesfrog-en: delta; 0 new URLs; 5000 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - saasworthy-products: delta; 0 new URLs; 26717 pages; removed 0; reappeared 0; candidate scan cap skipped 0
@@ -71,28 +71,28 @@ Sources succeeded: 127/135; new URLs: 50; candidate URL leads: 49; first-time ke
 - microlaunch-products: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; TimeoutError: The read operation timed out
 - smollaunch-products: delta; 0 new URLs; 2460 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - startupsfyi-products: delta; 0 new URLs; 1180 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- openhunts-projects: delta; 0 new URLs; 4072 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- toolfound-products: delta; 4 new URLs; 196 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- indieneed-products: delta; 0 new URLs; 968 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- indietools-products: delta; 0 new URLs; 200 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- startupbase-products: delta; 0 new URLs; 5078 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- pitchwall-products: delta; 0 new URLs; 500 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- saascity-products: delta; 1 new URLs; 784 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- fridayhunt-projects: delta; 0 new URLs; 356 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- productperch-products: delta; 6 new URLs; 1263 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- launchscaler-products: delta; 0 new URLs; 36 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- aitoolsdirectory-tools: delta; 0 new URLs; 776 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- aitoolnet-tools: delta; 0 new URLs; 23325 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- aitoptools-tools: delta; 0 new URLs; 11298 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- openhunts-projects: delta; 100 new URLs; 4172 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- toolfound-products: delta; 0 new URLs; 196 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- indieneed-products: delta; 13 new URLs; 981 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- indietools-products: delta; 1 new URLs; 200 pages; removed 1; reappeared 0; candidate scan cap skipped 0
+- startupbase-products: delta; 13 new URLs; 5091 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- pitchwall-products: delta; 12 new URLs; 500 pages; removed 12; reappeared 0; candidate scan cap skipped 0
+- saascity-products: delta; 7 new URLs; 793 pages; removed 0; reappeared 2; candidate scan cap skipped 0
+- fridayhunt-projects: delta; 1 new URLs; 357 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- productperch-products: delta; 16 new URLs; 1279 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- launchscaler-products: delta; 2 new URLs; 38 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- aitoolsdirectory-tools: delta; 1 new URLs; 776 pages; removed 1; reappeared 0; candidate scan cap skipped 0
+- aitoolnet-tools: delta; 12 new URLs; 23337 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- aitoptools-tools: delta; 2 new URLs; 11298 pages; removed 2; reappeared 0; candidate scan cap skipped 0
 - aitoolsinc-tools: delta; 0 new URLs; 2739 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- aiagentslist-agents: delta; 0 new URLs; 595 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- aiagentslist-agents: delta; 1 new URLs; 596 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - aiforwork-tools: delta; 0 new URLs; 10 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - aitoolhouse-tools: delta; 0 new URLs; 3890 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- nextool-tools: delta; 0 new URLs; 1000 pages; removed 2; reappeared 2; candidate scan cap skipped 0
+- nextool-tools: delta; 1 new URLs; 1000 pages; removed 3; reappeared 2; candidate scan cap skipped 0
 - aitoolboard-tools: delta; 0 new URLs; 8494 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- aiagentstore-agents: delta; 0 new URLs; 2134 pages; removed 268; reappeared 0; candidate scan cap skipped 0
-- dangai-tools: delta; 9 new URLs; 7947 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- opentools-tools: delta; 0 new URLs; 6602 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- aiagentstore-agents: delta; 0 new URLs; 2133 pages; removed 1; reappeared 0; candidate scan cap skipped 0
+- dangai-tools: delta; 11 new URLs; 7956 pages; removed 2; reappeared 0; candidate scan cap skipped 0
+- opentools-tools: delta; 3 new URLs; 6604 pages; removed 1; reappeared 0; candidate scan cap skipped 0
 - toolworthy-ai-tools: delta; 0 new URLs; 859 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - tooldirectory-ai-tools: delta; 0 new URLs; 2593 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - toolveyor-tools: delta; 0 new URLs; 1940 pages; removed 0; reappeared 0; candidate scan cap skipped 0
@@ -110,7 +110,7 @@ Sources succeeded: 127/135; new URLs: 50; candidate URL leads: 49; first-time ke
 - smallpdf-tools: delta; 0 new URLs; 100 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - pdfsimpli-tools: delta; 0 new URLs; 31 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - pdfio-tools: delta; 0 new URLs; 48 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- pdfaid-tools: delta; 0 new URLs; 557 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- pdfaid-tools: delta; 76 new URLs; 557 pages; removed 76; reappeared 0; candidate scan cap skipped 0
 - docfly-tools: delta; 0 new URLs; 37 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - pdfresizer-tools: delta; 0 new URLs; 76 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - convertio-tools: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 404: Not Found
@@ -124,14 +124,14 @@ Sources succeeded: 127/135; new URLs: 50; candidate URL leads: 49; first-time ke
 - iloveimg-tools: delta; 0 new URLs; 43 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - pdfescape-tools: delta; 0 new URLs; 21 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - make-templates: delta; 0 new URLs; 7830 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- pipedream-actions: delta; 0 new URLs; 11714 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- pipedream-actions: delta; 1 new URLs; 11715 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - ifttt-services: delta; 0 new URLs; 0 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - activepieces-pieces: delta; 0 new URLs; 3777 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - trigger-product: delta; 0 new URLs; 237 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - planetscale-changelog: delta; 0 new URLs; 401 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - neon-product: delta; 0 new URLs; 0 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - modal-changelog: delta; 0 new URLs; 200 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- replicate-models: delta; 0 new URLs; 6150 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- replicate-models: delta; 1 new URLs; 6151 pages; removed 1; reappeared 1; candidate scan cap skipped 0
 - invertexto-br: delta; 0 new URLs; 161 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - 4devs-br: delta; 0 new URLs; 128 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - freedevs-br: delta; 0 new URLs; 67 pages; removed 0; reappeared 0; candidate scan cap skipped 0
@@ -140,58 +140,69 @@ Sources succeeded: 127/135; new URLs: 50; candidate URL leads: 49; first-time ke
 - ferramentasdodia-br: delta; 0 new URLs; 133 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - rankbox-br: delta; 0 new URLs; 13 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - tautil-br: delta; 0 new URLs; 23 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- cicerotools-br: delta; 0 new URLs; 69 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- cicerotools-br: delta; 1 new URLs; 70 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 
 ## New URL leads (not proven new keywords)
 
-- [nodejs 26 lts nodejs 26 typescript starter](https://railway.com/deploy/nodejs-26-lts--nodejs-26-typescript-starter) — railway-templates / US
-- [gitlab git server](https://railway.com/deploy/gitlab--git-server) — railway-templates / US
-- [ffmpeg](https://railway.com/deploy/ffmpeg) — railway-templates / US
-- [wekan 2](https://railway.com/deploy/wekan-2) — railway-templates / US
-- [valkey ha](https://railway.com/deploy/valkey-ha) — railway-templates / US
-- [cezar 1](https://railway.com/deploy/cezar-1) — railway-templates / US
-- [hermitbox](https://railway.com/deploy/hermitbox) — railway-templates / US
-- [heirloom](https://railway.com/deploy/heirloom) — railway-templates / US
-- [moyai](https://railway.com/deploy/moyai) — railway-templates / US
-- [aureuserp aureus erp](https://railway.com/deploy/aureuserp--aureus-erp) — railway-templates / US
-- [clickhouse ha](https://railway.com/deploy/clickhouse-ha) — railway-templates / US
-- [aspnet minimal api](https://railway.com/deploy/aspnet-minimal-api) — railway-templates / US
-- [affine w admin login](https://railway.com/deploy/affine-w-admin-login) — railway-templates / US
-- [affine 335f9554](https://futuretools.io/tools/affine-335f9554) — futuretools-products / US
-- [hourlore 2a61dd8b](https://futuretools.io/tools/hourlore-2a61dd8b) — futuretools-products / US
-- [orchestrator 4ac2be2b](https://futuretools.io/tools/orchestrator-4ac2be2b) — futuretools-products / US
-- [blockcraft shooter 2027](https://gamedistribution.com/games/blockcraft-shooter-2027/) — gamedistribution-games / US
-- [frost front](https://gamedistribution.com/games/frost-front/) — gamedistribution-games / US
-- [warlord](https://gamedistribution.com/games/warlord/) — gamedistribution-games / US
-- [wall puncher](https://gamedistribution.com/games/wall-puncher/) — gamedistribution-games / US
-- [cosmiq](https://devhunt.org/tool/cosmiq) — devhunt-tools / US
-- [sickle](https://devhunt.org/tool/sickle) — devhunt-tools / US
-- [zerobounce mcp](https://devhunt.org/tool/zerobounce-mcp) — devhunt-tools / US
-- [theirside](https://devhunt.org/tool/theirside) — devhunt-tools / US
-- [unblockingapi](https://devhunt.org/tool/unblockingapi) — devhunt-tools / US
-- [codearchy](https://devhunt.org/tool/codearchy) — devhunt-tools / US
-- [signthis](https://devhunt.org/tool/signthis) — devhunt-tools / US
-- [vidai](https://devhunt.org/tool/vidai) — devhunt-tools / US
-- [tidylist](https://fazier.com/launches/tidylist) — fazier-launches / US
-- [mdb scanner](https://toolfound.com/tool/mdb-scanner) — toolfound-products / US
-- [intriq](https://toolfound.com/tool/intriq) — toolfound-products / US
-- [plain](https://toolfound.com/tool/plain) — toolfound-products / US
-- [video2mp4](https://toolfound.com/tool/video2mp4) — toolfound-products / US
-- [spron](https://saascity.io/live/spron) — saascity-products / US
-- [ai video generator free](https://productperch.com/products/ai-video-generator-free/) — productperch-products / US
-- [gologah](https://productperch.com/products/gologah/) — productperch-products / US
-- [horizonvpn](https://productperch.com/products/horizonvpn/) — productperch-products / US
-- [bothy](https://productperch.com/products/bothy/) — productperch-products / US
-- [morse](https://productperch.com/products/morse/) — productperch-products / US
-- [paydecode](https://productperch.com/products/paydecode/) — productperch-products / US
-- [seolister ai etsy listing optimizer](https://dang.ai/tool/seolister-ai-etsy-listing-optimizer) — dangai-tools / US
-- [sunsetdiff ai model deprecation tracker](https://dang.ai/tool/sunsetdiff-ai-model-deprecation-tracker) — dangai-tools / US
-- [trushot](https://dang.ai/tool/trushot) — dangai-tools / US
-- [i4u ai visibility check ai visibility check](https://dang.ai/tool/i4u-ai-visibility-check-ai-visibility-check) — dangai-tools / US
-- [pikmova image to video ai](https://dang.ai/tool/pikmova-image-to-video-ai) — dangai-tools / US
-- [inspix ai](https://dang.ai/tool/inspix-ai) — dangai-tools / US
-- [quoteit ai press release writer](https://dang.ai/tool/quoteit-ai-press-release-writer) — dangai-tools / US
-- [marsell ai marketing autopilot](https://dang.ai/tool/marsell-ai-marketing-autopilot) — dangai-tools / US
-- [bicep heart ai photo to video ai](https://dang.ai/tool/bicep-heart-ai-photo-to-video-ai) — dangai-tools / US
+- [bonk royale pix](https://www.crazygames.com/game/bonk-royale-pix) — crazygames-en / US
+- [real or fake pawn shop](https://www.crazygames.com/game/real-or-fake-pawn-shop) — crazygames-en / US
+- [popcorn palace cinema tycoon dxm](https://www.crazygames.com/game/popcorn-palace-cinema-tycoon-dxm) — crazygames-en / US
+- [city chaos sandbox](https://www.crazygames.com/game/city-chaos-sandbox) — crazygames-en / US
+- [boxing championship 3d](https://www.crazygames.com/game/boxing-championship-3d) — crazygames-en / US
+- [meowtini cat drop](https://www.crazygames.com/game/meowtini-cat-drop) — crazygames-en / US
+- [power wash and restoration inc jjl](https://www.crazygames.com/game/power-wash-and-restoration-inc-jjl) — crazygames-en / US
+- [swipe it board wooden puzzle](https://www.crazygames.com/game/swipe-it-board-wooden-puzzle) — crazygames-en / US
+- [snowball evolution](https://www.crazygames.com/game/snowball-evolution) — crazygames-en / US
+- [card heroes hpq](https://www.crazygames.com/game/card-heroes-hpq) — crazygames-en / US
+- [card heroes hpq](https://www.crazygames.com/br/game/card-heroes-hpq) — crazygames-br / BR
+- [bonk royale pix](https://www.crazygames.com/br/game/bonk-royale-pix) — crazygames-br / BR
+- [snowball evolution](https://www.crazygames.com/br/game/snowball-evolution) — crazygames-br / BR
+- [boxing championship 3d](https://www.crazygames.com/br/game/boxing-championship-3d) — crazygames-br / BR
+- [power wash and restoration inc jjl](https://www.crazygames.com/br/game/power-wash-and-restoration-inc-jjl) — crazygames-br / BR
+- [city chaos sandbox](https://www.crazygames.com/br/game/city-chaos-sandbox) — crazygames-br / BR
+- [meowtini cat drop](https://www.crazygames.com/br/game/meowtini-cat-drop) — crazygames-br / BR
+- [real or fake pawn shop](https://www.crazygames.com/br/game/real-or-fake-pawn-shop) — crazygames-br / BR
+- [popcorn palace cinema tycoon dxm](https://www.crazygames.com/br/game/popcorn-palace-cinema-tycoon-dxm) — crazygames-br / BR
+- [swipe it board wooden puzzle](https://www.crazygames.com/br/game/swipe-it-board-wooden-puzzle) — crazygames-br / BR
+- [popcorn palace cinema tycoon dxm](https://www.crazygames.com/es/game/popcorn-palace-cinema-tycoon-dxm) — crazygames-es / ES
+- [city chaos sandbox](https://www.crazygames.com/es/game/city-chaos-sandbox) — crazygames-es / ES
+- [boxing championship 3d](https://www.crazygames.com/es/game/boxing-championship-3d) — crazygames-es / ES
+- [power wash and restoration inc jjl](https://www.crazygames.com/es/game/power-wash-and-restoration-inc-jjl) — crazygames-es / ES
+- [real or fake pawn shop](https://www.crazygames.com/es/game/real-or-fake-pawn-shop) — crazygames-es / ES
+- [bonk royale pix](https://www.crazygames.com/es/game/bonk-royale-pix) — crazygames-es / ES
+- [meowtini cat drop](https://www.crazygames.com/es/game/meowtini-cat-drop) — crazygames-es / ES
+- [card heroes hpq](https://www.crazygames.com/es/game/card-heroes-hpq) — crazygames-es / ES
+- [snowball evolution](https://www.crazygames.com/es/game/snowball-evolution) — crazygames-es / ES
+- [swipe it board wooden puzzle](https://www.crazygames.com/es/game/swipe-it-board-wooden-puzzle) — crazygames-es / ES
+- [subscription box picklist builder](https://apify.com/afkdigital/subscription-box-picklist-builder) — apify-actors-a / US
+- [anvisa petition queue tracker](https://apify.com/agustin-recoba/anvisa-petition-queue-tracker) — apify-actors-a / US
+- [careers jobs tracker](https://apify.com/akhil_rajesh/careers-jobs-tracker) — apify-actors-a / US
+- [tiktok trending audio tracker](https://apify.com/abzalp/tiktok-trending-audio-tracker) — apify-actors-a / US
+- [broken link checker](https://apify.com/aimel/broken-link-checker) — apify-actors-a / US
+- [video compressor converter](https://apify.com/abzalp/video-compressor-converter) — apify-actors-a / US
+- [sam gov contracts amendment diff monitor](https://apify.com/ademcakal_00/sam-gov-contracts-amendment-diff-monitor) — apify-actors-a / US
+- [fast website to markdown mcp](https://apify.com/alexi_fred/fast-website-to-markdown-mcp) — apify-actors-a / US
+- [eventbrite events scraper](https://apify.com/alexmorain/eventbrite-events-scraper) — apify-actors-a / US
+- [agent toolkit 2](https://apify.com/agent-toolkit/agent-toolkit-2) — apify-actors-a / US
+- [mcp a2a x402 trust oracle](https://apify.com/ademcakal_00/mcp-a2a-x402-trust-oracle) — apify-actors-a / US
+- [quote claim hallucination gate](https://apify.com/ademcakal_00/quote-claim-hallucination-gate) — apify-actors-a / US
+- [amazon product scraper](https://apify.com/ai_category/amazon-product-scraper) — apify-actors-a / US
+- [ai crawler bot ip verifier](https://apify.com/ademcakal_00/ai-crawler-bot-ip-verifier) — apify-actors-a / US
+- [zillow scraper](https://apify.com/ai_category/zillow-scraper) — apify-actors-a / US
+- [carfax report by vin](https://apify.com/able_truth/carfax-report-by-vin) — apify-actors-a / US
+- [aemet daily weather spain](https://apify.com/agustin-recoba/aemet-daily-weather-spain) — apify-actors-a / US
+- [x replies scraper](https://apify.com/alexmorain/x-replies-scraper) — apify-actors-a / US
+- [shopify price change monitor](https://apify.com/aibravo/shopify-price-change-monitor) — apify-actors-a / US
+- [website contact finder](https://apify.com/aiempirelabs/website-contact-finder) — apify-actors-a / US
+- [coches net scraper](https://apify.com/3x1t/coches-net-scraper) — apify-actors-a / US
+- [truth social search scraper](https://apify.com/alpha-scraper/truth-social-search-scraper) — apify-actors-a / US
+- [agent toolkit 1](https://apify.com/agent-toolkit/agent-toolkit-1) — apify-actors-a / US
+- [spotify scraper](https://apify.com/alexmorain/spotify-scraper) — apify-actors-a / US
+- [google workspace marketplace reviews scraper](https://apify.com/aboo.script/google-workspace-marketplace-reviews-scraper) — apify-actors-a / US
+- [home sale change monitor](https://apify.com/aibravo/home-sale-change-monitor) — apify-actors-a / US
+- [federal recompete radar](https://apify.com/agitools/federal-recompete-radar) — apify-actors-a / US
+- [career site jobs](https://apify.com/aitech-tools/career-site-jobs) — apify-actors-a / US
+- [shopify products scraper](https://apify.com/actorlab/shopify-products-scraper) — apify-actors-a / US
+- [vendor security posture check](https://apify.com/accountable_eel/vendor-security-posture-check) — apify-actors-a / US
 
 Next: cross-match the seven-day Sitemap URL delta ledger across independently monitored domains; report unresolved matching gaps.
