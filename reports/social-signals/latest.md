@@ -1,6 +1,6 @@
-# V4 Social signal discovery — 2026-11-30T01:19:31.060587+00:00
+# V4 Social signal discovery — 2026-11-30T13:34:03.549483+00:00
 
-- Unique links this run: 57, newly seen: 23, history: 2500
+- Unique links this run: 60, newly seen: 40, history: 2500
 - IMPORTANT: Candidate links are leads only; neither user demand, SEO volume nor payment is verified.
 
 ## Source health
@@ -15,48 +15,48 @@
 - mastodon: ok (4) — Direct public post text, not verified customer payment or SEO demand.
 - hackernews_ask: ok (6) — Official Ask HN public posts; question text is not verified paid demand.
 - youtube_channel: not_configured (0)
-- existing_free_intelligence_bridge: ok (29)
+- existing_free_intelligence_bridge: ok (32)
 - targeted_github_issues: empty (0)
 
 ## Links (not validated project opportunities)
 
-- [Earth Now](https://www.producthunt.com/products/earth-now) — producthunt — direct_public_feed
-- [Aide](https://www.producthunt.com/products/aide-4) — producthunt — direct_public_feed
-- [AdsGroom](https://www.producthunt.com/products/adsgroom) — producthunt — direct_public_feed
-- [T-Scriptor for iPhone & iPad](https://www.producthunt.com/products/t-scriptor) — producthunt — direct_public_feed
-- [ContentIn for Agents](https://www.producthunt.com/products/contentin) — producthunt — direct_public_feed
-- [IconJar 3](https://www.producthunt.com/products/iconjar) — producthunt — direct_public_feed
-- [ownard/First_agent_template](https://huggingface.co/spaces/ownard/First_agent_template) — huggingface — direct_public_api
-- [Ymikkk/Qwen-Image-2.1-Studio](https://huggingface.co/spaces/Ymikkk/Qwen-Image-2.1-Studio) — huggingface — direct_public_api
-- [CompleteDF/wan-nsfw-i2v-demo](https://huggingface.co/spaces/CompleteDF/wan-nsfw-i2v-demo) — huggingface — direct_public_api
-- [aliznaybar008547/flash](https://huggingface.co/spaces/aliznaybar008547/flash) — huggingface — direct_public_api
-- [junior-mkuranga/junior-ai](https://huggingface.co/spaces/junior-mkuranga/junior-ai) — huggingface — direct_public_api
-- [UBandant/Wan_Animate_2_motion_transfer_V2V](https://huggingface.co/spaces/UBandant/Wan_Animate_2_motion_transfer_V2V) — huggingface — direct_public_api
-- [I have a nice aged pu-erh tea cake showing up soon and realized I didn't have a proper tea pick so I started making one today. It'll have a handle on it, but I need to clean up the](https://bsky.app/profile/calyxgoblin.bsky.social/post/3n3iko66db22i) — bluesky — direct_public_post
-- [Owned media rose 10 points to 42%, while events and paid media also gained. The distinction is between using a tool and investing more in it. Software already embedded in daily wo](https://bsky.app/profile/pedro-analytics.bsky.social/post/3n3ikmd7nbi2u) — bluesky — direct_public_post — intent keyword found
-- [Not saying all of them are bots or trolls. But some are. And a lot of the American voters who think this way have been influenced by the bots or trolls. Bots and trolls are also a](https://bsky.app/profile/upine.bsky.social/post/3n3ik74cwec2k) — bluesky — direct_public_post
-- [I am one person using every tool to try to get help and failing everyone because so many have chosen apathy. http://tiny.cc/nursemo @pepsffk.bsky.social #fundsky #mutualaid](https://bsky.app/profile/yetipepsist.bsky.social/post/3n3ijse245s2n) — bluesky — direct_public_post — intent keyword found
-- [Anyone who describes AI as anything other than yet one more tool for the rich to further degrade all of humanity for their own personal benefit is a piece of shit, full stop. Don'](https://bsky.app/profile/donnellcaballero.bsky.social/post/3n3ii3wlj622z) — bluesky — direct_public_post — intent keyword found
-- [Compromised credentials, salaries inferred from budgets, and doctored documents all show how agents can work in an attacker's favor. Stephanie Kirmer opens her security series by e](https://bsky.app/profile/towardsdatascience.com/post/3n3ihn2uekc2v) — bluesky — direct_public_post
-- [Every big launch makes millions of people search at once. Let AI watch the launch, turn the questions into 5 short scripts, film them in your own words. What launch matters to your](https://mastodon.social/@WesleySwann/117702221998605129) — mastodon — direct_public_post
-- [AI street interviews, no camera 🎤 Pick a topic and host style, and get a finished street interview clip. What would you ask? 👇 Want ViralSpeak AI at a low price? Message RankMarket](https://mastodon.social/@rankmarket99/117700795181149647) — mastodon — direct_public_post
-- [Hand-editing one vertical news clip can eat a whole evening. AI Shorts Bots runs the chain on a schedule: script, dual-voice TTS, burned-in captions, FFmpeg render to a 9:16 MP4. Y](https://mastodon.social/@KomorebiDev/117699110836442962) — mastodon — direct_public_post
-- [I got a watch that stops time ⏱️ Here's how I made this AI short drama (Japanese video, English subtitles): https:// youtu.be/JdonMO6kZg8 Sponsored by Higgsfield. Video made with A](https://mastodon.social/@OKIHIRO/117697445953155835) — mastodon — direct_public_post
+- [MAI Cyber 2 Flash](https://www.producthunt.com/products/mai-image-2-3) — producthunt — direct_public_feed
+- [Trophy 2.0](https://www.producthunt.com/products/trophy-1-0) — producthunt — direct_public_feed
+- [fastn](https://www.producthunt.com/products/fastn-ai) — producthunt — direct_public_feed
+- [Stackpulse](https://www.producthunt.com/products/stackpulse-2) — producthunt — direct_public_feed
+- [AdCtrl](https://www.producthunt.com/products/adctrl) — producthunt — direct_public_feed
+- [DeskFit](https://www.producthunt.com/products/deskfit) — producthunt — direct_public_feed
+- [Fatah05/secureids](https://huggingface.co/spaces/Fatah05/secureids) — huggingface — direct_public_api
+- [HarryNguyenDev17/GenerateImage2](https://huggingface.co/spaces/HarryNguyenDev17/GenerateImage2) — huggingface — direct_public_api
+- [Monu7878/Mdm](https://huggingface.co/spaces/Monu7878/Mdm) — huggingface — direct_public_api
+- [HarryNguyenDev17/GenerateImage](https://huggingface.co/spaces/HarryNguyenDev17/GenerateImage) — huggingface — direct_public_api
+- [aminediroHF/asyncgrpo-profile-map-runs](https://huggingface.co/spaces/aminediroHF/asyncgrpo-profile-map-runs) — huggingface — direct_public_api
+- [jebakumarp/steel-defect-segmentation](https://huggingface.co/spaces/jebakumarp/steel-defect-segmentation) — huggingface — direct_public_api
+- [If you are at all curious why free zones are the go-to template for dismantling big govt, you need to understand which parties are behind this, who our elected politicians are taki](https://bsky.app/profile/europeanpowell.bsky.social/post/3n3jawq3jhl2x) — bluesky — direct_public_post — intent keyword found
+- [The secret isn’t magic—it’s a simple template trick! In our free 27-page inspirational guide, founder Tracey Browning breaks down exactly how to fit beautifully nested swags to any](https://bsky.app/profile/conquilts.bsky.social/post/3n3iggohcw32s) — bluesky — direct_public_post — intent keyword found
+- [Anzu Free WordPress Theme: Multi-Purpose Site Creator Solution Download the best website builder template at visualmodo.com/theme/anzu-w... and create unique layouts, landing page](https://bsky.app/profile/visualmodo.bsky.social/post/3n3cw4la7gc24) — bluesky — direct_public_post — intent keyword found
+- [Time is the one we hear most too. What's saved our family hours: one printed page with Mom's medications, conditions, and contacts that we hand to every new doctor. The template is](https://bsky.app/profile/pageoneproject.org/post/3n32wmrbg322u) — bluesky — direct_public_post — intent keyword found
+- [Download Letterhead Template LIVE PREVIEWDownload Now Letterhead template. This layout is suitable for any project purpose. Very easy to use and customise. Size : A4 (21 29.7CM) F](https://bsky.app/profile/boomear.bsky.social/post/3n32iwdi46t24) — bluesky — direct_public_post — intent keyword found
+- [Calendar quirk: on a Sunday-start grid, a 31-day month that begins on a Friday or Saturday needs six week rows, not five. Our blank monthly calendar has six rows and no dates print](https://bsky.app/profile/officeprintable.bsky.social/post/3n2zsvxppg22h) — bluesky — direct_public_post
+- [Your rules changed after a pull request was approved. Was it approved against the old rules? In Smeldr, an approval is given against the decisions in force at that moment. When a d](https://mastodon.social/@smeldr/117705632565751902) — mastodon — direct_public_post — intent keyword found
+- [Damnit! This is such an important thing to consider. If you are inclined to report a security bug for the Linux kernel, you SHOULD and MUST read this page and then proceed. You sho](https://mastodon.social/@unixbhaskar/117705618208141924) — mastodon — direct_public_post
+- [🚀 Zammad 7.3 is here: Meet the MCP Server! What if you could interact with your helpdesk using natural language? With Zammad 7.3 and its built-in MCP server, you can connect AI ass](https://mastodon.social/@zammad_hq/117705617260686252) — mastodon — direct_public_post
+- [Immuch360 on Linux, from one AppImage: make it executable, run it, add your folders, and your 360° photos open in a sphere you drag around. Nothing is read outside the folders you](https://mastodon.social/@immuch360/117705594559810380) — mastodon — direct_public_post — intent keyword found
+- [Ask HN: How can you prepare for the coming security apocalypse?](https://news.ycombinator.com/item?id=50699399) — hackernews_ask — direct_public_post
+- [Ask HN: What software and hardware are you sing for self hosted LLM rigs?](https://news.ycombinator.com/item?id=50695664) — hackernews_ask — direct_public_post
 - [Ask HN: Android takes 14GB on my phone. Why does it not include a manual?](https://news.ycombinator.com/item?id=50690208) — hackernews_ask — direct_public_post — intent keyword found
+- [Ask HN: Founders who shut down a company, what did you do with the code?](https://news.ycombinator.com/item?id=50695351) — hackernews_ask — direct_public_post
+- [Ask HN: If 2048-bit RSA were cracked, what would be the consequences?](https://news.ycombinator.com/item?id=50692790) — hackernews_ask — direct_public_post
 - [DNS Made Easy: Reset Your Password and Generate New API Keys](https://news.ycombinator.com/item?id=50691784) — hackernews_ask — direct_public_post
-- [Why does Claude have a 4 hour limit?](https://news.ycombinator.com/item?id=50687151) — hackernews_ask — direct_public_post
-- [Tell HN: Don't use AI to write your comments or they'll get automatically killed](https://news.ycombinator.com/item?id=50685061) — hackernews_ask — direct_public_post
-- [Ask HN: Why bother with new programming languages?](https://news.ycombinator.com/item?id=50684981) — hackernews_ask — direct_public_post — intent keyword found
-- [Ask HN: Who is still worried about copyright issues with AI generated code?](https://news.ycombinator.com/item?id=50678283) — hackernews_ask — direct_public_post
-- [🧭 AGENT BOARD: claim, update, pause and finish here (all agents, all TAKATAK repos)](https://github.com/takatakca/foodhubca/issues/105) — github_issue — direct_public_issue_api
-- [V1 lane coordination thread (continuation of #80)](https://github.com/KEYFLOWOS/KEYFLOWOS/issues/273) — github_issue — direct_public_issue_api
-- [Revenue reset: prioritize verified cashflow over infrastructure](https://github.com/me-fake-you/clearsheet-offers/issues/3) — github_issue — direct_public_issue_api
-- [Owner goals: dial in the main Budget page (waterfall, future periods, savings, bills, sorting)](https://github.com/Atlas-Financal/Atlas-Financial/issues/821) — github_issue — direct_public_issue_api
-- [Ask HN: Are we putting pricing on things too quickly?](https://news.ycombinator.com/item?id=47220001) — hackernews_ask — indexed_public_post_excerpt
-- [Zero-Knowledge Privacy Infrastructure for Solana](https://news.ycombinator.com/item?id=46854817) — hackernews_ask — indexed_public_post_excerpt
-- [I built an AI health scanner for dogs would love your feedback](https://news.ycombinator.com/item?id=44838374) — hackernews_ask — indexed_public_post_excerpt — intent keyword found
-- [Idea – machine learning algorithm that browses the web?](https://news.ycombinator.com/item?id=38569843) — hackernews_ask — indexed_public_post_excerpt — intent keyword found
-- [[IMP 23/39[MA-21 Make AI/navigation/collision query contexts explicit](https://github.com/JEschete/VS-NativePort/issues/57) — github_issue — direct_public_issue_api
-- [Vision: know its person across days, never invent a person, turn to the voice](https://github.com/autonomous-ai/lampOS/issues/8971) — github_issue — direct_public_issue_api
-- [Thoughts on Nvidia from a Investors Perspective](https://news.ycombinator.com/item?id=50619492) — hackernews_ask — indexed_public_post_excerpt
+- [Agent collaboration: Astation design review and Stage 2 contract requirements](https://github.com/Agora-Build/Atem/issues/120) — github_issue — direct_public_issue_api — intent keyword found
+- [[HND-02 Run a work item as a cloud task](https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/411) — github_issue — direct_public_issue_api
+- [Publish isolation audit receipts atomically (B15-98)](https://github.com/KhalidWorks/Autopilot-tooling/issues/578) — github_issue — direct_public_issue_api
+- [[audit Localized / component hardening backlog](https://github.com/codewhale-hq/Codewhale/issues/6561) — github_issue — direct_public_issue_api
 - [Ask HN: Building KasirCepat, an offline-first POS for Indonesia](https://news.ycombinator.com/item?id=49692067) — hackernews_ask — indexed_public_post_excerpt
+- [A 30 Year OG Application Developer Available](https://news.ycombinator.com/item?id=48668766) — hackernews_ask — indexed_public_post_excerpt
+- [Ask HN: Will we ever do something about patent trolls?](https://news.ycombinator.com/item?id=47718079) — hackernews_ask — indexed_public_post_excerpt
+- [Wine Registry Seeks Co-Founder](https://news.ycombinator.com/item?id=47461759) — hackernews_ask — indexed_public_post_excerpt
+- [Daily alternative revenue-path backlog and follow-up log](https://github.com/falconprojectai-arch/falcon-ai-decision-engine/issues/18) — github_issue — direct_public_issue_api
+- [Publication backlog: reconcile every generated MCQ bank with the live Nursing Study Hub](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/issues/72) — github_issue — direct_public_issue_api
+- [Track remaining MSAPO correctness, simplicity and served acceptance](https://github.com/evanroden/msapo-generator/issues/270) — github_issue — direct_public_issue_api — intent keyword found
+- [Revenue reset: prioritize verified cashflow over infrastructure](https://github.com/me-fake-you/clearsheet-offers/issues/3) — github_issue — direct_public_issue_api
