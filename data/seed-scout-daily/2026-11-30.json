@@ -4,7 +4,30 @@
   "timeframe": "now 7-d",
   "geo": "Worldwide",
   "target_seed_count": 74,
-  "batches": [],
+  "batches": [
+    {
+      "batch_id": "2026-11-30T11:28:06.132357+00:00-25-26-27-28-29",
+      "start_index": 25,
+      "seed_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "generated_at": "2026-11-30T11:28:06.132357+00:00",
+      "local_generated_at": "2026-11-30T19:28:06.132357+08:00",
+      "seed_batch": [
+        "checker",
+        "detector",
+        "scraper",
+        "manager",
+        "explorer"
+      ],
+      "discovery_count": 42,
+      "status": "ok"
+    }
+  ],
   "errors": [
     {
       "generated_at": "2026-11-30T00:00:41.738369+00:00",
@@ -25,16 +48,296 @@
         "pattern"
       ],
       "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+    },
+    {
+      "generated_at": "2026-11-30T11:30:44.328536+00:00",
+      "local_generated_at": "2026-11-30T19:30:44.328536+08:00",
+      "start_index": 30,
+      "seed_indices": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "seed_batch": [
+        "dashboard",
+        "planner",
+        "tracker",
+        "recorder",
+        "optimizer"
+      ],
+      "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
     }
   ],
-  "scanned_seeds": [],
-  "discoveries": [],
-  "updated_at": "2026-11-30T00:00:41.738369+00:00",
-  "scanned_seed_count": 0,
-  "batch_count": 0,
-  "attempted_seed_count": 5,
+  "scanned_seeds": [
+    "checker",
+    "detector",
+    "scraper",
+    "manager",
+    "explorer"
+  ],
+  "discoveries": [
+    {
+      "seed": "checker",
+      "query": "sportsmag .io",
+      "rise_value": 12700.0,
+      "raw_value": 12700
+    },
+    {
+      "seed": "checker",
+      "query": "sportsmag.io",
+      "rise_value": 11850.0,
+      "raw_value": 11850
+    },
+    {
+      "seed": "checker",
+      "query": "sports mag .io",
+      "rise_value": 11800.0,
+      "raw_value": 11800
+    },
+    {
+      "seed": "manager",
+      "query": "kyle sandilands manager bruno bouchet",
+      "rise_value": 7150.0,
+      "raw_value": 7150
+    },
+    {
+      "seed": "checker",
+      "query": "merlion technologies .com",
+      "rise_value": 3050.0,
+      "raw_value": 3050
+    },
+    {
+      "seed": "scraper",
+      "query": "bloon scraper",
+      "rise_value": 1300.0,
+      "raw_value": 1300
+    },
+    {
+      "seed": "explorer",
+      "query": "minecraft world explorer",
+      "rise_value": 1100.0,
+      "raw_value": 1100
+    },
+    {
+      "seed": "detector",
+      "query": "tiktok down detector",
+      "rise_value": 600.0,
+      "raw_value": 600
+    },
+    {
+      "seed": "manager",
+      "query": "ttd pilgrims manager",
+      "rise_value": 500.0,
+      "raw_value": 500
+    },
+    {
+      "seed": "checker",
+      "query": "meta tag checker regalseo",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "checker",
+      "query": "backlink checker regalseo",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "checker",
+      "query": "domain age checker regalseo",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "manager",
+      "query": "ttd",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "manager",
+      "query": "ttd pilgrims manager extension",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "checker",
+      "query": "aquaria digital marketing",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "manager",
+      "query": "ian watson rochdale manager sacked",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "manager",
+      "query": "prism download manager",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "checker",
+      "query": "aquaria digital",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "checker",
+      "query": "domain age checker",
+      "rise_value": 190.0,
+      "raw_value": 190
+    },
+    {
+      "seed": "checker",
+      "query": "aquaria digital marketing agency",
+      "rise_value": 170.0,
+      "raw_value": 170
+    },
+    {
+      "seed": "scraper",
+      "query": "rare scraper",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "scraper",
+      "query": "breville handy mix scraper",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "scraper",
+      "query": "tomgue scraper",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "detector",
+      "query": "xnx detector 2025",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "checker",
+      "query": "backlink checker",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "explorer",
+      "query": "cff explorer",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "manager",
+      "query": "man city manager",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "scraper",
+      "query": "proxy scraper premium",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "detector",
+      "query": "radar detector for car",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "detector",
+      "query": "uniden radar detector",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "scraper",
+      "query": "achedaway scraper",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "checker",
+      "query": "domain checker",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "detector",
+      "query": "hidden camera detector",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "detector",
+      "query": "kids metal detector",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scraper",
+      "query": "pampered chef scraper",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "detector",
+      "query": "radar detector",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "checker",
+      "query": "scrabble word checker",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scraper",
+      "query": "bench scraper",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "scraper",
+      "query": "bench scraper cooking",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "scraper",
+      "query": "heated ice scraper",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "explorer",
+      "query": "lego arctic explorer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "explorer",
+      "query": "mont blanc explorer extreme",
+      "rise_value": 40.0,
+      "raw_value": 40
+    }
+  ],
+  "updated_at": "2026-11-30T11:30:44.328536+00:00",
+  "scanned_seed_count": 5,
+  "batch_count": 1,
+  "attempted_seed_count": 15,
   "complete_20_seeds": false,
   "complete_daily_target": false,
-  "completion_pct": 0.0,
-  "failed_seed_count": 5
+  "completion_pct": 6.8,
+  "failed_seed_count": 10,
+  "discovery_count": 42
 }

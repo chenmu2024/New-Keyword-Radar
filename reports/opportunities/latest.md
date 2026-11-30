@@ -1,39 +1,39 @@
 # New Keyword Opportunity Ledger (V3)
 
-- Updated (UTC): 2026-11-30T00:01:14.675334+00:00
-- Historical candidates: 8314
-- Newly recorded from pending: 0
+- Updated (UTC): 2026-11-30T11:30:54.039789+00:00
+- Historical candidates: 8385
+- Newly recorded from pending: 71
 - Awaiting 7/14/30-day evidence review: 7296
 - WARNING: Trending queries are not verified buyer demand, paid sales, or ranking opportunities.
 - This report does NOT confirm the 24h/72h trends or SERP window; those require dated external evidence.
 
 ## Recent tracked queries (not build recommendations)
 
-- mapping creator [Global] — discovered — first 2026-11-29, last 2026-11-29
-- sheru bhai game apk download [Global] — discovered — first 2026-11-29, last 2026-11-29
-- jared mccain stats [US] — discovered — first 2026-11-29, last 2026-11-29
-- microcenter [Global] — discovered — first 2026-11-29, last 2026-11-29
-- santa fe - atlético nacional [ES] — discovered — first 2026-11-29, last 2026-11-29
-- home alone music composer [Global] — discovered — first 2026-11-29, last 2026-11-29
-- escort radar detector [Global] — discovered — first 2026-11-29, last 2026-11-29
-- aws eventbridge scheduler [Global] — discovered — first 2026-11-29, last 2026-11-29
-- atlético la paz - morelia [US] — discovered — first 2026-11-29, last 2026-11-29
-- unit of magnetic flux density [Global] — discovered — first 2026-11-29, last 2026-11-29
-- papi kos simulator mahbar [Global] — discovered — first 2026-11-29, last 2026-11-29
-- used car evaluator [Global] — discovered — first 2026-11-29, last 2026-11-29
-- youtube convert mp3 player [Global] — discovered — first 2026-11-29, last 2026-11-29
-- kids metal detector [Global] — discovered — first 2026-11-29, last 2026-11-29
-- steam awards 2026 [Global] — discovered — first 2026-11-29, last 2026-11-29
-- constructor kids [Global] — discovered — first 2026-11-29, last 2026-11-29
-- nfl dfs optimizer [Global] — discovered — first 2026-11-29, last 2026-11-29
-- jared mccain [US] — discovered — first 2026-11-29, last 2026-11-29
-- rrb clerk admit card 2026 [Global] — discovered — first 2026-11-29, last 2026-11-29
-- bet calculator [Global] — discovered — first 2026-11-29, last 2026-11-29
-- youtube description generator [US] — discovered — first 2026-11-29, last 2026-11-29
-- creator hub pubg [Global] — discovered — first 2026-11-29, last 2026-11-29
-- itch.io gore [Global] — discovered — first 2026-11-29, last 2026-11-29
-- blade runner 2099 music composer [Global] — discovered — first 2026-11-29, last 2026-11-29
-- online casino ohne oasis 🇩🇪 charlescasinos.sbs [Global] — discovered — first 2026-11-29, last 2026-11-29
+- achedaway scraper [Global] — discovered — first 2026-11-30, last 2026-11-30
+- agresion homofoba [ES] — discovered — first 2026-11-30, last 2026-11-30
+- agresion vox [ES] — discovered — first 2026-11-30, last 2026-11-30
+- airliner [US] — discovered — first 2026-11-30, last 2026-11-30
+- amanda seyfried [BR] — discovered — first 2026-11-30, last 2026-11-30
+- andrés gudiño [MX] — discovered — first 2026-11-30, last 2026-11-30
+- bench scraper [Global] — discovered — first 2026-11-30, last 2026-11-30
+- bench scraper cooking [Global] — discovered — first 2026-11-30, last 2026-11-30
+- best cars with standard tracker gta 6 [Global] — discovered — first 2026-11-30, last 2026-11-30
+- bethesda fallout [US] — discovered — first 2026-11-30, last 2026-11-30
+- bill ackman [US] — discovered — first 2026-11-30, last 2026-11-30
+- bloon scraper [Global] — discovered — first 2026-11-30, last 2026-11-30
+- browns new stadium [US] — discovered — first 2026-11-30, last 2026-11-30
+- browns new stadium cost [US] — discovered — first 2026-11-30, last 2026-11-30
+- browns vs raiders [GB] — discovered — first 2026-11-30, last 2026-11-30
+- calor [MX] — discovered — first 2026-11-30, last 2026-11-30
+- canal 5 [MX] — discovered — first 2026-11-30, last 2026-11-30
+- chicas vs pachuca [MX] — discovered — first 2026-11-30, last 2026-11-30
+- cne ecuador [ES] — discovered — first 2026-11-30, last 2026-11-30
+- contra quien va rayados en semifinales [MX] — discovered — first 2026-11-30, last 2026-11-30
+- danny trejo [BR] — discovered — first 2026-11-30, last 2026-11-30
+- denzel washington [BR] — discovered — first 2026-11-30, last 2026-11-30
+- discurso abascal [ES] — discovered — first 2026-11-30, last 2026-11-30
+- e coli [GB] — discovered — first 2026-11-30, last 2026-11-30
+- ester muñoz [ES] — discovered — first 2026-11-30, last 2026-11-30
 
 ## Due for follow-up
 
