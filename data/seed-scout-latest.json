@@ -1,229 +1,26 @@
 {
-  "batch_id": "2026-11-28T22:05:57.364952+00:00-9-10-11-12",
-  "generated_at": "2026-11-28T22:05:57.364952+00:00",
-  "local_generated_at": "2026-11-29T06:05:57.364952+08:00",
+  "batch_id": "2026-11-30T00:00:41.738369+00:00-20-21-22-23-24",
+  "generated_at": "2026-11-30T00:00:41.738369+00:00",
+  "local_generated_at": "2026-11-30T08:00:41.738369+08:00",
   "timezone": "Asia/Shanghai",
   "timeframe": "now 7-d",
   "geo": "Worldwide",
   "seed_batch": [
-    "processor",
-    "designer",
-    "compiler",
-    "analyzer"
+    "template",
+    "format",
+    "builder",
+    "scheme",
+    "pattern"
   ],
   "seed_indices": [
-    9,
-    10,
-    11,
-    12
+    20,
+    21,
+    22,
+    23,
+    24
   ],
-  "start_index": 9,
-  "discoveries": [
-    {
-      "seed": "designer",
-      "query": "best seo tool",
-      "rise_value": 7250.0,
-      "raw_value": 7250
-    },
-    {
-      "seed": "designer",
-      "query": "david suárez hair designer",
-      "rise_value": 6600.0,
-      "raw_value": 6600
-    },
-    {
-      "seed": "processor",
-      "query": "amd ryzen 7 9850x3d 8-core processor",
-      "rise_value": 700.0,
-      "raw_value": 700
-    },
-    {
-      "seed": "processor",
-      "query": "food processor pie crust",
-      "rise_value": 250.0,
-      "raw_value": 250
-    },
-    {
-      "seed": "processor",
-      "query": "pie crust recipe",
-      "rise_value": 250.0,
-      "raw_value": 250
-    },
-    {
-      "seed": "processor",
-      "query": "cuisinart food processor not turning on",
-      "rise_value": 200.0,
-      "raw_value": 200
-    },
-    {
-      "seed": "designer",
-      "query": "designer black friday deals",
-      "rise_value": 170.0,
-      "raw_value": 170
-    },
-    {
-      "seed": "analyzer",
-      "query": "website seo analyzer",
-      "rise_value": 170.0,
-      "raw_value": 170
-    },
-    {
-      "seed": "processor",
-      "query": "food processor black friday sale",
-      "rise_value": 140.0,
-      "raw_value": 140
-    },
-    {
-      "seed": "processor",
-      "query": "food processor black friday",
-      "rise_value": 110.0,
-      "raw_value": 110
-    },
-    {
-      "seed": "analyzer",
-      "query": "loudness penalty analyzer",
-      "rise_value": 100.0,
-      "raw_value": 100
-    },
-    {
-      "seed": "analyzer",
-      "query": "website analyzer",
-      "rise_value": 80.0,
-      "raw_value": 80
-    },
-    {
-      "seed": "analyzer",
-      "query": "chess analyzer free",
-      "rise_value": 70.0,
-      "raw_value": 70
-    },
-    {
-      "seed": "processor",
-      "query": "cuisinart",
-      "rise_value": 70.0,
-      "raw_value": 70
-    },
-    {
-      "seed": "processor",
-      "query": "cuisinart food processor",
-      "rise_value": 70.0,
-      "raw_value": 70
-    },
-    {
-      "seed": "designer",
-      "query": "designer bag sale",
-      "rise_value": 70.0,
-      "raw_value": 70
-    },
-    {
-      "seed": "processor",
-      "query": "cuisinart 14 cup food processor",
-      "rise_value": 60.0,
-      "raw_value": 60
-    },
-    {
-      "seed": "processor",
-      "query": "hamilton beach food processor",
-      "rise_value": 60.0,
-      "raw_value": 60
-    },
-    {
-      "seed": "processor",
-      "query": "kitchen aid food processor attachment",
-      "rise_value": 60.0,
-      "raw_value": 60
-    },
-    {
-      "seed": "analyzer",
-      "query": "lifeform analyzer",
-      "rise_value": 60.0,
-      "raw_value": 60
-    },
-    {
-      "seed": "processor",
-      "query": "vitamix food processor",
-      "rise_value": 60.0,
-      "raw_value": 60
-    },
-    {
-      "seed": "analyzer",
-      "query": "weakness analyzer wow forever",
-      "rise_value": 60.0,
-      "raw_value": 60
-    },
-    {
-      "seed": "designer",
-      "query": "zora designer",
-      "rise_value": 60.0,
-      "raw_value": 60
-    },
-    {
-      "seed": "compiler",
-      "query": "abhyas ai",
-      "rise_value": 50.0,
-      "raw_value": 50
-    },
-    {
-      "seed": "analyzer",
-      "query": "chess game analyzer",
-      "rise_value": 50.0,
-      "raw_value": 50
-    },
-    {
-      "seed": "designer",
-      "query": "coach bags",
-      "rise_value": 50.0,
-      "raw_value": 50
-    },
-    {
-      "seed": "analyzer",
-      "query": "face shape analyzer",
-      "rise_value": 50.0,
-      "raw_value": 50
-    },
-    {
-      "seed": "processor",
-      "query": "intel core i5-14400f lga 1700 processor bx8071514400f",
-      "rise_value": 50.0,
-      "raw_value": 50
-    },
-    {
-      "seed": "processor",
-      "query": "kitchenaid food processor attachment",
-      "rise_value": 50.0,
-      "raw_value": 50
-    },
-    {
-      "seed": "processor",
-      "query": "ninja food processor attachment",
-      "rise_value": 50.0,
-      "raw_value": 50
-    },
-    {
-      "seed": "analyzer",
-      "query": "tunebat analyzer",
-      "rise_value": 50.0,
-      "raw_value": 50
-    },
-    {
-      "seed": "designer",
-      "query": "coach outlet",
-      "rise_value": 40.0,
-      "raw_value": 40
-    },
-    {
-      "seed": "designer",
-      "query": "designer bags on sale",
-      "rise_value": 40.0,
-      "raw_value": 40
-    },
-    {
-      "seed": "designer",
-      "query": "tory burch",
-      "rise_value": 40.0,
-      "raw_value": 40
-    }
-  ],
-  "status": "ok",
-  "discovery_count": 34
+  "start_index": 20,
+  "discoveries": [],
+  "status": "error",
+  "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
 }
