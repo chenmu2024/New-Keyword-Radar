@@ -7,7 +7,8 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "scraper",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "achedaway scraper": {
     "query": "achedaway scraper",
@@ -39,7 +40,8 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "dashboard",
-    "rise_value": 250.0
+    "rise_value": 250.0,
+    "last_checked": ""
   },
   "bench scraper": {
     "query": "bench scraper",
@@ -63,6 +65,30 @@
     "rise_value": 40.0,
     "last_checked": ""
   },
+  "beneficiario": {
+    "query": "beneficiario",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "black friday deals mens designer clothes": {
+    "query": "black friday deals mens designer clothes",
+    "geo": "",
+    "source": "explore-related:designer black friday deals",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "black friday deals on designer handbags": {
+    "query": "black friday deals on designer handbags",
+    "geo": "",
+    "source": "explore-related:designer black friday deals",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
   "bloon scraper": {
     "query": "bloon scraper",
     "geo": "",
@@ -84,6 +110,30 @@
     "seed_source": "scraper",
     "rise_value": 120.0,
     "last_checked": ""
+  },
+  "bsbus": {
+    "query": "bsbus",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "carey hart": {
+    "query": "carey hart",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "celtic agm": {
+    "query": "celtic agm",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "cff explorer": {
     "query": "cff explorer",
@@ -107,15 +157,104 @@
     "rise_value": 200.0,
     "last_checked": ""
   },
-  "daily planner 2027": {
-    "query": "daily planner 2027",
-    "geo": "",
-    "source": "seed-rising:planner",
+  "club león": {
+    "query": "club león",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
     "first_seen": "2026-12-01",
     "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "copa da alemanha": {
+    "query": "copa da alemanha",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "csn": {
+    "query": "csn",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "deportação": {
+    "query": "deportação",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "detención": {
+    "query": "detención",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "document to markdown converter": {
+    "query": "document to markdown converter",
+    "geo": "US",
+    "source": "sitemap:apify-actors-a",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "domain age checker regalseo": {
+    "query": "domain age checker regalseo",
+    "geo": "",
+    "source": "seed-rising:checker",
+    "first_seen": "2026-11-27",
+    "checks": 0,
     "last_seen": "2026-12-01",
-    "seed_source": "planner",
-    "rise_value": 50.0
+    "seed_source": "checker",
+    "rise_value": 400.0,
+    "last_checked": ""
+  },
+  "editor imagem": {
+    "query": "editor imagem",
+    "geo": "BR",
+    "source": "sitemap:cicerotools-br",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "el nieto manuel": {
+    "query": "el nieto manuel",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "el nino 2026": {
+    "query": "el nino 2026",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "energy independence": {
+    "query": "energy independence",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "entradas ultraligera 2027": {
+    "query": "entradas ultraligera 2027",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "explorer mont blanc": {
     "query": "explorer mont blanc",
@@ -128,15 +267,53 @@
     "rise_value": 50.0,
     "last_checked": ""
   },
-  "fpl planner": {
-    "query": "fpl planner",
+  "fpl rotation planner": {
+    "query": "fpl rotation planner",
     "geo": "",
-    "source": "seed-rising:planner",
+    "source": "explore-related:fpl planner",
     "first_seen": "2026-12-01",
     "checks": 0,
-    "last_seen": "2026-12-01",
-    "seed_source": "planner",
-    "rise_value": 60.0
+    "last_seen": "2026-12-01"
+  },
+  "férias": {
+    "query": "férias",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "geminids": {
+    "query": "geminids",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "george": {
+    "query": "george",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "glazers pochettino man utd disagreement": {
+    "query": "glazers pochettino man utd disagreement",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "granizo": {
+    "query": "granizo",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "hamilton precision scraper": {
     "query": "hamilton precision scraper",
@@ -146,17 +323,8 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "scraper",
-    "rise_value": 50.0
-  },
-  "happy planner 2027": {
-    "query": "happy planner 2027",
-    "geo": "",
-    "source": "seed-rising:planner",
-    "first_seen": "2026-12-01",
-    "checks": 0,
-    "last_seen": "2026-12-01",
-    "seed_source": "planner",
-    "rise_value": 40.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "heated ice scraper": {
     "query": "heated ice scraper",
@@ -177,7 +345,8 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "planner",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "hobonichi 2027": {
     "query": "hobonichi 2027",
@@ -187,7 +356,8 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "planner",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "hobonichi planner": {
     "query": "hobonichi planner",
@@ -197,7 +367,98 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "planner",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
+  },
+  "horarios semifinales liga mx": {
+    "query": "horarios semifinales liga mx",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "how to remove a standard tracker in gta 6": {
+    "query": "how to remove a standard tracker in gta 6",
+    "geo": "",
+    "source": "explore-related:how to remove standard tracker gta 6",
+    "first_seen": "2026-11-28",
+    "checks": 0,
+    "last_seen": "2026-12-01",
+    "last_checked": "",
+    "rise_value": 0.0
+  },
+  "how to remove a tracker in gta 6": {
+    "query": "how to remove a tracker in gta 6",
+    "geo": "",
+    "source": "explore-related:how to remove tracker gta 6",
+    "first_seen": "2026-11-26",
+    "checks": 0,
+    "last_seen": "2026-12-01",
+    "last_checked": "",
+    "rise_value": 0.0
+  },
+  "how to remove advanced tracker in gta 6": {
+    "query": "how to remove advanced tracker in gta 6",
+    "geo": "",
+    "source": "explore-related:how to remove tracker gta 6",
+    "first_seen": "2026-11-27",
+    "checks": 0,
+    "last_seen": "2026-12-01",
+    "last_checked": "",
+    "rise_value": 0.0
+  },
+  "how to remove tracker from car in gta 6": {
+    "query": "how to remove tracker from car in gta 6",
+    "geo": "",
+    "source": "explore-related:how to remove tracker gta 6",
+    "first_seen": "2026-11-27",
+    "checks": 0,
+    "last_seen": "2026-12-01",
+    "last_checked": "",
+    "rise_value": 0.0
+  },
+  "how to remove tracker in gta 6": {
+    "query": "how to remove tracker in gta 6",
+    "geo": "",
+    "source": "explore-related:gta 6 tracker",
+    "first_seen": "2026-11-28",
+    "checks": 0,
+    "last_seen": "2026-12-01",
+    "last_checked": "",
+    "rise_value": 0.0
+  },
+  "illinois lottery": {
+    "query": "illinois lottery",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "invierno": {
+    "query": "invierno",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "joaquín sabina": {
+    "query": "joaquín sabina",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "josé félix tezanos": {
+    "query": "josé félix tezanos",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "kyle sandilands manager bruno bouchet": {
     "query": "kyle sandilands manager bruno bouchet",
@@ -210,16 +471,6 @@
     "rise_value": 8800.0,
     "last_checked": ""
   },
-  "laurel denise planner": {
-    "query": "laurel denise planner",
-    "geo": "",
-    "source": "seed-rising:planner",
-    "first_seen": "2026-12-01",
-    "checks": 0,
-    "last_seen": "2026-12-01",
-    "seed_source": "planner",
-    "rise_value": 40.0
-  },
   "lego arctic explorer": {
     "query": "lego arctic explorer",
     "geo": "",
@@ -230,6 +481,14 @@
     "seed_source": "explorer",
     "rise_value": 50.0,
     "last_checked": ""
+  },
+  "luz elena gonzález escobar": {
+    "query": "luz elena gonzález escobar",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "man city manager": {
     "query": "man city manager",
@@ -242,6 +501,81 @@
     "rise_value": 60.0,
     "last_checked": ""
   },
+  "man city player reactions charges": {
+    "query": "man city player reactions charges",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "manuel ruiz de lara": {
+    "query": "manuel ruiz de lara",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "mediapro": {
+    "query": "mediapro",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "meta tag checker regalseo": {
+    "query": "meta tag checker regalseo",
+    "geo": "",
+    "source": "seed-rising:checker",
+    "first_seen": "2026-11-27",
+    "checks": 0,
+    "last_seen": "2026-12-01",
+    "seed_source": "checker",
+    "rise_value": 450.0,
+    "last_checked": ""
+  },
+  "mika": {
+    "query": "mika",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "missile": {
+    "query": "missile",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "mlb": {
+    "query": "mlb",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "mlb playoff schedule": {
+    "query": "mlb playoff schedule",
+    "geo": "US",
+    "source": "suggest:US:mlb",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "mlb schedule": {
+    "query": "mlb schedule",
+    "geo": "US",
+    "source": "suggest:US:mlb",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
   "mont blanc": {
     "query": "mont blanc",
     "geo": "",
@@ -250,7 +584,8 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "explorer",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "mont blanc explorer 100ml": {
     "query": "mont blanc explorer 100ml",
@@ -260,7 +595,56 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "explorer",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
+  },
+  "mrvl stock": {
+    "query": "mrvl stock",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "mrvl stock price": {
+    "query": "mrvl stock price",
+    "geo": "US",
+    "source": "suggest:US:mrvl stock",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "mrvl stock price target": {
+    "query": "mrvl stock price target",
+    "geo": "US",
+    "source": "suggest:US:mrvl stock",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "mrvl stock price today": {
+    "query": "mrvl stock price today",
+    "geo": "US",
+    "source": "suggest:US:mrvl stock",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "mrvl stock price today per share": {
+    "query": "mrvl stock price today per share",
+    "geo": "US",
+    "source": "suggest:US:mrvl stock",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "méxico": {
+    "query": "méxico",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "nysc dashboard": {
     "query": "nysc dashboard",
@@ -292,7 +676,8 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "dashboard",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
   },
   "nysc portal login dashboard login password": {
     "query": "nysc portal login dashboard login password",
@@ -305,6 +690,14 @@
     "rise_value": 90.0,
     "last_checked": ""
   },
+  "nyt connections hints": {
+    "query": "nyt connections hints",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
   "pampered chef scraper": {
     "query": "pampered chef scraper",
     "geo": "",
@@ -316,6 +709,22 @@
     "rise_value": 50.0,
     "last_checked": ""
   },
+  "paul mcguinness": {
+    "query": "paul mcguinness",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "pentagon details record $1.5 trillion budget request": {
+    "query": "pentagon details record $1.5 trillion budget request",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
   "pos dashboard": {
     "query": "pos dashboard",
     "geo": "",
@@ -326,6 +735,14 @@
     "seed_source": "dashboard",
     "rise_value": 130.0,
     "last_checked": ""
+  },
+  "power mod calculator": {
+    "query": "power mod calculator",
+    "geo": "US",
+    "source": "sitemap:calculator-soup",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "prism download manager": {
     "query": "prism download manager",
@@ -349,6 +766,14 @@
     "rise_value": 140.0,
     "last_checked": ""
   },
+  "rafa cruz": {
+    "query": "rafa cruz",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
   "rare scraper": {
     "query": "rare scraper",
     "geo": "",
@@ -360,15 +785,45 @@
     "rise_value": 800.0,
     "last_checked": ""
   },
-  "safar trip planner": {
-    "query": "safar trip planner",
-    "geo": "",
-    "source": "seed-rising:planner",
+  "recesso": {
+    "query": "recesso",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
     "first_seen": "2026-12-01",
     "checks": 0,
-    "last_seen": "2026-12-01",
-    "seed_source": "planner",
-    "rise_value": 550.0
+    "last_seen": "2026-12-01"
+  },
+  "reith lectures 2026": {
+    "query": "reith lectures 2026",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "samsung galaxy s27 ultra": {
+    "query": "samsung galaxy s27 ultra",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "sap": {
+    "query": "sap",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "sgp": {
+    "query": "sgp",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "sltf dashboard": {
     "query": "sltf dashboard",
@@ -381,15 +836,21 @@
     "rise_value": 90.0,
     "last_checked": ""
   },
-  "sterling ink planner": {
-    "query": "sterling ink planner",
-    "geo": "",
-    "source": "seed-rising:planner",
+  "sonorama": {
+    "query": "sonorama",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
     "first_seen": "2026-12-01",
     "checks": 0,
-    "last_seen": "2026-12-01",
-    "seed_source": "planner",
-    "rise_value": 80.0
+    "last_seen": "2026-12-01"
+  },
+  "sterling ink complete planner": {
+    "query": "sterling ink complete planner",
+    "geo": "",
+    "source": "explore-related:sterling ink planner",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "stradaos open source car dashboard": {
     "query": "stradaos open source car dashboard",
@@ -399,7 +860,16 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "dashboard",
-    "rise_value": 4050.0
+    "rise_value": 4050.0,
+    "last_checked": ""
+  },
+  "supermarket simulator store manager": {
+    "query": "supermarket simulator store manager",
+    "geo": "US",
+    "source": "sitemap:1001games-en",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "tfl status": {
     "query": "tfl status",
@@ -412,6 +882,14 @@
     "rise_value": 110.0,
     "last_checked": ""
   },
+  "the town 2027": {
+    "query": "the town 2027",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
   "tomgue scraper": {
     "query": "tomgue scraper",
     "geo": "",
@@ -422,6 +900,14 @@
     "seed_source": "scraper",
     "rise_value": 100.0,
     "last_checked": ""
+  },
+  "tortura": {
+    "query": "tortura",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "ttd pilgrims manager": {
     "query": "ttd pilgrims manager",
@@ -453,7 +939,16 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "manager",
-    "rise_value": 1600.0
+    "rise_value": 1600.0,
+    "last_checked": ""
+  },
+  "universal studios orlando": {
+    "query": "universal studios orlando",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "unlock ff beta dashboard apk": {
     "query": "unlock ff beta dashboard apk",
@@ -463,17 +958,56 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "dashboard",
-    "rise_value": 130.0
+    "rise_value": 130.0,
+    "last_checked": ""
   },
-  "valfre planner": {
-    "query": "valfre planner",
-    "geo": "",
-    "source": "seed-rising:planner",
+  "us election 2026 redistricting virginia": {
+    "query": "us election 2026 redistricting virginia",
+    "geo": "US",
+    "source": "rss:US:keyword",
     "first_seen": "2026-12-01",
     "checks": 0,
-    "last_seen": "2026-12-01",
-    "seed_source": "planner",
-    "rise_value": 70.0
+    "last_seen": "2026-12-01"
+  },
+  "va": {
+    "query": "va",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "valfre planner 2026": {
+    "query": "valfre planner 2026",
+    "geo": "",
+    "source": "explore-related:valfre planner",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "videos": {
+    "query": "videos",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "woolworths price tracker": {
+    "query": "woolworths price tracker",
+    "geo": "US",
+    "source": "sitemap:apify-actors-z",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
+  },
+  "world aids day": {
+    "query": "world aids day",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-01",
+    "checks": 0,
+    "last_seen": "2026-12-01"
   },
   "world explorer": {
     "query": "world explorer",
@@ -483,7 +1017,8 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "explorer",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "world explorer minecraft": {
     "query": "world explorer minecraft",
@@ -493,7 +1028,18 @@
     "checks": 0,
     "last_seen": "2026-12-01",
     "seed_source": "explorer",
-    "rise_value": 1450.0
+    "rise_value": 1450.0,
+    "last_checked": ""
+  },
+  "youtube description generator": {
+    "query": "youtube description generator",
+    "geo": "US",
+    "source": "sitemap:aitoolboard-tools",
+    "first_seen": "2026-11-29",
+    "checks": 0,
+    "last_seen": "2026-12-01",
+    "last_checked": "",
+    "rise_value": 0.0
   },
   "agresion homofoba": {
     "query": "agresion homofoba",
@@ -587,17 +1133,6 @@
     "last_seen": "2026-11-30",
     "seed_source": "checker",
     "rise_value": 70.0,
-    "last_checked": ""
-  },
-  "backlink checker regalseo": {
-    "query": "backlink checker regalseo",
-    "geo": "",
-    "source": "seed-rising:checker",
-    "first_seen": "2026-11-30",
-    "checks": 0,
-    "last_seen": "2026-11-30",
-    "seed_source": "checker",
-    "rise_value": 400.0,
     "last_checked": ""
   },
   "best cars with standard tracker gta 6": {
@@ -759,17 +1294,6 @@
     "last_seen": "2026-11-30",
     "seed_source": "checker",
     "rise_value": 190.0,
-    "last_checked": ""
-  },
-  "domain age checker regalseo": {
-    "query": "domain age checker regalseo",
-    "geo": "",
-    "source": "seed-rising:checker",
-    "first_seen": "2026-11-27",
-    "checks": 0,
-    "last_seen": "2026-11-30",
-    "seed_source": "checker",
-    "rise_value": 400.0,
     "last_checked": ""
   },
   "domain checker": {
@@ -1104,17 +1628,6 @@
     "last_checked": "",
     "rise_value": 0.0
   },
-  "how to remove tracker gta 6": {
-    "query": "how to remove tracker gta 6",
-    "geo": "",
-    "source": "seed-rising:tracker",
-    "first_seen": "2026-11-29",
-    "checks": 0,
-    "last_seen": "2026-11-30",
-    "seed_source": "tracker",
-    "rise_value": 200.0,
-    "last_checked": ""
-  },
   "ian watson rochdale manager sacked": {
     "query": "ian watson rochdale manager sacked",
     "geo": "",
@@ -1316,17 +1829,6 @@
     "last_seen": "2026-11-30",
     "seed_source": "checker",
     "rise_value": 3050.0,
-    "last_checked": ""
-  },
-  "meta tag checker regalseo": {
-    "query": "meta tag checker regalseo",
-    "geo": "",
-    "source": "seed-rising:checker",
-    "first_seen": "2026-11-27",
-    "checks": 0,
-    "last_seen": "2026-11-30",
-    "seed_source": "checker",
-    "rise_value": 450.0,
     "last_checked": ""
   },
   "michael mayer": {
@@ -1798,16 +2300,6 @@
     "geo": "BR",
     "source": "rss:BR:keyword",
     "first_seen": "2026-11-30",
-    "checks": 0,
-    "last_seen": "2026-11-30",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "youtube description generator": {
-    "query": "youtube description generator",
-    "geo": "US",
-    "source": "sitemap:aitoolboard-tools",
-    "first_seen": "2026-11-29",
     "checks": 0,
     "last_seen": "2026-11-30",
     "last_checked": "",
@@ -2713,17 +3205,6 @@
     "rise_value": 60.0,
     "last_checked": ""
   },
-  "chess game analyzer": {
-    "query": "chess game analyzer",
-    "geo": "",
-    "source": "seed-rising:analyzer",
-    "first_seen": "2026-11-29",
-    "checks": 0,
-    "last_seen": "2026-11-29",
-    "seed_source": "analyzer",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
   "chicago bulls": {
     "query": "chicago bulls",
     "geo": "BR",
@@ -3269,17 +3750,6 @@
     "rise_value": 50.0,
     "last_checked": ""
   },
-  "designer black friday deals": {
-    "query": "designer black friday deals",
-    "geo": "",
-    "source": "seed-rising:designer",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-29",
-    "seed_source": "designer",
-    "rise_value": 170.0,
-    "last_checked": ""
-  },
   "disney": {
     "query": "disney",
     "geo": "GB",
@@ -3802,17 +4272,6 @@
     "last_checked": "",
     "rise_value": 0.0
   },
-  "golf at home simulator": {
-    "query": "golf at home simulator",
-    "geo": "",
-    "source": "seed-rising:simulator",
-    "first_seen": "2026-11-29",
-    "checks": 0,
-    "last_seen": "2026-11-29",
-    "seed_source": "simulator",
-    "rise_value": 70.0,
-    "last_checked": ""
-  },
   "google ai pro": {
     "query": "google ai pro",
     "geo": "",
@@ -4091,17 +4550,6 @@
     "last_seen": "2026-11-29",
     "seed_source": "tracker",
     "rise_value": 950.0,
-    "last_checked": ""
-  },
-  "how to remove standard tracker gta 6": {
-    "query": "how to remove standard tracker gta 6",
-    "geo": "",
-    "source": "seed-rising:tracker",
-    "first_seen": "2026-11-29",
-    "checks": 0,
-    "last_seen": "2026-11-29",
-    "seed_source": "tracker",
-    "rise_value": 400.0,
     "last_checked": ""
   },
   "hunger games simulator": {
@@ -4524,17 +4972,6 @@
     "last_seen": "2026-11-29",
     "seed_source": "calculator",
     "rise_value": 70.0,
-    "last_checked": ""
-  },
-  "lifeform analyzer": {
-    "query": "lifeform analyzer",
-    "geo": "",
-    "source": "seed-rising:analyzer",
-    "first_seen": "2026-11-29",
-    "checks": 0,
-    "last_seen": "2026-11-29",
-    "seed_source": "analyzer",
-    "rise_value": 60.0,
     "last_checked": ""
   },
   "liverpool manager": {
@@ -5839,17 +6276,6 @@
     "last_seen": "2026-11-29",
     "last_checked": "",
     "rise_value": 0.0
-  },
-  "samsung first responder discount": {
-    "query": "samsung first responder discount",
-    "geo": "",
-    "source": "seed-rising:responder",
-    "first_seen": "2026-11-29",
-    "checks": 0,
-    "last_seen": "2026-11-29",
-    "seed_source": "responder",
-    "rise_value": 100.0,
-    "last_checked": ""
   },
   "santa fe - atlético nacional": {
     "query": "santa fe - atlético nacional",
@@ -7429,572 +7855,6 @@
     "last_seen": "2026-11-28",
     "seed_source": "scheme",
     "rise_value": 1750.0,
-    "last_checked": ""
-  },
-  "coach bag": {
-    "query": "coach bag",
-    "geo": "",
-    "source": "seed-rising:designer",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "designer",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "code promo nordvpn": {
-    "query": "code promo nordvpn",
-    "geo": "",
-    "source": "seed-rising:builder",
-    "first_seen": "2026-11-25",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "builder",
-    "rise_value": 750.0,
-    "last_checked": ""
-  },
-  "como vs juventus": {
-    "query": "como vs juventus",
-    "geo": "MX",
-    "source": "rss:MX:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "creighton basketball": {
-    "query": "creighton basketball",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "creighton basketball schedule": {
-    "query": "creighton basketball schedule",
-    "geo": "US",
-    "source": "suggest:US:creighton basketball",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "creighton basketball schedule 2026": {
-    "query": "creighton basketball schedule 2026",
-    "geo": "US",
-    "source": "suggest:US:creighton basketball",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "de'aaron fox": {
-    "query": "de'aaron fox",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "de'aaron fox finals stats": {
-    "query": "de'aaron fox finals stats",
-    "geo": "US",
-    "source": "suggest:US:de'aaron fox",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "de'aaron fox stats": {
-    "query": "de'aaron fox stats",
-    "geo": "US",
-    "source": "suggest:US:de'aaron fox",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "dentastix creator": {
-    "query": "dentastix creator",
-    "geo": "",
-    "source": "seed-rising:creator",
-    "first_seen": "2026-11-24",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "creator",
-    "rise_value": 2750.0,
-    "last_checked": ""
-  },
-  "devon dampier": {
-    "query": "devon dampier",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "devon dampier stats": {
-    "query": "devon dampier stats",
-    "geo": "US",
-    "source": "suggest:US:devon dampier",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "disable tracker gta 6": {
-    "query": "disable tracker gta 6",
-    "geo": "",
-    "source": "explore-related:gta 6 tracker",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "dji osmo pocket 3 creator combo": {
-    "query": "dji osmo pocket 3 creator combo",
-    "geo": "",
-    "source": "seed-rising:creator",
-    "first_seen": "2026-11-26",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "creator",
-    "rise_value": 60.0,
-    "last_checked": ""
-  },
-  "dji osmo pocket 3 gimbal creator combo 969903": {
-    "query": "dji osmo pocket 3 gimbal creator combo 969903",
-    "geo": "",
-    "source": "seed-rising:creator",
-    "first_seen": "2026-11-26",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "creator",
-    "rise_value": 4000.0,
-    "last_checked": ""
-  },
-  "elsa pataky": {
-    "query": "elsa pataky",
-    "geo": "ES",
-    "source": "rss:ES:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "fflogs uploader": {
-    "query": "fflogs uploader",
-    "geo": "",
-    "source": "seed-rising:uploader",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "uploader",
-    "rise_value": 90.0,
-    "last_checked": ""
-  },
-  "gta 6 advanced tracker register": {
-    "query": "gta 6 advanced tracker register",
-    "geo": "",
-    "source": "explore-related:gta 6 tracker",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "gta 6 is a cuck simulator": {
-    "query": "gta 6 is a cuck simulator",
-    "geo": "",
-    "source": "explore-related:gta 6 cuck simulator",
-    "first_seen": "2026-11-26",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "gta 6 port": {
-    "query": "gta 6 port",
-    "geo": "",
-    "source": "explore-related:gta 6 pc tracker",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "gta 6 port pc": {
-    "query": "gta 6 port pc",
-    "geo": "",
-    "source": "explore-related:gta 6 port tracker",
-    "first_seen": "2026-11-27",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "gta 6 register car with tracker": {
-    "query": "gta 6 register car with tracker",
-    "geo": "",
-    "source": "explore-related:gta 6 tracker",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "gta 6 remove advanced tracker": {
-    "query": "gta 6 remove advanced tracker",
-    "geo": "",
-    "source": "explore-related:gta 6 advanced tracker",
-    "first_seen": "2026-11-26",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "gta 6 tracker on car": {
-    "query": "gta 6 tracker on car",
-    "geo": "",
-    "source": "explore-related:gta 6 tracker",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "gta 6 tracker removal": {
-    "query": "gta 6 tracker removal",
-    "geo": "",
-    "source": "explore-related:gta 6 tracker",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "gta pc port tracker": {
-    "query": "gta pc port tracker",
-    "geo": "",
-    "source": "explore-related:gta 6 port tracker",
-    "first_seen": "2026-11-26",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "heisman odds": {
-    "query": "heisman odds",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "how to remove a standard tracker in gta 6": {
-    "query": "how to remove a standard tracker in gta 6",
-    "geo": "",
-    "source": "explore-related:how to remove standard tracker gta 6",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "how to remove a tracker in gta 6": {
-    "query": "how to remove a tracker in gta 6",
-    "geo": "",
-    "source": "explore-related:how to remove tracker gta 6",
-    "first_seen": "2026-11-26",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "how to remove advanced tracker in gta 6": {
-    "query": "how to remove advanced tracker in gta 6",
-    "geo": "",
-    "source": "explore-related:how to remove tracker gta 6",
-    "first_seen": "2026-11-27",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "how to remove tracker from car in gta 6": {
-    "query": "how to remove tracker from car in gta 6",
-    "geo": "",
-    "source": "explore-related:how to remove tracker gta 6",
-    "first_seen": "2026-11-27",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "how to remove tracker in gta 6": {
-    "query": "how to remove tracker in gta 6",
-    "geo": "",
-    "source": "explore-related:gta 6 tracker",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "how to take tracker off car gta 6": {
-    "query": "how to take tracker off car gta 6",
-    "geo": "",
-    "source": "explore-related:gta 6 tracker",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "ibps po mains pattern": {
-    "query": "ibps po mains pattern",
-    "geo": "",
-    "source": "seed-rising:pattern",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "pattern",
-    "rise_value": 140.0,
-    "last_checked": ""
-  },
-  "imu color scheme": {
-    "query": "imu color scheme",
-    "geo": "",
-    "source": "seed-rising:scheme",
-    "first_seen": "2026-11-27",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "scheme",
-    "rise_value": 900.0,
-    "last_checked": ""
-  },
-  "iphone": {
-    "query": "iphone",
-    "geo": "ES",
-    "source": "rss:ES:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "jazz - nuggets": {
-    "query": "jazz - nuggets",
-    "geo": "MX",
-    "source": "rss:MX:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "jazz x nuggets": {
-    "query": "jazz x nuggets",
-    "geo": "BR",
-    "source": "rss:BR:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "lebron james": {
-    "query": "lebron james",
-    "geo": "GB",
-    "source": "rss:GB:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "lego": {
-    "query": "lego",
-    "geo": "BR",
-    "source": "rss:BR:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "lemonet.casa": {
-    "query": "lemonet.casa",
-    "geo": "",
-    "source": "seed-rising:editor",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "editor",
-    "rise_value": 7750.0,
-    "last_checked": ""
-  },
-  "liga dimayor": {
-    "query": "liga dimayor",
-    "geo": "ES",
-    "source": "rss:ES:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "lionel messi": {
-    "query": "lionel messi",
-    "geo": "MX",
-    "source": "rss:MX:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "luka dončić": {
-    "query": "luka dončić",
-    "geo": "BR",
-    "source": "rss:BR:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "mega millions drawing tonight": {
-    "query": "mega millions drawing tonight",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "mega millions drawing tonight results live": {
-    "query": "mega millions drawing tonight results live",
-    "geo": "US",
-    "source": "suggest:US:mega millions drawing tonight",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "michael kors": {
-    "query": "michael kors",
-    "geo": "",
-    "source": "seed-rising:designer",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "designer",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "millonarios - américa": {
-    "query": "millonarios - américa",
-    "geo": "ES",
-    "source": "rss:ES:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "mochi hop maker": {
-    "query": "mochi hop maker",
-    "geo": "",
-    "source": "seed-rising:maker",
-    "first_seen": "2026-11-20",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "maker",
-    "rise_value": 6550.0,
-    "last_checked": ""
-  },
-  "mochi hoppe maker": {
-    "query": "mochi hoppe maker",
-    "geo": "",
-    "source": "seed-rising:maker",
-    "first_seen": "2026-11-23",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "maker",
-    "rise_value": 6050.0,
-    "last_checked": ""
-  },
-  "mpc sample update": {
-    "query": "mpc sample update",
-    "geo": "",
-    "source": "seed-rising:sample",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "sample",
-    "rise_value": 80.0,
-    "last_checked": ""
-  },
-  "nathan fielder": {
-    "query": "nathan fielder",
-    "geo": "BR",
-    "source": "rss:BR:keyword",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "nordvpn": {
-    "query": "nordvpn",
-    "geo": "",
-    "source": "seed-rising:sender",
-    "first_seen": "2026-11-23",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "builder",
-    "rise_value": 2600.0,
-    "last_checked": ""
-  },
-  "nordvpn promo": {
-    "query": "nordvpn promo",
-    "geo": "",
-    "source": "seed-rising:builder",
-    "first_seen": "2026-11-22",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "builder",
-    "rise_value": 2950.0,
-    "last_checked": ""
-  },
-  "odds calculator": {
-    "query": "odds calculator",
-    "geo": "",
-    "source": "seed-rising:calculator",
-    "first_seen": "2026-11-28",
-    "checks": 0,
-    "last_seen": "2026-11-28",
-    "seed_source": "calculator",
-    "rise_value": 40.0,
     "last_checked": ""
   }
 }
