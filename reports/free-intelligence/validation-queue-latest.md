@@ -1,4 +1,4 @@
-# SaaS / new-keyword validation queue — 2026-11-30
+# SaaS / new-keyword validation queue — 2026-12-01
 
 **RESEARCH ONLY. 0 build-ready opportunities unless separately validated.**
 
@@ -7,6 +7,41 @@ Topics: 6 · Topics with first-person leads: 0 · Ready to build: 0
 Volume / KD / CPC: **not available**. These discovery queries are not necessarily commercially searched keywords.
 
 History: 14 archived days in the prior 14 days. Observations are not distinct customer reports.
+
+## US · finance_operations
+
+Search for user pain: `invoice reconciliation manual`
+
+Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
+
+Source limitations: duckduckgo, reddit
+
+**Firsthand requests**
+- No qualifying public first-person request yet.
+
+**Competitor / context references (not demand validation)**
+- [mitchell-finance/school-finance-lab](https://github.com/mitchell-finance/school-finance-lab) (github_repositories)
+- [harshalpatil-IITGN/PolicyGuard_AP](https://github.com/harshalpatil-IITGN/PolicyGuard_AP) (github_repositories)
+- [Real-Time Tax Reporting Is Here. Manual Reconciliation Isn’t Going to Keep Up - Thomson Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExEZWh0bl9ydmNjN2RsSTJtYmRicHhRTzRacHZxTkNKZkVBUnhCNW1LY3d0Ymc4QTZPWmdmdVkwa1ltWlZkem1sendkLWJ2eGk1NFlJMVZGM2JLcFNzMFo4UzRETXFraWRJZjRKczlxU0VucHJOS0NoeHpVUDI3d0NHRFhTS21GWTJRWXd1enc5MFlUamFFQ2laZnpzaElPSGg4SnRoVXpGbmthS2Q0Z0ZNb1o0NUlfV1Bkc05CTzd0S1hRQTUwS01B?oc=5) (google_news_rss)
+- [100 Free Invoice Templates | Print & Email Invoices](https://invoicehome.com/) (bing_rss)
+
+**Exact keyword hypotheses to verify (en):**
+- `invoice reconciliation software` — Volume: unknown; KD: unknown; CPC: unknown
+- `invoice reconciliation automation` — Volume: unknown; KD: unknown; CPC: unknown
+- `automated invoice matching` — Volume: unknown; KD: unknown; CPC: unknown
+
+Monetization hypothesis: B2B SaaS: reconciliation workflow; paid intent unverified
+
+**14-day cross-report observations**
+- Earlier days this research area was covered: 6 (the same topic is not independent demand)
+- Repeated firsthand links (saved sample): 0
+- Repeated context links (saved sample): 2
+
+**Next checks:**
+- Check the exact terms above for US Volume/KD/CPC, noting provider and date.
+- Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
+- Confirm independent, attributable recent problem reports.
+- Test ad/SaaS monetization and zero-fixed-cost feasibility.
 
 ## US · operations
 
@@ -33,82 +68,12 @@ Source limitations: duckduckgo, reddit
 Monetization hypothesis: Staff planning tool / subscription; paid intent unverified
 
 **14-day cross-report observations**
-- Earlier days this research area was covered: 6 (the same topic is not independent demand)
+- Earlier days this research area was covered: 7 (the same topic is not independent demand)
 - Repeated firsthand links (saved sample): 0
 - Repeated context links (saved sample): 4
 
 **Next checks:**
 - Check the exact terms above for US Volume/KD/CPC, noting provider and date.
-- Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
-- Confirm independent, attributable recent problem reports.
-- Test ad/SaaS monetization and zero-fixed-cost feasibility.
-
-## US · retail_operations
-
-Search for user pain: `inventory sync spreadsheet`
-
-Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
-
-Source limitations: duckduckgo, reddit
-
-**Firsthand requests**
-- No qualifying public first-person request yet.
-
-**Competitor / context references (not demand validation)**
-- [crossly-dev/crossly-n8n](https://github.com/crossly-dev/crossly-n8n) (github_repositories)
-- [crossly-dev/crossly-airtable](https://github.com/crossly-dev/crossly-airtable) (github_repositories)
-- [crossly-dev/crossly-swift](https://github.com/crossly-dev/crossly-swift) (github_repositories)
-- [crossly-dev/crossly-rust](https://github.com/crossly-dev/crossly-rust) (github_repositories)
-
-**Exact keyword hypotheses to verify (en):**
-- `inventory sync software` — Volume: unknown; KD: unknown; CPC: unknown
-- `inventory spreadsheet integration` — Volume: unknown; KD: unknown; CPC: unknown
-- `stock synchronization tool` — Volume: unknown; KD: unknown; CPC: unknown
-
-Monetization hypothesis: B2B inventory synchronization; paid intent unverified
-
-**14-day cross-report observations**
-- Earlier days this research area was covered: 7 (the same topic is not independent demand)
-- Repeated firsthand links (saved sample): 0
-- Repeated context links (saved sample): 0
-
-**Next checks:**
-- Check the exact terms above for US Volume/KD/CPC, noting provider and date.
-- Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
-- Confirm independent, attributable recent problem reports.
-- Test ad/SaaS monetization and zero-fixed-cost feasibility.
-
-## BR · finance_operations
-
-Search for user pain: `conciliação bancária manual`
-
-Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
-
-Source limitations: duckduckgo, reddit
-
-**Firsthand requests**
-- No qualifying public first-person request yet.
-
-**Competitor / context references (not demand validation)**
-- [lucasreali/conciliador-bancario-ia](https://github.com/lucasreali/conciliador-bancario-ia) (github_repositories)
-- [Salmeida-webdev/Cifrario](https://github.com/Salmeida-webdev/Cifrario) (github_repositories)
-- [orprocondigital-web/Orprocon-Gestao-Financeira-React](https://github.com/orprocondigital-web/Orprocon-Gestao-Financeira-React) (github_repositories)
-- [Mauricio-G-Oliveira/makerpixel-central-contabil](https://github.com/Mauricio-G-Oliveira/makerpixel-central-contabil) (github_repositories)
-
-**Exact keyword hypotheses to verify (pt-BR):**
-- `conciliação bancária online` — Volume: unknown; KD: unknown; CPC: unknown
-- `conciliação bancária automática` — Volume: unknown; KD: unknown; CPC: unknown
-- `planilha conciliação bancária` — Volume: unknown; KD: unknown; CPC: unknown
-
-Monetization hypothesis: Brazil bookkeeping reconciliation; paid intent unverified
-
-**14-day cross-report observations**
-- Earlier days this research area was covered: 7 (the same topic is not independent demand)
-- Repeated firsthand links (saved sample): 0
-- Repeated context links (saved sample): 3
-
-**Next checks:**
-- Check the exact terms above for BR Volume/KD/CPC, noting provider and date.
 - Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
 - Confirm independent, attributable recent problem reports.
 - Test ad/SaaS monetization and zero-fixed-cost feasibility.
@@ -125,10 +90,10 @@ Source limitations: duckduckgo, reddit
 - No qualifying public first-person request yet.
 
 **Competitor / context references (not demand validation)**
-- [edgardnascimento/p0-organizador-estoque](https://github.com/edgardnascimento/p0-organizador-estoque) (github_repositories)
-- [MarcioLuizBR/sctec-agente-estoque](https://github.com/MarcioLuizBR/sctec-agente-estoque) (github_repositories)
+- [victor-rva/stock_system](https://github.com/victor-rva/stock_system) (github_repositories)
 - [vskkfael/proj-sa-estoque](https://github.com/vskkfael/proj-sa-estoque) (github_repositories)
-- [MHZIN100/Mare-Gestao-Peixaria](https://github.com/MHZIN100/Mare-Gestao-Peixaria) (github_repositories)
+- [felgoes/parts-erp](https://github.com/felgoes/parts-erp) (github_repositories)
+- [iamLucasDev/almoxarifado](https://github.com/iamLucasDev/almoxarifado) (github_repositories)
 
 **Exact keyword hypotheses to verify (pt-BR):**
 - `controle de estoque online` — Volume: unknown; KD: unknown; CPC: unknown
@@ -138,9 +103,44 @@ Source limitations: duckduckgo, reddit
 Monetization hypothesis: Inventory integration utility; paid intent unverified
 
 **14-day cross-report observations**
+- Earlier days this research area was covered: 7 (the same topic is not independent demand)
+- Repeated firsthand links (saved sample): 0
+- Repeated context links (saved sample): 3
+
+**Next checks:**
+- Check the exact terms above for BR Volume/KD/CPC, noting provider and date.
+- Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
+- Confirm independent, attributable recent problem reports.
+- Test ad/SaaS monetization and zero-fixed-cost feasibility.
+
+## BR · tax_compliance
+
+Search for user pain: `nota fiscal planilha`
+
+Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
+
+Source limitations: duckduckgo, reddit
+
+**Firsthand requests**
+- No qualifying public first-person request yet.
+
+**Competitor / context references (not demand validation)**
+- [AlissonDevAugusto/Sistema-Loja-Augusto](https://github.com/AlissonDevAugusto/Sistema-Loja-Augusto) (github_repositories)
+- [Abraaog/AutomacaoNotaFiscal](https://github.com/Abraaog/AutomacaoNotaFiscal) (github_repositories)
+- [geovanevitalbor-create/Validador-de-nota-fiscal_Vitalbor](https://github.com/geovanevitalbor-create/Validador-de-nota-fiscal_Vitalbor) (github_repositories)
+- [NOTA | M&T Bank - trustnota.com](https://www.mtb.com/business/nota) (bing_rss)
+
+**Exact keyword hypotheses to verify (pt-BR):**
+- `controle de notas fiscais planilha` — Volume: unknown; KD: unknown; CPC: unknown
+- `conciliação de notas fiscais` — Volume: unknown; KD: unknown; CPC: unknown
+- `emissor de nota fiscal online` — Volume: unknown; KD: unknown; CPC: unknown
+
+Monetization hypothesis: Brazil compliance utility or SaaS; applicability unverified
+
+**14-day cross-report observations**
 - Earlier days this research area was covered: 6 (the same topic is not independent demand)
 - Repeated firsthand links (saved sample): 0
-- Repeated context links (saved sample): 1
+- Repeated context links (saved sample): 2
 
 **Next checks:**
 - Check the exact terms above for BR Volume/KD/CPC, noting provider and date.
@@ -160,10 +160,10 @@ Source limitations: duckduckgo, reddit
 - No qualifying public first-person request yet.
 
 **Competitor / context references (not demand validation)**
-- [uimp3/la_cosecha](https://github.com/uimp3/la_cosecha) (github_repositories)
-- [GALVIALA/Control_Inventario_v29](https://github.com/GALVIALA/Control_Inventario_v29) (github_repositories)
-- [vane24ofc/stocky-system](https://github.com/vane24ofc/stocky-system) (github_repositories)
-- [LuisSandovalD/minimarket_don_lucho](https://github.com/LuisSandovalD/minimarket_don_lucho) (github_repositories)
+- [ale0aranda/integrativa-fundamentos-programacion-ICC202](https://github.com/ale0aranda/integrativa-fundamentos-programacion-ICC202) (github_repositories)
+- [ThiagoDantas19/sistema-inventario-estoque](https://github.com/ThiagoDantas19/sistema-inventario-estoque) (github_repositories)
+- [Williamrvv/mini-super-pos-inventario](https://github.com/Williamrvv/mini-super-pos-inventario) (github_repositories)
+- [bellybelly21/stockhub](https://github.com/bellybelly21/stockhub) (github_repositories)
 
 **Exact keyword hypotheses to verify (es-MX):**
 - `control de inventarios excel` — Volume: unknown; KD: unknown; CPC: unknown
@@ -173,9 +173,9 @@ Source limitations: duckduckgo, reddit
 Monetization hypothesis: Small business inventory tool; paid intent unverified
 
 **14-day cross-report observations**
-- Earlier days this research area was covered: 6 (the same topic is not independent demand)
+- Earlier days this research area was covered: 7 (the same topic is not independent demand)
 - Repeated firsthand links (saved sample): 0
-- Repeated context links (saved sample): 1
+- Repeated context links (saved sample): 0
 
 **Next checks:**
 - Check the exact terms above for MX Volume/KD/CPC, noting provider and date.
@@ -185,7 +185,7 @@ Monetization hypothesis: Small business inventory tool; paid intent unverified
 
 ## MX · tax_compliance
 
-Search for user pain: `facturas SAT errores`
+Search for user pain: `CFDI conciliación errores`
 
 Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
 
@@ -195,20 +195,20 @@ Source limitations: duckduckgo, reddit
 - No qualifying public first-person request yet.
 
 **Competitor / context references (not demand validation)**
-- [gustavojmarrero/extension-facturas-sat](https://github.com/gustavojmarrero/extension-facturas-sat) (github_repositories)
-- [BEG-lag/facturas-cfdi](https://github.com/BEG-lag/facturas-cfdi) (github_repositories)
-- [SAT duplica la recaudación por fiscalizar operaciones de comercio exterior - Expansión](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnJPVDFuSlFyLUJFWkVIR2pVVUdwQTFYR0p3ZEhXWTJYckphVjVTelRfN3lzaENrR0dELXBPaXJNa3lsc0lNLUF1TmxFdDZMSmMxWFhpR2hSbDhXOUp3eGFieUlHSGZLcnJDMWdGZmFvOHBxSWtHRzUzc2luZW5mSThR0gGPAUFVX3lxTE5ZQi1rcF83WldUT3JZMnhsT28yRFUxMlhtMmR4UGxJNnlsUy1TZkJUQVVsOEktcF94NGZqVHB2T09lSlh2WktNTnhuWFVPS1Job0psWV80dzdUZ05RWnRMWDRPdG5WVFlHakdvcW5PcGVtT09ZZlNOMEdwR282bXV3Q1hMX3NPdzRGUWlKM3hV?oc=5) (google_news_rss)
-- [Portal de Trámites y Servicios del SAT](https://www.sat.gob.mx/personas/factura-electronica) (bing_rss)
+- [Roque98/Auxiliar-Contable](https://github.com/Roque98/Auxiliar-Contable) (github_repositories)
+- [EduardoPecina/conciliacion-honorarios](https://github.com/EduardoPecina/conciliacion-honorarios) (github_repositories)
+- [merolhack/sat-fiscal-toolkit](https://github.com/merolhack/sat-fiscal-toolkit) (github_repositories)
+- [Dental Implants Pembroke Pines (@cfdi.pembrokepines ...](https://www.instagram.com/cfdi.pembrokepines) (bing_rss)
 
 **Exact keyword hypotheses to verify (es-MX):**
-- `validar facturas SAT` — Volume: unknown; KD: unknown; CPC: unknown
-- `errores de facturación SAT` — Volume: unknown; KD: unknown; CPC: unknown
-- `verificador de facturas CFDI` — Volume: unknown; KD: unknown; CPC: unknown
+- `conciliación de CFDI` — Volume: unknown; KD: unknown; CPC: unknown
+- `validador CFDI SAT` — Volume: unknown; KD: unknown; CPC: unknown
+- `errores CFDI SAT` — Volume: unknown; KD: unknown; CPC: unknown
 
-Monetization hypothesis: Mexico invoice compliance utility; paid intent unverified
+Monetization hypothesis: Mexican CFDI validation/checker; paid intent unverified
 
 **14-day cross-report observations**
-- Earlier days this research area was covered: 7 (the same topic is not independent demand)
+- Earlier days this research area was covered: 6 (the same topic is not independent demand)
 - Repeated firsthand links (saved sample): 0
 - Repeated context links (saved sample): 3
 
