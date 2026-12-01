@@ -1,0 +1,353 @@
+{
+  "local_date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "target_seed_count": 74,
+  "batches": [
+    {
+      "batch_id": "2026-12-01T04:38:46.710375+00:00-27-28-29-30-31",
+      "start_index": 27,
+      "seed_indices": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "generated_at": "2026-12-01T04:38:46.710375+00:00",
+      "local_generated_at": "2026-12-01T12:38:46.710375+08:00",
+      "seed_batch": [
+        "scraper",
+        "manager",
+        "explorer",
+        "dashboard",
+        "planner"
+      ],
+      "discovery_count": 47,
+      "status": "ok"
+    }
+  ],
+  "errors": [
+    {
+      "generated_at": "2026-12-01T04:40:25.209159+00:00",
+      "local_generated_at": "2026-12-01T12:40:25.209159+08:00",
+      "start_index": 32,
+      "seed_indices": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "seed_batch": [
+        "tracker",
+        "recorder",
+        "optimizer",
+        "scheduler",
+        "converter"
+      ],
+      "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+    }
+  ],
+  "scanned_seeds": [
+    "scraper",
+    "manager",
+    "explorer",
+    "dashboard",
+    "planner"
+  ],
+  "discoveries": [
+    {
+      "seed": "manager",
+      "query": "kyle sandilands manager bruno bouchet",
+      "rise_value": 8800.0,
+      "raw_value": 8800
+    },
+    {
+      "seed": "dashboard",
+      "query": "stradaos open source car dashboard",
+      "rise_value": 4050.0,
+      "raw_value": 4050
+    },
+    {
+      "seed": "scraper",
+      "query": "bloon scraper",
+      "rise_value": 2450.0,
+      "raw_value": 2450
+    },
+    {
+      "seed": "manager",
+      "query": "u2 manager paul mcguinness",
+      "rise_value": 1600.0,
+      "raw_value": 1600
+    },
+    {
+      "seed": "explorer",
+      "query": "world explorer minecraft",
+      "rise_value": 1450.0,
+      "raw_value": 1450
+    },
+    {
+      "seed": "planner",
+      "query": "safar trip planner",
+      "rise_value": 550.0,
+      "raw_value": 550
+    },
+    {
+      "seed": "dashboard",
+      "query": "ahara dashboard",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "dashboard",
+      "query": "ahara pos dashboard",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "manager",
+      "query": "prism download manager",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "manager",
+      "query": "ttd pilgrims manager",
+      "rise_value": 190.0,
+      "raw_value": 190
+    },
+    {
+      "seed": "scraper",
+      "query": "proxy scraper premium",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "dashboard",
+      "query": "pos dashboard",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "dashboard",
+      "query": "unlock ff beta dashboard apk",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "dashboard",
+      "query": "clc dashboard",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "scraper",
+      "query": "rare scraper",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "planner",
+      "query": "tfl status",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "scraper",
+      "query": "breville handy mix scraper",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "planner",
+      "query": "sterling ink planner",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "scraper",
+      "query": "tomgue scraper",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "planner",
+      "query": "valfre planner",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "scraper",
+      "query": "achedaway scraper",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "planner",
+      "query": "fpl planner",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "dashboard",
+      "query": "nysc portal",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "dashboard",
+      "query": "sltf dashboard",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "scraper",
+      "query": "achedaway mini scraper",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scraper",
+      "query": "bench scraper",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "explorer",
+      "query": "cff explorer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "planner",
+      "query": "daily planner 2027",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "explorer",
+      "query": "explorer mont blanc",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scraper",
+      "query": "hamilton precision scraper",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "planner",
+      "query": "hobonichi",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "explorer",
+      "query": "lego arctic explorer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "explorer",
+      "query": "mont blanc",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "dashboard",
+      "query": "nysc dashboard",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "dashboard",
+      "query": "nysc dashboard login",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "dashboard",
+      "query": "nysc portal login dashboard login password",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scraper",
+      "query": "pampered chef scraper",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scraper",
+      "query": "bench scraper cooking",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "planner",
+      "query": "happy planner 2027",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "scraper",
+      "query": "heated ice scraper",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "planner",
+      "query": "hobonichi 2027",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "planner",
+      "query": "hobonichi planner",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "planner",
+      "query": "laurel denise planner",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "manager",
+      "query": "man city manager",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "explorer",
+      "query": "mont blanc explorer 100ml",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "planner",
+      "query": "tube planner",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "explorer",
+      "query": "world explorer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    }
+  ],
+  "discovery_count": 47,
+  "updated_at": "2026-12-01T04:40:25.209159+00:00",
+  "scanned_seed_count": 5,
+  "batch_count": 1,
+  "attempted_seed_count": 10,
+  "complete_20_seeds": false,
+  "complete_daily_target": false,
+  "completion_pct": 6.8,
+  "failed_seed_count": 5
+}
