@@ -1,4 +1,4 @@
-# Sitemap to Google Trends validation — 2026-12-01
+# Sitemap to Google Trends validation — 2026-12-02
 
 This is independent research; original keyword seeds, commercial
 thresholds and the main radar candidate ranking are untouched.
