@@ -1,6 +1,6 @@
-# V4 Social signal discovery — 2026-12-01T05:46:07.597939+00:00
+# V4 Social signal discovery — 2026-12-02T04:26:32.275109+00:00
 
-- Unique links this run: 63, newly seen: 25, history: 2500
+- Unique links this run: 51, newly seen: 38, history: 2500
 - IMPORTANT: Candidate links are leads only; neither user demand, SEO volume nor payment is verified.
 
 ## Source health
@@ -12,51 +12,51 @@
 - producthunt: ok (6)
 - huggingface: ok (6)
 - bluesky: ok (6) — Direct public post text, not verified customer payment or SEO demand.
-- mastodon: ok (5) — Direct public post text, not verified customer payment or SEO demand.
+- mastodon: ok (3) — Direct public post text, not verified customer payment or SEO demand.
 - hackernews_ask: ok (6) — Official Ask HN public posts; question text is not verified paid demand.
 - youtube_channel: not_configured (0)
-- existing_free_intelligence_bridge: ok (32)
-- targeted_github_issues: ok (2)
+- existing_free_intelligence_bridge: ok (23)
+- targeted_github_issues: ok (1)
 
 ## Links (not validated project opportunities)
 
-- [Trophy 2.0](https://www.producthunt.com/products/trophy-1-0) — producthunt — direct_public_feed
-- [DeskFit](https://www.producthunt.com/products/deskfit) — producthunt — direct_public_feed
-- [Stackpulse](https://www.producthunt.com/products/stackpulse-2) — producthunt — direct_public_feed
-- [fastn](https://www.producthunt.com/products/fastn-ai) — producthunt — direct_public_feed
-- [MAI Cyber 2 Flash](https://www.producthunt.com/products/mai-image-2-3) — producthunt — direct_public_feed
-- [Velocity CMS](https://www.producthunt.com/products/velocity-cms) — producthunt — direct_public_feed
-- [Kavruel/Nexa](https://huggingface.co/spaces/Kavruel/Nexa) — huggingface — direct_public_api
-- [yoshi-042/transcription-separator](https://huggingface.co/spaces/yoshi-042/transcription-separator) — huggingface — direct_public_api
-- [meroweb2026/PriviScan](https://huggingface.co/spaces/meroweb2026/PriviScan) — huggingface — direct_public_api
-- [Badiene33/TextesJuridiques](https://huggingface.co/spaces/Badiene33/TextesJuridiques) — huggingface — direct_public_api
-- [dyndl/call-with-g-mvp](https://huggingface.co/spaces/dyndl/call-with-g-mvp) — huggingface — direct_public_api
-- [naira-kids-film-studio/daralqalm-lesson-4](https://huggingface.co/spaces/naira-kids-film-studio/daralqalm-lesson-4) — huggingface — direct_public_api
-- [Posted a brief update for those curious how goes it: deberelene.com/editing-cont… #amediting #AmWriting #Author #FantasyAuthor #FantasyRomance #RomanticFantasy](https://bsky.app/profile/debehowell.mastoart.social.ap.brid.gy/post/3n3ljj67umzs2) — bluesky — direct_public_post
-- [UFO Process Journal, part 1. The alt text holds the immersive lore of this flying saucer I built for the plane contest. I love this stupid thing and I really enjoyed building it. O](https://bsky.app/profile/unknown-samble.bsky.social/post/3n3lj5umyfc2p) — bluesky — direct_public_post
-- [Okay I’m gonna post about personal life goal 3 bc it’s unlikely anyway but how do u become a dancer do they make good money fr can I do that and apprentice at the same time will th](https://bsky.app/profile/lurking56.bsky.social/post/3n3liyzv6f22g) — bluesky — direct_public_post
-- [as always, i hope i drew something that made you smile, or said some stupid thing that made you laugh, or something else like that if not, i will do my best in the coming month to](https://bsky.app/profile/leona-does-art.bsky.social/post/3n3lieykqmc2f) — bluesky — direct_public_post
-- [People always comment how they are scared to visit the areas I choose to live in. They are scared the poor people are going to run up and shoot them or stab them. Some ask: "Do yo](https://bsky.app/profile/lance.dev/post/3h47ygiicc2jy) — bluesky — direct_public_post
-- [💯 💙 ✅ 👍 The inspiration point you make is VITAL. I hope others (especially the younger generation of upcoming leaders) take inspiration from him and do good work. That is how t](https://bsky.app/profile/avagraha.bsky.social/post/3n3lhoylpes2b) — bluesky — direct_public_post
-- [island finished, so the game packs it into a code you can send off. every hex and every bit of coast lives inside it. runs free in the browser: https:// hextraders.com/md # BoardGa](https://mastodon.social/@hextradersgame/117709422494088649) — mastodon — direct_public_post
-- [Getting only few plays on your game does not mean its bad folks are just... https:// worldrtc.wtnet9.site/?m=451 # chatting # gamedev # gaming](https://mastodon.social/@coa100/117709309588432810) — mastodon — direct_public_post
-- [I'm Chase, the solo dev of Astryn Rift for iPhone. A quick look at the loop: Earn scrap mid-run and upgrade cannons, beams, missiles, flame, frost, or black-hole weapons on the fly](https://mastodon.social/@astrynrift/117709288720685852) — mastodon — direct_public_post
-- [I'm Chase, the solo dev of Astryn Rift: Space Defense, a sci-fi tower defense for iPhone. Your ship is the tower. Campaign has a 10-planet route with guardian bosses. Then there's](https://mastodon.social/@astrynrift/117709168756483355) — mastodon — direct_public_post
-- [Make It Broken: hit a car into a wall, a bumper into a lamp post, crush a can. one click dents on any model in Blender. 35% off on Superhive, last hours of the sale (ends Dec 2) ht](https://mastodon.social/@megistestudio/117709135151852370) — mastodon — direct_public_post
-- [Advice buying local AI machine](https://news.ycombinator.com/item?id=50708743) — hackernews_ask — direct_public_post
-- [Ask HN: What software and hardware are you sing for self hosted LLM rigs?](https://news.ycombinator.com/item?id=50695664) — hackernews_ask — direct_public_post
-- [Ask HN: When do you find it sane to delegate to AI?](https://news.ycombinator.com/item?id=50704008) — hackernews_ask — direct_public_post
-- [Ask HN: What cool smart home integrations do you have?](https://news.ycombinator.com/item?id=50707370) — hackernews_ask — direct_public_post
-- [Ask HN: What would make ads on a web site more tolerable?](https://news.ycombinator.com/item?id=50702010) — hackernews_ask — direct_public_post
-- [Ask HN: What's your favorite sci-fi book about life after the singularity?](https://news.ycombinator.com/item?id=50709117) — hackernews_ask — direct_public_post
-- [Agent collaboration: Astation design review and Stage 2 contract requirements](https://github.com/Agora-Build/Atem/issues/120) — github_issue — direct_public_issue_api — intent keyword found
-- [[HND-02 Run a work item as a cloud task](https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/411) — github_issue — direct_public_issue_api
-- [Publish isolation audit receipts atomically (B15-98)](https://github.com/KhalidWorks/Autopilot-tooling/issues/578) — github_issue — direct_public_issue_api
-- [[audit Localized / component hardening backlog](https://github.com/codewhale-hq/Codewhale/issues/6561) — github_issue — direct_public_issue_api
-- [Ask HN: Building KasirCepat, an offline-first POS for Indonesia](https://news.ycombinator.com/item?id=49692067) — hackernews_ask — indexed_public_post_excerpt
-- [A 30 Year OG Application Developer Available](https://news.ycombinator.com/item?id=48668766) — hackernews_ask — indexed_public_post_excerpt
-- [Ask HN: Will we ever do something about patent trolls?](https://news.ycombinator.com/item?id=47718079) — hackernews_ask — indexed_public_post_excerpt
-- [Wine Registry Seeks Co-Founder](https://news.ycombinator.com/item?id=47461759) — hackernews_ask — indexed_public_post_excerpt
-- [Daily alternative revenue-path backlog and follow-up log](https://github.com/falconprojectai-arch/falcon-ai-decision-engine/issues/18) — github_issue — direct_public_issue_api
-- [Publication backlog: reconcile every generated MCQ bank with the live Nursing Study Hub](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/issues/72) — github_issue — direct_public_issue_api
-- [Track remaining MSAPO correctness, simplicity and served acceptance](https://github.com/evanroden/msapo-generator/issues/270) — github_issue — direct_public_issue_api — intent keyword found
+- [Upgaze](https://www.producthunt.com/products/upgaze) — producthunt — direct_public_feed
+- [slsh.it](https://www.producthunt.com/products/slsh-it) — producthunt — direct_public_feed
+- [Chores with Friends](https://www.producthunt.com/products/chores-with-friends) — producthunt — direct_public_feed
+- [DripRaven](https://www.producthunt.com/products/dripraven) — producthunt — direct_public_feed
+- [Responsly AI](https://www.producthunt.com/products/responsly-ai) — producthunt — direct_public_feed
+- [Browser Layer](https://www.producthunt.com/products/browser-layer) — producthunt — direct_public_feed
+- [dolly17/documind-rag](https://huggingface.co/spaces/dolly17/documind-rag) — huggingface — direct_public_api
+- [jinliyl/ReMe](https://huggingface.co/spaces/jinliyl/ReMe) — huggingface — direct_public_api
+- [Zeethar87/pragmatica-app](https://huggingface.co/spaces/Zeethar87/pragmatica-app) — huggingface — direct_public_api
+- [carlosAyala18/ejercicio-sentado](https://huggingface.co/spaces/carlosAyala18/ejercicio-sentado) — huggingface — direct_public_api
+- [Jolteon-lima/JordyLinares-EF](https://huggingface.co/spaces/Jolteon-lima/JordyLinares-EF) — huggingface — direct_public_api
+- [waterreptile19/imagine-studio](https://huggingface.co/spaces/waterreptile19/imagine-studio) — huggingface — direct_public_api
+- ["I know people say the brain erases the pain of childbirth so you’ll do it again and keep the human race going, but I haven’t forgotten. And I think about it often."](https://bsky.app/profile/thepersistent.bsky.social/post/3n3nvhxfmis25) — bluesky — direct_public_post
+- [Do we, in fact, make that distinction? Other than the 39 Articles, I don’t see another specific indication of the difference. How authoritative are the Articles?](https://bsky.app/profile/jdotclarkson.bsky.social/post/3n3nvgg4ohs2t) — bluesky — direct_public_post
+- [I don't really know how to end this in any eloquent way. It's always just so fucking gross and frustrating. You should never love any kind of politician and do what you can to make](https://bsky.app/profile/lordgrey93.bsky.social/post/3n3nvauysfk2g) — bluesky — direct_public_post — intent keyword found
+- [I think you would be shocked to know how many people do not make this connection.](https://bsky.app/profile/robgalanakis.bsky.social/post/3n3nv76eh522c) — bluesky — direct_public_post
+- [I'm catching up, both with my #ineffableautumn2026 and irl! I've now finished up through day 25, and that chapter is pretty much entirely smut. Enjoy! archiveofourown.org/works/957](https://bsky.app/profile/enbyhugs.bsky.social/post/3n3nuuyisks2s) — bluesky — direct_public_post
+- [How long will America allow its people to hoard precious crustless pb&js before we do something about it? Elect me president and I will send our military to Erika Ishii's home & co](https://bsky.app/profile/davidw1457.bsky.social/post/3n3nus2yfq22o) — bluesky — direct_public_post
+- [last day of the sale. Make It Old (age a prop) and Make It Broken (dent, crush or smash it) are $9 each until 17:45 UTC, then back to $12. both are one click in blender, no texture](https://mastodon.social/@megistestudio/117714775356623798) — mastodon — direct_public_post
+- [Use # Godot and live in California? Join the CA Godot Users Group, we a cool studio map and post regular free resources there for # indiedev # gamedev who use # godotengine (all Go](https://mastodon.social/@gripfastgameworks/117714703926379774) — mastodon — direct_public_post
+- [Valve Doesn’t Want to Talk About It, but Steam’s Slop Problem Is Obvious: AI Disclosures Are Up Nearly 500% in 2 Years, and Most Games Never Crack 10 Concurrent Players https://www](https://mastodon.social/@DreamStationcc/117714580164420250) — mastodon — direct_public_post
+- [Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606) — hackernews_ask — direct_public_post
+- [Tell HN: It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work](https://news.ycombinator.com/item?id=50722618) — hackernews_ask — direct_public_post — intent keyword found
+- [Did social media kill personal spaces on the internet?](https://news.ycombinator.com/item?id=50721503) — hackernews_ask — direct_public_post
+- [Caine and Buffett on the same day. RIP to two legends](https://news.ycombinator.com/item?id=50724503) — hackernews_ask — direct_public_post
+- [Ahrefs switched to DR4 today: 183 of 212 startup directories lost rating](https://news.ycombinator.com/item?id=50721327) — hackernews_ask — direct_public_post — intent keyword found
+- [Ask HN: How do independent engineers make a living from open-source work?](https://news.ycombinator.com/item?id=50713247) — hackernews_ask — direct_public_post
+- [271-feature parallel implementation: exclusive owner lanes, dependency waves and single release queue](https://github.com/shihab-tech04/ConvayBoardMeetingSolution/issues/67) — github_issue — direct_public_issue_api
+- [Release controller: v11 taxpayer account / SQL / Office 1:1 parity and production gates](https://github.com/shihab-tech04/nbr-taxpay/issues/230) — github_issue — direct_public_issue_api
+- [[RC19 MASTER Stabilize Member, Calendar, Staffing, Attendance, Payroll, Storage, Reports & UX (Analytics HOLD)](https://github.com/anhkienk4-max/live-app-main/issues/80) — github_issue — direct_public_issue_api
+- [Fresh issue inbox (fast lane)](https://github.com/inchang-ing/zcode-PR/issues/2) — github_issue — direct_public_issue_api
+- [Ask HN: What's still broken in SoC 2 readiness and audit prep?](https://news.ycombinator.com/item?id=46396889) — hackernews_ask — indexed_public_post_excerpt
+- [AI Agents Are Quietly Taking over Project Management](https://news.ycombinator.com/item?id=45618229) — hackernews_ask — indexed_public_post_excerpt
+- [The problem of scheduling life like a spreadsheet](https://news.ycombinator.com/item?id=45006853) — hackernews_ask — indexed_public_post_excerpt
+- [My Friend Raised Her Seed Round in 17 Days](https://news.ycombinator.com/item?id=44112008) — hackernews_ask — indexed_public_post_excerpt — intent keyword found
+- [Research Lab: External Specialist Dissection master queue](https://github.com/Donh91/Investering-Framework-Archive-v1/issues/1512) — github_issue — direct_public_issue_api — intent keyword found
+- [V2 Settle Board (successor to #418 for this phase)](https://github.com/DjL88/Kestrel/issues/890) — github_issue — direct_public_issue_api
+- [Codex: integrate main, complete 1.26.1 and finish CajunWebPro](https://github.com/afterburn25/Cajun_Web/issues/157) — github_issue — direct_public_issue_api
+- [Invoice OCR API for Logistics Expense Tracking Automation](https://news.ycombinator.com/item?id=47362152) — hackernews_ask — indexed_public_post_excerpt
+- [Invoice OCR API for Automated GST Data Extraction in India](https://news.ycombinator.com/item?id=47348462) — hackernews_ask — indexed_public_post_excerpt
