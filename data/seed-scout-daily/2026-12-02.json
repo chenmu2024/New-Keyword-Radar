@@ -1,0 +1,257 @@
+{
+  "local_date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "target_seed_count": 74,
+  "batches": [
+    {
+      "batch_id": "2026-12-02T02:05:53.505063+00:00-34-35-36-37-38",
+      "start_index": 34,
+      "seed_indices": [
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "generated_at": "2026-12-02T02:05:53.505063+00:00",
+      "local_generated_at": "2026-12-02T10:05:53.505063+08:00",
+      "seed_batch": [
+        "optimizer",
+        "scheduler",
+        "converter",
+        "viewer",
+        "extractor"
+      ],
+      "discovery_count": 31,
+      "status": "ok"
+    }
+  ],
+  "errors": [
+    {
+      "generated_at": "2026-12-02T02:07:32.912697+00:00",
+      "local_generated_at": "2026-12-02T10:07:32.912697+08:00",
+      "start_index": 39,
+      "seed_indices": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "seed_batch": [
+        "monitor",
+        "notifier",
+        "verifier",
+        "simulator",
+        "assistant"
+      ],
+      "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+    }
+  ],
+  "scanned_seeds": [
+    "optimizer",
+    "scheduler",
+    "converter",
+    "viewer",
+    "extractor"
+  ],
+  "discoveries": [
+    {
+      "seed": "scheduler",
+      "query": "coastal plain scheduler",
+      "rise_value": 1350.0,
+      "raw_value": 1350
+    },
+    {
+      "seed": "optimizer",
+      "query": "abb optimizer",
+      "rise_value": 190.0,
+      "raw_value": 190
+    },
+    {
+      "seed": "scheduler",
+      "query": "web scheduler uc davis",
+      "rise_value": 180.0,
+      "raw_value": 180
+    },
+    {
+      "seed": "scheduler",
+      "query": "walgreens workforce scheduler",
+      "rise_value": 160.0,
+      "raw_value": 160
+    },
+    {
+      "seed": "scheduler",
+      "query": "au access",
+      "rise_value": 150.0,
+      "raw_value": 150
+    },
+    {
+      "seed": "scheduler",
+      "query": "avl scheduler",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "scheduler",
+      "query": "surgical scheduler jobs",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "scheduler",
+      "query": "community action appointment scheduler open now",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "scheduler",
+      "query": "action pact appointment scheduler",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "converter",
+      "query": "delicate arcanite converter wow forever",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "scheduler",
+      "query": "new world scheduler",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "extractor",
+      "query": "honey extractor",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "optimizer",
+      "query": "rotowire nfl optimizer",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "scheduler",
+      "query": "whatsapp message scheduler",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "extractor",
+      "query": "ps5 pkg extractor",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "optimizer",
+      "query": "nfl optimizer",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "optimizer",
+      "query": "octane optimizer",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "optimizer",
+      "query": "cfb dfs optimizer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "viewer",
+      "query": "instagram follower viewer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "optimizer",
+      "query": "nfl dfs optimizer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "optimizer",
+      "query": "nfl fanduel optimizer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scheduler",
+      "query": "nw scheduler",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scheduler",
+      "query": "pace scheduler login",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scheduler",
+      "query": "ubc scheduler",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "extractor",
+      "query": "yt script extractor",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "optimizer",
+      "query": "cashback optimizer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "optimizer",
+      "query": "ewww image optimizer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "optimizer",
+      "query": "kingshot gear optimizer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "optimizer",
+      "query": "kingshot optimizer tool",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "optimizer",
+      "query": "nfl draftkings optimizer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "optimizer",
+      "query": "nfl fantasy optimizer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    }
+  ],
+  "discovery_count": 31,
+  "updated_at": "2026-12-02T02:07:32.912697+00:00",
+  "scanned_seed_count": 5,
+  "batch_count": 1,
+  "attempted_seed_count": 10,
+  "complete_20_seeds": false,
+  "complete_daily_target": false,
+  "completion_pct": 6.8,
+  "failed_seed_count": 5
+}
