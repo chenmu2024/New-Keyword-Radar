@@ -1,13 +1,13 @@
-# Free SaaS pain and new-keyword intelligence — 2026-12-01
+# Free SaaS pain and new-keyword intelligence — 2026-12-03
 
 Research only. **Volume / KD / CPC: unverified, not zero.**
 Sources can be rate-limited. A zero-lead day is not evidence of zero demand.
 
-## scheduling spreadsheet manual
+## payroll integration error
 
-Market: US · Topic: operations · Intent: manual_schedule_pain · Category: specific_buyer_problem
+Market: US · Topic: payroll · Intent: integration_pain · Category: specific_buyer_problem
 
-Queries by source: github_repos = scheduling spreadsheet, github_issues = scheduling spreadsheet, google_news_rss = scheduling spreadsheet manual, duckduckgo = scheduling spreadsheet manual, reddit = scheduling spreadsheet manual, hackernews_ask = scheduling spreadsheet
+Queries by source: github_repos = payroll integration, github_issues = payroll integration, google_news_rss = payroll integration error, duckduckgo = payroll integration error, reddit = payroll integration error, hackernews_ask = payroll integration
 
 Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degraded, reddit=degraded, hackernews_ask=ok
 
@@ -15,43 +15,65 @@ Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degra
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 4
+Competitor / contextual references: 10
 
-- [The Hidden Cost of Manual Contact Center Scheduling - CX Today](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ULUxRQ1MwQXN4MklnUnlDejEzUGhRVVFJRDBQQ1JmNHBCZVhSZWZHYlBlVGx4cXpkLUtmWjdpS0dHX3BEWG9CRWg3M2dFbjdQczUw?oc=5)
-- [Morrisons to Replace Manual Store Planning Spreadsheets with Logile Software - citybiz](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWxGUGtqdU1lMnhrd1h6Rk83b1hMbXc0b2gzODYwdndPeWZlN1MxUC12MV95OWNnR08yaGlFVjlSdzFzZDZhTk8tS1F5NWZaQXpiaDVYODR0YnpuZVdMMG5hbWt2NlNIWXU0eVlzNko4WUNnWTRCUmJUOUdjcVFlNWNKTWs1ZlpMMWF0S29fQzBleUN1THdxQS1Cb0xvLVA4TWVlS2ZDeUNIaXVJRTNqR3JHNmdyQQ?oc=5)
-- [Acuity Scheduling: Online Booking & Appointment Scheduling Software](https://acuityscheduling.com/)
+- [PreethamGowda-B/SmartERP-FrontEnd](https://github.com/PreethamGowda-B/SmartERP-FrontEnd)
+- [Solomon-Bekele789/SoloPay](https://github.com/Solomon-Bekele789/SoloPay)
+- [Shahnawaz1-tech/darearqam](https://github.com/Shahnawaz1-tech/darearqam)
 
-Discarded/noise: 16; repeated URLs across queries: 0
+Discarded/noise: 10; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
-## invoice reconciliation manual
+## inventory sync spreadsheet
 
-Market: US · Topic: finance_operations · Intent: manual_invoice_pain · Category: specific_buyer_problem
+Market: US · Topic: retail_operations · Intent: manual_sync_pain · Category: specific_buyer_problem
 
-Queries by source: github_repos = invoice reconciliation, github_issues = invoice reconciliation, google_news_rss = invoice reconciliation manual, duckduckgo = invoice reconciliation manual, reddit = invoice reconciliation manual, hackernews_ask = invoice reconciliation
+Queries by source: github_repos = inventory sync, github_issues = inventory sync, google_news_rss = inventory sync spreadsheet, duckduckgo = inventory sync spreadsheet, reddit = inventory sync spreadsheet, hackernews_ask = inventory sync
 
 Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degraded, reddit=degraded, hackernews_ask=ok
 
 **Buyer-pain review leads:** 0 / 20 raw unique links. Filtered, not verified.
+
+- No qualifying buyer-pain evidence. Do not infer absence of demand.
+
+Competitor / contextual references: 6
+
+- [crossly-dev/crossly-sdk](https://github.com/crossly-dev/crossly-sdk)
+- [somrudeebanthao09/OnHand-Inventory-Planner](https://github.com/somrudeebanthao09/OnHand-Inventory-Planner)
+- [Eoinknd16/SkyrimTogetherSync](https://github.com/Eoinknd16/SkyrimTogetherSync)
+
+Discarded/noise: 14; repeated URLs across queries: 1
+
+Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
+
+## folha pagamento erro
+
+Market: BR · Topic: payroll · Intent: payroll_error · Category: specific_buyer_problem
+
+Queries by source: github_repos = folha pagamento, github_issues = folha pagamento, google_news_rss = folha pagamento erro, duckduckgo = folha pagamento erro, reddit = folha pagamento erro
+
+Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=degraded, reddit=degraded
+
+**Buyer-pain review leads:** 0 / 12 raw unique links. Filtered, not verified.
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
 Competitor / contextual references: 7
 
-- [mitchell-finance/school-finance-lab](https://github.com/mitchell-finance/school-finance-lab)
-- [harshalpatil-IITGN/PolicyGuard_AP](https://github.com/harshalpatil-IITGN/PolicyGuard_AP)
-- [Real-Time Tax Reporting Is Here. Manual Reconciliation Isn’t Going to Keep Up - Thomson Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExEZWh0bl9ydmNjN2RsSTJtYmRicHhRTzRacHZxTkNKZkVBUnhCNW1LY3d0Ymc4QTZPWmdmdVkwa1ltWlZkem1sendkLWJ2eGk1NFlJMVZGM2JLcFNzMFo4UzRETXFraWRJZjRKczlxU0VucHJOS0NoeHpVUDI3d0NHRFhTS21GWTJRWXd1enc5MFlUamFFQ2laZnpzaElPSGg4SnRoVXpGbmthS2Q0Z0ZNb1o0NUlfV1Bkc05CTzd0S1hRQTUwS01B?oc=5)
+- [hellisonvidal/Vorticis](https://github.com/hellisonvidal/Vorticis)
+- [Daynistergg/CALCULO-FOLHA-DE-PAGAMENTO](https://github.com/Daynistergg/CALCULO-FOLHA-DE-PAGAMENTO)
+- [henriquecoutinho0611-lang/api-folha-pagamento-java](https://github.com/henriquecoutinho0611-lang/api-folha-pagamento-java)
 
-Discarded/noise: 13; repeated URLs across queries: 1
+Discarded/noise: 5; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
-## estoque integração falha
+## conciliação bancária manual
 
-Market: BR · Topic: inventory · Intent: integration_pain · Category: specific_buyer_problem
+Market: BR · Topic: finance_operations · Intent: manual_reconciliation · Category: specific_buyer_problem
 
-Queries by source: github_repos = estoque integração, github_issues = estoque integração, google_news_rss = estoque integração falha, duckduckgo = estoque integração falha, reddit = estoque integração falha
+Queries by source: github_repos = conciliação bancária, github_issues = conciliação bancária, google_news_rss = conciliação bancária manual, duckduckgo = conciliação bancária manual, reddit = conciliação bancária manual
 
 Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=degraded, reddit=degraded
 
@@ -59,78 +81,56 @@ Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=de
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 4
+Competitor / contextual references: 7
 
-- [victor-rva/stock_system](https://github.com/victor-rva/stock_system)
-- [vskkfael/proj-sa-estoque](https://github.com/vskkfael/proj-sa-estoque)
-- [felgoes/parts-erp](https://github.com/felgoes/parts-erp)
+- [Mauricio-G-Oliveira/makerpixel-central-contabil](https://github.com/Mauricio-G-Oliveira/makerpixel-central-contabil)
+- [orprocondigital-web/Orprocon-Gestao-Financeira-React](https://github.com/orprocondigital-web/Orprocon-Gestao-Financeira-React)
+- [Hirynnn/SeuDinheiro](https://github.com/Hirynnn/SeuDinheiro)
 
-Discarded/noise: 8; repeated URLs across queries: 0
-
-Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
-
-## nota fiscal planilha
-
-Market: BR · Topic: tax_compliance · Intent: manual_invoice_pain · Category: specific_buyer_problem
-
-Queries by source: github_repos = nota fiscal, github_issues = nota fiscal, google_news_rss = nota fiscal planilha, duckduckgo = nota fiscal planilha, reddit = nota fiscal planilha
-
-Sources: github_repos=ok, github_issues=empty, google_news_rss=empty, duckduckgo=degraded, reddit=degraded
-
-**Buyer-pain review leads:** 0 / 8 raw unique links. Filtered, not verified.
-
-- No qualifying buyer-pain evidence. Do not infer absence of demand.
-
-Competitor / contextual references: 4
-
-- [AlissonDevAugusto/Sistema-Loja-Augusto](https://github.com/AlissonDevAugusto/Sistema-Loja-Augusto)
-- [Abraaog/AutomacaoNotaFiscal](https://github.com/Abraaog/AutomacaoNotaFiscal)
-- [geovanevitalbor-create/Validador-de-nota-fiscal_Vitalbor](https://github.com/geovanevitalbor-create/Validador-de-nota-fiscal_Vitalbor)
-
-Discarded/noise: 4; repeated URLs across queries: 0
+Discarded/noise: 5; repeated URLs across queries: 1
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
-## inventario excel manual
+## nómina excel errores
 
-Market: MX · Topic: inventory · Intent: manual_inventory_pain · Category: specific_buyer_problem
+Market: MX · Topic: payroll · Intent: manual_payroll_pain · Category: specific_buyer_problem
 
-Queries by source: github_repos = inventario excel, github_issues = inventario excel, google_news_rss = inventario excel manual, duckduckgo = inventario excel manual, reddit = inventario excel manual
+Queries by source: github_repos = nómina excel, github_issues = nómina excel, google_news_rss = nómina excel errores, duckduckgo = nómina excel errores, reddit = nómina excel errores
 
 Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=degraded, reddit=degraded
 
-**Buyer-pain review leads:** 0 / 12 raw unique links. Filtered, not verified.
+**Buyer-pain review leads:** 0 / 10 raw unique links. Filtered, not verified.
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 5
+Competitor / contextual references: 3
 
-- [ale0aranda/integrativa-fundamentos-programacion-ICC202](https://github.com/ale0aranda/integrativa-fundamentos-programacion-ICC202)
-- [ThiagoDantas19/sistema-inventario-estoque](https://github.com/ThiagoDantas19/sistema-inventario-estoque)
-- [Williamrvv/mini-super-pos-inventario](https://github.com/Williamrvv/mini-super-pos-inventario)
+- [Cumplida/xml-a-excel](https://github.com/Cumplida/xml-a-excel)
+- [ngGabriell/Sistema-de-asistencia-y-c-lculo-de-n-mina-Basado-en-almacenes-de-ropa-Herpo-](https://github.com/ngGabriell/Sistema-de-asistencia-y-c-lculo-de-n-mina-Basado-en-almacenes-de-ropa-Herpo-)
+- [Camilo1408/Nomina-Xpress](https://github.com/Camilo1408/Nomina-Xpress)
 
 Discarded/noise: 7; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
-## CFDI conciliación errores
+## facturas SAT errores
 
-Market: MX · Topic: tax_compliance · Intent: invoice_validation · Category: specific_buyer_problem
+Market: MX · Topic: tax_compliance · Intent: invoice_rejection · Category: specific_buyer_problem
 
-Queries by source: github_repos = CFDI conciliación, github_issues = CFDI conciliación, google_news_rss = CFDI conciliación errores, duckduckgo = CFDI conciliación errores, reddit = CFDI conciliación errores
+Queries by source: github_repos = facturas SAT, github_issues = facturas SAT, google_news_rss = facturas SAT errores, duckduckgo = facturas SAT errores, reddit = facturas SAT errores
 
-Sources: github_repos=ok, github_issues=empty, google_news_rss=empty, duckduckgo=degraded, reddit=degraded
+Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degraded, reddit=degraded
 
-**Buyer-pain review leads:** 0 / 8 raw unique links. Filtered, not verified.
+**Buyer-pain review leads:** 0 / 13 raw unique links. Filtered, not verified.
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 5
+Competitor / contextual references: 3
 
-- [Roque98/Auxiliar-Contable](https://github.com/Roque98/Auxiliar-Contable)
-- [EduardoPecina/conciliacion-honorarios](https://github.com/EduardoPecina/conciliacion-honorarios)
-- [merolhack/sat-fiscal-toolkit](https://github.com/merolhack/sat-fiscal-toolkit)
+- [Bravo1930/concilianet](https://github.com/Bravo1930/concilianet)
+- [gustavojmarrero/extension-facturas-sat](https://github.com/gustavojmarrero/extension-facturas-sat)
+- [SAT duplica la recaudación por fiscalizar operaciones de comercio exterior - Expansión](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnJPVDFuSlFyLUJFWkVIR2pVVUdwQTFYR0p3ZEhXWTJYckphVjVTelRfN3lzaENrR0dELXBPaXJNa3lsc0lNLUF1TmxFdDZMSmMxWFhpR2hSbDhXOUp3eGFieUlHSGZLcnJDMWdGZmFvOHBxSWtHRzUzc2luZW5mSThR0gGPAUFVX3lxTE5ZQi1rcF83WldUT3JZMnhsT28yRFUxMlhtMmR4UGxJNnlsUy1TZkJUQVVsOEktcF94NGZqVHB2T09lSlh2WktNTnhuWFVPS1Job0psWV80dzdUZ05RWnRMWDRPdG5WVFlHakdvcW5PcGVtT09ZZlNOMEdwR282bXV3Q1hMX3NPdzRGUWlKM3hV?oc=5)
 
-Discarded/noise: 3; repeated URLs across queries: 0
+Discarded/noise: 10; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
