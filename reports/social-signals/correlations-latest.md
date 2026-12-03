@@ -1,12 +1,12 @@
 # V4 exact query × social-source linkage
 
-- Generated: 2026-12-02T04:26:32.275109+00:00
-- Source last updated: 2026-12-02T04:26:32.275109+00:00
+- Generated: 2026-12-03T08:59:59.929023+00:00
+- Source last updated: 2026-12-03T08:59:59.929023+00:00
 - Trends archive: 2026-12-02 (5/74; complete=False)
 - Eligible multiword rising queries: 31
 - Cross-source matches within 72h review window: 0
-- Social current-run links: 51, prior recent sightings: 154
-- Search archives examined: 2026-12-02, 2026-12-01, 2026-11-30
+- Social current-run links: 54, prior recent sightings: 125
+- Search archives examined: 2026-12-02, 2026-12-01
 - Direct-post question-derived QUERY HYPOTHESES: 1
 - Direct-post author self-reported payments (NOT processor verified): 0
 - Both question-derived hypotheses and phrase matches are research leads ONLY; no SEO volume, demand, or payment is verified.
