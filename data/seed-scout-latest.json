@@ -1,25 +1,25 @@
 {
-  "batch_id": "2026-12-02T02:07:32.912697+00:00-39-40-41-42-43",
-  "generated_at": "2026-12-02T02:07:32.912697+00:00",
-  "local_generated_at": "2026-12-02T10:07:32.912697+08:00",
+  "batch_id": "2026-12-03T00:18:56.015205+00:00-41-42-43-44-45",
+  "generated_at": "2026-12-03T00:18:56.015205+00:00",
+  "local_generated_at": "2026-12-03T08:18:56.015205+08:00",
   "timezone": "Asia/Shanghai",
   "timeframe": "now 7-d",
   "geo": "Worldwide",
   "seed_batch": [
-    "monitor",
-    "notifier",
     "verifier",
     "simulator",
-    "assistant"
+    "assistant",
+    "constructor",
+    "comparator"
   ],
   "seed_indices": [
-    39,
-    40,
     41,
     42,
-    43
+    43,
+    44,
+    45
   ],
-  "start_index": 39,
+  "start_index": 41,
   "discoveries": [],
   "status": "error",
   "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."

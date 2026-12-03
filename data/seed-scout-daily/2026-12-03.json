@@ -1,0 +1,40 @@
+{
+  "local_date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "target_seed_count": 74,
+  "batches": [],
+  "errors": [
+    {
+      "generated_at": "2026-12-03T00:18:56.015205+00:00",
+      "local_generated_at": "2026-12-03T08:18:56.015205+08:00",
+      "start_index": 41,
+      "seed_indices": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "seed_batch": [
+        "verifier",
+        "simulator",
+        "assistant",
+        "constructor",
+        "comparator"
+      ],
+      "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+    }
+  ],
+  "scanned_seeds": [],
+  "discoveries": [],
+  "updated_at": "2026-12-03T00:18:56.015205+00:00",
+  "scanned_seed_count": 0,
+  "batch_count": 0,
+  "attempted_seed_count": 5,
+  "complete_20_seeds": false,
+  "complete_daily_target": false,
+  "completion_pct": 0.0,
+  "failed_seed_count": 5
+}
