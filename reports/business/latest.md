@@ -1,6 +1,6 @@
 # OPC-inspired business evidence review
 
-Generated: 2026-12-02T18:06:19.567285+00:00
+Generated: 2026-12-03T22:05:14.196498+00:00
 
 **Advisory only.** The module does not collect keyword metrics, prove demand,
 approve a launch, or change the radar's formal verdict.
@@ -8,7 +8,7 @@ approve a launch, or change the radar's formal verdict.
 Formal radar candidates: 1.
 No candidate may be recommended for development without external source evidence.
 
-## delicate arcanite converter wow forever (Worldwide)
+## how to remove advanced tracker gta 6 (Worldwide)
 
 - Status: **needs-evidence** (never automatic approval)
 - Volume: UNVERIFIED; KD: UNVERIFIED; CPC: UNVERIFIED
