@@ -8,11 +8,11 @@
 日期精度仅为日历日，同日/连续3日不是严格24/72小时时间跨度。
 首次抓取建立基线，重新出现的旧URL不计新增。
 
-配置Sitemap来源：135；最新成功来源：128/135；数据生成：2026-12-04T00:48:51.768639+08:00；详细候选：12000；7日轻量URL证据：12352/30000。轻量证据可覆盖研究队列采样之外的URL，但仍受单源2500条/总量30000条安全上限。
+配置Sitemap来源：135；最新成功来源：127/135；数据生成：2026-12-04T21:44:06.929312+08:00；详细候选：12000；7日轻量URL证据：13944/30000。轻量证据可覆盖研究队列采样之外的URL，但仍受单源2500条/总量30000条安全上限。
 
 ## 游戏平台
 
-采集：31/33来源，配置根域 30，新建基线 0，失败 2，新增 URL 353，采样上限遗漏 2。
+采集：29/33来源，配置根域 30，新建基线 0，失败 4，新增 URL 435，采样上限遗漏 16。
 
 - **dashz**：不同根域 3 家；同一天峰值 1 家、连续3日 2 家、7日共 3 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - gamepix.com · gamepix-en · 2026-11-28 · https://www.gamepix.com/play/dashz · 原词 dashz
@@ -25,6 +25,12 @@
 - **build a car**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - gamepix.com · gamepix-pt · 2026-12-04 · https://www.gamepix.com/pt/play/build-a-car · 原词 build a car
   - playgama.com · playgama-en · 2026-12-04 · https://playgama.com/game/build-a-car · 原词 build a car
+- **car stunts 3d mega ramp driving**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - gamepix.com · gamepix-pt · 2026-12-04 · https://www.gamepix.com/pt/play/car-stunts-3d-mega-ramp-driving · 原词 car stunts 3d mega ramp driving
+  - playgama.com · playgama-en · 2026-12-04 · https://playgama.com/game/car-stunts-3d-mega-ramp-driving · 原词 car stunts 3d mega ramp driving
+- **caveman tower battle**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - playgama.com · playgama-en · 2026-12-02 · https://playgama.com/game/caveman-tower-battle · 原词 caveman tower battle
+  - minijuegos.com · minijuegos-es · 2026-12-04 · https://www.minijuegos.com/juego/caveman-tower-battle · 原词 caveman tower battle
 - **christmas match**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - gamedistribution.com · gamedistribution-games · 2026-12-02 · https://gamedistribution.com/games/christmas-match/ · 原词 christmas match
   - 1001games.com · 1001games-en · 2026-12-04 · https://www.1001games.com/think/christmas-match · 原词 christmas match
@@ -37,21 +43,15 @@
 - **crownforge legacy of the first flame**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - playgama.com · playgama-en · 2026-12-02 · https://playgama.com/game/crownforge-legacy-of-the-first-flame · 原词 crownforge legacy of the first flame
   - y8.com · y8-en · 2026-12-02 · https://www.y8.com/games/crownforge_legacy_of_the_first_flame · 原词 crownforge legacy of the first flame
-- **drift n nitro**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - gamedistribution.com · gamedistribution-games · 2026-11-30 · https://gamedistribution.com/games/drift-n-nitro/ · 原词 drift n nitro
-  - 1001games.com · 1001games-en · 2026-12-01 · https://www.1001games.com/race/drift-n-nitro · 原词 drift n nitro
-- **jigsolit jigsaw solitaire**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - gamedistribution.com · gamedistribution-games · 2026-12-02 · https://gamedistribution.com/games/jigsolit%3A-jigsaw-solitaire/ · 原词 jigsolit: jigsaw solitaire
-  - 1001games.com · 1001games-en · 2026-12-04 · https://www.1001games.com/think/jigsolit-jigsaw-solitaire · 原词 jigsolit jigsaw solitaire
-- **pier pressure**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - gamepix.com · gamepix-en · 2026-11-28 · https://www.gamepix.com/play/pier-pressure · 原词 pier pressure
-  - y8.com · y8-en · 2026-11-29 · https://www.y8.com/games/pier_pressure · 原词 pier pressure
+- **cute cards sort puzzle**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - 1001games.com · 1001games-en · 2026-12-04 · https://www.1001games.com/think/cute-cards-sort-puzzle · 原词 cute cards sort puzzle
+  - gamedistribution.com · gamedistribution-games · 2026-12-04 · https://gamedistribution.com/games/cute-cards%3A-sort-puzzle/ · 原词 cute cards: sort puzzle
 
-失败来源：armorgames-en (HTTPError: HTTP Error 403: Forbidden)；gamecomets-en (HTTPError: HTTP Error 403: Forbidden)
+失败来源：gamesgames-en (HTTPError: HTTP Error 403: Forbidden)；agame-en (HTTPError: HTTP Error 403: Forbidden)；gamecomets-en (HTTPError: HTTP Error 403: Forbidden)；girlsgogames-en (HTTPError: HTTP Error 403: Forbidden)
 
 ## SaaS 产品发布目录
 
-采集：18/20来源，配置根域 20，新建基线 0，失败 2，新增 URL 170，采样上限遗漏 0。
+采集：19/20来源，配置根域 20，新建基线 1，失败 1，新增 URL 363，采样上限遗漏 79。
 
 - **united renowned hotels map**：不同根域 4 家；同一天峰值 2 家、连续3日 4 家、7日共 4 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - startupbase.io · startupbase-products · 2026-11-29 · https://startupbase.io/products/united-renowned-hotels-map · 原词 united renowned hotels map
@@ -73,6 +73,9 @@
 - **am i posted awdtsg and tea checker**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - fazier.com · fazier-launches · 2026-12-02 · https://fazier.com/launches/am-i-posted-awdtsg-and-tea-checker · 原词 am i posted awdtsg and tea checker
   - saascity.io · saascity-products · 2026-12-02 · https://saascity.io/live/am-i-posted---awdtsg-and-tea-checker · 原词 am i posted awdtsg and tea checker
+- **bifura**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - saasworthy.com · saasworthy-products · 2026-12-04 · https://www.saasworthy.com/product/bifura · 原词 bifura
+  - uneed.best · uneed-products · 2026-12-04 · https://www.uneed.best/tool/bifura · 原词 bifura
 - **deskhall**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - indieneed.com · indieneed-products · 2026-11-30 · https://www.indieneed.com/products/deskhall · 原词 deskhall
   - openhunts.com · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/deskhall · 原词 deskhall
@@ -85,16 +88,16 @@
 - **hishab**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - smollaunch.com · smollaunch-products · 2026-12-01 · https://smollaunch.com/products/hishab · 原词 hishab
   - startupbase.io · startupbase-products · 2026-12-02 · https://startupbase.io/products/hishab · 原词 hishab
-- **logogenerator art**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - openhunts.com · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/logogenerator-art · 原词 logogenerator art
-  - smollaunch.com · smollaunch-products · 2026-12-01 · https://smollaunch.com/products/logogenerator-art · 原词 logogenerator art
 
-失败来源：fazier-launches (ParseError: no element found: line 60898, column 26)；microlaunch-products (TimeoutError: The read operation timed out)
+失败来源：fazier-launches (TimeoutError: The read operation timed out)
 
 ## AI 工具和 Agent 目录
 
-采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 52，采样上限遗漏 0。
+采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 62，采样上限遗漏 0。
 
+- **grok build**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - toolworthy.ai · toolworthy-ai-tools · 2026-12-02 · https://www.toolworthy.ai/tool/grok-build · 原词 grok build
+  - futurepedia.io · futurepedia-tools · 2026-12-04 · https://www.futurepedia.io/tool/grok-build · 原词 grok build
 - **manga generator**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - aitoolboard.com · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/manga-generator · 原词 manga generator
   - aiagentstore.ai · aiagentstore-agents · 2026-11-29 · https://aiagentstore.ai/get-ai-agent/manga-generator · 原词 manga generator
@@ -130,7 +133,7 @@
 
 ## PDF / 文件 / 图片工具
 
-采集：18/20来源，配置根域 20，新建基线 0，失败 2，新增 URL 4，采样上限遗漏 0。
+采集：18/20来源，配置根域 20，新建基线 0，失败 2，新增 URL 2，采样上限遗漏 0。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
@@ -138,13 +141,13 @@
 
 ## 开发者和自动化
 
-采集：17/17来源，配置根域 15，新建基线 0，失败 0，新增 URL 1752，采样上限遗漏 1473。
+采集：17/17来源，配置根域 15，新建基线 0，失败 0，新增 URL 754，采样上限遗漏 551。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
 ## 巴西在线工具
 
-采集：10/10来源，配置根域 10，新建基线 0，失败 0，新增 URL 0，采样上限遗漏 0。
+采集：10/10来源，配置根域 10，新建基线 0，失败 0，新增 URL 2，采样上限遗漏 0。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
@@ -166,6 +169,10 @@
   - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/deskhall
   - saas · indieneed-products · 2026-11-30 · https://www.indieneed.com/products/deskhall
   - saas · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/deskhall
+- grok build：独立根域 3 家；类别 ai, saas
+  - ai · toolworthy-ai-tools · 2026-12-02 · https://www.toolworthy.ai/tool/grok-build
+  - ai · futurepedia-tools · 2026-12-04 · https://www.futurepedia.io/tool/grok-build
+  - saas · producthunt-products · 2026-12-04 · https://www.producthunt.com/products/grok-build
 - makefont：独立根域 3 家；类别 ai, saas
   - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/makefont
   - saas · indieneed-products · 2026-11-28 · https://www.indieneed.com/products/makefont
@@ -174,6 +181,10 @@
   - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/best-launch-directories
   - saas · fazier-launches · 2026-11-28 · https://fazier.com/launches/best-launch-directories
   - developer · devhunt-tools · 2026-12-02 · https://devhunt.org/tool/best-launch-directories
+- kyanu ai：独立根域 3 家；类别 ai, saas
+  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/kyanu-ai
+  - saas · uneed-products · 2026-12-02 · https://www.uneed.best/tool/kyanu-ai
+  - saas · indieneed-products · 2026-12-04 · https://www.indieneed.com/products/kyanu-ai
 - lovspark：独立根域 3 家；类别 ai, saas
   - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/lovspark
   - ai · aitoolnet-tools · 2026-12-04 · https://www.aitoolnet.com/lovspark
@@ -182,15 +193,10 @@
   - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/magi-2
   - saas · uneed-products · 2026-11-29 · https://www.uneed.best/tool/magi-2
   - saas · productperch-products · 2026-12-04 · https://productperch.com/products/magi-2/
-- actlike ai：独立根域 2 家；类别 ai, saas
-  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/actlike-ai
-  - saas · fazier-launches · 2026-11-28 · https://fazier.com/launches/actlike-ai
-- besydr：独立根域 2 家；类别 developer, saas
-  - developer · devhunt-tools · 2026-12-02 · https://devhunt.org/tool/besydr
-  - saas · producthunt-products · 2026-12-02 · https://www.producthunt.com/products/besydr
-- doodara：独立根域 2 家；类别 ai, saas
-  - ai · aitoolboard-tools · 2026-11-28 · https://aitoolboard.com/tools/doodara
-  - saas · productperch-products · 2026-11-28 · https://productperch.com/products/doodara/
+- orbyte labs：独立根域 3 家；类别 developer, saas
+  - developer · devhunt-tools · 2026-11-28 · https://devhunt.org/tool/orbyte-labs
+  - saas · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/orbyte-labs
+  - saas · uneed-products · 2026-12-04 · https://www.uneed.best/tool/orbyte-labs
 
 ### 跨类别同向文件转换
 
