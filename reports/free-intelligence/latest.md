@@ -11,17 +11,17 @@ Queries by source: github_repos = inventory sync, github_issues = inventory sync
 
 Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degraded, reddit=degraded, hackernews_ask=ok
 
-**Buyer-pain review leads:** 0 / 18 raw unique links. Filtered, not verified.
+**Buyer-pain review leads:** 0 / 20 raw unique links. Filtered, not verified.
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 6
+Competitor / contextual references: 7
 
-- [shawngotfredson/overland-park-sign-inventory](https://github.com/shawngotfredson/overland-park-sign-inventory)
+- [JPS-Studio-MR/godown-hisaab](https://github.com/JPS-Studio-MR/godown-hisaab)
 - [somrudeebanthao09/OnHand-Inventory-Planner](https://github.com/somrudeebanthao09/OnHand-Inventory-Planner)
-- [Eoinknd16/SkyrimTogetherSync](https://github.com/Eoinknd16/SkyrimTogetherSync)
+- [BluePrint3D-Dev/module-ebay-integration](https://github.com/BluePrint3D-Dev/module-ebay-integration)
 
-Discarded/noise: 12; repeated URLs across queries: 0
+Discarded/noise: 13; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
@@ -37,13 +37,13 @@ Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degra
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 4
+Competitor / contextual references: 3
 
-- [The Hidden Cost of Manual Contact Center Scheduling - CX Today](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ULUxRQ1MwQXN4MklnUnlDejEzUGhRVVFJRDBQQ1JmNHBCZVhSZWZHYlBlVGx4cXpkLUtmWjdpS0dHX3BEWG9CRWg3M2dFbjdQczUw?oc=5)
 - [Morrisons to Replace Manual Store Planning Spreadsheets with Logile Software - citybiz](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWxGUGtqdU1lMnhrd1h6Rk83b1hMbXc0b2gzODYwdndPeWZlN1MxUC12MV95OWNnR08yaGlFVjlSdzFzZDZhTk8tS1F5NWZaQXpiaDVYODR0YnpuZVdMMG5hbWt2NlNIWXU0eVlzNko4WUNnWTRCUmJUOUdjcVFlNWNKTWs1ZlpMMWF0S29fQzBleUN1THdxQS1Cb0xvLVA4TWVlS2ZDeUNIaXVJRTNqR3JHNmdyQQ?oc=5)
 - [Acuity Scheduling: Online Booking & Appointment Scheduling Software](https://acuityscheduling.com/)
+- [Meeting Scheduling Software and AI Meeting Tools | Calendly](https://calendly.com/)
 
-Discarded/noise: 16; repeated URLs across queries: 0
+Discarded/noise: 17; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
@@ -61,9 +61,9 @@ Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=de
 
 Competitor / contextual references: 3
 
+- [oenzoalmeida/ledgerflow](https://github.com/oenzoalmeida/ledgerflow)
 - [Mauricio-G-Oliveira/makerpixel-central-contabil](https://github.com/Mauricio-G-Oliveira/makerpixel-central-contabil)
 - [jadesantiago/portfolio-administrativo](https://github.com/jadesantiago/portfolio-administrativo)
-- [orprocondigital-web/Orprocon-Gestao-Financeira-React](https://github.com/orprocondigital-web/Orprocon-Gestao-Financeira-React)
 
 Discarded/noise: 9; repeated URLs across queries: 0
 
@@ -83,9 +83,9 @@ Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=de
 
 Competitor / contextual references: 4
 
-- [Nawanmoura/bakery-management-system](https://github.com/Nawanmoura/bakery-management-system)
-- [vskkfael/proj-sa-estoque](https://github.com/vskkfael/proj-sa-estoque)
 - [pedromigueldev/OpenSale](https://github.com/pedromigueldev/OpenSale)
+- [vskkfael/proj-sa-estoque](https://github.com/vskkfael/proj-sa-estoque)
+- [rodeghierotech/pdv-lhcompany](https://github.com/rodeghierotech/pdv-lhcompany)
 
 Discarded/noise: 8; repeated URLs across queries: 0
 
@@ -99,17 +99,17 @@ Queries by source: github_repos = facturas SAT, github_issues = facturas SAT, go
 
 Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degraded, reddit=degraded
 
-**Buyer-pain review leads:** 0 / 13 raw unique links. Filtered, not verified.
+**Buyer-pain review leads:** 0 / 12 raw unique links. Filtered, not verified.
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 7
+Competitor / contextual references: 3
 
+- [Pablo-Gomez-Perez/visor-cfdi-xml](https://github.com/Pablo-Gomez-Perez/visor-cfdi-xml)
 - [Bravo1930/concilianet](https://github.com/Bravo1930/concilianet)
-- [gustavojmarrero/extension-facturas-sat](https://github.com/gustavojmarrero/extension-facturas-sat)
 - [SAT duplica la recaudación por fiscalizar operaciones de comercio exterior - Expansión](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnJPVDFuSlFyLUJFWkVIR2pVVUdwQTFYR0p3ZEhXWTJYckphVjVTelRfN3lzaENrR0dELXBPaXJNa3lsc0lNLUF1TmxFdDZMSmMxWFhpR2hSbDhXOUp3eGFieUlHSGZLcnJDMWdGZmFvOHBxSWtHRzUzc2luZW5mSThR0gGPAUFVX3lxTE5ZQi1rcF83WldUT3JZMnhsT28yRFUxMlhtMmR4UGxJNnlsUy1TZkJUQVVsOEktcF94NGZqVHB2T09lSlh2WktNTnhuWFVPS1Job0psWV80dzdUZ05RWnRMWDRPdG5WVFlHakdvcW5PcGVtT09ZZlNOMEdwR282bXV3Q1hMX3NPdzRGUWlKM3hV?oc=5)
 
-Discarded/noise: 6; repeated URLs across queries: 0
+Discarded/noise: 9; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
@@ -125,12 +125,12 @@ Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=de
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 6
+Competitor / contextual references: 7
 
+- [CristianDGomez/ProCellRepuestos](https://github.com/CristianDGomez/ProCellRepuestos)
+- [MMedinacode/Minimarket-POS](https://github.com/MMedinacode/Minimarket-POS)
 - [bellybelly21/stockhub](https://github.com/bellybelly21/stockhub)
-- [JHOSEPEMC/Sistema-de-Venta-Y-Inventario](https://github.com/JHOSEPEMC/Sistema-de-Venta-Y-Inventario)
-- [¿Qué es el inventario? Tipos, ejemplos y consejos para gestionarlo](https://economipedia.com/definiciones/inventario.html)
 
-Discarded/noise: 6; repeated URLs across queries: 0
+Discarded/noise: 5; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
