@@ -1,83 +1,11 @@
 {
-  "date": "2026-12-04",
-  "window_start": "2026-11-28",
+  "date": "2026-12-05",
+  "window_start": "2026-11-29",
   "source_count": 135,
   "queue_count": 12000,
   "ignored_unverifiable_proofs": 0,
   "groups": {
     "games": [
-      {
-        "query": "jelly sandbox playground",
-        "independent_websites": 3,
-        "date_span_days": 4,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/jelly-sandbox-playground/",
-            "first_seen": "2026-11-28",
-            "observed_query": "jelly sandbox playground",
-            "source_category": "games"
-          },
-          {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/jelly-sandbox-playground",
-            "first_seen": "2026-12-02",
-            "observed_query": "jelly sandbox playground",
-            "source_category": "games"
-          },
-          {
-            "source_id": "onlinegames-en",
-            "website": "onlinegames.io",
-            "url": "https://www.onlinegames.io/jelly-sandbox-playground/",
-            "first_seen": "2026-12-02",
-            "observed_query": "jelly sandbox playground",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "dashz",
-        "independent_websites": 3,
-        "date_span_days": 6,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/dashz",
-            "first_seen": "2026-11-28",
-            "observed_query": "dashz",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/studios/dashz",
-            "first_seen": "2026-11-29",
-            "observed_query": "dashz",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/dashz",
-            "first_seen": "2026-12-04",
-            "observed_query": "dashz",
-            "source_category": "games"
-          }
-        ]
-      },
       {
         "query": "build a car",
         "independent_websites": 2,
@@ -219,6 +147,34 @@
         ]
       },
       {
+        "query": "jelly sandbox playground",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "minijuegos-es",
+            "website": "minijuegos.com",
+            "url": "https://www.minijuegos.com/juego/jelly-sandbox-playground",
+            "first_seen": "2026-12-02",
+            "observed_query": "jelly sandbox playground",
+            "source_category": "games"
+          },
+          {
+            "source_id": "onlinegames-en",
+            "website": "onlinegames.io",
+            "url": "https://www.onlinegames.io/jelly-sandbox-playground/",
+            "first_seen": "2026-12-02",
+            "observed_query": "jelly sandbox playground",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "take me to the sea",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -257,9 +213,9 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "gamepix-en",
+            "source_id": "gamepix-pt",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/wizarder",
+            "url": "https://www.gamepix.com/pt/play/wizarder",
             "first_seen": "2026-12-04",
             "observed_query": "wizarder",
             "source_category": "games"
@@ -270,6 +226,34 @@
             "url": "https://playgama.com/game/wizarder",
             "first_seen": "2026-12-04",
             "observed_query": "wizarder",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "arclune",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/arclune",
+            "first_seen": "2026-12-04",
+            "observed_query": "arclune",
+            "source_category": "games"
+          },
+          {
+            "source_id": "gamepix-pt",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/pt/play/arclune",
+            "first_seen": "2026-12-05",
+            "observed_query": "arclune",
             "source_category": "games"
           }
         ]
@@ -298,62 +282,6 @@
             "url": "https://www.1001games.com/race/drift-n-nitro",
             "first_seen": "2026-12-01",
             "observed_query": "drift n nitro",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "pier pressure",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/pier-pressure",
-            "first_seen": "2026-11-28",
-            "observed_query": "pier pressure",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/pier_pressure",
-            "first_seen": "2026-11-29",
-            "observed_query": "pier pressure",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "voxplode destruction sim",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/voxplode%3A-destruction-sim/",
-            "first_seen": "2026-11-28",
-            "observed_query": "voxplode: destruction sim",
-            "source_category": "games"
-          },
-          {
-            "source_id": "crazygames-br",
-            "website": "crazygames.com",
-            "url": "https://www.crazygames.com/br/game/voxplode-destruction-sim",
-            "first_seen": "2026-11-29",
-            "observed_query": "voxplode destruction sim",
             "source_category": "games"
           }
         ]
@@ -611,34 +539,6 @@
         ]
       },
       {
-        "query": "bubble beat blast",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/bubble_beat_blast",
-            "first_seen": "2026-11-28",
-            "observed_query": "bubble beat blast",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/bubble-beat-blast",
-            "first_seen": "2026-12-01",
-            "observed_query": "bubble beat blast",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "dogfight squadron",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -667,7 +567,7 @@
         ]
       },
       {
-        "query": "zombie army rush",
+        "query": "drift courier",
         "independent_websites": 2,
         "date_span_days": 3,
         "priority": "watch",
@@ -679,17 +579,17 @@
           {
             "source_id": "playgama-en",
             "website": "playgama.com",
-            "url": "https://playgama.com/game/zombie-army-rush",
-            "first_seen": "2026-11-28",
-            "observed_query": "zombie army rush",
+            "url": "https://playgama.com/game/drift-courier",
+            "first_seen": "2026-12-02",
+            "observed_query": "drift courier",
             "source_category": "games"
           },
           {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/zombie-army-rush",
-            "first_seen": "2026-12-01",
-            "observed_query": "zombie army rush",
+            "source_id": "gamepix-pt",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/pt/play/drift-courier",
+            "first_seen": "2026-12-05",
+            "observed_query": "drift courier",
             "source_category": "games"
           }
         ]
@@ -723,62 +623,6 @@
         ]
       },
       {
-        "query": "continental order",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/continental-order",
-            "first_seen": "2026-11-28",
-            "observed_query": "continental order",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/continental_order",
-            "first_seen": "2026-12-02",
-            "observed_query": "continental order",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "prism force",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/prism_force",
-            "first_seen": "2026-11-28",
-            "observed_query": "prism force",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/prism-force",
-            "first_seen": "2026-12-02",
-            "observed_query": "prism force",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "warlord",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -802,6 +646,34 @@
             "url": "https://www.minijuegos.com/juego/warlord",
             "first_seen": "2026-12-04",
             "observed_query": "warlord",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "dashz",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/studios/dashz",
+            "first_seen": "2026-11-29",
+            "observed_query": "dashz",
+            "source_category": "games"
+          },
+          {
+            "source_id": "playgama-en",
+            "website": "playgama.com",
+            "url": "https://playgama.com/game/dashz",
+            "first_seen": "2026-12-04",
+            "observed_query": "dashz",
             "source_category": "games"
           }
         ]
@@ -833,277 +705,9 @@
             "source_category": "games"
           }
         ]
-      },
-      {
-        "query": "bell of ash",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/bell_of_ash",
-            "first_seen": "2026-11-28",
-            "observed_query": "bell of ash",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/bell-of-ash",
-            "first_seen": "2026-12-04",
-            "observed_query": "bell of ash",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "dig to space",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/dig-to-space",
-            "first_seen": "2026-11-28",
-            "observed_query": "dig to space",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/dig-to-space",
-            "first_seen": "2026-12-04",
-            "observed_query": "dig to space",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "funny rescue survivor",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/funny-rescue-survivor",
-            "first_seen": "2026-11-28",
-            "observed_query": "funny rescue survivor",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/funny_rescue_survivor",
-            "first_seen": "2026-12-04",
-            "observed_query": "funny rescue survivor",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "how hungry",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/how_hungry_",
-            "first_seen": "2026-11-28",
-            "observed_query": "how hungry",
-            "source_category": "games"
-          },
-          {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/how-hungry",
-            "first_seen": "2026-12-04",
-            "observed_query": "how hungry",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "meowteor",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/meowteor",
-            "first_seen": "2026-11-28",
-            "observed_query": "meowteor",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/meowteor",
-            "first_seen": "2026-12-04",
-            "observed_query": "meowteor",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "screwdriver 3d build the gadget",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/screwdriver-3d%3A-build-the-gadget/",
-            "first_seen": "2026-11-28",
-            "observed_query": "screwdriver 3d: build the gadget",
-            "source_category": "games"
-          },
-          {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/screwdriver-3d-build-the-gadget",
-            "first_seen": "2026-12-04",
-            "observed_query": "screwdriver 3d build the gadget",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "stick arsenal",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/stick-arsenal",
-            "first_seen": "2026-11-28",
-            "observed_query": "stick arsenal",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/stick-arsenal",
-            "first_seen": "2026-12-04",
-            "observed_query": "stick arsenal",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "survival",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "silvergames-en",
-            "website": "silvergames.com",
-            "url": "https://www.silvergames.com/en/t/survival",
-            "first_seen": "2026-11-28",
-            "observed_query": "survival",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/2000-survival",
-            "first_seen": "2026-12-04",
-            "observed_query": "survival",
-            "source_category": "games"
-          }
-        ]
       }
     ],
     "products": [
-      {
-        "query": "magicvio",
-        "independent_websites": 4,
-        "date_span_days": 2,
-        "priority": "high",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 4,
-        "seven_calendar_day_total": 4,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/magicvio",
-            "first_seen": "2026-11-28",
-            "observed_query": "magicvio",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "saascity-products",
-            "website": "saascity.io",
-            "url": "https://saascity.io/live/magicvio",
-            "first_seen": "2026-11-28",
-            "observed_query": "magicvio",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/magicvio",
-            "first_seen": "2026-11-29",
-            "observed_query": "magicvio",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/magicvio",
-            "first_seen": "2026-11-30",
-            "observed_query": "magicvio",
-            "source_category": "saas"
-          }
-        ]
-      },
       {
         "query": "united renowned hotels map",
         "independent_websites": 4,
@@ -1149,23 +753,51 @@
         ]
       },
       {
-        "query": "free bracket generator",
-        "independent_websites": 4,
-        "date_span_days": 3,
+        "query": "bifura",
+        "independent_websites": 3,
+        "date_span_days": 1,
         "priority": "high",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 2,
         "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 4,
+        "seven_calendar_day_total": 3,
         "evidence": [
           {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/free-bracket-generator",
-            "first_seen": "2026-11-28",
-            "observed_query": "free bracket generator",
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/bifura",
+            "first_seen": "2026-12-04",
+            "observed_query": "bifura",
             "source_category": "saas"
           },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/bifura",
+            "first_seen": "2026-12-04",
+            "observed_query": "bifura",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "fridayhunt-projects",
+            "website": "fridayhunt.com",
+            "url": "https://fridayhunt.com/projects/bifura",
+            "first_seen": "2026-12-05",
+            "observed_query": "bifura",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "free bracket generator",
+        "independent_websites": 3,
+        "date_span_days": 2,
+        "priority": "high",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 3,
+        "evidence": [
           {
             "source_id": "devhunt-tools",
             "website": "devhunt.org",
@@ -1188,42 +820,6 @@
             "url": "https://smollaunch.com/products/free-bracket-generator",
             "first_seen": "2026-12-01",
             "observed_query": "free bracket generator",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "deskhall",
-        "independent_websites": 3,
-        "date_span_days": 2,
-        "priority": "high",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/deskhall",
-            "first_seen": "2026-11-28",
-            "observed_query": "deskhall",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/deskhall",
-            "first_seen": "2026-11-30",
-            "observed_query": "deskhall",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/deskhall",
-            "first_seen": "2026-11-30",
-            "observed_query": "deskhall",
             "source_category": "saas"
           }
         ]
@@ -1301,250 +897,6 @@
         ]
       },
       {
-        "query": "makefont",
-        "independent_websites": 3,
-        "date_span_days": 3,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/makefont",
-            "first_seen": "2026-11-28",
-            "observed_query": "makefont",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/makefont",
-            "first_seen": "2026-11-28",
-            "observed_query": "makefont",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/makefont/",
-            "first_seen": "2026-12-01",
-            "observed_query": "makefont",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "best launch directories",
-        "independent_websites": 3,
-        "date_span_days": 4,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/best-launch-directories",
-            "first_seen": "2026-11-28",
-            "observed_query": "best launch directories",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/best-launch-directories",
-            "first_seen": "2026-11-28",
-            "observed_query": "best launch directories",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/best-launch-directories",
-            "first_seen": "2026-12-02",
-            "observed_query": "best launch directories",
-            "source_category": "developer"
-          }
-        ]
-      },
-      {
-        "query": "kyanu ai",
-        "independent_websites": 3,
-        "date_span_days": 6,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/kyanu-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "kyanu ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/kyanu-ai",
-            "first_seen": "2026-12-02",
-            "observed_query": "kyanu ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/kyanu-ai",
-            "first_seen": "2026-12-04",
-            "observed_query": "kyanu ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "lovspark",
-        "independent_websites": 3,
-        "date_span_days": 6,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/lovspark",
-            "first_seen": "2026-11-28",
-            "observed_query": "lovspark",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/lovspark",
-            "first_seen": "2026-12-04",
-            "observed_query": "lovspark",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/lovspark",
-            "first_seen": "2026-12-04",
-            "observed_query": "lovspark",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "magi 2",
-        "independent_websites": 3,
-        "date_span_days": 6,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/magi-2",
-            "first_seen": "2026-11-28",
-            "observed_query": "magi 2",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/magi-2",
-            "first_seen": "2026-11-29",
-            "observed_query": "magi 2",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/magi-2/",
-            "first_seen": "2026-12-04",
-            "observed_query": "magi 2",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "orbyte labs",
-        "independent_websites": 3,
-        "date_span_days": 6,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/orbyte-labs",
-            "first_seen": "2026-11-28",
-            "observed_query": "orbyte labs",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/orbyte-labs",
-            "first_seen": "2026-11-30",
-            "observed_query": "orbyte labs",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/orbyte-labs",
-            "first_seen": "2026-12-04",
-            "observed_query": "orbyte labs",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "actlike ai",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/actlike-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "actlike ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/actlike-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "actlike ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "am i posted awdtsg and tea checker",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -1601,7 +953,7 @@
         ]
       },
       {
-        "query": "bifura",
+        "query": "deskhall",
         "independent_websites": 2,
         "date_span_days": 0,
         "priority": "medium",
@@ -1611,47 +963,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/bifura",
-            "first_seen": "2026-12-04",
-            "observed_query": "bifura",
+            "source_id": "indieneed-products",
+            "website": "indieneed.com",
+            "url": "https://www.indieneed.com/products/deskhall",
+            "first_seen": "2026-11-30",
+            "observed_query": "deskhall",
             "source_category": "saas"
           },
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/bifura",
-            "first_seen": "2026-12-04",
-            "observed_query": "bifura",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "doodara",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/doodara",
-            "first_seen": "2026-11-28",
-            "observed_query": "doodara",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/doodara/",
-            "first_seen": "2026-11-28",
-            "observed_query": "doodara",
+            "source_id": "openhunts-projects",
+            "website": "openhunts.com",
+            "url": "https://openhunts.com/projects/deskhall",
+            "first_seen": "2026-11-30",
+            "observed_query": "deskhall",
             "source_category": "saas"
           }
         ]
@@ -1685,62 +1009,6 @@
         ]
       },
       {
-        "query": "flux3max io",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/flux3max-io",
-            "first_seen": "2026-11-28",
-            "observed_query": "flux3max io",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/flux3max-io/",
-            "first_seen": "2026-11-28",
-            "observed_query": "flux3max io",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "get job faster ai",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/get-job-faster-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "get job faster ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/get-job-faster-ai/",
-            "first_seen": "2026-11-28",
-            "observed_query": "get job faster ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "hilton aspire resort credit map list",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -1769,7 +1037,7 @@
         ]
       },
       {
-        "query": "image to pixel art",
+        "query": "lovspark",
         "independent_websites": 2,
         "date_span_days": 0,
         "priority": "medium",
@@ -1779,75 +1047,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/image-to-pixel-art",
-            "first_seen": "2026-11-28",
-            "observed_query": "image to pixel art",
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/lovspark",
+            "first_seen": "2026-12-04",
+            "observed_query": "lovspark",
             "source_category": "ai"
           },
           {
-            "source_id": "indietools-products",
-            "website": "indietools.app",
-            "url": "https://www.indietools.app/products/image-to-pixel-art",
-            "first_seen": "2026-11-28",
-            "observed_query": "image to pixel art",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "layersplit",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/layersplit",
-            "first_seen": "2026-11-28",
-            "observed_query": "layersplit",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/layersplit/",
-            "first_seen": "2026-11-28",
-            "observed_query": "layersplit",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "magi 2 video",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/magi-2-video",
-            "first_seen": "2026-11-28",
-            "observed_query": "magi 2 video",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/magi-2-video",
-            "first_seen": "2026-11-28",
-            "observed_query": "magi 2 video",
+            "source_id": "indieneed-products",
+            "website": "indieneed.com",
+            "url": "https://www.indieneed.com/products/lovspark",
+            "first_seen": "2026-12-04",
+            "observed_query": "lovspark",
             "source_category": "saas"
           }
         ]
@@ -1881,118 +1093,6 @@
         ]
       },
       {
-        "query": "miprep ai",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/miprep-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "miprep ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/miprep-ai/",
-            "first_seen": "2026-11-28",
-            "observed_query": "miprep ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "pingcode ai",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/pingcode-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "pingcode ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "toolveyor-tools",
-            "website": "toolveyor.com",
-            "url": "https://toolveyor.com/pingcode-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "pingcode ai",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "reversegrowth",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/reversegrowth",
-            "first_seen": "2026-11-28",
-            "observed_query": "reversegrowth",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/reversegrowth",
-            "first_seen": "2026-11-28",
-            "observed_query": "reversegrowth",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "textremover video",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/textremover-video",
-            "first_seen": "2026-11-28",
-            "observed_query": "textremover video",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/textremover-video/",
-            "first_seen": "2026-11-28",
-            "observed_query": "textremover video",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "turnshift",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -2016,62 +1116,6 @@
             "url": "https://fazier.com/launches/turnshift",
             "first_seen": "2026-12-02",
             "observed_query": "turnshift",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "yoairap",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/yoairap",
-            "first_seen": "2026-11-28",
-            "observed_query": "yoairap",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "toolveyor-tools",
-            "website": "toolveyor.com",
-            "url": "https://toolveyor.com/yoairap",
-            "first_seen": "2026-11-28",
-            "observed_query": "yoairap",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "apimodels",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/apimodels",
-            "first_seen": "2026-11-28",
-            "observed_query": "apimodels",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/apimodels/",
-            "first_seen": "2026-11-29",
-            "observed_query": "apimodels",
             "source_category": "saas"
           }
         ]
@@ -2245,7 +1289,7 @@
         ]
       },
       {
-        "query": "magi 2 ai video generator",
+        "query": "magicvio",
         "independent_websites": 2,
         "date_span_days": 1,
         "priority": "medium",
@@ -2254,76 +1298,20 @@
         "three_calendar_day_peak": 2,
         "seven_calendar_day_total": 2,
         "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/magi-2-ai-video-generator",
-            "first_seen": "2026-11-28",
-            "observed_query": "magi 2 ai video generator",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/magi-2-ai-video-generator/",
-            "first_seen": "2026-11-29",
-            "observed_query": "magi 2 ai video generator",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "manga generator",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/manga-generator",
-            "first_seen": "2026-11-28",
-            "observed_query": "manga generator",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aiagentstore-agents",
-            "website": "aiagentstore.ai",
-            "url": "https://aiagentstore.ai/get-ai-agent/manga-generator",
-            "first_seen": "2026-11-29",
-            "observed_query": "manga generator",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "matrisai",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/matrisai",
-            "first_seen": "2026-11-28",
-            "observed_query": "matrisai",
-            "source_category": "ai"
-          },
           {
             "source_id": "uneed-products",
             "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/matrisai",
+            "url": "https://www.uneed.best/tool/magicvio",
             "first_seen": "2026-11-29",
-            "observed_query": "matrisai",
+            "observed_query": "magicvio",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "openhunts-projects",
+            "website": "openhunts.com",
+            "url": "https://openhunts.com/projects/magicvio",
+            "first_seen": "2026-11-30",
+            "observed_query": "magicvio",
             "source_category": "saas"
           }
         ]
@@ -2357,174 +1345,6 @@
         ]
       },
       {
-        "query": "ninni tales",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/ninni-tales",
-            "first_seen": "2026-11-28",
-            "observed_query": "ninni tales",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/ninni-tales",
-            "first_seen": "2026-11-29",
-            "observed_query": "ninni tales",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "oldphotolive ai",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "indietools-products",
-            "website": "indietools.app",
-            "url": "https://www.indietools.app/products/oldphotolive-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "oldphotolive ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/oldphotolive-ai/",
-            "first_seen": "2026-11-29",
-            "observed_query": "oldphotolive ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "operato ai",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saascity-products",
-            "website": "saascity.io",
-            "url": "https://saascity.io/live/operato-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "operato ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/operato-ai",
-            "first_seen": "2026-11-29",
-            "observed_query": "operato ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "rainbowpetai",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/rainbowpetai",
-            "first_seen": "2026-11-28",
-            "observed_query": "rainbowpetai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/rainbowpetai/",
-            "first_seen": "2026-11-29",
-            "observed_query": "rainbowpetai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "sheet music to midi",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/sheet-music-to-midi",
-            "first_seen": "2026-11-28",
-            "observed_query": "sheet music to midi",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/sheet-music-to-midi/",
-            "first_seen": "2026-11-29",
-            "observed_query": "sheet music to midi",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "traductor total",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/traductor-total",
-            "first_seen": "2026-11-28",
-            "observed_query": "traductor total",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/traductor-total",
-            "first_seen": "2026-11-29",
-            "observed_query": "traductor total",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "upgaze",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -2548,34 +1368,6 @@
             "url": "https://www.producthunt.com/products/upgaze",
             "first_seen": "2026-12-02",
             "observed_query": "upgaze",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "viralmeme ai",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/viralmeme-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "viralmeme ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/viralmeme-ai/",
-            "first_seen": "2026-11-29",
-            "observed_query": "viralmeme ai",
             "source_category": "saas"
           }
         ]
@@ -2609,34 +1401,6 @@
         ]
       },
       {
-        "query": "airoom",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/airoom",
-            "first_seen": "2026-11-28",
-            "observed_query": "airoom",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/airoom",
-            "first_seen": "2026-11-30",
-            "observed_query": "airoom",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
         "query": "corestory",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -2665,7 +1429,7 @@
         ]
       },
       {
-        "query": "dragontraveler gg",
+        "query": "kyanu ai",
         "independent_websites": 2,
         "date_span_days": 2,
         "priority": "medium",
@@ -2675,47 +1439,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/dragontraveler-gg",
-            "first_seen": "2026-11-28",
-            "observed_query": "dragontraveler gg",
-            "source_category": "ai"
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/kyanu-ai",
+            "first_seen": "2026-12-02",
+            "observed_query": "kyanu ai",
+            "source_category": "saas"
           },
           {
             "source_id": "indieneed-products",
             "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/dragontraveler-gg",
-            "first_seen": "2026-11-30",
-            "observed_query": "dragontraveler gg",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "flova ai",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/flova-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "flova ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/flova-ai",
-            "first_seen": "2026-11-30",
-            "observed_query": "flova ai",
+            "url": "https://www.indieneed.com/products/kyanu-ai",
+            "first_seen": "2026-12-04",
+            "observed_query": "kyanu ai",
             "source_category": "saas"
           }
         ]
@@ -2745,34 +1481,6 @@
             "first_seen": "2026-12-04",
             "observed_query": "landbase",
             "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "orylia ai",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/orylia-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "orylia ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/orylia-ai",
-            "first_seen": "2026-11-30",
-            "observed_query": "orylia ai",
-            "source_category": "saas"
           }
         ]
       },
@@ -2828,34 +1536,6 @@
             "url": "https://smollaunch.com/products/palingo",
             "first_seen": "2026-12-01",
             "observed_query": "palingo",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "rapaivideos",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/rapaivideos",
-            "first_seen": "2026-11-28",
-            "observed_query": "rapaivideos",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/rapaivideos",
-            "first_seen": "2026-11-30",
-            "observed_query": "rapaivideos",
             "source_category": "saas"
           }
         ]
@@ -2940,90 +1620,6 @@
             "url": "https://www.aitoolnet.com/skillland",
             "first_seen": "2026-12-01",
             "observed_query": "skillland",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "spron",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/spron",
-            "first_seen": "2026-11-28",
-            "observed_query": "spron",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "saascity-products",
-            "website": "saascity.io",
-            "url": "https://saascity.io/live/spron",
-            "first_seen": "2026-11-30",
-            "observed_query": "spron",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "startupwiki",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/startupwiki",
-            "first_seen": "2026-11-28",
-            "observed_query": "startupwiki",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/startupwiki",
-            "first_seen": "2026-11-30",
-            "observed_query": "startupwiki",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "superrelay",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/superrelay",
-            "first_seen": "2026-11-28",
-            "observed_query": "superrelay",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/superrelay",
-            "first_seen": "2026-11-30",
-            "observed_query": "superrelay",
             "source_category": "ai"
           }
         ]
@@ -3197,7 +1793,7 @@
         ]
       },
       {
-        "query": "anyscript",
+        "query": "amazon ergo",
         "independent_websites": 2,
         "date_span_days": 3,
         "priority": "watch",
@@ -3207,20 +1803,20 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/anyscript",
-            "first_seen": "2026-11-28",
-            "observed_query": "anyscript",
-            "source_category": "ai"
+            "source_id": "producthunt-products",
+            "website": "producthunt.com",
+            "url": "https://www.producthunt.com/products/amazon-ergo",
+            "first_seen": "2026-12-02",
+            "observed_query": "amazon ergo",
+            "source_category": "saas"
           },
           {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/anyscript/",
-            "first_seen": "2026-12-01",
-            "observed_query": "anyscript",
-            "source_category": "saas"
+            "source_id": "tooldirectory-ai-tools",
+            "website": "tooldirectory.ai",
+            "url": "https://tooldirectory.ai/tools/amazon-ergo",
+            "first_seen": "2026-12-05",
+            "observed_query": "amazon ergo",
+            "source_category": "ai"
           }
         ]
       },
@@ -3337,146 +1933,6 @@
         ]
       },
       {
-        "query": "kissing ai",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/kissing-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "kissing ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/kissing-ai",
-            "first_seen": "2026-12-01",
-            "observed_query": "kissing ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "lanesra ai",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/lanesra-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "lanesra ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/lanesra-ai",
-            "first_seen": "2026-12-01",
-            "observed_query": "lanesra ai",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "logentic",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/logentic",
-            "first_seen": "2026-11-28",
-            "observed_query": "logentic",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/logentic/",
-            "first_seen": "2026-12-01",
-            "observed_query": "logentic",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "no scrubs dance ai",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/no-scrubs-dance-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "no scrubs dance ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/no-scrubs-dance-ai",
-            "first_seen": "2026-12-01",
-            "observed_query": "no scrubs dance ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "pdfword",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/pdfword",
-            "first_seen": "2026-11-28",
-            "observed_query": "pdfword",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/pdfword",
-            "first_seen": "2026-12-01",
-            "observed_query": "pdfword",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "rankin ai",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -3533,118 +1989,6 @@
         ]
       },
       {
-        "query": "talat",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/talat",
-            "first_seen": "2026-11-28",
-            "observed_query": "talat",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/talat",
-            "first_seen": "2026-12-01",
-            "observed_query": "talat",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "3d model generator",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/3d-model-generator",
-            "first_seen": "2026-11-28",
-            "observed_query": "3d model generator",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/3d-model-generator",
-            "first_seen": "2026-12-02",
-            "observed_query": "3d model generator",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "ai feet generator",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/ai-feet-generator",
-            "first_seen": "2026-11-28",
-            "observed_query": "ai feet generator",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/ai-feet-generator",
-            "first_seen": "2026-12-02",
-            "observed_query": "ai feet generator",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "ai123",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/ai123",
-            "first_seen": "2026-11-28",
-            "observed_query": "ai123",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/ai123/",
-            "first_seen": "2026-12-02",
-            "observed_query": "ai123",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "aries",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -3673,7 +2017,7 @@
         ]
       },
       {
-        "query": "callforme",
+        "query": "orbyte labs",
         "independent_websites": 2,
         "date_span_days": 4,
         "priority": "watch",
@@ -3683,383 +2027,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/callforme",
-            "first_seen": "2026-11-28",
-            "observed_query": "callforme",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/callforme",
-            "first_seen": "2026-12-02",
-            "observed_query": "callforme",
+            "source_id": "openhunts-projects",
+            "website": "openhunts.com",
+            "url": "https://openhunts.com/projects/orbyte-labs",
+            "first_seen": "2026-11-30",
+            "observed_query": "orbyte labs",
             "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "china abroad guide",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/china-abroad-guide",
-            "first_seen": "2026-11-28",
-            "observed_query": "china abroad guide",
-            "source_category": "ai"
           },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/china-abroad-guide",
-            "first_seen": "2026-12-02",
-            "observed_query": "china abroad guide",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "devin desktop",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "toolveyor-tools",
-            "website": "toolveyor.com",
-            "url": "https://toolveyor.com/devin-desktop",
-            "first_seen": "2026-11-28",
-            "observed_query": "devin desktop",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "futurepedia-tools",
-            "website": "futurepedia.io",
-            "url": "https://www.futurepedia.io/tool/devin-desktop",
-            "first_seen": "2026-12-02",
-            "observed_query": "devin desktop",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "figcel",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/figcel",
-            "first_seen": "2026-11-28",
-            "observed_query": "figcel",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/figcel",
-            "first_seen": "2026-12-02",
-            "observed_query": "figcel",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "freeaigenerator ai",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/freeaigenerator-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "freeaigenerator ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/freeaigenerator-ai/",
-            "first_seen": "2026-12-02",
-            "observed_query": "freeaigenerator ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "gendia",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/gendia",
-            "first_seen": "2026-11-28",
-            "observed_query": "gendia",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aitoolsdirectory-tools",
-            "website": "aitoolsdirectory.com",
-            "url": "https://aitoolsdirectory.com/tool/gendia",
-            "first_seen": "2026-12-02",
-            "observed_query": "gendia",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "mouse jiggler for mac",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
           {
             "source_id": "uneed-products",
             "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mouse-jiggler-for-mac",
-            "first_seen": "2026-11-28",
-            "observed_query": "mouse jiggler for mac",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/mouse-jiggler-for-mac",
-            "first_seen": "2026-12-02",
-            "observed_query": "mouse jiggler for mac",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "orizn sober",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/orizn-sober",
-            "first_seen": "2026-11-28",
-            "observed_query": "orizn sober",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/orizn-sober",
-            "first_seen": "2026-12-02",
-            "observed_query": "orizn sober",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "qovia",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/qovia",
-            "first_seen": "2026-11-28",
-            "observed_query": "qovia",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/qovia",
-            "first_seen": "2026-12-02",
-            "observed_query": "qovia",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "questry ai",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/questry-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "questry ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/questry-ai",
-            "first_seen": "2026-12-02",
-            "observed_query": "questry ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "removetext video",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/removetext-video",
-            "first_seen": "2026-11-28",
-            "observed_query": "removetext video",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/removetext-video/",
-            "first_seen": "2026-12-02",
-            "observed_query": "removetext video",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "sonicert",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/sonicert",
-            "first_seen": "2026-11-28",
-            "observed_query": "sonicert",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/sonicert/",
-            "first_seen": "2026-12-02",
-            "observed_query": "sonicert",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "tallhorn",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/tallhorn",
-            "first_seen": "2026-11-28",
-            "observed_query": "tallhorn",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/tallhorn",
-            "first_seen": "2026-12-02",
-            "observed_query": "tallhorn",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "the engine",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/the-engine",
-            "first_seen": "2026-11-28",
-            "observed_query": "the engine",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/the-engine",
-            "first_seen": "2026-12-02",
-            "observed_query": "the engine",
+            "url": "https://www.uneed.best/tool/orbyte-labs",
+            "first_seen": "2026-12-04",
+            "observed_query": "orbyte labs",
             "source_category": "saas"
           }
         ]
@@ -4093,9 +2073,9 @@
         ]
       },
       {
-        "query": "age count lab",
+        "query": "imaginode",
         "independent_websites": 2,
-        "date_span_days": 6,
+        "date_span_days": 5,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -4103,439 +2083,47 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/age-count-lab",
-            "first_seen": "2026-11-28",
-            "observed_query": "age count lab",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/age-count-lab",
-            "first_seen": "2026-12-04",
-            "observed_query": "age count lab",
+            "source_id": "openhunts-projects",
+            "website": "openhunts.com",
+            "url": "https://openhunts.com/projects/imaginode",
+            "first_seen": "2026-11-30",
+            "observed_query": "imaginode",
             "source_category": "saas"
+          },
+          {
+            "source_id": "dangai-tools",
+            "website": "dang.ai",
+            "url": "https://dang.ai/tool/imaginode",
+            "first_seen": "2026-12-05",
+            "observed_query": "imaginode",
+            "source_category": "ai"
           }
         ]
       },
       {
-        "query": "airmusic",
+        "query": "magi 2",
         "independent_websites": 2,
-        "date_span_days": 6,
+        "date_span_days": 5,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
         "three_calendar_day_peak": 1,
         "seven_calendar_day_total": 2,
         "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/airmusic",
-            "first_seen": "2026-11-28",
-            "observed_query": "airmusic",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aitoolhouse-tools",
-            "website": "aitoolhouse.com",
-            "url": "https://www.aitoolhouse.com/tools/airmusic",
-            "first_seen": "2026-12-04",
-            "observed_query": "airmusic",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "chatform",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/chatform",
-            "first_seen": "2026-11-28",
-            "observed_query": "chatform",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/chatform",
-            "first_seen": "2026-12-04",
-            "observed_query": "chatform",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "countvisits",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/countvisits",
-            "first_seen": "2026-11-28",
-            "observed_query": "countvisits",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/countvisits/",
-            "first_seen": "2026-12-04",
-            "observed_query": "countvisits",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "female archetypes quiz",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/female-archetypes-quiz",
-            "first_seen": "2026-11-28",
-            "observed_query": "female archetypes quiz",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/female-archetypes-quiz",
-            "first_seen": "2026-12-04",
-            "observed_query": "female archetypes quiz",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "jobs every hour",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/jobs-every-hour",
-            "first_seen": "2026-11-28",
-            "observed_query": "jobs every hour",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/jobs-every-hour",
-            "first_seen": "2026-12-04",
-            "observed_query": "jobs every hour",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "kerox",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/kerox",
-            "first_seen": "2026-11-28",
-            "observed_query": "kerox",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/kerox/",
-            "first_seen": "2026-12-04",
-            "observed_query": "kerox",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "magi 2 ai",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/magi-2-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "magi 2 ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/magi-2-ai/",
-            "first_seen": "2026-12-04",
-            "observed_query": "magi 2 ai",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "my faceless reels",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/my-faceless-reels",
-            "first_seen": "2026-11-28",
-            "observed_query": "my faceless reels",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/my-faceless-reels",
-            "first_seen": "2026-12-04",
-            "observed_query": "my faceless reels",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "roomdesign genius",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/roomdesign-genius",
-            "first_seen": "2026-11-28",
-            "observed_query": "roomdesign genius",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/roomdesign-genius/",
-            "first_seen": "2026-12-04",
-            "observed_query": "roomdesign genius",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "seven deadly sins test",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/seven-deadly-sins-test",
-            "first_seen": "2026-11-28",
-            "observed_query": "seven deadly sins test",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/seven-deadly-sins-test/",
-            "first_seen": "2026-12-04",
-            "observed_query": "seven deadly sins test",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "sinogate",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/sinogate",
-            "first_seen": "2026-11-28",
-            "observed_query": "sinogate",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/sinogate/",
-            "first_seen": "2026-12-04",
-            "observed_query": "sinogate",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "songhug",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/songhug",
-            "first_seen": "2026-11-28",
-            "observed_query": "songhug",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/songhug",
-            "first_seen": "2026-12-04",
-            "observed_query": "songhug",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "ticketsdata real time ticket data api",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/ticketsdata-real-time-ticket-data-api",
-            "first_seen": "2026-11-28",
-            "observed_query": "ticketsdata real time ticket data api",
-            "source_category": "ai"
-          },
           {
             "source_id": "uneed-products",
             "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/ticketsdata-real-time-ticket-data-api",
-            "first_seen": "2026-12-04",
-            "observed_query": "ticketsdata real time ticket data api",
+            "url": "https://www.uneed.best/tool/magi-2",
+            "first_seen": "2026-11-29",
+            "observed_query": "magi 2",
             "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "twistavo",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/twistavo",
-            "first_seen": "2026-11-28",
-            "observed_query": "twistavo",
-            "source_category": "ai"
           },
           {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/twistavo",
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/magi-2/",
             "first_seen": "2026-12-04",
-            "observed_query": "twistavo",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "werfie",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/werfie",
-            "first_seen": "2026-11-28",
-            "observed_query": "werfie",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/werfie",
-            "first_seen": "2026-12-04",
-            "observed_query": "werfie",
+            "observed_query": "magi 2",
             "source_category": "saas"
           }
         ]
@@ -4545,82 +2133,37 @@
     "functions": []
   },
   "group_counts": {
-    "games": 37,
-    "products": 120,
+    "games": 25,
+    "products": 49,
     "tools": 0,
     "functions": 0
   },
   "by_type": {
     "games": [
       {
-        "query": "dashz",
-        "independent_websites": 3,
-        "date_span_days": 6,
+        "query": "arclune",
+        "independent_websites": 2,
+        "date_span_days": 1,
         "priority": "medium",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
         "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
+        "seven_calendar_day_total": 2,
         "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/dashz",
-            "first_seen": "2026-11-28",
-            "observed_query": "dashz",
-            "source_category": "games"
-          },
           {
             "source_id": "y8-en",
             "website": "y8.com",
-            "url": "https://www.y8.com/studios/dashz",
-            "first_seen": "2026-11-29",
-            "observed_query": "dashz",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/dashz",
+            "url": "https://www.y8.com/games/arclune",
             "first_seen": "2026-12-04",
-            "observed_query": "dashz",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "jelly sandbox playground",
-        "independent_websites": 3,
-        "date_span_days": 4,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/jelly-sandbox-playground/",
-            "first_seen": "2026-11-28",
-            "observed_query": "jelly sandbox playground",
+            "observed_query": "arclune",
             "source_category": "games"
           },
           {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/jelly-sandbox-playground",
-            "first_seen": "2026-12-02",
-            "observed_query": "jelly sandbox playground",
-            "source_category": "games"
-          },
-          {
-            "source_id": "onlinegames-en",
-            "website": "onlinegames.io",
-            "url": "https://www.onlinegames.io/jelly-sandbox-playground/",
-            "first_seen": "2026-12-02",
-            "observed_query": "jelly sandbox playground",
+            "source_id": "gamepix-pt",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/pt/play/arclune",
+            "first_seen": "2026-12-05",
+            "observed_query": "arclune",
             "source_category": "games"
           }
         ],
@@ -4888,6 +2431,35 @@
         "cross_signal_origin": "games"
       },
       {
+        "query": "jelly sandbox playground",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "minijuegos-es",
+            "website": "minijuegos.com",
+            "url": "https://www.minijuegos.com/juego/jelly-sandbox-playground",
+            "first_seen": "2026-12-02",
+            "observed_query": "jelly sandbox playground",
+            "source_category": "games"
+          },
+          {
+            "source_id": "onlinegames-en",
+            "website": "onlinegames.io",
+            "url": "https://www.onlinegames.io/jelly-sandbox-playground/",
+            "first_seen": "2026-12-02",
+            "observed_query": "jelly sandbox playground",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
         "query": "jigsolit jigsaw solitaire",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -4911,35 +2483,6 @@
             "url": "https://www.1001games.com/think/jigsolit-jigsaw-solitaire",
             "first_seen": "2026-12-04",
             "observed_query": "jigsolit jigsaw solitaire",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "pier pressure",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/pier-pressure",
-            "first_seen": "2026-11-28",
-            "observed_query": "pier pressure",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/pier_pressure",
-            "first_seen": "2026-11-29",
-            "observed_query": "pier pressure",
             "source_category": "games"
           }
         ],
@@ -5091,35 +2634,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "voxplode destruction sim",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/voxplode%3A-destruction-sim/",
-            "first_seen": "2026-11-28",
-            "observed_query": "voxplode: destruction sim",
-            "source_category": "games"
-          },
-          {
-            "source_id": "crazygames-br",
-            "website": "crazygames.com",
-            "url": "https://www.crazygames.com/br/game/voxplode-destruction-sim",
-            "first_seen": "2026-11-29",
-            "observed_query": "voxplode destruction sim",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "winter solitaire tripeaks 2",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -5159,9 +2673,9 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "gamepix-en",
+            "source_id": "gamepix-pt",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/wizarder",
+            "url": "https://www.gamepix.com/pt/play/wizarder",
             "first_seen": "2026-12-04",
             "observed_query": "wizarder",
             "source_category": "games"
@@ -5172,35 +2686,6 @@
             "url": "https://playgama.com/game/wizarder",
             "first_seen": "2026-12-04",
             "observed_query": "wizarder",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "bell of ash",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/bell_of_ash",
-            "first_seen": "2026-11-28",
-            "observed_query": "bell of ash",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/bell-of-ash",
-            "first_seen": "2026-12-04",
-            "observed_query": "bell of ash",
             "source_category": "games"
           }
         ],
@@ -5236,9 +2721,9 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "bubble beat blast",
+        "query": "dashz",
         "independent_websites": 2,
-        "date_span_days": 3,
+        "date_span_days": 5,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -5248,75 +2733,17 @@
           {
             "source_id": "y8-en",
             "website": "y8.com",
-            "url": "https://www.y8.com/games/bubble_beat_blast",
-            "first_seen": "2026-11-28",
-            "observed_query": "bubble beat blast",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/bubble-beat-blast",
-            "first_seen": "2026-12-01",
-            "observed_query": "bubble beat blast",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "continental order",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/continental-order",
-            "first_seen": "2026-11-28",
-            "observed_query": "continental order",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/continental_order",
-            "first_seen": "2026-12-02",
-            "observed_query": "continental order",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "dig to space",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/dig-to-space",
-            "first_seen": "2026-11-28",
-            "observed_query": "dig to space",
+            "url": "https://www.y8.com/studios/dashz",
+            "first_seen": "2026-11-29",
+            "observed_query": "dashz",
             "source_category": "games"
           },
           {
             "source_id": "playgama-en",
             "website": "playgama.com",
-            "url": "https://playgama.com/game/dig-to-space",
+            "url": "https://playgama.com/game/dashz",
             "first_seen": "2026-12-04",
-            "observed_query": "dig to space",
+            "observed_query": "dashz",
             "source_category": "games"
           }
         ],
@@ -5352,9 +2779,9 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "funny rescue survivor",
+        "query": "drift courier",
         "independent_websites": 2,
-        "date_span_days": 6,
+        "date_span_days": 3,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -5362,77 +2789,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/funny-rescue-survivor",
-            "first_seen": "2026-11-28",
-            "observed_query": "funny rescue survivor",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/funny_rescue_survivor",
-            "first_seen": "2026-12-04",
-            "observed_query": "funny rescue survivor",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "how hungry",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/how_hungry_",
-            "first_seen": "2026-11-28",
-            "observed_query": "how hungry",
-            "source_category": "games"
-          },
-          {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/how-hungry",
-            "first_seen": "2026-12-04",
-            "observed_query": "how hungry",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "meowteor",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/meowteor",
-            "first_seen": "2026-11-28",
-            "observed_query": "meowteor",
+            "source_id": "playgama-en",
+            "website": "playgama.com",
+            "url": "https://playgama.com/game/drift-courier",
+            "first_seen": "2026-12-02",
+            "observed_query": "drift courier",
             "source_category": "games"
           },
           {
             "source_id": "gamepix-pt",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/meowteor",
-            "first_seen": "2026-12-04",
-            "observed_query": "meowteor",
+            "url": "https://www.gamepix.com/pt/play/drift-courier",
+            "first_seen": "2026-12-05",
+            "observed_query": "drift courier",
             "source_category": "games"
           }
         ],
@@ -5468,122 +2837,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "prism force",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/prism_force",
-            "first_seen": "2026-11-28",
-            "observed_query": "prism force",
-            "source_category": "games"
-          },
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/prism-force",
-            "first_seen": "2026-12-02",
-            "observed_query": "prism force",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "screwdriver 3d build the gadget",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/screwdriver-3d%3A-build-the-gadget/",
-            "first_seen": "2026-11-28",
-            "observed_query": "screwdriver 3d: build the gadget",
-            "source_category": "games"
-          },
-          {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/screwdriver-3d-build-the-gadget",
-            "first_seen": "2026-12-04",
-            "observed_query": "screwdriver 3d build the gadget",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "stick arsenal",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/stick-arsenal",
-            "first_seen": "2026-11-28",
-            "observed_query": "stick arsenal",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/stick-arsenal",
-            "first_seen": "2026-12-04",
-            "observed_query": "stick arsenal",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "survival",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "silvergames-en",
-            "website": "silvergames.com",
-            "url": "https://www.silvergames.com/en/t/survival",
-            "first_seen": "2026-11-28",
-            "observed_query": "survival",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/2000-survival",
-            "first_seen": "2026-12-04",
-            "observed_query": "survival",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "warlord",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -5607,35 +2860,6 @@
             "url": "https://www.minijuegos.com/juego/warlord",
             "first_seen": "2026-12-04",
             "observed_query": "warlord",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "zombie army rush",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/zombie-army-rush",
-            "first_seen": "2026-11-28",
-            "observed_query": "zombie army rush",
-            "source_category": "games"
-          },
-          {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/zombie-army-rush",
-            "first_seen": "2026-12-01",
-            "observed_query": "zombie army rush",
             "source_category": "games"
           }
         ],
@@ -5689,37 +2913,37 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "magicvio",
+        "query": "bifura",
         "independent_websites": 3,
-        "date_span_days": 2,
+        "date_span_days": 1,
         "priority": "high",
         "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
+        "same_calendar_day_peak": 2,
         "three_calendar_day_peak": 3,
         "seven_calendar_day_total": 3,
         "evidence": [
           {
-            "source_id": "saascity-products",
-            "website": "saascity.io",
-            "url": "https://saascity.io/live/magicvio",
-            "first_seen": "2026-11-28",
-            "observed_query": "magicvio",
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/bifura",
+            "first_seen": "2026-12-04",
+            "observed_query": "bifura",
             "source_category": "saas"
           },
           {
             "source_id": "uneed-products",
             "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/magicvio",
-            "first_seen": "2026-11-29",
-            "observed_query": "magicvio",
+            "url": "https://www.uneed.best/tool/bifura",
+            "first_seen": "2026-12-04",
+            "observed_query": "bifura",
             "source_category": "saas"
           },
           {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/magicvio",
-            "first_seen": "2026-11-30",
-            "observed_query": "magicvio",
+            "source_id": "fridayhunt-projects",
+            "website": "fridayhunt.com",
+            "url": "https://fridayhunt.com/projects/bifura",
+            "first_seen": "2026-12-05",
+            "observed_query": "bifura",
             "source_category": "saas"
           }
         ],
@@ -5763,43 +2987,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "free bracket generator",
-        "independent_websites": 3,
-        "date_span_days": 3,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/free-bracket-generator",
-            "first_seen": "2026-11-28",
-            "observed_query": "free bracket generator",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/free-bracket-generator",
-            "first_seen": "2026-11-29",
-            "observed_query": "free bracket generator",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/free-bracket-generator",
-            "first_seen": "2026-12-01",
-            "observed_query": "free bracket generator",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "am i posted awdtsg and tea checker",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -5823,35 +3010,6 @@
             "url": "https://saascity.io/live/am-i-posted---awdtsg-and-tea-checker",
             "first_seen": "2026-12-02",
             "observed_query": "am i posted awdtsg and tea checker",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "bifura",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saasworthy-products",
-            "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/bifura",
-            "first_seen": "2026-12-04",
-            "observed_query": "bifura",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/bifura",
-            "first_seen": "2026-12-04",
-            "observed_query": "bifura",
             "source_category": "saas"
           }
         ],
@@ -5910,6 +3068,35 @@
             "url": "https://smollaunch.com/products/fluently-ai-language-tutor",
             "first_seen": "2026-12-01",
             "observed_query": "fluently ai language tutor",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "free bracket generator",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/free-bracket-generator",
+            "first_seen": "2026-11-29",
+            "observed_query": "free bracket generator",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/free-bracket-generator",
+            "first_seen": "2026-12-01",
+            "observed_query": "free bracket generator",
             "source_category": "saas"
           }
         ],
@@ -6032,6 +3219,35 @@
         "cross_signal_origin": "products"
       },
       {
+        "query": "magicvio",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/magicvio",
+            "first_seen": "2026-11-29",
+            "observed_query": "magicvio",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "openhunts-projects",
+            "website": "openhunts.com",
+            "url": "https://openhunts.com/projects/magicvio",
+            "first_seen": "2026-11-30",
+            "observed_query": "magicvio",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
         "query": "mateflow",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -6055,93 +3271,6 @@
             "url": "https://www.uneed.best/tool/mateflow",
             "first_seen": "2026-12-01",
             "observed_query": "mateflow",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "ninni tales",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/ninni-tales",
-            "first_seen": "2026-11-28",
-            "observed_query": "ninni tales",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/ninni-tales",
-            "first_seen": "2026-11-29",
-            "observed_query": "ninni tales",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "oldphotolive ai",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "indietools-products",
-            "website": "indietools.app",
-            "url": "https://www.indietools.app/products/oldphotolive-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "oldphotolive ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/oldphotolive-ai/",
-            "first_seen": "2026-11-29",
-            "observed_query": "oldphotolive ai",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "operato ai",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "saascity-products",
-            "website": "saascity.io",
-            "url": "https://saascity.io/live/operato-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "operato ai",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/operato-ai",
-            "first_seen": "2026-11-29",
-            "observed_query": "operato ai",
             "source_category": "saas"
           }
         ],
@@ -6380,64 +3509,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "makefont",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/makefont",
-            "first_seen": "2026-11-28",
-            "observed_query": "makefont",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/makefont/",
-            "first_seen": "2026-12-01",
-            "observed_query": "makefont",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "mouse jiggler for mac",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mouse-jiggler-for-mac",
-            "first_seen": "2026-11-28",
-            "observed_query": "mouse jiggler for mac",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/mouse-jiggler-for-mac",
-            "first_seen": "2026-12-02",
-            "observed_query": "mouse jiggler for mac",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "orbyte labs",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -6461,35 +3532,6 @@
             "url": "https://www.uneed.best/tool/orbyte-labs",
             "first_seen": "2026-12-04",
             "observed_query": "orbyte labs",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "orizn sober",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/orizn-sober",
-            "first_seen": "2026-11-28",
-            "observed_query": "orizn sober",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/orizn-sober",
-            "first_seen": "2026-12-02",
-            "observed_query": "orizn sober",
             "source_category": "saas"
           }
         ],
@@ -6554,238 +3596,6 @@
           }
         ],
         "cross_signal_origin": "products"
-      },
-      {
-        "query": "manga generator",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/manga-generator",
-            "first_seen": "2026-11-28",
-            "observed_query": "manga generator",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aiagentstore-agents",
-            "website": "aiagentstore.ai",
-            "url": "https://aiagentstore.ai/get-ai-agent/manga-generator",
-            "first_seen": "2026-11-29",
-            "observed_query": "manga generator",
-            "source_category": "ai"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "pingcode ai",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/pingcode-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "pingcode ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "toolveyor-tools",
-            "website": "toolveyor.com",
-            "url": "https://toolveyor.com/pingcode-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "pingcode ai",
-            "source_category": "ai"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "yoairap",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/yoairap",
-            "first_seen": "2026-11-28",
-            "observed_query": "yoairap",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "toolveyor-tools",
-            "website": "toolveyor.com",
-            "url": "https://toolveyor.com/yoairap",
-            "first_seen": "2026-11-28",
-            "observed_query": "yoairap",
-            "source_category": "ai"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "airmusic",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/airmusic",
-            "first_seen": "2026-11-28",
-            "observed_query": "airmusic",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aitoolhouse-tools",
-            "website": "aitoolhouse.com",
-            "url": "https://www.aitoolhouse.com/tools/airmusic",
-            "first_seen": "2026-12-04",
-            "observed_query": "airmusic",
-            "source_category": "ai"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "devin desktop",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "toolveyor-tools",
-            "website": "toolveyor.com",
-            "url": "https://toolveyor.com/devin-desktop",
-            "first_seen": "2026-11-28",
-            "observed_query": "devin desktop",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "futurepedia-tools",
-            "website": "futurepedia.io",
-            "url": "https://www.futurepedia.io/tool/devin-desktop",
-            "first_seen": "2026-12-02",
-            "observed_query": "devin desktop",
-            "source_category": "ai"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "gendia",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/gendia",
-            "first_seen": "2026-11-28",
-            "observed_query": "gendia",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aitoolsdirectory-tools",
-            "website": "aitoolsdirectory.com",
-            "url": "https://aitoolsdirectory.com/tool/gendia",
-            "first_seen": "2026-12-02",
-            "observed_query": "gendia",
-            "source_category": "ai"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "lanesra ai",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/lanesra-ai",
-            "first_seen": "2026-11-28",
-            "observed_query": "lanesra ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/lanesra-ai",
-            "first_seen": "2026-12-01",
-            "observed_query": "lanesra ai",
-            "source_category": "ai"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "lovspark",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "aitoolboard-tools",
-            "website": "aitoolboard.com",
-            "url": "https://aitoolboard.com/tools/lovspark",
-            "first_seen": "2026-11-28",
-            "observed_query": "lovspark",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/lovspark",
-            "first_seen": "2026-12-04",
-            "observed_query": "lovspark",
-            "source_category": "ai"
-          }
-        ],
-        "cross_signal_origin": "products"
       }
     ],
     "calculators": [],
@@ -6794,17 +3604,17 @@
     "brazil": []
   },
   "by_type_counts": {
-    "games": 37,
-    "saas": 29,
-    "ai": 9,
+    "games": 25,
+    "saas": 23,
+    "ai": 1,
     "calculators": 0,
     "files": 0,
     "developer": 0,
     "brazil": 0
   },
-  "delta_ledger_count": 13944,
+  "delta_ledger_count": 11078,
   "delta_ledger_limit": 30000,
-  "generated_at": "2026-12-04T21:44:06.929312+08:00",
+  "generated_at": "2026-12-05T06:08:48.645706+08:00",
   "coverage": {
     "games": {
       "configured_sources": 33,
@@ -6814,8 +3624,8 @@
       "baselines": 0,
       "delta_scans": 29,
       "failed": 4,
-      "new_urls": 435,
-      "over_scan_cap": 16,
+      "new_urls": 224,
+      "over_scan_cap": 26,
       "failed_sources": [
         {
           "source_id": "gamesgames-en",
@@ -6840,15 +3650,15 @@
       "configured_domains": 20,
       "reported": 20,
       "successful": 19,
-      "baselines": 1,
-      "delta_scans": 18,
+      "baselines": 0,
+      "delta_scans": 19,
       "failed": 1,
-      "new_urls": 363,
-      "over_scan_cap": 79,
+      "new_urls": 29,
+      "over_scan_cap": 0,
       "failed_sources": [
         {
           "source_id": "fazier-launches",
-          "error": "TimeoutError: The read operation timed out"
+          "error": "ParseError: no element found: line 53478, column 52"
         }
       ]
     },
@@ -6860,7 +3670,7 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 62,
+      "new_urls": 32,
       "over_scan_cap": 0,
       "failed_sources": []
     },
@@ -6889,7 +3699,7 @@
       "baselines": 0,
       "delta_scans": 18,
       "failed": 2,
-      "new_urls": 2,
+      "new_urls": 0,
       "over_scan_cap": 0,
       "failed_sources": [
         {
@@ -6906,25 +3716,35 @@
       "configured_sources": 17,
       "configured_domains": 15,
       "reported": 17,
-      "successful": 17,
+      "successful": 16,
       "baselines": 0,
-      "delta_scans": 17,
-      "failed": 0,
-      "new_urls": 754,
-      "over_scan_cap": 551,
-      "failed_sources": []
+      "delta_scans": 16,
+      "failed": 1,
+      "new_urls": 131,
+      "over_scan_cap": 0,
+      "failed_sources": [
+        {
+          "source_id": "pipedream-actions",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable"
+        }
+      ]
     },
     "brazil": {
       "configured_sources": 10,
       "configured_domains": 10,
       "reported": 10,
-      "successful": 10,
+      "successful": 9,
       "baselines": 0,
-      "delta_scans": 10,
-      "failed": 0,
-      "new_urls": 2,
+      "delta_scans": 9,
+      "failed": 1,
+      "new_urls": 0,
       "over_scan_cap": 0,
-      "failed_sources": []
+      "failed_sources": [
+        {
+          "source_id": "devdata4-br",
+          "error": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      ]
     }
   }
 }
