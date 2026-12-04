@@ -25,16 +25,36 @@
         "image"
       ],
       "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+    },
+    {
+      "generated_at": "2026-12-04T14:41:02.579505+00:00",
+      "local_generated_at": "2026-12-04T22:41:02.579505+08:00",
+      "start_index": 53,
+      "seed_indices": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "seed_batch": [
+        "flux",
+        "ai",
+        "gumroad",
+        "steam",
+        "game"
+      ],
+      "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
     }
   ],
   "scanned_seeds": [],
   "discoveries": [],
-  "updated_at": "2026-12-04T03:04:39.874493+00:00",
+  "updated_at": "2026-12-04T14:41:02.579505+00:00",
   "scanned_seed_count": 0,
   "batch_count": 0,
-  "attempted_seed_count": 5,
+  "attempted_seed_count": 10,
   "complete_20_seeds": false,
   "complete_daily_target": false,
   "completion_pct": 0.0,
-  "failed_seed_count": 5
+  "failed_seed_count": 10
 }

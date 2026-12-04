@@ -1,39 +1,39 @@
 # New Keyword Opportunity Ledger (V3)
 
-- Updated (UTC): 2026-12-04T03:05:21.153670+00:00
-- Historical candidates: 8628
-- Newly recorded from pending: 62
+- Updated (UTC): 2026-12-04T14:41:14.190464+00:00
+- Historical candidates: 8684
+- Newly recorded from pending: 56
 - Awaiting 7/14/30-day evidence review: 8009
 - WARNING: Trending queries are not verified buyer demand, paid sales, or ranking opportunities.
 - This report does NOT confirm the 24h/72h trends or SERP window; those require dated external evidence.
 
 ## Recent tracked queries (not build recommendations)
 
-- antonio banderas [MX] — discovered — first 2026-12-03, last 2026-12-03
-- beach hazards statement [US] — discovered — first 2026-12-03, last 2026-12-03
-- bet winnings calculator [Global] — discovered — first 2026-12-03, last 2026-12-03
-- bet365 🇬🇧 www.smarterbettingapp.com [Global] — discovered — first 2026-12-03, last 2026-12-03
-- betting tips 🇬🇧 www.smarterbettingapp.com [Global] — discovered — first 2026-12-03, last 2026-12-03
-- black mirror [US] — discovered — first 2026-12-03, last 2026-12-03
-- boletos joji [MX] — discovered — first 2026-12-03, last 2026-12-03
-- bonoloto 3 diciembre 2026 [ES] — discovered — first 2026-12-03, last 2026-12-03
-- brio builder activity set [Global] — discovered — first 2026-12-03, last 2026-12-03
-- brio builder byggesett [Global] — discovered — first 2026-12-03, last 2026-12-03
-- brio builder starter set [Global] — discovered — first 2026-12-03, last 2026-12-03
-- brio builder startsæt [Global] — discovered — first 2026-12-03, last 2026-12-03
-- brio builder volvo [Global] — discovered — first 2026-12-03, last 2026-12-03
-- celso portiolli [BR] — discovered — first 2026-12-03, last 2026-12-03
-- censura [BR] — discovered — first 2026-12-03, last 2026-12-03
-- chloe burrows love island [GB] — discovered — first 2026-12-03, last 2026-12-03
-- claire sweeney partner [GB] — discovered — first 2026-12-03, last 2026-12-03
-- delta air lines route cuts [US] — discovered — first 2026-12-03, last 2026-12-03
-- dira paes [BR] — discovered — first 2026-12-03, last 2026-12-03
-- doj dismisses minnesota protester cases [US] — discovered — first 2026-12-03, last 2026-12-03
-- each way bet calculator william hill [Global] — discovered — first 2026-12-03, last 2026-12-03
-- edad marc marquez [ES] — discovered — first 2026-12-03, last 2026-12-03
-- emile smith rowe [GB] — discovered — first 2026-12-03, last 2026-12-03
-- emmanuel macron [GB] — discovered — first 2026-12-03, last 2026-12-03
-- enigmatico [BR] — discovered — first 2026-12-03, last 2026-12-03
+- 4 de dezembro [BR] — discovered — first 2026-12-04, last 2026-12-04
+- abu dhabi gp 2026 driver ban [GB] — discovered — first 2026-12-04, last 2026-12-04
+- acusación [ES] — discovered — first 2026-12-04, last 2026-12-04
+- alaves vs espanyol [MX] — discovered — first 2026-12-04, last 2026-12-04
+- andre jardine [MX] — discovered — first 2026-12-04, last 2026-12-04
+- apple [MX] — discovered — first 2026-12-04, last 2026-12-04
+- arresto [MX] — discovered — first 2026-12-04, last 2026-12-04
+- aryna sabalenka [US] — discovered — first 2026-12-04, last 2026-12-04
+- atlanta weather [US] — discovered — first 2026-12-04, last 2026-12-04
+- bad bunny [GB] — discovered — first 2026-12-04, last 2026-12-04
+- becas aprovechamiento académico [MX] — discovered — first 2026-12-04, last 2026-12-04
+- bernard arnault [ES] — discovered — first 2026-12-04, last 2026-12-04
+- best uk secondary schools [GB] — discovered — first 2026-12-04, last 2026-12-04
+- boston red sox [US] — discovered — first 2026-12-04, last 2026-12-04
+- boston red sox 2027 schedule [US] — discovered — first 2026-12-04, last 2026-12-04
+- boston red sox schedule [US] — discovered — first 2026-12-04, last 2026-12-04
+- clima tijuana [MX] — discovered — first 2026-12-04, last 2026-12-04
+- deolane bezerra [BR] — discovered — first 2026-12-04, last 2026-12-04
+- dispatch [GB] — discovered — first 2026-12-04, last 2026-12-04
+- don toliver nitrous album [GB] — discovered — first 2026-12-04, last 2026-12-04
+- el lunes 7 de diciembre es festivo en toda españa [ES] — discovered — first 2026-12-04, last 2026-12-04
+- fc tokyo [MX] — discovered — first 2026-12-04, last 2026-12-04
+- frente frío [MX] — discovered — first 2026-12-04, last 2026-12-04
+- jorge álvarez máynez [MX] — discovered — first 2026-12-04, last 2026-12-04
+- josé mourinho [ES] — discovered — first 2026-12-04, last 2026-12-04
 
 ## Due for follow-up
 
