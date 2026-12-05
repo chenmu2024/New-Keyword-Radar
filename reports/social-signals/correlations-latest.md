@@ -1,20 +1,28 @@
 # V4 exact query × social-source linkage
 
-- Generated: 2026-12-05T04:20:22.912478+00:00
-- Source last updated: 2026-12-05T04:20:22.912478+00:00
-- Trends archive: 2026-12-05 (None/None; complete=False)
-- Eligible multiword rising queries: 0
-- Cross-source matches within 72h review window: 0
-- Social current-run links: 56, prior recent sightings: 172
-- Search archives examined: none
-- Direct-post question-derived QUERY HYPOTHESES: 1
+- Generated: 2026-12-05T16:20:43.193505+00:00
+- Source last updated: 2026-12-05T16:20:43.193505+00:00
+- Trends archive: 2026-12-05 (74/74; complete=True)
+- Eligible multiword rising queries: 490
+- Cross-source matches within 72h review window: 1
+- Social current-run links: 61, prior recent sightings: 148
+- Search archives examined: 2026-12-05
+- Direct-post question-derived QUERY HYPOTHESES: 2
 - Direct-post author self-reported payments (NOT processor verified): 1
 - Both question-derived hypotheses and phrase matches are research leads ONLY; no SEO volume, demand, or payment is verified.
 
-No reliable full-query cross-source overlap found in this scan.
+## iron man game
+
+- Relative Trends rising value: 1950.0 (NOT Volume)
+- Distinct matched platforms: 1
+- Direct public-post question hints: 1
+- bluesky: https://bsky.app/profile/gundroog.bsky.social/post/3n3tamz2qjc2n (direct_public_post)
 
 ## Original public-post question hints (NOT validated search keywords)
 
+- Proposed query: **jpg png webp and heic with fast high quality output and**
+  - Original public post: https://mastodon.social/@digitoly/117732410525364575
+  - Status: unverified_question_hint (not measured Volume/KD, no payment confirmation)
 - Proposed query: **jpg png webp and heic with high quality output and total**
   - Original public post: https://mastodon.social/@digitoly/117726748151064207
   - Status: unverified_question_hint (not measured Volume/KD, no payment confirmation)
