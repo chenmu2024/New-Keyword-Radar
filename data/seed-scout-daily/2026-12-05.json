@@ -1,0 +1,40 @@
+{
+  "local_date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "target_seed_count": 74,
+  "batches": [],
+  "errors": [
+    {
+      "generated_at": "2026-12-05T00:52:30.869942+00:00",
+      "local_generated_at": "2026-12-05T08:52:30.869942+08:00",
+      "start_index": 55,
+      "seed_indices": [
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "seed_batch": [
+        "gumroad",
+        "steam",
+        "game",
+        "poki",
+        "slope game"
+      ],
+      "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+    }
+  ],
+  "scanned_seeds": [],
+  "discoveries": [],
+  "updated_at": "2026-12-05T00:52:30.869942+00:00",
+  "scanned_seed_count": 0,
+  "batch_count": 0,
+  "attempted_seed_count": 5,
+  "complete_20_seeds": false,
+  "complete_daily_target": false,
+  "completion_pct": 0.0,
+  "failed_seed_count": 5
+}
