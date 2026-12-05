@@ -1,38 +1,38 @@
 # Sitemap delta research — 2026-12-05
 
-Cross-site signature ledger: 11078/30000 last-seven-day URL proof records; 415 new light-weight proofs; 0 still omitted by per-source safety limit.
+Cross-site signature ledger: 11537/30000 last-seven-day URL proof records; 459 new light-weight proofs; 0 still omitted by per-source safety limit.
 Unverified leads only. Baseline URL snapshots are NOT discoveries.
-Sources succeeded: 125/135; new URLs: 416; candidate URL leads: 389; first-time keyword/geo research leads: 379; reappeared URLs: 4; retained queue: 12000. Neither URL changes nor leads establish search demand.
+Sources succeeded: 127/135; new URLs: 464; candidate URL leads: 338; first-time keyword/geo research leads: 313; reappeared URLs: 4; retained queue: 12000. Neither URL changes nor leads establish search demand.
 
 ## Sources
 
-- crazygames-en: delta; 0 new URLs; 5664 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- crazygames-en: delta; 1 new URLs; 5665 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - crazygames-br: delta; 0 new URLs; 5664 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - crazygames-es: delta; 0 new URLs; 5664 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- gamepix-en: delta; 146 new URLs; 22663 pages; removed 11; reappeared 0; candidate scan cap skipped 26
-- gamepix-pt: delta; 76 new URLs; 22739 pages; removed 0; reappeared 3; candidate scan cap skipped 0
+- gamepix-en: delta; 0 new URLs; 22663 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- gamepix-pt: delta; 0 new URLs; 22739 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - minijuegos-es: delta; 0 new URLs; 27687 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - friv-en: delta; 0 new URLs; 1183 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - calculator-soup: delta; 0 new URLs; 508 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- vercel-product-watch: delta; 2 new URLs; 2817 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- vercel-product-watch: delta; 5 new URLs; 2822 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - n8n-workflows: delta; 0 new URLs; 13881 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- railway-templates: delta; 4 new URLs; 8451 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- railway-changelog: delta; 0 new URLs; 318 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- apify-actors-a: delta; 9 new URLs; 6000 pages; removed 21; reappeared 0; candidate scan cap skipped 0
-- apify-actors-z: delta; 114 new URLs; 6411 pages; removed 131; reappeared 0; candidate scan cap skipped 0
+- railway-templates: delta; 9 new URLs; 8443 pages; removed 18; reappeared 1; candidate scan cap skipped 0
+- railway-changelog: delta; 1 new URLs; 319 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- apify-actors-a: delta; 0 new URLs; 6000 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- apify-actors-z: delta; 0 new URLs; 6411 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - futurepedia-tools: delta; 0 new URLs; 2509 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - netlify-product-watch: delta; 0 new URLs; 800 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - onlinetools-br: delta; 0 new URLs; 145 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - producthunt-products: delta; 0 new URLs; 22225 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- y8-en: delta; 0 new URLs; 32805 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- y8-en: delta; 55 new URLs; 32858 pages; removed 2; reappeared 0; candidate scan cap skipped 0
 - silvergames-en: delta; 0 new URLs; 7508 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - kizi-en: delta; 0 new URLs; 6030 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - onlinegames-en: delta; 0 new URLs; 1316 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- playgama-en: delta; 0 new URLs; 1858 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- playgama-en: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; ValueError: Response exceeds size limit
 - gamearter-en: delta; 0 new URLs; 2362 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- gamesgames-en: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 403: Forbidden
-- agame-en: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 403: Forbidden
-- armorgames-en: delta; 1 new URLs; 4378 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- gamesgames-en: delta; 0 new URLs; 3835 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- agame-en: delta; 0 new URLs; 3798 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- armorgames-en: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 403: Forbidden
 - famobi-en: delta; 0 new URLs; 0 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamezop-en: delta; 0 new URLs; 268 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - bgames-en: delta; 0 new URLs; 4547 pages; removed 0; reappeared 0; candidate scan cap skipped 0
@@ -41,13 +41,13 @@ Sources succeeded: 125/135; new URLs: 416; candidate URL leads: 389; first-time 
 - gamenora-en: delta; 0 new URLs; 3726 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - 1001games-en: delta; 0 new URLs; 2441 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - toolify-products: delta; 0 new URLs; 2000 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- futuretools-products: delta; 4 new URLs; 4667 pages; removed 20; reappeared 0; candidate scan cap skipped 0
-- uneed-products: delta; 1 new URLs; 12250 pages; removed 1; reappeared 0; candidate scan cap skipped 0
-- poki-en: delta; 0 new URLs; 1528 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- gamedistribution-games: delta; 0 new URLs; 31066 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- futuretools-products: delta; 0 new URLs; 4667 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- uneed-products: delta; 42 new URLs; 12285 pages; removed 9; reappeared 2; candidate scan cap skipped 0
+- poki-en: delta; 1 new URLs; 1529 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- gamedistribution-games: delta; 1 new URLs; 31067 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamepost-games: delta; 0 new URLs; 12229 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- devhunt-tools: delta; 0 new URLs; 7281 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- fazier-launches: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; ParseError: no element found: line 53478, column 52
+- devhunt-tools: delta; 25 new URLs; 7276 pages; removed 30; reappeared 0; candidate scan cap skipped 0
+- fazier-launches: delta; 241 new URLs; 11102 pages; removed 0; reappeared 0; candidate scan cap skipped 121
 - aiapps-tools: delta; 0 new URLs; 2093 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - findmyaitool-tools: delta; 0 new URLs; 500 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - aixploria-tools: delta; 0 new URLs; 31 pages; removed 0; reappeared 0; candidate scan cap skipped 0
@@ -60,41 +60,41 @@ Sources succeeded: 125/135; new URLs: 416; candidate URL leads: 389; first-time 
 - sejda-tools: delta; 0 new URLs; 50 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - ilovepdf-tools: delta; 0 new URLs; 66 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamesnacks-en: delta; 0 new URLs; 480 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- girlsgogames-en: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 403: Forbidden
-- cokogames-es: delta; 1 new URLs; 2366 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- girlsgogames-en: delta; 0 new URLs; 4570 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- cokogames-es: delta; 0 new URLs; 2366 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - jogos360-br: delta; 0 new URLs; 2137 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - yiv-games: delta; 0 new URLs; 5633 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamegame-en: delta; 0 new URLs; 1883 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - gamesfrog-en: delta; 0 new URLs; 5000 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - saasworthy-products: delta; 0 new URLs; 25449 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- startupstash-tools: delta; 0 new URLs; 1000 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- microlaunch-products: delta; 4 new URLs; 6130 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- startupstash-tools: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 403: Forbidden
+- microlaunch-products: delta; 3 new URLs; 6133 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - smollaunch-products: delta; 0 new URLs; 2589 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - startupsfyi-products: delta; 0 new URLs; 1180 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - openhunts-projects: delta; 0 new URLs; 4172 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- toolfound-products: delta; 1 new URLs; 223 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- indieneed-products: delta; 0 new URLs; 1028 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- toolfound-products: delta; 0 new URLs; 223 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- indieneed-products: delta; 12 new URLs; 1040 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - indietools-products: delta; 0 new URLs; 200 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- startupbase-products: delta; 0 new URLs; 5167 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- pitchwall-products: delta; 0 new URLs; 500 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- saascity-products: delta; 2 new URLs; 794 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- fridayhunt-projects: delta; 11 new URLs; 368 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- productperch-products: delta; 6 new URLs; 1394 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- launchscaler-products: delta; 0 new URLs; 53 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- aitoolsdirectory-tools: delta; 0 new URLs; 775 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- aitoolnet-tools: delta; 0 new URLs; 23390 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- aitoptools-tools: delta; 0 new URLs; 11302 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- startupbase-products: delta; 22 new URLs; 5189 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- pitchwall-products: delta; 14 new URLs; 500 pages; removed 14; reappeared 0; candidate scan cap skipped 0
+- saascity-products: delta; 0 new URLs; 794 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- fridayhunt-projects: delta; 0 new URLs; 368 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- productperch-products: delta; 12 new URLs; 1406 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- launchscaler-products: delta; 2 new URLs; 54 pages; removed 1; reappeared 0; candidate scan cap skipped 0
+- aitoolsdirectory-tools: delta; 1 new URLs; 776 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- aitoolnet-tools: delta; 3 new URLs; 23393 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- aitoptools-tools: delta; 1 new URLs; 11303 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - aitoolsinc-tools: delta; 0 new URLs; 2739 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - aiagentslist-agents: delta; 0 new URLs; 597 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - aiforwork-tools: delta; 0 new URLs; 10 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - aitoolhouse-tools: delta; 0 new URLs; 3878 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- nextool-tools: delta; 0 new URLs; 1000 pages; removed 1; reappeared 1; candidate scan cap skipped 0
+- nextool-tools: delta; 1 new URLs; 1000 pages; removed 2; reappeared 1; candidate scan cap skipped 0
 - aitoolboard-tools: delta; 0 new URLs; 8494 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- aiagentstore-agents: delta; 0 new URLs; 2049 pages; removed 1; reappeared 0; candidate scan cap skipped 0
-- dangai-tools: delta; 25 new URLs; 8051 pages; removed 1; reappeared 0; candidate scan cap skipped 0
+- aiagentstore-agents: delta; 0 new URLs; 2028 pages; removed 21; reappeared 0; candidate scan cap skipped 0
+- dangai-tools: delta; 9 new URLs; 8046 pages; removed 14; reappeared 0; candidate scan cap skipped 0
 - opentools-tools: delta; 0 new URLs; 6604 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - toolworthy-ai-tools: delta; 0 new URLs; 861 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- tooldirectory-ai-tools: delta; 7 new URLs; 2561 pages; removed 39; reappeared 0; candidate scan cap skipped 0
+- tooldirectory-ai-tools: delta; 1 new URLs; 2562 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - toolveyor-tools: delta; 0 new URLs; 1965 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - inchcalculator-tools: delta; 0 new URLs; 144 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - calculla-calculators: delta; 0 new URLs; 1533 pages; removed 0; reappeared 0; candidate scan cap skipped 0
@@ -118,7 +118,7 @@ Sources succeeded: 125/135; new URLs: 416; candidate URL leads: 389; first-time 
 - convertfiles-tools: delta; 0 new URLs; 20760 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - resizepixel-tools: delta; 0 new URLs; 49 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - pixlr-tools: delta; 0 new URLs; 138 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- fotor-features: delta; 0 new URLs; 2295 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- fotor-features: delta; 1 new URLs; 2296 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - redketchup-tools: delta; 0 new URLs; 13 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - pdfcandy-tools: delta; 0 new URLs; 125 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - iloveimg-tools: delta; 0 new URLs; 43 pages; removed 0; reappeared 0; candidate scan cap skipped 0
@@ -127,16 +127,16 @@ Sources succeeded: 125/135; new URLs: 416; candidate URL leads: 389; first-time 
 - pipedream-actions: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 503: Service Unavailable
 - ifttt-services: delta; 0 new URLs; 0 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - activepieces-pieces: delta; 0 new URLs; 3776 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- trigger-product: delta; 1 new URLs; 244 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- planetscale-changelog: delta; 0 new URLs; 409 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- trigger-product: delta; 0 new URLs; 244 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- planetscale-changelog: delta; 1 new URLs; 410 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - neon-product: delta; 0 new URLs; 0 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- modal-changelog: delta; 1 new URLs; 203 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- replicate-models: delta; 0 new URLs; 6150 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- modal-changelog: delta; 0 new URLs; 203 pages; removed 0; reappeared 0; candidate scan cap skipped 0
+- replicate-models: delta; 0 new URLs; 6139 pages; removed 11; reappeared 0; candidate scan cap skipped 0
 - invertexto-br: delta; 0 new URLs; 161 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - 4devs-br: delta; 0 new URLs; 128 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - freedevs-br: delta; 0 new URLs; 67 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - pradev-br: delta; 0 new URLs; 187 pages; removed 0; reappeared 0; candidate scan cap skipped 0
-- devdata4-br: error; 0 new URLs; ? pages; removed ?; reappeared ?; candidate scan cap skipped ?; HTTPError: HTTP Error 429: Too Many Requests
+- devdata4-br: delta; 0 new URLs; 261 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - ferramentasdodia-br: delta; 0 new URLs; 133 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - rankbox-br: delta; 0 new URLs; 13 pages; removed 0; reappeared 0; candidate scan cap skipped 0
 - tautil-br: delta; 0 new URLs; 23 pages; removed 0; reappeared 0; candidate scan cap skipped 0
@@ -144,65 +144,65 @@ Sources succeeded: 125/135; new URLs: 416; candidate URL leads: 389; first-time 
 
 ## New URL leads (not proven new keywords)
 
-- [cat simulator pet life](https://www.gamepix.com/play/cat-simulator-pet-life) — gamepix-en / US
-- [lantern peaks](https://www.gamepix.com/play/lantern-peaks) — gamepix-en / US
-- [falafel flip](https://www.gamepix.com/play/falafel-flip) — gamepix-en / US
-- [cute screw craft](https://www.gamepix.com/play/cute-screw-craft) — gamepix-en / US
-- [slope goal 3d](https://www.gamepix.com/play/slope-goal-3d) — gamepix-en / US
-- [hide sweep](https://www.gamepix.com/play/hide-sweep) — gamepix-en / US
-- [neon serpent portal run](https://www.gamepix.com/play/neon-serpent-portal-run) — gamepix-en / US
-- [hexa sort pastel zen 3d](https://www.gamepix.com/play/hexa-sort-pastel-zen-3d) — gamepix-en / US
-- [shelf hustle](https://www.gamepix.com/play/shelf-hustle) — gamepix-en / US
-- [highway rush traffic racer](https://www.gamepix.com/play/highway-rush-traffic-racer) — gamepix-en / US
-- [flappy rocket](https://www.gamepix.com/play/flappy-rocket) — gamepix-en / US
-- [isla creatures](https://www.gamepix.com/play/isla-creatures) — gamepix-en / US
-- [word search daily puzzles](https://www.gamepix.com/play/word-search-daily-puzzles) — gamepix-en / US
-- [street brawl 3d beat em up fighter](https://www.gamepix.com/play/street-brawl-3d-beat-em-up-fighter) — gamepix-en / US
-- [comet courier cosmic deliveries](https://www.gamepix.com/play/comet-courier-cosmic-deliveries) — gamepix-en / US
-- [drift courier](https://www.gamepix.com/play/drift-courier) — gamepix-en / US
-- [echo taxi](https://www.gamepix.com/play/echo-taxi) — gamepix-en / US
-- [contraption lab](https://www.gamepix.com/play/contraption-lab) — gamepix-en / US
-- [echo slice](https://www.gamepix.com/play/echo-slice) — gamepix-en / US
-- [arrows escape maze puzzle](https://www.gamepix.com/play/arrows-escape-maze-puzzle) — gamepix-en / US
-- [cozy solitaire](https://www.gamepix.com/play/cozy-solitaire) — gamepix-en / US
-- [vitrailia](https://www.gamepix.com/play/vitrailia) — gamepix-en / US
-- [help grandpa toolbox puzzle](https://www.gamepix.com/play/help-grandpa-toolbox-puzzle) — gamepix-en / US
-- [pixipaws](https://www.gamepix.com/play/pixipaws) — gamepix-en / US
-- [red light green light](https://www.gamepix.com/play/red-light-green-light) — gamepix-en / US
-- [crystal defense](https://www.gamepix.com/play/crystal-defense) — gamepix-en / US
-- [skybreak](https://www.gamepix.com/play/skybreak) — gamepix-en / US
-- [cargo keepers](https://www.gamepix.com/play/cargo-keepers) — gamepix-en / US
-- [super hot smash girls](https://www.gamepix.com/play/super-hot-smash-girls) — gamepix-en / US
-- [black friday brawl](https://www.gamepix.com/play/black-friday-brawl) — gamepix-en / US
-- [suds secrets](https://www.gamepix.com/play/suds-secrets) — gamepix-en / US
-- [struwwel verse](https://www.gamepix.com/play/struwwel-verse) — gamepix-en / US
-- [core drill](https://www.gamepix.com/play/core-drill) — gamepix-en / US
-- [obstacle detected](https://www.gamepix.com/play/obstacle-detected) — gamepix-en / US
-- [hippo fling feast frenzy](https://www.gamepix.com/play/hippo-fling-feast-frenzy) — gamepix-en / US
-- [stillsway balance puzzle](https://www.gamepix.com/play/stillsway-balance-puzzle) — gamepix-en / US
-- [trip lab](https://www.gamepix.com/play/trip-lab) — gamepix-en / US
-- [almir pool 8 ball](https://www.gamepix.com/play/almir-pool-8-ball) — gamepix-en / US
-- [darkdawn 64 the stolen sunrise](https://www.gamepix.com/play/darkdawn-64-the-stolen-sunrise) — gamepix-en / US
-- [kingsnare chess puzzles](https://www.gamepix.com/play/kingsnare-chess-puzzles) — gamepix-en / US
-- [push to prod](https://www.gamepix.com/play/push-to-prod) — gamepix-en / US
-- [merge market](https://www.gamepix.com/play/merge-market) — gamepix-en / US
-- [emeth tree of knowledge](https://www.gamepix.com/play/emeth-tree-of-knowledge) — gamepix-en / US
-- [lamplight isles](https://www.gamepix.com/play/lamplight-isles) — gamepix-en / US
-- [lamp letters](https://www.gamepix.com/play/lamp-letters) — gamepix-en / US
-- [voxel deep fishing 3d](https://www.gamepix.com/play/voxel-deep-fishing-3d) — gamepix-en / US
-- [match it color guess game](https://www.gamepix.com/play/match-it-color-guess-game) — gamepix-en / US
-- [cyber horde neon survivor](https://www.gamepix.com/play/cyber-horde-neon-survivor) — gamepix-en / US
-- [tankpocalypse](https://www.gamepix.com/play/tankpocalypse) — gamepix-en / US
-- [endless knight](https://www.gamepix.com/play/endless-knight) — gamepix-en / US
-- [midnight museum heist](https://www.gamepix.com/play/midnight-museum-heist) — gamepix-en / US
-- [loopbound](https://www.gamepix.com/play/loopbound) — gamepix-en / US
-- [where giants walk ant survivors](https://www.gamepix.com/play/where-giants-walk-ant-survivors) — gamepix-en / US
-- [dust2dawn](https://www.gamepix.com/play/dust2dawn) — gamepix-en / US
-- [neon snake classic](https://www.gamepix.com/play/neon-snake-classic) — gamepix-en / US
-- [gale wing](https://www.gamepix.com/play/gale-wing) — gamepix-en / US
-- [tower rush neon defense](https://www.gamepix.com/play/tower-rush-neon-defense) — gamepix-en / US
-- [sumo kings](https://www.gamepix.com/play/sumo-kings) — gamepix-en / US
-- [rescue claus 3d](https://www.gamepix.com/play/rescue-claus-3d) — gamepix-en / US
-- [throne siege](https://www.gamepix.com/play/throne-siege) — gamepix-en / US
+- [vercel sandbox now supports arm](https://vercel.com/changelog/vercel-sandbox-now-supports-arm) — vercel-product-watch / US
+- [amazon ergo 1 0 is now available in token pass](https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass) — vercel-product-watch / US
+- [vercel drives now supports named snapshots](https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots) — vercel-product-watch / US
+- [vercel connect adds jira webhook events](https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events) — vercel-product-watch / US
+- [codingsh coding sh](https://railway.com/deploy/codingsh--coding-sh) — railway-templates / US
+- [kosa8 code runner](https://railway.com/deploy/kosa8-code-runner) — railway-templates / US
+- [otariai](https://railway.com/deploy/otariai) — railway-templates / US
+- [emqx ha](https://railway.com/deploy/emqx-ha) — railway-templates / US
+- [school hiring starter](https://railway.com/deploy/school-hiring-starter) — railway-templates / US
+- [titra time tracking time tracking](https://railway.com/deploy/titra-time-tracking--time-tracking) — railway-templates / US
+- [quantdinger 1](https://railway.com/deploy/quantdinger-1) — railway-templates / US
+- [campfire team chat team chat](https://railway.com/deploy/campfire-team-chat--team-chat) — railway-templates / US
+- [kafka ha](https://railway.com/deploy/kafka-ha) — railway-templates / US
+- [12 04 free plan 5 dollars](https://railway.com/changelog/2026-12-04-free-plan-5-dollars) — railway-changelog / US
+- [drone sim fpv racing simulator](https://www.y8.com/games/drone_sim_fpv_racing_simulator) — y8-en / US
+- [lunar sweepers moon dust simulator](https://www.y8.com/games/lunar_sweepers_moon_dust_simulator) — y8-en / US
+- [bear bay angler](https://www.y8.com/games/bear_bay_angler) — y8-en / US
+- [kinetic arcade](https://www.y8.com/studios/kinetic-arcade) — y8-en / US
+- [bomb chip challenge](https://www.y8.com/games/bomb_chip_challenge) — y8-en / US
+- [granny s last stand](https://www.y8.com/games/granny_s_last_stand) — y8-en / US
+- [monkey jungle](https://www.y8.com/games/monkey_jungle) — y8-en / US
+- [jhandugame](https://www.y8.com/studios/jhandugame) — y8-en / US
+- [two hands up](https://www.y8.com/games/two_hands_up) — y8-en / US
+- [deadshift zombie arena](https://www.y8.com/games/deadshift_zombie_arena) — y8-en / US
+- [rim rebels 3v3 streetball](https://www.y8.com/games/rim_rebels_3v3_streetball) — y8-en / US
+- [asmr christmas makeover](https://www.y8.com/games/asmr_christmas_makeover) — y8-en / US
+- [royal teen patti 3d cards](https://www.y8.com/games/royal_teen_patti_3d_cards) — y8-en / US
+- [gxa cricket challenge](https://www.y8.com/games/gxa_cricket_challenge) — y8-en / US
+- [math swap master fix the equation](https://www.y8.com/games/math_swap_master_fix_the_equation) — y8-en / US
+- [infernal outpost](https://www.y8.com/games/infernal_outpost) — y8-en / US
+- [tall load rush](https://www.y8.com/games/tall_load_rush) — y8-en / US
+- [one line defense](https://www.y8.com/games/one_line_defense) — y8-en / US
+- [tower rush neon defense](https://www.y8.com/games/tower_rush_neon_defense) — y8-en / US
+- [speed keyboard escape halloween update](https://www.y8.com/games/_1_speed_keyboard_escape_halloween_update_) — y8-en / US
+- [rift hunter](https://www.y8.com/games/rift_hunter) — y8-en / US
+- [funny rescue rider](https://www.y8.com/games/funny_rescue_rider) — y8-en / US
+- [playarc](https://www.y8.com/studios/playarc) — y8-en / US
+- [the goat](https://www.y8.com/studios/the-goat) — y8-en / US
+- [puppy maze rescue](https://www.y8.com/games/puppy_maze_rescue) — y8-en / US
+- [little raph](https://www.y8.com/studios/little-raph) — y8-en / US
+- [feed the machine](https://www.y8.com/games/feed_the_machine) — y8-en / US
+- [highway rush 3d traffic racer](https://www.y8.com/games/highway_rush_3d_traffic_racer) — y8-en / US
+- [tumble tray](https://www.y8.com/games/tumble_tray) — y8-en / US
+- [serenitatis](https://www.y8.com/games/serenitatis) — y8-en / US
+- [blockspike](https://www.y8.com/games/blockspike) — y8-en / US
+- [mirage stop](https://www.y8.com/games/mirage_stop) — y8-en / US
+- [maquinitas](https://www.y8.com/games/maquinitas) — y8-en / US
+- [crownforge kingdom and dragons](https://www.y8.com/games/crownforge_kingdom_and_dragons) — y8-en / US
+- [sky spiral parkour](https://www.y8.com/games/sky_spiral_parkour) — y8-en / US
+- [harbor strike 4v4 fps](https://www.y8.com/games/harbor_strike_4v4_fps) — y8-en / US
+- [orbitail](https://www.y8.com/games/orbitail) — y8-en / US
+- [bowkeep](https://www.y8.com/games/bowkeep) — y8-en / US
+- [crypt crawlers](https://www.y8.com/studios/crypt-crawlers) — y8-en / US
+- [gxa games studio](https://www.y8.com/studios/gxa-games-studio) — y8-en / US
+- [pirueto](https://www.y8.com/games/pirueto) — y8-en / US
+- [conveyor chaos](https://www.y8.com/games/conveyor_chaos) — y8-en / US
+- [balance master](https://www.y8.com/games/balance_master) — y8-en / US
+- [wc twoer defense](https://www.y8.com/games/wc_twoer_defense) — y8-en / US
+- [crirter pop](https://www.y8.com/games/crirter_pop) — y8-en / US
+- [furniture rearrangement puzzle](https://www.y8.com/games/furniture_rearrangement_puzzle) — y8-en / US
 
 Next: cross-match the seven-day Sitemap URL delta ledger across independently monitored domains; report unresolved matching gaps.

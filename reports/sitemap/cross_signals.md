@@ -8,11 +8,11 @@
 日期精度仅为日历日，同日/连续3日不是严格24/72小时时间跨度。
 首次抓取建立基线，重新出现的旧URL不计新增。
 
-配置Sitemap来源：135；最新成功来源：125/135；数据生成：2026-12-05T06:08:48.645706+08:00；详细候选：12000；7日轻量URL证据：11078/30000。轻量证据可覆盖研究队列采样之外的URL，但仍受单源2500条/总量30000条安全上限。
+配置Sitemap来源：135；最新成功来源：127/135；数据生成：2026-12-05T19:06:40.705264+08:00；详细候选：12000；7日轻量URL证据：11537/30000。轻量证据可覆盖研究队列采样之外的URL，但仍受单源2500条/总量30000条安全上限。
 
 ## 游戏平台
 
-采集：29/33来源，配置根域 30，新建基线 0，失败 4，新增 URL 224，采样上限遗漏 26。
+采集：30/33来源，配置根域 30，新建基线 0，失败 3，新增 URL 58，采样上限遗漏 0。
 
 - **arclune**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - y8.com · y8-en · 2026-12-04 · https://www.y8.com/games/arclune · 原词 arclune
@@ -45,11 +45,11 @@
   - gamedistribution.com · gamedistribution-games · 2026-11-30 · https://gamedistribution.com/games/drift-n-nitro/ · 原词 drift n nitro
   - 1001games.com · 1001games-en · 2026-12-01 · https://www.1001games.com/race/drift-n-nitro · 原词 drift n nitro
 
-失败来源：gamesgames-en (HTTPError: HTTP Error 403: Forbidden)；agame-en (HTTPError: HTTP Error 403: Forbidden)；gamecomets-en (HTTPError: HTTP Error 403: Forbidden)；girlsgogames-en (HTTPError: HTTP Error 403: Forbidden)
+失败来源：playgama-en (ValueError: Response exceeds size limit)；armorgames-en (HTTPError: HTTP Error 403: Forbidden)；gamecomets-en (HTTPError: HTTP Error 403: Forbidden)
 
 ## SaaS 产品发布目录
 
-采集：19/20来源，配置根域 20，新建基线 0，失败 1，新增 URL 29，采样上限遗漏 0。
+采集：19/20来源，配置根域 20，新建基线 0，失败 1，新增 URL 348，采样上限遗漏 121。
 
 - **united renowned hotels map**：不同根域 4 家；同一天峰值 2 家、连续3日 4 家、7日共 4 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - startupbase.io · startupbase-products · 2026-11-29 · https://startupbase.io/products/united-renowned-hotels-map · 原词 united renowned hotels map
@@ -64,9 +64,18 @@
   - startupbase.io · startupbase-products · 2026-11-29 · https://startupbase.io/products/screen-charm · 原词 screen charm
   - openhunts.com · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/screen-charm · 原词 screen charm
   - smollaunch.com · smollaunch-products · 2026-12-01 · https://smollaunch.com/products/screen-charm · 原词 screen charm
+- **advent with friends**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - productperch.com · productperch-products · 2026-12-04 · https://productperch.com/products/advent-with-friends/ · 原词 advent with friends
+  - fazier.com · fazier-launches · 2026-12-05 · https://fazier.com/launches/advent-with-friends · 原词 advent with friends
+- **aideaflow ai podcast generator**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - pitchwall.co · pitchwall-products · 2026-12-04 · https://pitchwall.co/product/aideaflow-ai-podcast-generator · 原词 aideaflow ai podcast generator
+  - fazier.com · fazier-launches · 2026-12-05 · https://fazier.com/launches/aideaflow-ai-podcast-generator · 原词 aideaflow ai podcast generator
 - **am i posted awdtsg and tea checker**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - fazier.com · fazier-launches · 2026-12-02 · https://fazier.com/launches/am-i-posted-awdtsg-and-tea-checker · 原词 am i posted awdtsg and tea checker
   - saascity.io · saascity-products · 2026-12-02 · https://saascity.io/live/am-i-posted---awdtsg-and-tea-checker · 原词 am i posted awdtsg and tea checker
+- **cryptocardex**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - startupbase.io · startupbase-products · 2026-12-04 · https://startupbase.io/products/cryptocardex · 原词 cryptocardex
+  - fazier.com · fazier-launches · 2026-12-05 · https://fazier.com/launches/cryptocardex · 原词 cryptocardex
 - **deskhall**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - indieneed.com · indieneed-products · 2026-11-30 · https://www.indieneed.com/products/deskhall · 原词 deskhall
   - openhunts.com · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/deskhall · 原词 deskhall
@@ -76,21 +85,12 @@
 - **free bracket generator**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - fazier.com · fazier-launches · 2026-11-29 · https://fazier.com/launches/free-bracket-generator · 原词 free bracket generator
   - smollaunch.com · smollaunch-products · 2026-12-01 · https://smollaunch.com/products/free-bracket-generator · 原词 free bracket generator
-- **hilton aspire resort credit map list**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - fazier.com · fazier-launches · 2026-12-02 · https://fazier.com/launches/hilton-aspire-resort-credit-map-list · 原词 hilton aspire resort credit map list
-  - startupbase.io · startupbase-products · 2026-12-02 · https://startupbase.io/products/hilton-aspire-resort-credit-map-list · 原词 hilton aspire resort credit map list
-- **hishab**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - smollaunch.com · smollaunch-products · 2026-12-01 · https://smollaunch.com/products/hishab · 原词 hishab
-  - startupbase.io · startupbase-products · 2026-12-02 · https://startupbase.io/products/hishab · 原词 hishab
-- **kyanu ai**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - uneed.best · uneed-products · 2026-12-02 · https://www.uneed.best/tool/kyanu-ai · 原词 kyanu ai
-  - indieneed.com · indieneed-products · 2026-12-04 · https://www.indieneed.com/products/kyanu-ai · 原词 kyanu ai
 
-失败来源：fazier-launches (ParseError: no element found: line 53478, column 52)
+失败来源：startupstash-tools (HTTPError: HTTP Error 403: Forbidden)
 
 ## AI 工具和 Agent 目录
 
-采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 32，采样上限遗漏 0。
+采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 16，采样上限遗漏 0。
 
 - **grok build**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - toolworthy.ai · toolworthy-ai-tools · 2026-12-02 · https://www.toolworthy.ai/tool/grok-build · 原词 grok build
@@ -106,7 +106,7 @@
 
 ## PDF / 文件 / 图片工具
 
-采集：18/20来源，配置根域 20，新建基线 0，失败 2，新增 URL 0，采样上限遗漏 0。
+采集：18/20来源，配置根域 20，新建基线 0，失败 2，新增 URL 1，采样上限遗漏 0。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
@@ -114,7 +114,7 @@
 
 ## 开发者和自动化
 
-采集：16/17来源，配置根域 15，新建基线 0，失败 1，新增 URL 131，采样上限遗漏 0。
+采集：16/17来源，配置根域 15，新建基线 0，失败 1，新增 URL 41，采样上限遗漏 0。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
@@ -122,11 +122,9 @@
 
 ## 巴西在线工具
 
-采集：9/10来源，配置根域 10，新建基线 0，失败 1，新增 URL 0，采样上限遗漏 0。
+采集：10/10来源，配置根域 10，新建基线 0，失败 0，新增 URL 0，采样上限遗漏 0。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
-
-失败来源：devdata4-br (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## 跨类别同名或同向文件转换（仅作人工复核）
 
@@ -140,6 +138,14 @@
   - ai · toolworthy-ai-tools · 2026-12-02 · https://www.toolworthy.ai/tool/grok-build
   - ai · futurepedia-tools · 2026-12-04 · https://www.futurepedia.io/tool/grok-build
   - saas · producthunt-products · 2026-12-04 · https://www.producthunt.com/products/grok-build
+- movo ai：独立根域 3 家；类别 ai, saas
+  - ai · opentools-tools · 2026-11-30 · https://opentools.ai/tools/movo-ai
+  - saas · fazier-launches · 2026-12-05 · https://fazier.com/launches/movo-ai
+  - saas · uneed-products · 2026-12-05 · https://www.uneed.best/tool/movo-ai
+- magicvio：独立根域 3 家；类别 developer, saas
+  - saas · uneed-products · 2026-11-29 · https://www.uneed.best/tool/magicvio
+  - saas · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/magicvio
+  - developer · devhunt-tools · 2026-12-05 · https://devhunt.org/tool/magicvio
 - besydr：独立根域 2 家；类别 developer, saas
   - developer · devhunt-tools · 2026-12-02 · https://devhunt.org/tool/besydr
   - saas · producthunt-products · 2026-12-02 · https://www.producthunt.com/products/besydr
@@ -158,12 +164,6 @@
 - demoly ai：独立根域 2 家；类别 developer, saas
   - saas · uneed-products · 2026-12-01 · https://www.uneed.best/tool/demoly-ai
   - developer · devhunt-tools · 2026-12-02 · https://devhunt.org/tool/demoly-ai
-- flashloop：独立根域 2 家；类别 ai, saas
-  - ai · aitoolnet-tools · 2026-11-29 · https://www.aitoolnet.com/flashloop
-  - saas · openhunts-projects · 2026-11-30 · https://openhunts.com/projects/flashloop
-- morse：独立根域 2 家；类别 developer, saas
-  - saas · productperch-products · 2026-11-30 · https://productperch.com/products/morse/
-  - developer · devhunt-tools · 2026-12-01 · https://devhunt.org/tool/morse
 
 ### 跨类别同向文件转换
 
