@@ -1,14 +1,14 @@
 # V4 exact query × social-source linkage
 
-- Generated: 2026-12-04T19:42:32.504619+00:00
-- Source last updated: 2026-12-04T19:42:32.504619+00:00
+- Generated: 2026-12-05T04:20:22.912478+00:00
+- Source last updated: 2026-12-05T04:20:22.912478+00:00
 - Trends archive: 2026-12-05 (None/None; complete=False)
 - Eligible multiword rising queries: 0
 - Cross-source matches within 72h review window: 0
-- Social current-run links: 61, prior recent sightings: 128
+- Social current-run links: 56, prior recent sightings: 172
 - Search archives examined: none
 - Direct-post question-derived QUERY HYPOTHESES: 1
-- Direct-post author self-reported payments (NOT processor verified): 0
+- Direct-post author self-reported payments (NOT processor verified): 1
 - Both question-derived hypotheses and phrase matches are research leads ONLY; no SEO volume, demand, or payment is verified.
 
 No reliable full-query cross-source overlap found in this scan.
@@ -21,4 +21,6 @@ No reliable full-query cross-source overlap found in this scan.
 
 ## First-person payment mentions (author reports, NOT verified orders)
 
-- None collected from direct public posts in this run.
+- Original post: https://github.com/ERPlora/saas/issues/751
+  - Author-reported amount: not specified
+  - Evidence level: author statement only; not independently confirmed transaction.
