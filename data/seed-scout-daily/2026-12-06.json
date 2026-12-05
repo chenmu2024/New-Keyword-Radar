@@ -1,0 +1,830 @@
+{
+  "local_date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "target_seed_count": 74,
+  "batches": [
+    {
+      "batch_id": "2026-12-05T21:52:04.910502+00:00-62-63-64-65-66",
+      "start_index": 62,
+      "seed_indices": [
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "generated_at": "2026-12-05T21:52:04.910502+00:00",
+      "local_generated_at": "2026-12-06T05:52:04.910502+08:00",
+      "seed_batch": [
+        "roblox",
+        "cocrea",
+        "cocrea world",
+        "compressor",
+        "figma"
+      ],
+      "discovery_count": 12,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-05T21:54:49.022417+00:00-67-68-69-70-71",
+      "start_index": 67,
+      "seed_indices": [
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "generated_at": "2026-12-05T21:54:49.022417+00:00",
+      "local_generated_at": "2026-12-06T05:54:49.022417+08:00",
+      "seed_batch": [
+        "composer",
+        "fonts",
+        "card",
+        "symbol",
+        "instagram"
+      ],
+      "discovery_count": 36,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-05T21:57:17.581142+00:00-72-73-0-1-2",
+      "start_index": 72,
+      "seed_indices": [
+        72,
+        73,
+        0,
+        1,
+        2
+      ],
+      "generated_at": "2026-12-05T21:57:17.581142+00:00",
+      "local_generated_at": "2026-12-06T05:57:17.581142+08:00",
+      "seed_batch": [
+        "tea",
+        "download",
+        "translator",
+        "generator",
+        "example"
+      ],
+      "discovery_count": 23,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-05T21:58:57.204679+00:00-3-4-5-6-7",
+      "start_index": 3,
+      "seed_indices": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "generated_at": "2026-12-05T21:58:57.204679+00:00",
+      "local_generated_at": "2026-12-06T05:58:57.204679+08:00",
+      "seed_batch": [
+        "convert",
+        "online",
+        "downloader",
+        "maker",
+        "creator"
+      ],
+      "discovery_count": 42,
+      "status": "ok"
+    }
+  ],
+  "errors": [
+    {
+      "generated_at": "2026-12-05T22:00:35.614733+00:00",
+      "local_generated_at": "2026-12-06T06:00:35.614733+08:00",
+      "start_index": 8,
+      "seed_indices": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "seed_batch": [
+        "editor",
+        "processor",
+        "designer",
+        "compiler",
+        "analyzer"
+      ],
+      "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+    }
+  ],
+  "scanned_seeds": [
+    "roblox",
+    "cocrea",
+    "cocrea world",
+    "compressor",
+    "figma",
+    "composer",
+    "fonts",
+    "card",
+    "symbol",
+    "instagram",
+    "tea",
+    "download",
+    "translator",
+    "generator",
+    "example",
+    "convert",
+    "online",
+    "downloader",
+    "maker",
+    "creator"
+  ],
+  "discoveries": [
+    {
+      "seed": "creator",
+      "query": "india ke top 10 creator 2026",
+      "rise_value": 94050.0,
+      "raw_value": 94050
+    },
+    {
+      "seed": "online",
+      "query": "online casino atboni.blog 🇦🇹",
+      "rise_value": 90500.0,
+      "raw_value": 90500
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇩🇪 deutschecasinos.blog 🇩🇪",
+      "rise_value": 84100.0,
+      "raw_value": 84100
+    },
+    {
+      "seed": "online",
+      "query": "casino online 🇩🇪 deutschecasinos.blog",
+      "rise_value": 83900.0,
+      "raw_value": 83900
+    },
+    {
+      "seed": "creator",
+      "query": "india ke top 10 creator",
+      "rise_value": 57550.0,
+      "raw_value": 57550
+    },
+    {
+      "seed": "creator",
+      "query": "content creator with dramatic makeup",
+      "rise_value": 49850.0,
+      "raw_value": 49850
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇩🇪 www.spieltresor.one",
+      "rise_value": 46450.0,
+      "raw_value": 46450
+    },
+    {
+      "seed": "online",
+      "query": "online casino casinoarchie.blog 🇳🇿",
+      "rise_value": 44850.0,
+      "raw_value": 44850
+    },
+    {
+      "seed": "online",
+      "query": "casino utan licens 🇸🇪 se.casinoberra.sbs",
+      "rise_value": 42550.0,
+      "raw_value": 42550
+    },
+    {
+      "seed": "online",
+      "query": "online casino österreich 🇦🇹 atboni.blog",
+      "rise_value": 42000.0,
+      "raw_value": 42000
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇩🇪 spieltresor.one",
+      "rise_value": 36000.0,
+      "raw_value": 36000
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇩🇪 casinod.pro",
+      "rise_value": 31550.0,
+      "raw_value": 31550
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇳🇱 gokkompas.live 🇳🇱",
+      "rise_value": 26800.0,
+      "raw_value": 26800
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇳🇱 gokkompas.live",
+      "rise_value": 26450.0,
+      "raw_value": 26450
+    },
+    {
+      "seed": "creator",
+      "query": "content creator with dramatic makeup nyt",
+      "rise_value": 26100.0,
+      "raw_value": 26100
+    },
+    {
+      "seed": "online",
+      "query": "casino online 🇪🇸 espansino.com 🇪🇸",
+      "rise_value": 25450.0,
+      "raw_value": 25450
+    },
+    {
+      "seed": "online",
+      "query": "online pokies casinoarchie.blog 🇳🇿",
+      "rise_value": 25300.0,
+      "raw_value": 25300
+    },
+    {
+      "seed": "online",
+      "query": "casino utan svensk licens 🇸🇪 se.casinoberra.sbs",
+      "rise_value": 23600.0,
+      "raw_value": 23600
+    },
+    {
+      "seed": "online",
+      "query": "casino online 🇮🇹 casinoazzurri.best",
+      "rise_value": 23150.0,
+      "raw_value": 23150
+    },
+    {
+      "seed": "composer",
+      "query": "discord goddess",
+      "rise_value": 15250.0,
+      "raw_value": 15250
+    },
+    {
+      "seed": "composer",
+      "query": "flap on a cap crossword clue",
+      "rise_value": 14050.0,
+      "raw_value": 14050
+    },
+    {
+      "seed": "composer",
+      "query": "medley crossword clue",
+      "rise_value": 13750.0,
+      "raw_value": 13750
+    },
+    {
+      "seed": "composer",
+      "query": "vehemence crossword clue",
+      "rise_value": 13050.0,
+      "raw_value": 13050
+    },
+    {
+      "seed": "composer",
+      "query": "dry biomes crossword clue",
+      "rise_value": 9950.0,
+      "raw_value": 9950
+    },
+    {
+      "seed": "composer",
+      "query": "prevalent crossword clue",
+      "rise_value": 9750.0,
+      "raw_value": 9750
+    },
+    {
+      "seed": "roblox",
+      "query": "roblox plus days",
+      "rise_value": 9600.0,
+      "raw_value": 9600
+    },
+    {
+      "seed": "creator",
+      "query": "india ka top 10 creator 2026",
+      "rise_value": 9500.0,
+      "raw_value": 9500
+    },
+    {
+      "seed": "creator",
+      "query": "road rockets of the 1960s",
+      "rise_value": 8250.0,
+      "raw_value": 8250
+    },
+    {
+      "seed": "composer",
+      "query": "stint crossword clue",
+      "rise_value": 8200.0,
+      "raw_value": 8200
+    },
+    {
+      "seed": "composer",
+      "query": "supple crossword",
+      "rise_value": 7800.0,
+      "raw_value": 7800
+    },
+    {
+      "seed": "composer",
+      "query": "scottish highlander crossword",
+      "rise_value": 6700.0,
+      "raw_value": 6700
+    },
+    {
+      "seed": "composer",
+      "query": "days in spanish",
+      "rise_value": 6650.0,
+      "raw_value": 6650
+    },
+    {
+      "seed": "creator",
+      "query": "content creator with dramatic makeup, perhaps",
+      "rise_value": 5900.0,
+      "raw_value": 5900
+    },
+    {
+      "seed": "composer",
+      "query": "confuse crossword clue",
+      "rise_value": 5600.0,
+      "raw_value": 5600
+    },
+    {
+      "seed": "composer",
+      "query": "silly person crossword clue",
+      "rise_value": 5250.0,
+      "raw_value": 5250
+    },
+    {
+      "seed": "roblox",
+      "query": "how to get free roblox plus",
+      "rise_value": 4050.0,
+      "raw_value": 4050
+    },
+    {
+      "seed": "composer",
+      "query": "tosca composer puccini crossword clue",
+      "rise_value": 3700.0,
+      "raw_value": 3700
+    },
+    {
+      "seed": "creator",
+      "query": "that really stinks nyt",
+      "rise_value": 3600.0,
+      "raw_value": 3600
+    },
+    {
+      "seed": "roblox",
+      "query": "free roblox plus",
+      "rise_value": 3350.0,
+      "raw_value": 3350
+    },
+    {
+      "seed": "composer",
+      "query": "bolero composer crossword",
+      "rise_value": 3150.0,
+      "raw_value": 3150
+    },
+    {
+      "seed": "roblox",
+      "query": "roblox snipe for animals codes",
+      "rise_value": 3100.0,
+      "raw_value": 3100
+    },
+    {
+      "seed": "example",
+      "query": "skip for example nyt",
+      "rise_value": 3000.0,
+      "raw_value": 3000
+    },
+    {
+      "seed": "creator",
+      "query": "nigeria capital",
+      "rise_value": 2450.0,
+      "raw_value": 2450
+    },
+    {
+      "seed": "composer",
+      "query": "grofe composer",
+      "rise_value": 2100.0,
+      "raw_value": 2100
+    },
+    {
+      "seed": "example",
+      "query": "skip for example nyt crossword",
+      "rise_value": 1900.0,
+      "raw_value": 1900
+    },
+    {
+      "seed": "roblox",
+      "query": "roblox plus",
+      "rise_value": 650.0,
+      "raw_value": 650
+    },
+    {
+      "seed": "tea",
+      "query": "nana's green tea",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "symbol",
+      "query": "torque symbol",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "instagram",
+      "query": "dani daniels instagram",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "example",
+      "query": "what is an anagram example",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "creator",
+      "query": "google creator page",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "creator",
+      "query": "mlbb creator base",
+      "rise_value": 180.0,
+      "raw_value": 180
+    },
+    {
+      "seed": "roblox",
+      "query": "roblox wrapped",
+      "rise_value": 180.0,
+      "raw_value": 180
+    },
+    {
+      "seed": "maker",
+      "query": "kazumi coffee maker",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "generator",
+      "query": "mla format generator",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "translator",
+      "query": "pet translator",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "roblox",
+      "query": "roblox vng",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "generator",
+      "query": "mla citation generator",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "card",
+      "query": "mp police constable admit card 2026",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "cocrea",
+      "query": "spruted remastered cocrea",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "card",
+      "query": "ufc fight card",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "example",
+      "query": "mla format",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "card",
+      "query": "rsmssb admit card",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "generator",
+      "query": "works cited generator",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "example",
+      "query": "mla format example",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "maker",
+      "query": "best laptops",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "maker",
+      "query": "best office chair",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "maker",
+      "query": "best travel backpack",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "symbol",
+      "query": "fog light symbol",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "card",
+      "query": "pokémon trading card game",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "card",
+      "query": "target gift card sale",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "card",
+      "query": "ufc card",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "maker",
+      "query": "best budget phone",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "maker",
+      "query": "best hiking boots",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "maker",
+      "query": "best pizza recipe",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "fonts",
+      "query": "christmas fonts",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "symbol",
+      "query": "fog lights symbol",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "roblox",
+      "query": "free roblox",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "cocrea",
+      "query": "parasprunki 15.0 cocrea",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "tea",
+      "query": "russian tea cakes",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "card",
+      "query": "uppsc admit card",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "translator",
+      "query": "asl translator",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "maker",
+      "query": "best running shoes",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "generator",
+      "query": "citation generator",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "instagram",
+      "query": "instagram reels danword",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "example",
+      "query": "metaphor example",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "downloader",
+      "query": "mp3juice downloader music player",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "maker",
+      "query": "pizza maker",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "roblox",
+      "query": "roblox vn",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "example",
+      "query": "thesis statement example",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "downloader",
+      "query": "youtube video downloader to mp4 player",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "generator",
+      "query": "bibliography generator",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "card",
+      "query": "christmas card",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "generator",
+      "query": "cite generator",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "symbol",
+      "query": "paragraph symbol",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "creator",
+      "query": "spotify creator",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "example",
+      "query": "thesis example",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "card",
+      "query": "ulta credit card login",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "convert",
+      "query": "youtube to mp3 player convert online free",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "generator",
+      "query": "apa format generator",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "maker",
+      "query": "best coffee maker",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "tea",
+      "query": "boston tea party",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "generator",
+      "query": "canva ai image generator",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "maker",
+      "query": "citation maker",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "generator",
+      "query": "elf name generator",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "symbol",
+      "query": "hinduism symbol",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "compressor",
+      "query": "ingersoll rand air compressor",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "card",
+      "query": "mjpru admit card",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "card",
+      "query": "rssb admit card",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "symbol",
+      "query": "symbol sinema",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "tea",
+      "query": "tea candy",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "card",
+      "query": "twic card",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "creator",
+      "query": "walmart near me",
+      "rise_value": 40.0,
+      "raw_value": 40
+    }
+  ],
+  "discovery_count": 113,
+  "updated_at": "2026-12-05T22:00:35.614733+00:00",
+  "scanned_seed_count": 20,
+  "batch_count": 4,
+  "attempted_seed_count": 25,
+  "complete_20_seeds": true,
+  "complete_daily_target": false,
+  "completion_pct": 27.0,
+  "failed_seed_count": 5
+}
