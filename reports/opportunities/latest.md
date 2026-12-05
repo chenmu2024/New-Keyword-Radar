@@ -1,39 +1,39 @@
 # New Keyword Opportunity Ledger (V3)
 
-- Updated (UTC): 2026-12-05T00:52:50.388044+00:00
-- Historical candidates: 8684
-- Newly recorded from pending: 0
+- Updated (UTC): 2026-12-05T10:58:10.484242+00:00
+- Historical candidates: 9129
+- Newly recorded from pending: 445
 - Awaiting 7/14/30-day evidence review: 8110
 - WARNING: Trending queries are not verified buyer demand, paid sales, or ranking opportunities.
 - This report does NOT confirm the 24h/72h trends or SERP window; those require dated external evidence.
 
 ## Recent tracked queries (not build recommendations)
 
-- the walking dead [BR] — discovered — first 2026-12-04, last 2026-12-04
-- mpox doença [BR] — discovered — first 2026-12-04, last 2026-12-04
-- dispatch [GB] — discovered — first 2026-12-04, last 2026-12-04
-- arresto [MX] — discovered — first 2026-12-04, last 2026-12-04
-- new york yankees schedule [US] — discovered — first 2026-12-04, last 2026-12-04
-- wimborne town fc [GB] — discovered — first 2026-12-04, last 2026-12-04
-- new york yankees [US] — discovered — first 2026-12-04, last 2026-12-04
-- 4 de dezembro [BR] — discovered — first 2026-12-04, last 2026-12-04
-- nc lottery [US] — discovered — first 2026-12-04, last 2026-12-04
-- rússia [BR] — discovered — first 2026-12-04, last 2026-12-04
-- lil wayne [MX] — discovered — first 2026-12-04, last 2026-12-04
-- okdiario [ES] — discovered — first 2026-12-04, last 2026-12-04
-- oleksandr usyk [GB] — discovered — first 2026-12-04, last 2026-12-04
-- leganés [ES] — discovered — first 2026-12-04, last 2026-12-04
-- romeo coolio [GB] — discovered — first 2026-12-04, last 2026-12-04
-- presidente del gobierno de españa [ES] — discovered — first 2026-12-04, last 2026-12-04
-- aryna sabalenka [US] — discovered — first 2026-12-04, last 2026-12-04
-- alaves vs espanyol [MX] — discovered — first 2026-12-04, last 2026-12-04
-- pgl major singapore 2026 [BR] — discovered — first 2026-12-04, last 2026-12-04
-- apple [MX] — discovered — first 2026-12-04, last 2026-12-04
-- boston red sox schedule [US] — discovered — first 2026-12-04, last 2026-12-04
-- boston red sox [US] — discovered — first 2026-12-04, last 2026-12-04
-- juliano floss [BR] — discovered — first 2026-12-04, last 2026-12-04
-- bad bunny [GB] — discovered — first 2026-12-04, last 2026-12-04
-- andre jardine [MX] — discovered — first 2026-12-04, last 2026-12-04
+- 2027 lincoln navigator [Global] — discovered — first 2026-12-05, last 2026-12-05
+- 4x6 christmas card template [Global] — discovered — first 2026-12-05, last 2026-12-05
+- acc championship game [Global] — discovered — first 2026-12-05, last 2026-12-05
+- actual bra size calculator [Global] — discovered — first 2026-12-05, last 2026-12-05
+- advent of code [Global] — discovered — first 2026-12-05, last 2026-12-05
+- agit kabayel [Global] — discovered — first 2026-12-05, last 2026-12-05
+- agit kabayel kampf [Global] — discovered — first 2026-12-05, last 2026-12-05
+- alejandra rubio [ES] — discovered — first 2026-12-05, last 2026-12-05
+- all on 4 dental implants [Global] — discovered — first 2026-12-05, last 2026-12-05
+- alltra optimizer [Global] — discovered — first 2026-12-05, last 2026-12-05
+- amazon official website [Global] — discovered — first 2026-12-05, last 2026-12-05
+- anre comparator preturi energie electrica 2027 [Global] — discovered — first 2026-12-05, last 2026-12-05
+- apb optimizer download [Global] — discovered — first 2026-12-05, last 2026-12-05
+- aqua splash [Global] — discovered — first 2026-12-05, last 2026-12-05
+- aqua splash color [Global] — discovered — first 2026-12-05, last 2026-12-05
+- armed forces bowl [Global] — discovered — first 2026-12-05, last 2026-12-05
+- asl interpreter jobs [Global] — discovered — first 2026-12-05, last 2026-12-05
+- asl interpreter salary [Global] — discovered — first 2026-12-05, last 2026-12-05
+- asl translator [Global] — discovered — first 2026-12-05, last 2026-12-05
+- asrb icar technical assistant recruitment 2026 [Global] — discovered — first 2026-12-05, last 2026-12-05
+- auburn alabama game [Global] — discovered — first 2026-12-05, last 2026-12-05
+- autonomous crossword clue [Global] — discovered — first 2026-12-05, last 2026-12-05
+- avión [ES] — discovered — first 2026-12-05, last 2026-12-05
+- barsha scheme [Global] — discovered — first 2026-12-05, last 2026-12-05
+- bed slam simulator [Global] — discovered — first 2026-12-05, last 2026-12-05
 
 ## Due for follow-up
 
