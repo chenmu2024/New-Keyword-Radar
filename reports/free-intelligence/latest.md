@@ -1,29 +1,7 @@
-# Free SaaS pain and new-keyword intelligence — 2026-12-04
+# Free SaaS pain and new-keyword intelligence — 2026-12-05
 
 Research only. **Volume / KD / CPC: unverified, not zero.**
 Sources can be rate-limited. A zero-lead day is not evidence of zero demand.
-
-## inventory sync spreadsheet
-
-Market: US · Topic: retail_operations · Intent: manual_sync_pain · Category: specific_buyer_problem
-
-Queries by source: github_repos = inventory sync, github_issues = inventory sync, google_news_rss = inventory sync spreadsheet, duckduckgo = inventory sync spreadsheet, reddit = inventory sync spreadsheet, hackernews_ask = inventory sync
-
-Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degraded, reddit=degraded, hackernews_ask=ok
-
-**Buyer-pain review leads:** 0 / 20 raw unique links. Filtered, not verified.
-
-- No qualifying buyer-pain evidence. Do not infer absence of demand.
-
-Competitor / contextual references: 7
-
-- [JPS-Studio-MR/godown-hisaab](https://github.com/JPS-Studio-MR/godown-hisaab)
-- [somrudeebanthao09/OnHand-Inventory-Planner](https://github.com/somrudeebanthao09/OnHand-Inventory-Planner)
-- [BluePrint3D-Dev/module-ebay-integration](https://github.com/BluePrint3D-Dev/module-ebay-integration)
-
-Discarded/noise: 13; repeated URLs across queries: 0
-
-Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
 ## scheduling spreadsheet manual
 
@@ -47,25 +25,25 @@ Discarded/noise: 17; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
-## conciliação bancária manual
+## invoice reconciliation manual
 
-Market: BR · Topic: finance_operations · Intent: manual_reconciliation · Category: specific_buyer_problem
+Market: US · Topic: finance_operations · Intent: manual_invoice_pain · Category: specific_buyer_problem
 
-Queries by source: github_repos = conciliação bancária, github_issues = conciliação bancária, google_news_rss = conciliação bancária manual, duckduckgo = conciliação bancária manual, reddit = conciliação bancária manual
+Queries by source: github_repos = invoice reconciliation, github_issues = invoice reconciliation, google_news_rss = invoice reconciliation manual, duckduckgo = invoice reconciliation manual, reddit = invoice reconciliation manual, hackernews_ask = invoice reconciliation
 
-Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=degraded, reddit=degraded
+Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degraded, reddit=degraded, hackernews_ask=ok
 
-**Buyer-pain review leads:** 0 / 12 raw unique links. Filtered, not verified.
+**Buyer-pain review leads:** 0 / 20 raw unique links. Filtered, not verified.
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 3
+Competitor / contextual references: 7
 
-- [oenzoalmeida/ledgerflow](https://github.com/oenzoalmeida/ledgerflow)
-- [Mauricio-G-Oliveira/makerpixel-central-contabil](https://github.com/Mauricio-G-Oliveira/makerpixel-central-contabil)
-- [jadesantiago/portfolio-administrativo](https://github.com/jadesantiago/portfolio-administrativo)
+- [Nicolas31797/conciliador-facturas](https://github.com/Nicolas31797/conciliador-facturas)
+- [gabeparra/team-spend-dashboard](https://github.com/gabeparra/team-spend-dashboard)
+- [Real-Time Tax Reporting Is Here. Manual Reconciliation Isn’t Going to Keep Up - Thomson Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExEZWh0bl9ydmNjN2RsSTJtYmRicHhRTzRacHZxTkNKZkVBUnhCNW1LY3d0Ymc4QTZPWmdmdVkwa1ltWlZkem1sendkLWJ2eGk1NFlJMVZGM2JLcFNzMFo4UzRETXFraWRJZjRKczlxU0VucHJOS0NoeHpVUDI3d0NHRFhTS21GWTJRWXd1enc5MFlUamFFQ2laZnpzaElPSGg4SnRoVXpGbmthS2Q0Z0ZNb1o0NUlfV1Bkc05CTzd0S1hRQTUwS01B?oc=5)
 
-Discarded/noise: 9; repeated URLs across queries: 0
+Discarded/noise: 13; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
@@ -81,35 +59,35 @@ Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=de
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 4
+Competitor / contextual references: 5
 
-- [pedromigueldev/OpenSale](https://github.com/pedromigueldev/OpenSale)
-- [vskkfael/proj-sa-estoque](https://github.com/vskkfael/proj-sa-estoque)
+- [Nawanmoura/bakery-management-system](https://github.com/Nawanmoura/bakery-management-system)
+- [iamLucasDev/almoxarifado](https://github.com/iamLucasDev/almoxarifado)
 - [rodeghierotech/pdv-lhcompany](https://github.com/rodeghierotech/pdv-lhcompany)
 
-Discarded/noise: 8; repeated URLs across queries: 0
+Discarded/noise: 7; repeated URLs across queries: 0
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
-## facturas SAT errores
+## nota fiscal planilha
 
-Market: MX · Topic: tax_compliance · Intent: invoice_rejection · Category: specific_buyer_problem
+Market: BR · Topic: tax_compliance · Intent: manual_invoice_pain · Category: specific_buyer_problem
 
-Queries by source: github_repos = facturas SAT, github_issues = facturas SAT, google_news_rss = facturas SAT errores, duckduckgo = facturas SAT errores, reddit = facturas SAT errores
+Queries by source: github_repos = nota fiscal, github_issues = nota fiscal, google_news_rss = nota fiscal planilha, duckduckgo = nota fiscal planilha, reddit = nota fiscal planilha
 
-Sources: github_repos=ok, github_issues=ok, google_news_rss=ok, duckduckgo=degraded, reddit=degraded
+Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=degraded, reddit=degraded
 
 **Buyer-pain review leads:** 0 / 12 raw unique links. Filtered, not verified.
 
 - No qualifying buyer-pain evidence. Do not infer absence of demand.
 
-Competitor / contextual references: 3
+Competitor / contextual references: 5
 
-- [Pablo-Gomez-Perez/visor-cfdi-xml](https://github.com/Pablo-Gomez-Perez/visor-cfdi-xml)
-- [Bravo1930/concilianet](https://github.com/Bravo1930/concilianet)
-- [SAT duplica la recaudación por fiscalizar operaciones de comercio exterior - Expansión](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnJPVDFuSlFyLUJFWkVIR2pVVUdwQTFYR0p3ZEhXWTJYckphVjVTelRfN3lzaENrR0dELXBPaXJNa3lsc0lNLUF1TmxFdDZMSmMxWFhpR2hSbDhXOUp3eGFieUlHSGZLcnJDMWdGZmFvOHBxSWtHRzUzc2luZW5mSThR0gGPAUFVX3lxTE5ZQi1rcF83WldUT3JZMnhsT28yRFUxMlhtMmR4UGxJNnlsUy1TZkJUQVVsOEktcF94NGZqVHB2T09lSlh2WktNTnhuWFVPS1Job0psWV80dzdUZ05RWnRMWDRPdG5WVFlHakdvcW5PcGVtT09ZZlNOMEdwR282bXV3Q1hMX3NPdzRGUWlKM3hV?oc=5)
+- [AlissonDevAugusto/Sistema-Loja-Augusto](https://github.com/AlissonDevAugusto/Sistema-Loja-Augusto)
+- [KevenFernandes/nota-fiscal-emal-sas](https://github.com/KevenFernandes/nota-fiscal-emal-sas)
+- [MarcelaBeh/radar-fiscal](https://github.com/MarcelaBeh/radar-fiscal)
 
-Discarded/noise: 9; repeated URLs across queries: 0
+Discarded/noise: 7; repeated URLs across queries: 1
 
 Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
 
@@ -127,9 +105,31 @@ Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=de
 
 Competitor / contextual references: 7
 
+- [TenSHi000/excel-pricelist-updater](https://github.com/TenSHi000/excel-pricelist-updater)
+- [Doratriz-ZM/KIOSKO](https://github.com/Doratriz-ZM/KIOSKO)
 - [CristianDGomez/ProCellRepuestos](https://github.com/CristianDGomez/ProCellRepuestos)
-- [MMedinacode/Minimarket-POS](https://github.com/MMedinacode/Minimarket-POS)
-- [bellybelly21/stockhub](https://github.com/bellybelly21/stockhub)
+
+Discarded/noise: 5; repeated URLs across queries: 0
+
+Next: verify exact Trends history, real Volume/KD/CPC, local SERP and user payability.
+
+## CFDI conciliación errores
+
+Market: MX · Topic: tax_compliance · Intent: invoice_validation · Category: specific_buyer_problem
+
+Queries by source: github_repos = CFDI conciliación, github_issues = CFDI conciliación, google_news_rss = CFDI conciliación errores, duckduckgo = CFDI conciliación errores, reddit = CFDI conciliación errores
+
+Sources: github_repos=ok, github_issues=ok, google_news_rss=empty, duckduckgo=degraded, reddit=degraded
+
+**Buyer-pain review leads:** 0 / 12 raw unique links. Filtered, not verified.
+
+- No qualifying buyer-pain evidence. Do not infer absence of demand.
+
+Competitor / contextual references: 7
+
+- [Roque98/Auxiliar-Contable](https://github.com/Roque98/Auxiliar-Contable)
+- [Fintecia/fintecia-mcp](https://github.com/Fintecia/fintecia-mcp)
+- [OrlandoML23/LOTUS](https://github.com/OrlandoML23/LOTUS)
 
 Discarded/noise: 5; repeated URLs across queries: 0
 

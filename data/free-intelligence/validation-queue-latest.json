@@ -1,18 +1,142 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T19:15:44.840285+08:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T11:49:20.771317+08:00",
   "schema_version": 1,
   "status": "research_queue_not_approved_opportunities",
   "total_topics": 6,
   "firsthand_qualified_topics": 0,
   "build_ready_count": 0,
-  "independent_discovery_urls": 27,
+  "independent_discovery_urls": 34,
   "market_counts": {
     "BR": 2,
     "MX": 2,
     "US": 2
   },
   "topics": [
+    {
+      "id": "59dfe7c679638b",
+      "market": "US",
+      "language": "en",
+      "research_topic": "finance_operations",
+      "research_intent": "manual_invoice_pain",
+      "query_used_for_discovery": "invoice reconciliation manual",
+      "keyword_candidate": null,
+      "keyword_is_validated": false,
+      "stage": "needs_firsthand_problem_evidence",
+      "priority": "source_research",
+      "firsthand_evidence_count": 0,
+      "attributable_independent_authors": 0,
+      "contextual_reference_count": 7,
+      "firsthand_evidence": [],
+      "contextual_references": [
+        {
+          "title": "Nicolas31797/conciliador-facturas",
+          "url": "https://github.com/Nicolas31797/conciliador-facturas",
+          "source": "github_repositories",
+          "published_at": "2026-12-04T21:43:14Z",
+          "author": null,
+          "heuristic_score": 77,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "gabeparra/team-spend-dashboard",
+          "url": "https://github.com/gabeparra/team-spend-dashboard",
+          "source": "github_repositories",
+          "published_at": "2026-12-04T15:37:34Z",
+          "author": null,
+          "heuristic_score": 77,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "Real-Time Tax Reporting Is Here. Manual Reconciliation Isn’t Going to Keep Up - Thomson Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExEZWh0bl9ydmNjN2RsSTJtYmRicHhRTzRacHZxTkNKZkVBUnhCNW1LY3d0Ymc4QTZPWmdmdVkwa1ltWlZkem1sendkLWJ2eGk1NFlJMVZGM2JLcFNzMFo4UzRETXFraWRJZjRKczlxU0VucHJOS0NoeHpVUDI3d0NHRFhTS21GWTJRWXd1enc5MFlUamFFQ2laZnpzaElPSGg4SnRoVXpGbmthS2Q0Z0ZNb1o0NUlfV1Bkc05CTzd0S1hRQTUwS01B?oc=5",
+          "source": "google_news_rss",
+          "published_at": "Thu, 15 Oct 2026 07:00:00 GMT",
+          "author": null,
+          "heuristic_score": 48,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "Free Invoice Generator",
+          "url": "https://invoice-generator.com/",
+          "source": "bing_rss",
+          "published_at": "Fri, 04 Dec 2026 07:20:00 GMT",
+          "author": null,
+          "heuristic_score": 30,
+          "verified_willingness_to_pay": false
+        }
+      ],
+      "source_health": {
+        "github_repos": "ok",
+        "github_issues": "ok",
+        "google_news_rss": "ok",
+        "duckduckgo": "degraded",
+        "reddit": "degraded",
+        "hackernews_ask": "ok"
+      },
+      "unreliable_sources": [
+        "duckduckgo",
+        "reddit"
+      ],
+      "evidence_gaps": [
+        "independent_firsthand_user_reports",
+        "exact_local_keyword_search_volume",
+        "keyword_difficulty",
+        "CPC_and_advertiser_demand",
+        "local_SERP_competitor_traffic_and_content_gap",
+        "willingness_to_pay_or_verified_ads_business_model"
+      ],
+      "metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc_usd": null,
+        "country": "US",
+        "data_source": null,
+        "checked_at": null,
+        "verified_by_human": false
+      },
+      "search_validation_actions": [
+        "Identify exact search query used by customers (not the discovery string).",
+        "Check country-specific Volume, KD, CPC and cite provider and date.",
+        "Verify local SERP type, target competitors, site traffic and feasibility.",
+        "Find >=2 attributable, independent firsthand accounts of the same problem.",
+        "Test ad/SaaS monetization and budget; do not propose a build before validation."
+      ],
+      "may_be_recommended_for_build": false,
+      "note": "No verified keyword or monetization data; query is a research prompt only.",
+      "keyword_research": {
+        "country": "US",
+        "language": "en",
+        "exact_terms_to_check": [
+          "invoice reconciliation software",
+          "invoice reconciliation automation",
+          "automated invoice matching"
+        ],
+        "hypotheses_only": true,
+        "original_website_keywords_unchanged": true,
+        "monthly_search_volumes": null,
+        "keyword_difficulties": null,
+        "cpc_values": null,
+        "evidence_provider": null,
+        "market_serp_checked": false,
+        "monetization_hypothesis": "B2B SaaS: reconciliation workflow; paid intent unverified",
+        "needs_manual_volume_kd_cpc_validation": true
+      },
+      "history": {
+        "history_window_days": 14,
+        "prior_archive_days_scanned": 13,
+        "previous_days_in_same_research_area": 5,
+        "previous_days_with_exact_query": 5,
+        "new_firsthand_urls_in_saved_sample": 0,
+        "returning_firsthand_urls_in_saved_sample": 0,
+        "new_context_urls_in_saved_sample": 3,
+        "returning_context_urls_in_saved_sample": 1,
+        "historical_firsthand_urls_in_saved_sample": 0,
+        "historical_context_urls_in_saved_sample": 16,
+        "is_repeat_user_demand_verified": false,
+        "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
+      }
+    },
     {
       "id": "b89d8dc181b4cd",
       "market": "US",
@@ -42,7 +166,7 @@
           "title": "Acuity Scheduling: Online Booking & Appointment Scheduling Software",
           "url": "https://acuityscheduling.com/",
           "source": "bing_rss",
-          "published_at": "Thu, 03 Dec 2026 22:59:00 GMT",
+          "published_at": "Sat, 05 Dec 2026 02:19:00 GMT",
           "author": null,
           "heuristic_score": 30,
           "verified_willingness_to_pay": false
@@ -51,7 +175,7 @@
           "title": "Meeting Scheduling Software and AI Meeting Tools | Calendly",
           "url": "https://calendly.com/",
           "source": "bing_rss",
-          "published_at": "Thu, 03 Dec 2026 22:38:00 GMT",
+          "published_at": "Sat, 05 Dec 2026 01:57:00 GMT",
           "author": null,
           "heuristic_score": 30,
           "verified_willingness_to_pay": false
@@ -116,252 +240,14 @@
       "history": {
         "history_window_days": 14,
         "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 6,
-        "previous_days_with_exact_query": 6,
+        "previous_days_in_same_research_area": 7,
+        "previous_days_with_exact_query": 7,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
         "new_context_urls_in_saved_sample": 0,
         "returning_context_urls_in_saved_sample": 3,
         "historical_firsthand_urls_in_saved_sample": 0,
         "historical_context_urls_in_saved_sample": 5,
-        "is_repeat_user_demand_verified": false,
-        "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
-      }
-    },
-    {
-      "id": "68383ec8c9c3c2",
-      "market": "US",
-      "language": "en",
-      "research_topic": "retail_operations",
-      "research_intent": "manual_sync_pain",
-      "query_used_for_discovery": "inventory sync spreadsheet",
-      "keyword_candidate": null,
-      "keyword_is_validated": false,
-      "stage": "needs_firsthand_problem_evidence",
-      "priority": "source_research",
-      "firsthand_evidence_count": 0,
-      "attributable_independent_authors": 0,
-      "contextual_reference_count": 7,
-      "firsthand_evidence": [],
-      "contextual_references": [
-        {
-          "title": "JPS-Studio-MR/godown-hisaab",
-          "url": "https://github.com/JPS-Studio-MR/godown-hisaab",
-          "source": "github_repositories",
-          "published_at": "2026-12-04T06:55:52Z",
-          "author": null,
-          "heuristic_score": 49,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "somrudeebanthao09/OnHand-Inventory-Planner",
-          "url": "https://github.com/somrudeebanthao09/OnHand-Inventory-Planner",
-          "source": "github_repositories",
-          "published_at": "2026-10-14T04:34:21Z",
-          "author": null,
-          "heuristic_score": 38,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "BluePrint3D-Dev/module-ebay-integration",
-          "url": "https://github.com/BluePrint3D-Dev/module-ebay-integration",
-          "source": "github_repositories",
-          "published_at": "2026-09-30T11:40:00Z",
-          "author": null,
-          "heuristic_score": 50,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "reactorynet/reactory-workspace",
-          "url": "https://github.com/reactorynet/reactory-workspace",
-          "source": "github_repositories",
-          "published_at": "2026-11-12T07:21:41Z",
-          "author": null,
-          "heuristic_score": 44,
-          "verified_willingness_to_pay": false
-        }
-      ],
-      "source_health": {
-        "github_repos": "ok",
-        "github_issues": "ok",
-        "google_news_rss": "ok",
-        "duckduckgo": "degraded",
-        "reddit": "degraded",
-        "hackernews_ask": "ok"
-      },
-      "unreliable_sources": [
-        "duckduckgo",
-        "reddit"
-      ],
-      "evidence_gaps": [
-        "independent_firsthand_user_reports",
-        "exact_local_keyword_search_volume",
-        "keyword_difficulty",
-        "CPC_and_advertiser_demand",
-        "local_SERP_competitor_traffic_and_content_gap",
-        "willingness_to_pay_or_verified_ads_business_model"
-      ],
-      "metrics": {
-        "volume": null,
-        "kd": null,
-        "cpc_usd": null,
-        "country": "US",
-        "data_source": null,
-        "checked_at": null,
-        "verified_by_human": false
-      },
-      "search_validation_actions": [
-        "Identify exact search query used by customers (not the discovery string).",
-        "Check country-specific Volume, KD, CPC and cite provider and date.",
-        "Verify local SERP type, target competitors, site traffic and feasibility.",
-        "Find >=2 attributable, independent firsthand accounts of the same problem.",
-        "Test ad/SaaS monetization and budget; do not propose a build before validation."
-      ],
-      "may_be_recommended_for_build": false,
-      "note": "No verified keyword or monetization data; query is a research prompt only.",
-      "keyword_research": {
-        "country": "US",
-        "language": "en",
-        "exact_terms_to_check": [
-          "inventory sync software",
-          "inventory spreadsheet integration",
-          "stock synchronization tool"
-        ],
-        "hypotheses_only": true,
-        "original_website_keywords_unchanged": true,
-        "monthly_search_volumes": null,
-        "keyword_difficulties": null,
-        "cpc_values": null,
-        "evidence_provider": null,
-        "market_serp_checked": false,
-        "monetization_hypothesis": "B2B inventory synchronization; paid intent unverified",
-        "needs_manual_volume_kd_cpc_validation": true
-      },
-      "history": {
-        "history_window_days": 14,
-        "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 7,
-        "previous_days_with_exact_query": 7,
-        "new_firsthand_urls_in_saved_sample": 0,
-        "returning_firsthand_urls_in_saved_sample": 0,
-        "new_context_urls_in_saved_sample": 3,
-        "returning_context_urls_in_saved_sample": 1,
-        "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 18,
-        "is_repeat_user_demand_verified": false,
-        "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
-      }
-    },
-    {
-      "id": "16557a3a87c8ec",
-      "market": "BR",
-      "language": "pt",
-      "research_topic": "finance_operations",
-      "research_intent": "manual_reconciliation",
-      "query_used_for_discovery": "conciliação bancária manual",
-      "keyword_candidate": null,
-      "keyword_is_validated": false,
-      "stage": "needs_firsthand_problem_evidence",
-      "priority": "source_research",
-      "firsthand_evidence_count": 0,
-      "attributable_independent_authors": 0,
-      "contextual_reference_count": 3,
-      "firsthand_evidence": [],
-      "contextual_references": [
-        {
-          "title": "oenzoalmeida/ledgerflow",
-          "url": "https://github.com/oenzoalmeida/ledgerflow",
-          "source": "github_repositories",
-          "published_at": "2026-09-10T20:09:02Z",
-          "author": null,
-          "heuristic_score": 54,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "Mauricio-G-Oliveira/makerpixel-central-contabil",
-          "url": "https://github.com/Mauricio-G-Oliveira/makerpixel-central-contabil",
-          "source": "github_repositories",
-          "published_at": "2026-10-09T01:35:52Z",
-          "author": null,
-          "heuristic_score": 66,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "jadesantiago/portfolio-administrativo",
-          "url": "https://github.com/jadesantiago/portfolio-administrativo",
-          "source": "github_repositories",
-          "published_at": "2026-12-02T18:45:37Z",
-          "author": null,
-          "heuristic_score": 65,
-          "verified_willingness_to_pay": false
-        }
-      ],
-      "source_health": {
-        "github_repos": "ok",
-        "github_issues": "ok",
-        "google_news_rss": "empty",
-        "duckduckgo": "degraded",
-        "reddit": "degraded"
-      },
-      "unreliable_sources": [
-        "duckduckgo",
-        "reddit"
-      ],
-      "evidence_gaps": [
-        "independent_firsthand_user_reports",
-        "exact_local_keyword_search_volume",
-        "keyword_difficulty",
-        "CPC_and_advertiser_demand",
-        "local_SERP_competitor_traffic_and_content_gap",
-        "willingness_to_pay_or_verified_ads_business_model"
-      ],
-      "metrics": {
-        "volume": null,
-        "kd": null,
-        "cpc_usd": null,
-        "country": "BR",
-        "data_source": null,
-        "checked_at": null,
-        "verified_by_human": false
-      },
-      "search_validation_actions": [
-        "Identify exact search query used by customers (not the discovery string).",
-        "Check country-specific Volume, KD, CPC and cite provider and date.",
-        "Verify local SERP type, target competitors, site traffic and feasibility.",
-        "Find >=2 attributable, independent firsthand accounts of the same problem.",
-        "Test ad/SaaS monetization and budget; do not propose a build before validation."
-      ],
-      "may_be_recommended_for_build": false,
-      "note": "No verified keyword or monetization data; query is a research prompt only.",
-      "keyword_research": {
-        "country": "BR",
-        "language": "pt-BR",
-        "exact_terms_to_check": [
-          "conciliação bancária online",
-          "conciliação bancária automática",
-          "planilha conciliação bancária"
-        ],
-        "hypotheses_only": true,
-        "original_website_keywords_unchanged": true,
-        "monthly_search_volumes": null,
-        "keyword_difficulties": null,
-        "cpc_values": null,
-        "evidence_provider": null,
-        "market_serp_checked": false,
-        "monetization_hypothesis": "Brazil bookkeeping reconciliation; paid intent unverified",
-        "needs_manual_volume_kd_cpc_validation": true
-      },
-      "history": {
-        "history_window_days": 14,
-        "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 7,
-        "previous_days_with_exact_query": 7,
-        "new_firsthand_urls_in_saved_sample": 0,
-        "returning_firsthand_urls_in_saved_sample": 0,
-        "new_context_urls_in_saved_sample": 2,
-        "returning_context_urls_in_saved_sample": 1,
-        "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 12,
         "is_repeat_user_demand_verified": false,
         "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
       }
@@ -379,25 +265,25 @@
       "priority": "source_research",
       "firsthand_evidence_count": 0,
       "attributable_independent_authors": 0,
-      "contextual_reference_count": 4,
+      "contextual_reference_count": 5,
       "firsthand_evidence": [],
       "contextual_references": [
         {
-          "title": "pedromigueldev/OpenSale",
-          "url": "https://github.com/pedromigueldev/OpenSale",
+          "title": "Nawanmoura/bakery-management-system",
+          "url": "https://github.com/Nawanmoura/bakery-management-system",
           "source": "github_repositories",
-          "published_at": "2026-12-02T18:59:42Z",
+          "published_at": "2026-12-03T16:39:55Z",
           "author": null,
           "heuristic_score": 61,
           "verified_willingness_to_pay": false
         },
         {
-          "title": "vskkfael/proj-sa-estoque",
-          "url": "https://github.com/vskkfael/proj-sa-estoque",
+          "title": "iamLucasDev/almoxarifado",
+          "url": "https://github.com/iamLucasDev/almoxarifado",
           "source": "github_repositories",
-          "published_at": "2026-11-03T23:57:48Z",
+          "published_at": "2026-10-14T14:40:49Z",
           "author": null,
-          "heuristic_score": 56,
+          "heuristic_score": 50,
           "verified_willingness_to_pay": false
         },
         {
@@ -410,10 +296,10 @@
           "verified_willingness_to_pay": false
         },
         {
-          "title": "Nawanmoura/bakery-management-system",
-          "url": "https://github.com/Nawanmoura/bakery-management-system",
+          "title": "pedromigueldev/OpenSale",
+          "url": "https://github.com/pedromigueldev/OpenSale",
           "source": "github_repositories",
-          "published_at": "2026-12-03T16:39:55Z",
+          "published_at": "2026-12-02T18:59:42Z",
           "author": null,
           "heuristic_score": 61,
           "verified_willingness_to_pay": false
@@ -477,8 +363,131 @@
       "history": {
         "history_window_days": 14,
         "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 6,
-        "previous_days_with_exact_query": 6,
+        "previous_days_in_same_research_area": 7,
+        "previous_days_with_exact_query": 7,
+        "new_firsthand_urls_in_saved_sample": 0,
+        "returning_firsthand_urls_in_saved_sample": 0,
+        "new_context_urls_in_saved_sample": 0,
+        "returning_context_urls_in_saved_sample": 4,
+        "historical_firsthand_urls_in_saved_sample": 0,
+        "historical_context_urls_in_saved_sample": 19,
+        "is_repeat_user_demand_verified": false,
+        "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
+      }
+    },
+    {
+      "id": "48806b59dcbbad",
+      "market": "BR",
+      "language": "pt",
+      "research_topic": "tax_compliance",
+      "research_intent": "manual_invoice_pain",
+      "query_used_for_discovery": "nota fiscal planilha",
+      "keyword_candidate": null,
+      "keyword_is_validated": false,
+      "stage": "needs_firsthand_problem_evidence",
+      "priority": "source_research",
+      "firsthand_evidence_count": 0,
+      "attributable_independent_authors": 0,
+      "contextual_reference_count": 5,
+      "firsthand_evidence": [],
+      "contextual_references": [
+        {
+          "title": "AlissonDevAugusto/Sistema-Loja-Augusto",
+          "url": "https://github.com/AlissonDevAugusto/Sistema-Loja-Augusto",
+          "source": "github_repositories",
+          "published_at": "2026-11-12T00:10:28Z",
+          "author": null,
+          "heuristic_score": 56,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "KevenFernandes/nota-fiscal-emal-sas",
+          "url": "https://github.com/KevenFernandes/nota-fiscal-emal-sas",
+          "source": "github_repositories",
+          "published_at": "2026-12-04T20:36:08Z",
+          "author": null,
+          "heuristic_score": 61,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "MarcelaBeh/radar-fiscal",
+          "url": "https://github.com/MarcelaBeh/radar-fiscal",
+          "source": "github_repositories",
+          "published_at": "2026-11-26T15:12:17Z",
+          "author": null,
+          "heuristic_score": 56,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "nfe/client-python",
+          "url": "https://github.com/nfe/client-python",
+          "source": "github_repositories",
+          "published_at": "2015-04-24T03:34:15Z",
+          "author": null,
+          "heuristic_score": 31,
+          "verified_willingness_to_pay": false
+        }
+      ],
+      "source_health": {
+        "github_repos": "ok",
+        "github_issues": "ok",
+        "google_news_rss": "empty",
+        "duckduckgo": "degraded",
+        "reddit": "degraded"
+      },
+      "unreliable_sources": [
+        "duckduckgo",
+        "reddit"
+      ],
+      "evidence_gaps": [
+        "independent_firsthand_user_reports",
+        "exact_local_keyword_search_volume",
+        "keyword_difficulty",
+        "CPC_and_advertiser_demand",
+        "local_SERP_competitor_traffic_and_content_gap",
+        "willingness_to_pay_or_verified_ads_business_model"
+      ],
+      "metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc_usd": null,
+        "country": "BR",
+        "data_source": null,
+        "checked_at": null,
+        "verified_by_human": false
+      },
+      "search_validation_actions": [
+        "Identify exact search query used by customers (not the discovery string).",
+        "Check country-specific Volume, KD, CPC and cite provider and date.",
+        "Verify local SERP type, target competitors, site traffic and feasibility.",
+        "Find >=2 attributable, independent firsthand accounts of the same problem.",
+        "Test ad/SaaS monetization and budget; do not propose a build before validation."
+      ],
+      "may_be_recommended_for_build": false,
+      "note": "No verified keyword or monetization data; query is a research prompt only.",
+      "keyword_research": {
+        "country": "BR",
+        "language": "pt-BR",
+        "exact_terms_to_check": [
+          "controle de notas fiscais planilha",
+          "conciliação de notas fiscais",
+          "emissor de nota fiscal online"
+        ],
+        "hypotheses_only": true,
+        "original_website_keywords_unchanged": true,
+        "monthly_search_volumes": null,
+        "keyword_difficulties": null,
+        "cpc_values": null,
+        "evidence_provider": null,
+        "market_serp_checked": false,
+        "monetization_hypothesis": "Brazil compliance utility or SaaS; applicability unverified",
+        "needs_manual_volume_kd_cpc_validation": true
+      },
+      "history": {
+        "history_window_days": 14,
+        "prior_archive_days_scanned": 13,
+        "previous_days_in_same_research_area": 5,
+        "previous_days_with_exact_query": 5,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
         "new_context_urls_in_saved_sample": 3,
@@ -506,6 +515,24 @@
       "firsthand_evidence": [],
       "contextual_references": [
         {
+          "title": "TenSHi000/excel-pricelist-updater",
+          "url": "https://github.com/TenSHi000/excel-pricelist-updater",
+          "source": "github_repositories",
+          "published_at": "2026-12-04T19:53:36Z",
+          "author": null,
+          "heuristic_score": 61,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "Doratriz-ZM/KIOSKO",
+          "url": "https://github.com/Doratriz-ZM/KIOSKO",
+          "source": "github_repositories",
+          "published_at": "2026-11-23T22:52:29Z",
+          "author": null,
+          "heuristic_score": 56,
+          "verified_willingness_to_pay": false
+        },
+        {
           "title": "CristianDGomez/ProCellRepuestos",
           "url": "https://github.com/CristianDGomez/ProCellRepuestos",
           "source": "github_repositories",
@@ -521,24 +548,6 @@
           "published_at": "2026-09-24T01:14:51Z",
           "author": null,
           "heuristic_score": 38,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "bellybelly21/stockhub",
-          "url": "https://github.com/bellybelly21/stockhub",
-          "source": "github_repositories",
-          "published_at": "2026-10-20T15:34:33Z",
-          "author": null,
-          "heuristic_score": 50,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "¿Qué es el inventario? Tipos, ejemplos y consejos para gestionarlo",
-          "url": "https://economipedia.com/definiciones/inventario.html",
-          "source": "bing_rss",
-          "published_at": "Wed, 06 May 2026 23:49:00 GMT",
-          "author": null,
-          "heuristic_score": 34,
           "verified_willingness_to_pay": false
         }
       ],
@@ -600,66 +609,75 @@
       "history": {
         "history_window_days": 14,
         "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 6,
-        "previous_days_with_exact_query": 6,
+        "previous_days_in_same_research_area": 7,
+        "previous_days_with_exact_query": 7,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
         "new_context_urls_in_saved_sample": 2,
         "returning_context_urls_in_saved_sample": 2,
         "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 18,
+        "historical_context_urls_in_saved_sample": 20,
         "is_repeat_user_demand_verified": false,
         "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
       }
     },
     {
-      "id": "c564868c2e9fa1",
+      "id": "ef5e541f2debb5",
       "market": "MX",
       "language": "es",
       "research_topic": "tax_compliance",
-      "research_intent": "invoice_rejection",
-      "query_used_for_discovery": "facturas SAT errores",
+      "research_intent": "invoice_validation",
+      "query_used_for_discovery": "CFDI conciliación errores",
       "keyword_candidate": null,
       "keyword_is_validated": false,
       "stage": "needs_firsthand_problem_evidence",
       "priority": "source_research",
       "firsthand_evidence_count": 0,
       "attributable_independent_authors": 0,
-      "contextual_reference_count": 3,
+      "contextual_reference_count": 7,
       "firsthand_evidence": [],
       "contextual_references": [
         {
-          "title": "Pablo-Gomez-Perez/visor-cfdi-xml",
-          "url": "https://github.com/Pablo-Gomez-Perez/visor-cfdi-xml",
+          "title": "Roque98/Auxiliar-Contable",
+          "url": "https://github.com/Roque98/Auxiliar-Contable",
           "source": "github_repositories",
-          "published_at": "2026-11-05T07:36:47Z",
+          "published_at": "2026-10-25T02:12:08Z",
           "author": null,
-          "heuristic_score": 56,
+          "heuristic_score": 66,
           "verified_willingness_to_pay": false
         },
         {
-          "title": "Bravo1930/concilianet",
-          "url": "https://github.com/Bravo1930/concilianet",
+          "title": "Fintecia/fintecia-mcp",
+          "url": "https://github.com/Fintecia/fintecia-mcp",
           "source": "github_repositories",
-          "published_at": "2026-11-25T19:44:57Z",
+          "published_at": "2026-11-09T19:48:16Z",
           "author": null,
-          "heuristic_score": 56,
+          "heuristic_score": 72,
           "verified_willingness_to_pay": false
         },
         {
-          "title": "SAT duplica la recaudación por fiscalizar operaciones de comercio exterior - Expansión",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnJPVDFuSlFyLUJFWkVIR2pVVUdwQTFYR0p3ZEhXWTJYckphVjVTelRfN3lzaENrR0dELXBPaXJNa3lsc0lNLUF1TmxFdDZMSmMxWFhpR2hSbDhXOUp3eGFieUlHSGZLcnJDMWdGZmFvOHBxSWtHRzUzc2luZW5mSThR0gGPAUFVX3lxTE5ZQi1rcF83WldUT3JZMnhsT28yRFUxMlhtMmR4UGxJNnlsUy1TZkJUQVVsOEktcF94NGZqVHB2T09lSlh2WktNTnhuWFVPS1Job0psWV80dzdUZ05RWnRMWDRPdG5WVFlHakdvcW5PcGVtT09ZZlNOMEdwR282bXV3Q1hMX3NPdzRGUWlKM3hV?oc=5",
-          "source": "google_news_rss",
-          "published_at": "Wed, 28 Feb 2024 08:00:00 GMT",
+          "title": "OrlandoML23/LOTUS",
+          "url": "https://github.com/OrlandoML23/LOTUS",
+          "source": "github_repositories",
+          "published_at": "2026-12-03T17:50:32Z",
           "author": null,
-          "heuristic_score": 34,
+          "heuristic_score": 77,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "EduardoPecina/conciliacion-honorarios",
+          "url": "https://github.com/EduardoPecina/conciliacion-honorarios",
+          "source": "github_repositories",
+          "published_at": "2026-09-30T14:58:11Z",
+          "author": null,
+          "heuristic_score": 66,
           "verified_willingness_to_pay": false
         }
       ],
       "source_health": {
         "github_repos": "ok",
         "github_issues": "ok",
-        "google_news_rss": "ok",
+        "google_news_rss": "empty",
         "duckduckgo": "degraded",
         "reddit": "degraded"
       },
@@ -697,9 +715,9 @@
         "country": "MX",
         "language": "es-MX",
         "exact_terms_to_check": [
-          "validar facturas SAT",
-          "errores de facturación SAT",
-          "verificador de facturas CFDI"
+          "conciliación de CFDI",
+          "validador CFDI SAT",
+          "errores CFDI SAT"
         ],
         "hypotheses_only": true,
         "original_website_keywords_unchanged": true,
@@ -708,20 +726,20 @@
         "cpc_values": null,
         "evidence_provider": null,
         "market_serp_checked": false,
-        "monetization_hypothesis": "Mexico invoice compliance utility; paid intent unverified",
+        "monetization_hypothesis": "Mexican CFDI validation/checker; paid intent unverified",
         "needs_manual_volume_kd_cpc_validation": true
       },
       "history": {
         "history_window_days": 14,
         "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 7,
-        "previous_days_with_exact_query": 7,
+        "previous_days_in_same_research_area": 5,
+        "previous_days_with_exact_query": 5,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
-        "new_context_urls_in_saved_sample": 0,
+        "new_context_urls_in_saved_sample": 1,
         "returning_context_urls_in_saved_sample": 3,
         "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 9,
+        "historical_context_urls_in_saved_sample": 7,
         "is_repeat_user_demand_verified": false,
         "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
       }
@@ -737,7 +755,6 @@
     "lookback_days": 14,
     "prior_archive_days_found": 13,
     "prior_archive_dates": [
-      "2026-11-20",
       "2026-11-21",
       "2026-11-22",
       "2026-11-23",
@@ -749,7 +766,8 @@
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "unreadable_archive_files": [],
     "confidence": "observation_only",
