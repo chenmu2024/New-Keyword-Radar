@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "window_start": "2026-11-30",
+  "date": "2026-12-07",
+  "window_start": "2026-12-01",
   "source_count": 135,
   "queue_count": 12000,
   "ignored_unverifiable_proofs": 0,
@@ -259,34 +259,6 @@
         ]
       },
       {
-        "query": "drift n nitro",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/drift-n-nitro/",
-            "first_seen": "2026-11-30",
-            "observed_query": "drift n nitro",
-            "source_category": "games"
-          },
-          {
-            "source_id": "1001games-en",
-            "website": "1001games.com",
-            "url": "https://www.1001games.com/race/drift-n-nitro",
-            "first_seen": "2026-12-01",
-            "observed_query": "drift n nitro",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "tower rush neon defense",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -422,6 +394,34 @@
             "url": "https://www.1001games.com/think/jigsolit-jigsaw-solitaire",
             "first_seen": "2026-12-04",
             "observed_query": "jigsolit jigsaw solitaire",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "night shift",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamepix-pt",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/pt/play/night-shift",
+            "first_seen": "2026-12-05",
+            "observed_query": "night shift",
+            "source_category": "games"
+          },
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/night-shift/",
+            "first_seen": "2026-12-07",
+            "observed_query": "night shift",
             "source_category": "games"
           }
         ]
@@ -613,39 +613,11 @@
             "source_category": "games"
           },
           {
-            "source_id": "gamepix-pt",
+            "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/drift-courier",
+            "url": "https://www.gamepix.com/play/drift-courier",
             "first_seen": "2026-12-05",
             "observed_query": "drift courier",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "blockcraft shooter 2027",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/blockcraft-shooter-2027/",
-            "first_seen": "2026-11-30",
-            "observed_query": "blockcraft shooter 2027",
-            "source_category": "games"
-          },
-          {
-            "source_id": "onlinegames-en",
-            "website": "onlinegames.io",
-            "url": "https://www.onlinegames.io/blockcraft-shooter-2027/",
-            "first_seen": "2026-12-04",
-            "observed_query": "blockcraft shooter 2027",
             "source_category": "games"
           }
         ]
@@ -707,34 +679,6 @@
         ]
       },
       {
-        "query": "dashz",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/dashz",
-            "first_seen": "2026-11-30",
-            "observed_query": "dashz",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/dashz",
-            "first_seen": "2026-12-04",
-            "observed_query": "dashz",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "drone attack",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -786,34 +730,6 @@
             "url": "https://www.y8.com/games/funny_rescue_rider",
             "first_seen": "2026-12-05",
             "observed_query": "funny rescue rider",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
-        "query": "warlord",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/warlord/",
-            "first_seen": "2026-11-30",
-            "observed_query": "warlord",
-            "source_category": "games"
-          },
-          {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/warlord",
-            "first_seen": "2026-12-04",
-            "observed_query": "warlord",
             "source_category": "games"
           }
         ]
@@ -885,42 +801,6 @@
         ]
       },
       {
-        "query": "united renowned hotels map",
-        "independent_websites": 3,
-        "date_span_days": 1,
-        "priority": "high",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/united-renowned-hotels-map",
-            "first_seen": "2026-11-30",
-            "observed_query": "united renowned hotels map",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/united-renowned-hotels-map",
-            "first_seen": "2026-12-01",
-            "observed_query": "united renowned hotels map",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/united-renowned-hotels-map",
-            "first_seen": "2026-12-01",
-            "observed_query": "united renowned hotels map",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "grok build",
         "independent_websites": 3,
         "date_span_days": 2,
@@ -957,37 +837,37 @@
         ]
       },
       {
-        "query": "movo ai",
+        "query": "mipha",
         "independent_websites": 3,
-        "date_span_days": 5,
+        "date_span_days": 3,
         "priority": "medium",
         "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
+        "same_calendar_day_peak": 1,
         "three_calendar_day_peak": 2,
         "seven_calendar_day_total": 3,
         "evidence": [
           {
-            "source_id": "opentools-tools",
-            "website": "opentools.ai",
-            "url": "https://opentools.ai/tools/movo-ai",
-            "first_seen": "2026-11-30",
-            "observed_query": "movo ai",
-            "source_category": "ai"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/movo-ai",
-            "first_seen": "2026-12-05",
-            "observed_query": "movo ai",
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/mipha",
+            "first_seen": "2026-12-04",
+            "observed_query": "mipha",
             "source_category": "saas"
           },
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/movo-ai",
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/mipha",
             "first_seen": "2026-12-05",
-            "observed_query": "movo ai",
+            "observed_query": "mipha",
+            "source_category": "ai"
+          },
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/mipha",
+            "first_seen": "2026-12-07",
+            "observed_query": "mipha",
             "source_category": "saas"
           }
         ]
@@ -1044,34 +924,6 @@
             "url": "https://www.producthunt.com/products/besydr",
             "first_seen": "2026-12-02",
             "observed_query": "besydr",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "deskhall",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/deskhall",
-            "first_seen": "2026-11-30",
-            "observed_query": "deskhall",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/deskhall",
-            "first_seen": "2026-11-30",
-            "observed_query": "deskhall",
             "source_category": "saas"
           }
         ]
@@ -1189,6 +1041,34 @@
         ]
       },
       {
+        "query": "movo ai",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/movo-ai",
+            "first_seen": "2026-12-05",
+            "observed_query": "movo ai",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/movo-ai",
+            "first_seen": "2026-12-05",
+            "observed_query": "movo ai",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "turnshift",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -1212,6 +1092,34 @@
             "url": "https://fazier.com/launches/turnshift",
             "first_seen": "2026-12-02",
             "observed_query": "turnshift",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "united renowned hotels map",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/united-renowned-hotels-map",
+            "first_seen": "2026-12-01",
+            "observed_query": "united renowned hotels map",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/united-renowned-hotels-map",
+            "first_seen": "2026-12-01",
+            "observed_query": "united renowned hotels map",
             "source_category": "saas"
           }
         ]
@@ -1268,34 +1176,6 @@
             "url": "https://fazier.com/launches/aideaflow-ai-podcast-generator",
             "first_seen": "2026-12-05",
             "observed_query": "aideaflow ai podcast generator",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "cosmiq",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/cosmiq",
-            "first_seen": "2026-11-30",
-            "observed_query": "cosmiq",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/cosmiq",
-            "first_seen": "2026-12-01",
-            "observed_query": "cosmiq",
             "source_category": "saas"
           }
         ]
@@ -1385,34 +1265,6 @@
         ]
       },
       {
-        "query": "fluently ai language tutor",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/fluently-ai-language-tutor",
-            "first_seen": "2026-11-30",
-            "observed_query": "fluently ai language tutor",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/fluently-ai-language-tutor",
-            "first_seen": "2026-12-01",
-            "observed_query": "fluently ai language tutor",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "hishab",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -1469,90 +1321,6 @@
         ]
       },
       {
-        "query": "logogenerator art",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/logogenerator-art",
-            "first_seen": "2026-11-30",
-            "observed_query": "logogenerator art",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/logogenerator-art",
-            "first_seen": "2026-12-01",
-            "observed_query": "logogenerator art",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "mipha",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mipha",
-            "first_seen": "2026-12-04",
-            "observed_query": "mipha",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/mipha",
-            "first_seen": "2026-12-05",
-            "observed_query": "mipha",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "morse",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/morse/",
-            "first_seen": "2026-11-30",
-            "observed_query": "morse",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/morse",
-            "first_seen": "2026-12-01",
-            "observed_query": "morse",
-            "source_category": "developer"
-          }
-        ]
-      },
-      {
         "query": "rootscan",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -1576,34 +1344,6 @@
             "url": "https://www.uneed.best/tool/rootscan",
             "first_seen": "2026-12-05",
             "observed_query": "rootscan",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "screen charm",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/screen-charm",
-            "first_seen": "2026-11-30",
-            "observed_query": "screen charm",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/screen-charm",
-            "first_seen": "2026-12-01",
-            "observed_query": "screen charm",
             "source_category": "saas"
           }
         ]
@@ -1717,34 +1457,6 @@
             "first_seen": "2026-12-02",
             "observed_query": "upgaze",
             "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "agentapigate",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/agentapigate",
-            "first_seen": "2026-11-30",
-            "observed_query": "agentapigate",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/agentapigate",
-            "first_seen": "2026-12-02",
-            "observed_query": "agentapigate",
-            "source_category": "developer"
           }
         ]
       },
@@ -1912,34 +1624,6 @@
             "url": "https://www.uneed.best/tool/reel-pipeline-studio",
             "first_seen": "2026-12-04",
             "observed_query": "reel pipeline studio",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "signthis",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/signthis",
-            "first_seen": "2026-11-30",
-            "observed_query": "signthis",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/signthis",
-            "first_seen": "2026-12-02",
-            "observed_query": "signthis",
             "source_category": "saas"
           }
         ]
@@ -2253,34 +1937,6 @@
         ]
       },
       {
-        "query": "aries",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/aries",
-            "first_seen": "2026-11-30",
-            "observed_query": "aries",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/aries",
-            "first_seen": "2026-12-04",
-            "observed_query": "aries",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "imagey",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -2365,34 +2021,6 @@
         ]
       },
       {
-        "query": "orbyte labs",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/orbyte-labs",
-            "first_seen": "2026-11-30",
-            "observed_query": "orbyte labs",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/orbyte-labs",
-            "first_seen": "2026-12-04",
-            "observed_query": "orbyte labs",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "argus",
         "independent_websites": 2,
         "date_span_days": 5,
@@ -2419,70 +2047,14 @@
             "source_category": "developer"
           }
         ]
-      },
-      {
-        "query": "imaginode",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/imaginode",
-            "first_seen": "2026-11-30",
-            "observed_query": "imaginode",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "dangai-tools",
-            "website": "dang.ai",
-            "url": "https://dang.ai/tool/imaginode",
-            "first_seen": "2026-12-05",
-            "observed_query": "imaginode",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "magicvio",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/magicvio",
-            "first_seen": "2026-11-30",
-            "observed_query": "magicvio",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/magicvio",
-            "first_seen": "2026-12-05",
-            "observed_query": "magicvio",
-            "source_category": "developer"
-          }
-        ]
       }
     ],
     "tools": [],
     "functions": []
   },
   "group_counts": {
-    "games": 30,
-    "products": 57,
+    "games": 27,
+    "products": 45,
     "tools": 0,
     "functions": 0
   },
@@ -2750,35 +2322,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "drift n nitro",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/drift-n-nitro/",
-            "first_seen": "2026-11-30",
-            "observed_query": "drift n nitro",
-            "source_category": "games"
-          },
-          {
-            "source_id": "1001games-en",
-            "website": "1001games.com",
-            "url": "https://www.1001games.com/race/drift-n-nitro",
-            "first_seen": "2026-12-01",
-            "observed_query": "drift n nitro",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "jelly sandbox playground",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -2831,6 +2374,35 @@
             "url": "https://www.1001games.com/think/jigsolit-jigsaw-solitaire",
             "first_seen": "2026-12-04",
             "observed_query": "jigsolit jigsaw solitaire",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "night shift",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamepix-pt",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/pt/play/night-shift",
+            "first_seen": "2026-12-05",
+            "observed_query": "night shift",
+            "source_category": "games"
+          },
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/night-shift/",
+            "first_seen": "2026-12-07",
+            "observed_query": "night shift",
             "source_category": "games"
           }
         ],
@@ -3069,35 +2641,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "blockcraft shooter 2027",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/blockcraft-shooter-2027/",
-            "first_seen": "2026-11-30",
-            "observed_query": "blockcraft shooter 2027",
-            "source_category": "games"
-          },
-          {
-            "source_id": "onlinegames-en",
-            "website": "onlinegames.io",
-            "url": "https://www.onlinegames.io/blockcraft-shooter-2027/",
-            "first_seen": "2026-12-04",
-            "observed_query": "blockcraft shooter 2027",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "bloxy santa rush",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -3156,35 +2699,6 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "dashz",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/dashz",
-            "first_seen": "2026-11-30",
-            "observed_query": "dashz",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/dashz",
-            "first_seen": "2026-12-04",
-            "observed_query": "dashz",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
         "query": "dogfight squadron",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -3232,9 +2746,9 @@
             "source_category": "games"
           },
           {
-            "source_id": "gamepix-pt",
+            "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/drift-courier",
+            "url": "https://www.gamepix.com/play/drift-courier",
             "first_seen": "2026-12-05",
             "observed_query": "drift courier",
             "source_category": "games"
@@ -3328,35 +2842,6 @@
           }
         ],
         "cross_signal_origin": "games"
-      },
-      {
-        "query": "warlord",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamedistribution-games",
-            "website": "gamedistribution.com",
-            "url": "https://gamedistribution.com/games/warlord/",
-            "first_seen": "2026-11-30",
-            "observed_query": "warlord",
-            "source_category": "games"
-          },
-          {
-            "source_id": "minijuegos-es",
-            "website": "minijuegos.com",
-            "url": "https://www.minijuegos.com/juego/warlord",
-            "first_seen": "2026-12-04",
-            "observed_query": "warlord",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
       }
     ],
     "saas": [
@@ -3392,43 +2877,6 @@
             "url": "https://fridayhunt.com/projects/bifura",
             "first_seen": "2026-12-05",
             "observed_query": "bifura",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "united renowned hotels map",
-        "independent_websites": 3,
-        "date_span_days": 1,
-        "priority": "high",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 3,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/united-renowned-hotels-map",
-            "first_seen": "2026-11-30",
-            "observed_query": "united renowned hotels map",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/united-renowned-hotels-map",
-            "first_seen": "2026-12-01",
-            "observed_query": "united renowned hotels map",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/united-renowned-hotels-map",
-            "first_seen": "2026-12-01",
-            "observed_query": "united renowned hotels map",
             "source_category": "saas"
           }
         ],
@@ -3551,64 +2999,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "deskhall",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "indieneed-products",
-            "website": "indieneed.com",
-            "url": "https://www.indieneed.com/products/deskhall",
-            "first_seen": "2026-11-30",
-            "observed_query": "deskhall",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/deskhall",
-            "first_seen": "2026-11-30",
-            "observed_query": "deskhall",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "fluently ai language tutor",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/fluently-ai-language-tutor",
-            "first_seen": "2026-11-30",
-            "observed_query": "fluently ai language tutor",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/fluently-ai-language-tutor",
-            "first_seen": "2026-12-01",
-            "observed_query": "fluently ai language tutor",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "hilton aspire resort credit map list",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -3719,35 +3109,6 @@
             "url": "https://www.indieneed.com/products/kyanu-ai",
             "first_seen": "2026-12-04",
             "observed_query": "kyanu ai",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "logogenerator art",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/logogenerator-art",
-            "first_seen": "2026-11-30",
-            "observed_query": "logogenerator art",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/logogenerator-art",
-            "first_seen": "2026-12-01",
-            "observed_query": "logogenerator art",
             "source_category": "saas"
           }
         ],
@@ -3870,35 +3231,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "screen charm",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/screen-charm",
-            "first_seen": "2026-11-30",
-            "observed_query": "screen charm",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/screen-charm",
-            "first_seen": "2026-12-01",
-            "observed_query": "screen charm",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "typefill",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -3928,29 +3260,29 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "aries",
+        "query": "united renowned hotels map",
         "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
+        "date_span_days": 0,
+        "priority": "medium",
         "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/aries",
-            "first_seen": "2026-11-30",
-            "observed_query": "aries",
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/united-renowned-hotels-map",
+            "first_seen": "2026-12-01",
+            "observed_query": "united renowned hotels map",
             "source_category": "saas"
           },
           {
             "source_id": "uneed-products",
             "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/aries",
-            "first_seen": "2026-12-04",
-            "observed_query": "aries",
+            "url": "https://www.uneed.best/tool/united-renowned-hotels-map",
+            "first_seen": "2026-12-01",
+            "observed_query": "united renowned hotels map",
             "source_category": "saas"
           }
         ],
@@ -4073,9 +3405,9 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "orbyte labs",
+        "query": "mipha",
         "independent_websites": 2,
-        "date_span_days": 4,
+        "date_span_days": 3,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -4083,19 +3415,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "openhunts-projects",
-            "website": "openhunts.com",
-            "url": "https://openhunts.com/projects/orbyte-labs",
-            "first_seen": "2026-11-30",
-            "observed_query": "orbyte labs",
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/mipha",
+            "first_seen": "2026-12-04",
+            "observed_query": "mipha",
             "source_category": "saas"
           },
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/orbyte-labs",
-            "first_seen": "2026-12-04",
-            "observed_query": "orbyte labs",
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/mipha",
+            "first_seen": "2026-12-07",
+            "observed_query": "mipha",
             "source_category": "saas"
           }
         ],
@@ -4197,17 +3529,17 @@
     "brazil": []
   },
   "by_type_counts": {
-    "games": 30,
-    "saas": 27,
+    "games": 27,
+    "saas": 22,
     "ai": 1,
     "calculators": 0,
     "files": 0,
     "developer": 0,
     "brazil": 0
   },
-  "delta_ledger_count": 13511,
+  "delta_ledger_count": 10566,
   "delta_ledger_limit": 30000,
-  "generated_at": "2026-12-06T18:47:50.060777+08:00",
+  "generated_at": "2026-12-07T06:01:48.679181+08:00",
   "coverage": {
     "games": {
       "configured_sources": 33,
@@ -4217,8 +3549,8 @@
       "baselines": 0,
       "delta_scans": 28,
       "failed": 5,
-      "new_urls": 186,
-      "over_scan_cap": 4,
+      "new_urls": 99,
+      "over_scan_cap": 0,
       "failed_sources": [
         {
           "source_id": "playgama-en",
@@ -4250,7 +3582,7 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 163,
+      "new_urls": 30,
       "over_scan_cap": 0,
       "failed_sources": []
     },
@@ -4262,7 +3594,7 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 17,
+      "new_urls": 13,
       "over_scan_cap": 0,
       "failed_sources": []
     },
@@ -4312,8 +3644,8 @@
       "baselines": 0,
       "delta_scans": 16,
       "failed": 1,
-      "new_urls": 941,
-      "over_scan_cap": 574,
+      "new_urls": 17,
+      "over_scan_cap": 0,
       "failed_sources": [
         {
           "source_id": "pipedream-actions",
