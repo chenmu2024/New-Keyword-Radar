@@ -1,26 +1,169 @@
 {
-  "batch_id": "2026-12-05T22:00:35.614733+00:00-8-9-10-11-12",
-  "generated_at": "2026-12-05T22:00:35.614733+00:00",
-  "local_generated_at": "2026-12-06T06:00:35.614733+08:00",
+  "batch_id": "2026-12-06T03:26:51.229174+00:00-9-10-11-12",
+  "generated_at": "2026-12-06T03:26:51.229174+00:00",
+  "local_generated_at": "2026-12-06T11:26:51.229174+08:00",
   "timezone": "Asia/Shanghai",
   "timeframe": "now 7-d",
   "geo": "Worldwide",
   "seed_batch": [
-    "editor",
     "processor",
     "designer",
     "compiler",
     "analyzer"
   ],
   "seed_indices": [
-    8,
     9,
     10,
     11,
     12
   ],
-  "start_index": 8,
-  "discoveries": [],
-  "status": "error",
-  "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+  "start_index": 9,
+  "discoveries": [
+    {
+      "seed": "designer",
+      "query": "farah agarwal designer",
+      "rise_value": 13000.0,
+      "raw_value": 13000
+    },
+    {
+      "seed": "designer",
+      "query": "farah agarwal interior designer",
+      "rise_value": 7100.0,
+      "raw_value": 7100
+    },
+    {
+      "seed": "processor",
+      "query": "nikon z70 sensor and processor",
+      "rise_value": 6050.0,
+      "raw_value": 6050
+    },
+    {
+      "seed": "processor",
+      "query": "amd ryzen 9 9950x3d2 16-core processor",
+      "rise_value": 500.0,
+      "raw_value": 500
+    },
+    {
+      "seed": "designer",
+      "query": "memorial designer maya",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "analyzer",
+      "query": "silksong save analyzer",
+      "rise_value": 170.0,
+      "raw_value": 170
+    },
+    {
+      "seed": "analyzer",
+      "query": "backlink analyzer",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "analyzer",
+      "query": "voice pitch analyzer",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "designer",
+      "query": "the designer 2026",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "designer",
+      "query": "bricklink designer program",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "designer",
+      "query": "the designer movie",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "analyzer",
+      "query": "weakness analyzer wow forever",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "processor",
+      "query": "google word processor",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "analyzer",
+      "query": "loudness penalty analyzer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "processor",
+      "query": "payment processor",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "analyzer",
+      "query": "playlist analyzer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "analyzer",
+      "query": "tanita body composition analyzer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "analyzer",
+      "query": "the analyzer twitter",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "analyzer",
+      "query": "chess move analyzer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "analyzer",
+      "query": "gas analyzer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "analyzer",
+      "query": "keyword competition analyzer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "analyzer",
+      "query": "oxygen analyzer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "compiler",
+      "query": "rust compiler",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "analyzer",
+      "query": "texture analyzer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    }
+  ],
+  "status": "ok",
+  "discovery_count": 24
 }

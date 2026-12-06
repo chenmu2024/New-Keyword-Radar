@@ -1,8 +1,8 @@
 # New Keyword Opportunity Ledger (V3)
 
-- Updated (UTC): 2026-12-05T22:00:47.563617+00:00
-- Historical candidates: 9159
-- Newly recorded from pending: 30
+- Updated (UTC): 2026-12-06T03:26:59.433989+00:00
+- Historical candidates: 9255
+- Newly recorded from pending: 96
 - Awaiting 7/14/30-day evidence review: 8315
 - WARNING: Trending queries are not verified buyer demand, paid sales, or ranking opportunities.
 - This report does NOT confirm the 24h/72h trends or SERP window; those require dated external evidence.
@@ -10,30 +10,30 @@
 ## Recent tracked queries (not build recommendations)
 
 - apa format generator [Global] — discovered — first 2026-12-06, last 2026-12-06
-- canva ai image generator [Global] — discovered — first 2026-12-06, last 2026-12-06
-- casino online 🇩🇪 deutschecasinos.blog [Global] — discovered — first 2026-12-06, last 2026-12-06
-- casino online 🇪🇸 espansino.com 🇪🇸 [Global] — discovered — first 2026-12-06, last 2026-12-06
-- casino online 🇮🇹 casinoazzurri.best [Global] — discovered — first 2026-12-06, last 2026-12-06
-- casino utan licens 🇸🇪 se.casinoberra.sbs [Global] — discovered — first 2026-12-06, last 2026-12-06
-- casino utan svensk licens 🇸🇪 se.casinoberra.sbs [Global] — discovered — first 2026-12-06, last 2026-12-06
-- confuse crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- days in spanish [Global] — discovered — first 2026-12-06, last 2026-12-06
-- discord goddess [Global] — discovered — first 2026-12-06, last 2026-12-06
-- dry biomes crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- elf name generator [Global] — discovered — first 2026-12-06, last 2026-12-06
-- flap on a cap crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- free roblox [Global] — discovered — first 2026-12-06, last 2026-12-06
-- grofe composer [Global] — discovered — first 2026-12-06, last 2026-12-06
-- hinduism symbol [Global] — discovered — first 2026-12-06, last 2026-12-06
 - india ka top 10 creator 2026 [Global] — discovered — first 2026-12-06, last 2026-12-06
+- paragraph symbol [Global] — discovered — first 2026-12-06, last 2026-12-06
+- grofe composer [Global] — discovered — first 2026-12-06, last 2026-12-06
+- casino online 🇮🇹 casinoazzurri.best [Global] — discovered — first 2026-12-06, last 2026-12-06
+- free roblox [Global] — discovered — first 2026-12-06, last 2026-12-06
+- casino utan svensk licens 🇸🇪 se.casinoberra.sbs [Global] — discovered — first 2026-12-06, last 2026-12-06
+- discord goddess [Global] — discovered — first 2026-12-06, last 2026-12-06
+- canva ai image generator [Global] — discovered — first 2026-12-06, last 2026-12-06
+- hinduism symbol [Global] — discovered — first 2026-12-06, last 2026-12-06
+- vehemence crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
+- casino online 🇪🇸 espansino.com 🇪🇸 [Global] — discovered — first 2026-12-06, last 2026-12-06
 - india ke top 10 creator [Global] — discovered — first 2026-12-06, last 2026-12-06
-- india ke top 10 creator 2026 [Global] — discovered — first 2026-12-06, last 2026-12-06
+- stint crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
 - ingersoll rand air compressor [Global] — discovered — first 2026-12-06, last 2026-12-06
 - medley crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- online casino atboni.blog 🇦🇹 [Global] — discovered — first 2026-12-06, last 2026-12-06
+- casino utan licens 🇸🇪 se.casinoberra.sbs [Global] — discovered — first 2026-12-06, last 2026-12-06
+- confuse crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
 - online casino 🇩🇪 deutschecasinos.blog 🇩🇪 [Global] — discovered — first 2026-12-06, last 2026-12-06
-- online casino 🇳🇱 gokkompas.live 🇳🇱 [Global] — discovered — first 2026-12-06, last 2026-12-06
-- paragraph symbol [Global] — discovered — first 2026-12-06, last 2026-12-06
+- days in spanish [Global] — discovered — first 2026-12-06, last 2026-12-06
+- silly person crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
+- youtube video downloader to mp4 player [Global] — discovered — first 2026-12-06, last 2026-12-06
+- prevalent crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
+- flap on a cap crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
+- elf name generator [Global] — discovered — first 2026-12-06, last 2026-12-06
 
 ## Due for follow-up
 
