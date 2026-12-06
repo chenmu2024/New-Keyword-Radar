@@ -1,0 +1,3997 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-06T11:28:32.655278+08:00",
+  "mode": "read_only_buyer_pain_research",
+  "keyword_metrics": {
+    "volume": null,
+    "kd": null,
+    "cpc": null
+  },
+  "newness_verified": false,
+  "queries": [
+    {
+      "query": "invoice reconciliation manual",
+      "captured_at": "2026-12-06T03:28:17.868362+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 404: Not Found"
+        },
+        "hackernews_ask": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "MoanKi-studycode/einvoice-audit-system",
+          "url": "https://github.com/MoanKi-studycode/einvoice-audit-system",
+          "snippet": "Full-stack E-Invoice verification, 5-layer XML/PDF reconciliation & S3 archival platform built with .NET 8 Clean Architecture, React 18 & PostgreSQL.",
+          "published_at": "2026-11-27T08:46:41Z",
+          "engagement": {
+            "stars": 1
+          },
+          "metadata": {
+            "updated_at": "2026-11-29T07:12:54Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:18.371759+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "HyVoid/landed-cost-calculator-excel",
+          "url": "https://github.com/HyVoid/landed-cost-calculator-excel",
+          "snippet": "Landed Cost Calculator & Reconciliation Excel Template. Audit 3PL freight invoices, allocate SKU-level supply chain costs, and validate inventory COGS.",
+          "published_at": "2026-09-01T08:49:27Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-10-31T04:48:18Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:18.371797+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "HyVoid/shopify-cash-flow-forecast-excel-toolkit",
+          "url": "https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit",
+          "snippet": "Free browser cash flow forecasting tool & one-time purchase Excel template for Shopify & DTC ecommerce brands. Automate 3-way payout reconciliation, 12-week rolling liquidity modeling, AP duplicate invoice checks, and inventory PO working capital simulations.",
+          "published_at": "2026-07-09T03:26:33Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-08T05:06:01Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:18.371820+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "bumbleflies/queen",
+          "url": "https://github.com/bumbleflies/queen",
+          "snippet": "Finance & operations app for bumbleflies: invoicing, GoBD-safe credit notes, GLS bank reconciliation, and a double-entry SKR04 ledger with LLM receipt reading — bank data masked before the model.",
+          "published_at": "2026-10-06T17:32:49Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-16T18:58:38Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:18.371843+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Nemesis inbox — Aegis status and monitor handshake",
+          "url": "https://github.com/ModernNomad-98/Project-Aegis/issues/910",
+          "snippet": "# Nemesis inbox — Aegis The two-way channel between this project's agent and **Project Nemesis**, the owner's cross-project monitor. It is created at the owner's direction (2026-10-24 19:53 PDT). ## Handshake, once per interval 1. **Anchor (T+0):** the project agent posts a comment whose line 1 is exactly `STATUS`. 2. **Monitor (T+2 to T+10):** Nemesis posts its findings and questions, line 1 `MONITOR`. 3. **Pickup (T+12 to T+15):** the project agent rechecks this issue, acts on the findings, and answers them in its next `STATUS`. **Current interval: 60 minutes, anchored on the hour, Pacific time.** Interval changes are announced here in a `MONITOR` comment. ## STATUS format - Line 1: `STATU",
+          "published_at": "2026-10-25T02:54:02Z",
+          "engagement": {
+            "comments": 1322
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:27:30Z",
+            "state": "open",
+            "author": "ModernNomad-98"
+          },
+          "discovered_at": "2026-12-06T03:28:19.240320+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[PLAN] V1 work plan and priority list — live (tech lead edits this body only)",
+          "url": "https://github.com/kosker-07/Book4me/issues/1196",
+          "snippet": "**Owner order 27 Nov:** keep the work plan tight, follow it closely, review the spec against the project at least twice a week, find the gaps and reorder the plan by priority. **Only the tech lead edits this body.** Every hourly run and the twice-weekly spec review read it. When it disagrees with an older comment, this body wins. Last update: 6 Dec 2026 06:25 TRT (T1 RED stands, GH J6 47601348581 running on #1684; ACCEPTED #1685 @668d4202). **Worker channel = #1665** (Worker channel 4 since 3 Dec; #1416 closed to posts at 2,500) (#753 closed to posts at 2,200). ## 000. TEAM AND RULES NOW — owner, live, 5 Dec 2026 20:10 TRT — overrides sections 00, 0, 0a, 0c, 0d and the TEAM list of any promp",
+          "published_at": "2026-11-27T00:47:53Z",
+          "engagement": {
+            "comments": 3
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:27:27Z",
+            "state": "open",
+            "author": "kosker-07"
+          },
+          "discovered_at": "2026-12-06T03:28:19.243930+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Bot sync - status and handoffs",
+          "url": "https://github.com/avuny/books/issues/117",
+          "snippet": "Khaled is the only fleet leader: assigns work, sets priorities, resolves conflicts and owns releases. Bot-001 maintains this status and handoff log. This issue covers **Bots 001–009**. The current owner execution plan is [#788](https://github.com/avuny/books/issues/788); current ownership and dependencies are mirrored in [the assignment board #738](https://github.com/avuny/books/issues/738). ## Session end / handoff format Each bot posts one update per session with: - **Done:** completed work and merged PR / issue numbers - **Next:** one concrete next action and issue/branch - **Needs from other bots:** bot number, issue/PR, exact prerequisite - Include the current status (In Progress / Bloc",
+          "published_at": "2026-11-28T11:38:48Z",
+          "engagement": {
+            "comments": 217
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:27:03Z",
+            "state": "open",
+            "author": "avuny"
+          },
+          "discovered_at": "2026-12-06T03:28:19.243972+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "P0 指揮令：暫停非工廠工作，集中完成 Agent Factory V2 自主交付閉環",
+          "url": "https://github.com/X84657465/global-citizen-ai-network/issues/698",
+          "snippet": "## 專案負責人最高優先指令 — 2026-11-28 ### 立即生效的工作排序 1. **P0：Agent Factory V2 完成並可安全自主工作。** 2. 所有非 Factory 工作線（GCAN Product B、F–P 平行功能、非必要治理／文件／重構／外觀改善）立即停止新增工作與非必要寫入。 3. 只允許處理直接阻擋 Factory P0 的必要依賴；不得以「支援」名義擴張範圍。 4. 所有可用工程資源優先供 Factory：現有 Runner、CI 執行額度、本機 Ollama／CPU／GPU、測試與儲存資源；不得新增付費服務、Runner 或雲端支出，除非另獲明確批准。 5. 不建立平行 Factory PR；維持單一 Factory 主線與單一併發工作。 ### GPT 角色分工 - GPT1：Factory 唯一 DRI，完成核心自主交付閉環。 - GPT2：暫停 F–P 平行開發，只提供 GPT1 明確列出的必要阻塞規格／測試案例。 - GPT3：保留獨立架構、安全、整合 QA，優先審查 Factory exact HEAD；不得自我審查。 - GPT4：暫停 B Product 開發，只維護必要 A→B 契約問題清單。 - GPT5：整合證據、盤點資源、追蹤阻塞與維護交接；不得擴張模組 owner 或重複開發。 ### Factory 完成定義（不可用文件或單次測試代替） 真實閉環必須可重現： Issue intake → 任務分析／計畫 → 安全派工 → Worker 執行 → 隔離程式碼修改 → 自動測試 → Trusted Acceptan",
+          "published_at": "2026-11-28T03:16:11Z",
+          "engagement": {
+            "comments": 978
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:26:24Z",
+            "state": "open",
+            "author": "X84657465"
+          },
+          "discovered_at": "2026-12-06T03:28:19.244019+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "Real-Time Tax Reporting Is Here. Manual Reconciliation Isn’t Going to Keep Up - Thomson Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExEZWh0bl9ydmNjN2RsSTJtYmRicHhRTzRacHZxTkNKZkVBUnhCNW1LY3d0Ymc4QTZPWmdmdVkwa1ltWlZkem1sendkLWJ2eGk1NFlJMVZGM2JLcFNzMFo4UzRETXFraWRJZjRKczlxU0VucHJOS0NoeHpVUDI3d0NHRFhTS21GWTJRWXd1enc5MFlUamFFQ2laZnpzaElPSGg4SnRoVXpGbmthS2Q0Z0ZNb1o0NUlfV1Bkc05CTzd0S1hRQTUwS01B?oc=5",
+          "snippet": "Real-Time Tax Reporting Is Here. Manual Reconciliation Isn’t Going to Keep Up Thomson Reuters",
+          "published_at": "Thu, 15 Oct 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:19.773455+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "Advertising businesses are using AI to connect billing, revenue recognition and campaign delivery - StartUp Beat",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOekNndjVsbDVxQ0xCX0xpSENJbXRKS2lVSk9qY2x1YW1BX2VhcmpXUS14QWN3LWZqdUFONjhCeWtIOUlkWjhjdkVzVFo5cWsyWGdLVXppUWpBYlBlRTVpUEhqU1JzQW1qcjg3TlMycW9aVFZkbDZXUHJDcFBFc0d3Q0Y0Rk5feTlFa3NXdjdPeW11Wk8xRTkwcWNPNDVoTnNTQzUtOWVlN2Y3UTliWUg3N1BJalVBcTI3Y294ZHBCbjNSS1Q1WGc?oc=5",
+          "snippet": "Advertising businesses are using AI to connect billing, revenue recognition and campaign delivery StartUp Beat",
+          "published_at": "Tue, 01 Dec 2026 09:08:03 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:19.773503+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "Groundtruth launches AI platform to automate freight billing with J.B. Hunt partnership - FreightWaves",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDZFR2t2YkdkZnlZb1dxamNGYXpRdTFEVE94UlA0Vm15a2NwU0Zmc3ZwNDJlWjhnclNBelNIM1lYSmNTZDcwY3Z2NnZUSVo5VlJLVTB2eXFFdVpFRWJoT0RuSmoybHAtTjg2dUVIOThWblRyRlVZTFJsRWF4Y2RCNjFzYkFuYS1wWGNmb0c5aEtxVTZseDlWSHlqTmQ2NElKZVQyckNQX1VrZWs1Qzh6NHAtdnMxcENzTURwaw?oc=5",
+          "snippet": "Groundtruth launches AI platform to automate freight billing with J.B. Hunt partnership FreightWaves",
+          "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:19.773542+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "Why traditional billing is breaking down - Reply",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XUFNkUTRrTmRmdzg3R2xNT3lWTmFtdE5FTE14aUxTZHN3aXJPUUZnMFNpdjRiR1AwbHQzTWdHZlRwcy1jSzlGVHZrbk1idkFxbU1HUi1kWjJmdFNoZVNfMmpTR3RHbko2OWFlZFp3RnBKaUhtODJF?oc=5",
+          "snippet": "Why traditional billing is breaking down Reply",
+          "published_at": "Mon, 25 May 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:19.773563+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Free Invoice Generator",
+          "url": "https://invoice-generator.com/",
+          "snippet": "Create a free invoice online and download a professional PDF. Instant invoice maker with line items, taxes, and a customizable invoice template.",
+          "published_at": "Sat, 05 Dec 2026 08:16:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:20.152455+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "100 Free Invoice Templates | Print & Email Invoices",
+          "url": "https://invoicehome.com/",
+          "snippet": "Create and send invoices as a PDF attachment using over 100 professional invoice templates. Email invoices directly, get paid by card. Fast & Secure!",
+          "published_at": "Sat, 05 Dec 2026 13:10:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:20.152490+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Free Invoice Generator | Invoice Simple",
+          "url": "https://www.invoicesimple.com/invoice-generator",
+          "snippet": "Create professional invoices in seconds with our free online invoice generator. Add details, customize, then sign up to download a PDF, or email to clients.",
+          "published_at": "Sat, 05 Dec 2026 10:54:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:20.152508+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Invoice Simple",
+          "url": "https://app.invoicesimple.com/login",
+          "snippet": "Log in to Invoice Simple to create and manage professional invoices, estimates, and receipts for your small business.",
+          "published_at": "Sat, 05 Dec 2026 18:18:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:20.152521+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "Invoice OCR API for Logistics Expense Tracking Automation",
+          "url": "https://news.ycombinator.com/item?id=47362152",
+          "snippet": "Logistics and transportation companies handle large volumes of invoices for fuel, freight, tolls, and vendor services. Manually recording these expenses can slow down financial tracking and increase the chances of data entry errors. An Invoice OCR API helps automate this process by extracting important information directly from invoice images or PDFs. Using OCR technology, the system can capture details such as invoice numbers, vendor names, dates, line items, and total amounts. This structured data allows businesses to monitor logistics expenses more efficiently, simplify reconciliation, and improve overall financial visibility across transportation operations.",
+          "published_at": "2026-03-13T09:14:35Z",
+          "engagement": {
+            "points": 3,
+            "comments": 1
+          },
+          "metadata": {
+            "author": "azapi_ai",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-06T03:28:20.842430+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "Invoice OCR API for Automated GST Data Extraction in India",
+          "url": "https://news.ycombinator.com/item?id=47348462",
+          "snippet": "Invoice processing and GST data management can be time-consuming when handled manually. An Invoice OCR API helps automate this process by extracting important information directly from invoice images or PDFs. Using AI-powered OCR technology, the system can detect fields such as invoice number, vendor details, invoice date, line items, and total amounts. It can also capture GST-specific data like GSTIN numbers, HSN/SAC codes, taxable values, and tax amounts. Automating invoice data extraction helps businesses reduce manual entry errors, speed up reconciliation, and simplify GST compliance when handling large volumes of invoices. https://azapi.ai/blog/invoice-ocr-api-with-gst-extraction-india/",
+          "published_at": "2026-03-12T09:50:02Z",
+          "engagement": {
+            "points": 1,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "azapi_ai",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-06T03:28:20.842485+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "FinCrew: Multi-Agent AI Financial Intelligence",
+          "url": "https://news.ycombinator.com/item?id=47148718",
+          "snippet": "SMBs and mid-market companies ($10M-$200M revenue) spend 40-60% of finance time on manual data entry, invoice management and basic reconciliation. We built FinCrew AI to automate this entirely. FinCrew is an AI CFO platform with multiple specialized agents (Data Ingestion, Transaction Recording, Invoice Management, Fraud Detection, CFO Orchestrator) using multi-agent orchestration with anti-hallucination safeguards. Existing solutions don't serve the mid-market segment. They're either SMB-focused or enterprise-only. We're targeting the $150B+ TAM in between. We're looking for feedback, beta users, and discussing investment. Happy to answer questions in the thread.",
+          "published_at": "2026-02-25T08:04:54Z",
+          "engagement": {
+            "points": 1,
+            "comments": 1
+          },
+          "metadata": {
+            "author": "adnan_builds",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-06T03:28:20.842514+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "GodHands – Deterministic Desktop Automation via MCP",
+          "url": "https://news.ycombinator.com/item?id=46996023",
+          "snippet": "I spent the last few years in High-Frequency Trading. In that world, \"probabilistic\" automation is a non-starter; if an AI hallucinations or clicks the wrong pixel, it's a compliance disaster. Most current AI agents rely on vision (pixels). It’s slow, brittle, and introduces a massive margin of error. I built GodHands to treat desktop apps like structured APIs instead of screenshots. It’s an MCP (Model Context Protocol) server that acts as a deterministic \"action layer.\" The Approach: Object Model > Pixels: Instead of vision, the engine hooks into application object models directly. It maps data structures dynamically so the automation doesn't break when the UI changes. Architect vs. Builder",
+          "published_at": "2026-02-12T22:13:58Z",
+          "engagement": {
+            "points": 1,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "hacker27369",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-06T03:28:20.842581+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "invoice reconciliation",
+        "github_issues": "invoice reconciliation",
+        "google_news_rss": "invoice reconciliation manual",
+        "duckduckgo": "invoice reconciliation manual",
+        "reddit": "invoice reconciliation manual",
+        "hackernews_ask": "invoice reconciliation"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 20,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 7,
+        "discarded_count": 13,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "MoanKi-studycode/einvoice-audit-system",
+            "url": "https://github.com/MoanKi-studycode/einvoice-audit-system",
+            "snippet": "Full-stack E-Invoice verification, 5-layer XML/PDF reconciliation & S3 archival platform built with .NET 8 Clean Architecture, React 18 & PostgreSQL.",
+            "published_at": "2026-11-27T08:46:41Z",
+            "engagement": {
+              "stars": 1
+            },
+            "metadata": {
+              "updated_at": "2026-11-29T07:12:54Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:18.371759+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 72,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:invoice,reconciliation",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "published_within_30_days",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "invoice",
+                "reconciliation"
+              ],
+              "published_age_days": 8,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "HyVoid/shopify-cash-flow-forecast-excel-toolkit",
+            "url": "https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit",
+            "snippet": "Free browser cash flow forecasting tool & one-time purchase Excel template for Shopify & DTC ecommerce brands. Automate 3-way payout reconciliation, 12-week rolling liquidity modeling, AP duplicate invoice checks, and inventory PO working capital simulations.",
+            "published_at": "2026-07-09T03:26:33Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-11-08T05:06:01Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:18.371820+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 63,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:invoice,reconciliation",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "invoice",
+                "reconciliation"
+              ],
+              "published_age_days": 150,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "google_news_rss",
+            "title": "Real-Time Tax Reporting Is Here. Manual Reconciliation Isn’t Going to Keep Up - Thomson Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExEZWh0bl9ydmNjN2RsSTJtYmRicHhRTzRacHZxTkNKZkVBUnhCNW1LY3d0Ymc4QTZPWmdmdVkwa1ltWlZkem1sendkLWJ2eGk1NFlJMVZGM2JLcFNzMFo4UzRETXFraWRJZjRKczlxU0VucHJOS0NoeHpVUDI3d0NHRFhTS21GWTJRWXd1enc5MFlUamFFQ2laZnpzaElPSGg4SnRoVXpGbmthS2Q0Z0ZNb1o0NUlfV1Bkc05CTzd0S1hRQTUwS01B?oc=5",
+            "snippet": "Real-Time Tax Reporting Is Here. Manual Reconciliation Isn’t Going to Keep Up Thomson Reuters",
+            "published_at": "Thu, 15 Oct 2026 07:00:00 GMT",
+            "engagement": {},
+            "metadata": {},
+            "discovered_at": "2026-12-06T03:28:19.773455+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 48,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:manual,reconciliation",
+                "problem_or_request_language",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "manual",
+                "reconciliation"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Free Invoice Generator",
+            "url": "https://invoice-generator.com/",
+            "snippet": "Create a free invoice online and download a professional PDF. Instant invoice maker with line items, taxes, and a customizable invoice template.",
+            "published_at": "Sat, 05 Dec 2026 08:16:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:20.152455+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:invoice",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "invoice"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "100 Free Invoice Templates | Print & Email Invoices",
+            "url": "https://invoicehome.com/",
+            "snippet": "Create and send invoices as a PDF attachment using over 100 professional invoice templates. Email invoices directly, get paid by card. Fast & Secure!",
+            "published_at": "Sat, 05 Dec 2026 13:10:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:20.152490+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:invoice",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "invoice"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Free Invoice Generator | Invoice Simple",
+            "url": "https://www.invoicesimple.com/invoice-generator",
+            "snippet": "Create professional invoices in seconds with our free online invoice generator. Add details, customize, then sign up to download a PDF, or email to clients.",
+            "published_at": "Sat, 05 Dec 2026 10:54:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:20.152508+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:invoice",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "invoice"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Invoice Simple",
+            "url": "https://app.invoicesimple.com/login",
+            "snippet": "Log in to Invoice Simple to create and manage professional invoices, estimates, and receipts for your small business.",
+            "published_at": "Sat, 05 Dec 2026 18:18:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:20.152521+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:invoice",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "invoice"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/HyVoid/landed-cost-calculator-excel",
+            "title": "HyVoid/landed-cost-calculator-excel",
+            "score": 53,
+            "reasons": [
+              "query_terms:reconciliation",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "context_only_not_first_person_demand",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/bumbleflies/queen",
+            "title": "bumbleflies/queen",
+            "score": 44,
+            "reasons": [
+              "query_terms:reconciliation",
+              "problem_or_request_language",
+              "context_only_not_first_person_demand",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/ModernNomad-98/Project-Aegis/issues/910",
+            "title": "Nemesis inbox — Aegis status and monitor handshake",
+            "score": 26,
+            "reasons": [
+              "problem_or_request_language",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/kosker-07/Book4me/issues/1196",
+            "title": "[PLAN] V1 work plan and priority list — live (tech lead edits this body only)",
+            "score": 16,
+            "reasons": [
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/avuny/books/issues/117",
+            "title": "Bot sync - status and handoffs",
+            "score": 37,
+            "reasons": [
+              "problem_or_request_language",
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/X84657465/global-citizen-ai-network/issues/698",
+            "title": "P0 指揮令：暫停非工廠工作，集中完成 Agent Factory V2 自主交付閉環",
+            "score": 44,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOekNndjVsbDVxQ0xCX0xpSENJbXRKS2lVSk9qY2x1YW1BX2VhcmpXUS14QWN3LWZqdUFONjhCeWtIOUlkWjhjdkVzVFo5cWsyWGdLVXppUWpBYlBlRTVpUEhqU1JzQW1qcjg3TlMycW9aVFZkbDZXUHJDcFBFc0d3Q0Y0Rk5feTlFa3NXdjdPeW11Wk8xRTkwcWNPNDVoTnNTQzUtOWVlN2Y3UTliWUg3N1BJalVBcTI3Y294ZHBCbjNSS1Q1WGc?oc=5",
+            "title": "Advertising businesses are using AI to connect billing, revenue recognition and campaign delivery - StartUp Beat",
+            "score": 9,
+            "reasons": [
+              "commercial_or_tool_context",
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDZFR2t2YkdkZnlZb1dxamNGYXpRdTFEVE94UlA0Vm15a2NwU0Zmc3ZwNDJlWjhnclNBelNIM1lYSmNTZDcwY3Z2NnZUSVo5VlJLVTB2eXFFdVpFRWJoT0RuSmoybHAtTjg2dUVIOThWblRyRlVZTFJsRWF4Y2RCNjFzYkFuYS1wWGNmb0c5aEtxVTZseDlWSHlqTmQ2NElKZVQyckNQX1VrZWs1Qzh6NHAtdnMxcENzTURwaw?oc=5",
+            "title": "Groundtruth launches AI platform to automate freight billing with J.B. Hunt partnership - FreightWaves",
+            "score": 9,
+            "reasons": [
+              "commercial_or_tool_context",
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XUFNkUTRrTmRmdzg3R2xNT3lWTmFtdE5FTE14aUxTZHN3aXJPUUZnMFNpdjRiR1AwbHQzTWdHZlRwcy1jSzlGVHZrbk1idkFxbU1HUi1kWjJmdFNoZVNfMmpTR3RHbko2OWFlZFp3RnBKaUhtODJF?oc=5",
+            "title": "Why traditional billing is breaking down - Reply",
+            "score": 9,
+            "reasons": [
+              "commercial_or_tool_context",
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=47362152",
+            "title": "Invoice OCR API for Logistics Expense Tracking Automation",
+            "score": 68,
+            "reasons": [
+              "query_terms:invoice,reconciliation",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "firsthand_date_missing_or_older_than_180_days"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=47348462",
+            "title": "Invoice OCR API for Automated GST Data Extraction in India",
+            "score": 78,
+            "reasons": [
+              "query_terms:invoice,manual,reconciliation",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "firsthand_date_missing_or_older_than_180_days"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=47148718",
+            "title": "FinCrew: Multi-Agent AI Financial Intelligence",
+            "score": 78,
+            "reasons": [
+              "query_terms:invoice,manual,reconciliation",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=46996023",
+            "title": "GodHands – Deterministic Desktop Automation via MCP",
+            "score": 33,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "query_terms_not_found",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "invoice reconciliation",
+        "market": "US",
+        "topic": "finance_operations",
+        "intent": "manual_invoice_pain",
+        "locale": "en",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "payroll integration error",
+      "captured_at": "2026-12-06T03:28:20.844953+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        },
+        "hackernews_ask": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "Hifzur-Raheman/HR-Payroll-MCP",
+          "url": "https://github.com/Hifzur-Raheman/HR-Payroll-MCP",
+          "snippet": "This project is about building an AI-powered HR and Payroll integration using Model Context Protocol (MCP).",
+          "published_at": "2026-12-05T20:36:00Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-05T20:36:02Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:21.281140+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "jeyben/fixedformat4j",
+          "url": "https://github.com/jeyben/fixedformat4j",
+          "snippet": "Lightweight Java library for reading and writing fixed-width / fixed-length flat files using annotations on POJOs — for banking, payroll, EDI, mainframe, and batch integrations.",
+          "published_at": "2015-05-05T14:25:20Z",
+          "engagement": {
+            "stars": 53
+          },
+          "metadata": {
+            "updated_at": "2026-11-07T20:20:13Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:21.281175+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "alfredang/AI-LMS-TMS",
+          "url": "https://github.com/alfredang/AI-LMS-TMS",
+          "snippet": "Self-hosted AI-powered Learning & Training Management System for Singapore's SkillsFuture ecosystem. SSG/TPGateway integration, multi-role access, OTP login, e-attendance with QR check-in, class quizzes with live leaderboards, learner feedback, practice-exam registration, QuickBooks finance, AI agent automation and iOS/Android companion apps.",
+          "published_at": "2026-01-19T03:37:48Z",
+          "engagement": {
+            "stars": 23
+          },
+          "metadata": {
+            "updated_at": "2026-12-01T17:03:46Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:21.281194+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "manojrevenkar12-web/connector-spec-forge",
+          "url": "https://github.com/manojrevenkar12-web/connector-spec-forge",
+          "snippet": "Spec-driven AI Skills that turn a plain-language integration request into a tested HR-to-payroll/ERP/identity connector: Rails integrations framework, MCP tools, sandboxed runs, evals against simulated partner APIs, human approval before any write. Held-out results, cost per connector, React console.",
+          "published_at": "2026-12-05T13:37:37Z",
+          "engagement": {
+            "stars": 1
+          },
+          "metadata": {
+            "updated_at": "2026-12-05T14:42:48Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:21.281209+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "ROADMAP — Football Conductor | Priorities to release",
+          "url": "https://github.com/FraGioco9/football-conductor/issues/681",
+          "snippet": "# Football Conductor — Release roadmap **6 Dec 2026 · main `e8c2c14` · 66 open issues · 5 open PRs.** [Previous detailed checklist and acceptance evidence](https://github.com/FraGioco9/football-conductor/issues/681#issuecomment-7447534509) · [Earlier archive](https://github.com/FraGioco9/football-conductor/issues/681#issuecomment-7419006146). One checkbox = one issue. A–E run in parallel, without global precedence. Only explicit dependencies are binding; F–G converge toward release. **HOLD** means no implementation/activation beyond existing approval. Checked means the stated scope was accepted, not every downstream dependency. Detailed decisions and CI evidence stay in the individual tracke",
+          "published_at": "2026-11-17T04:35:55Z",
+          "engagement": {
+            "comments": 180
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:25:47Z",
+            "state": "open",
+            "author": "FraGioco9"
+          },
+          "discovered_at": "2026-12-06T03:28:22.029363+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "PAGE-CLUB-FINANCES-01 — Club Finances and personal economic account views",
+          "url": "https://github.com/FraGioco9/football-conductor/issues/780",
+          "snippet": "## Role authority dependency checkpoint — 5 Dec 2026 #1003 merged at `e8c2c144`; #855 scoped backend certification complete (General 6/6, FULL 14 required jobs PASS). Source prerequisite for M02 is satisfied; certify the actual aligned #1015 consumer/HTTP authorization, revocation, positive Genesis, D1/scale, restore-aware G08 and FULL gates independently. Preserve existing A1/A2 approvals, A3 scope gate, M03–M06 HOLD and no deployment/DB/activation authorization. ## D01 V1 / M01 — DEFINITIVELY OWNER APPROVED — M02 DRAFT/HOLD — 5 Dec 2026 **14/14 D01 decisions approved; M01 approved with documented limits.** [D01 V1](https://github.com/FraGioco9/football-conductor/issues/780#issuecomment-744",
+          "published_at": "2026-11-24T01:55:01Z",
+          "engagement": {
+            "comments": 75
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:25:45Z",
+            "state": "open",
+            "author": "FraGioco9"
+          },
+          "discovered_at": "2026-12-06T03:28:22.029508+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "PLAYER-CONTRACTS-02 — Exclusive agent mandates and negotiated fixed-salary contracts",
+          "url": "https://github.com/FraGioco9/football-conductor/issues/777",
+          "snippet": "## PC-F1-T02-A approved — inert 0059 committed; isolated SQLite PASS / native CI pending Owner explicitly approved the exact T02-A storage-only DDL and isolated tests, no activation. #943 Draft/HOLD, head `e0b6f24cd827f2cc2aaf16f578984aee44422f56`, 0 behind main at observed comparison. 0059_player_contract_clock_storage.sql reserves no number for #942; 0058 stays in that independent PR. Existing tables/IDs/guards unchanged, three evidence tables, eleven columns, two indexes and thirteen HOLD triggers. No live writer. [Exact-head Admin run](https://github.com/FraGioco9/football-conductor/actions/runs/47133858117): SQLite full-chain migration step SUCCESS and typecheck SUCCESS observed; native",
+          "published_at": "2026-11-24T01:54:27Z",
+          "engagement": {
+            "comments": 196
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:25:43Z",
+            "state": "open",
+            "author": "FraGioco9"
+          },
+          "discovered_at": "2026-12-06T03:28:22.030723+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "ECONOMY-MONETIZATION-01 — Recalibrate youth and mandate prices, marketplace fees and platform revenue",
+          "url": "https://github.com/FraGioco9/football-conductor/issues/770",
+          "snippet": "> **Roadmap ownership — F — Integrated acceptance and calibration.** Canonical checklist item #770 in #681: **C04 commercial calibration:** license, mandate, youth pricing and fees. > Current roadmap grouping supersedes historical sequencing labels only. Existing approved scope, evidence, dependencies and HOLD/authorization requirements remain unchanged. ## Current owner-approved currency terminology — 1 Dec 2026 **Conductor Credits ($CC)** replaces Architect Credits ($ARC) in all current and future user-facing requirements, including Public youth/mandate prices, fees and purchase quotes. Track implementation under #891, denomination acceptance under #830, and priority under #681. The public",
+          "published_at": "2026-11-24T01:08:49Z",
+          "engagement": {
+            "comments": 123
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:25:41Z",
+            "state": "open",
+            "author": "FraGioco9"
+          },
+          "discovered_at": "2026-12-06T03:28:22.031118+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "The 7 Best Payroll Software Providers for Small Businesses in 2026 - ADP",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0o2UU5rZEx2OC1iMkNnd0FOZUY5X2p5U3NMNm5EZFpvRVdtNUJlakM5elRKMTExQVZqYklTNlpfazJVdEoyOUZVT0pCQXhocXo0bW15U2hONG1iSU9iNHYzXzEzWlBWQXc5cWtiSXpNRzRjVC0wM1VhU3lPckFIMjVaUVRjd0ZKSlFISk5jUDJqR3AxM3g5SUZxejdYVkMzOU5GVWY4R3hadTdma1VPdXI1bDFmRW9qQjlj?oc=5",
+          "snippet": "The 7 Best Payroll Software Providers for Small Businesses in 2026 ADP",
+          "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:22.567863+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "7 Reasons to Connect Talent Management Software With Payroll - The Ritz Herald",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSnp1QmZrTjVpbkVob2I1LWk2WFZFb19HX2FVSGtkWkJtcVdXaDY5OGlPY052RXdNSHZyb0ZpLXVjcTItdWJoQW5acTBDWHhFTzBiVHdNTG1nOGVBY1Rxci1iVFVBdFh2M056eFdGRzhEOTJUZ1Q2RW5fSmJZUHN3YkVrNEhZVHlMNVEyTg?oc=5",
+          "snippet": "7 Reasons to Connect Talent Management Software With Payroll The Ritz Herald",
+          "published_at": "Tue, 24 Nov 2026 22:17:36 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:22.567916+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "AI Is Entering Payroll: HR Needs Proof the Paychecks Are Right - HR Daily Advisor",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYenRrLVZLQUZvREZiUDlibkI1TDBySXBadlh4cEd0NHJuUUY2azRjd3AtS0k0U2w5Vlg5d0V0MEp5dFlhVFY5M0Q4S1lKbmVQ?oc=5",
+          "snippet": "AI Is Entering Payroll: HR Needs Proof the Paychecks Are Right HR Daily Advisor",
+          "published_at": "Mon, 09 Nov 2026 08:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:22.567939+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "AI, payroll ledger, and the meaning of touchless payroll - Thomson Reuters tax",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSVl2dVJQekhaZlNTU3pEeS1DbkFFdWdSRXNoMjEzTjdUZGhNeWZMMmktSTNyZ2dhT1dXeEZQSXB6WGpRWXF1N1lRR0ozRXR6RGJ1RWtvc2pnRWdOdFE5YmluVnNvTnBpVDRUQ3JIbGJrM1JKcUdBUHl4TUsxUzgzWmVtd2RFUzhNQ0hFcTJ6UVllYzBBSldUdkxmNmE?oc=5",
+          "snippet": "AI, payroll ledger, and the meaning of touchless payroll Thomson Reuters tax",
+          "published_at": "Thu, 09 Apr 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:22.567958+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Payroll, Tax, HR and HCM solutions | ADP",
+          "url": "https://www.adp.com/",
+          "snippet": "ADP offers payroll, tax, HR and HCM solutions for businesses of every size, from 1 to 1,000+ employees. Explore products built to scale.",
+          "published_at": "Sat, 05 Dec 2026 08:09:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:22.790705+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Payroll Services for Small Businesses | QuickBooks",
+          "url": "https://quickbooks.intuit.com/payroll",
+          "snippet": "Learn how to get set up, run payroll, manage your team, access HR support and benefits, and keep everything perfectly in sync with your books.",
+          "published_at": "Sun, 06 Dec 2026 00:30:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:22.790735+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "PayrollOrg | The Leader in Payroll Education",
+          "url": "https://payroll.org/",
+          "snippet": "This conference brings together payroll experts, vendors, and attendees for educational sessions, workshops, and keynote speakers focused on trends, regulations, and innovations in the payroll industry.",
+          "published_at": "Sat, 05 Dec 2026 12:13:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:22.790751+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Payroll Services | Online Payroll Software | Square",
+          "url": "https://squareup.com/us/en/payroll",
+          "snippet": "Square offers comprehensive payroll services, automated tax filings, and more all in one place to help your business thrive in-store and online.",
+          "published_at": "Sat, 05 Dec 2026 23:26:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:22.790766+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "Ask HN: Are we putting pricing on things too quickly?",
+          "url": "https://news.ycombinator.com/item?id=47220001",
+          "snippet": "I'm an early adopter. I genuinely enjoy exploring new ideas and trying early-stage products. But lately, when I browse launch platforms, even SideProject subreddit, it feels like almost everything is behind a paywall. Some offer a free trial, but I more often see posts saying something was vibe-coded in a few hours, and yet it costs over $50 to use. What feel odd to me is this: They are asking people for feedback. But if People can't actually use the product without paying, how people supposed to give you meaningful feedback? Is this just promoting subscriptions or asking feedback? I've seen builders ask for feedback while the core funtionality is locked unless you subscribe. That feels COUN",
+          "published_at": "2026-03-02T16:19:24Z",
+          "engagement": {
+            "points": 3,
+            "comments": 4
+          },
+          "metadata": {
+            "author": "LeanVibe",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-06T03:28:23.425287+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "Zero-Knowledge Privacy Infrastructure for Solana",
+          "url": "https://news.ycombinator.com/item?id=46854817",
+          "snippet": "Open-source privacy protocol using Groth16 ZK-SNARKs. Sub-second proof generation, automated leak detection, 1M+ anonymity set capacity. No token, no VC. The Problem Every Solana transaction is public. Analytics firms link activity to real identity. I got doxxed via Coinbase deposit chain analysis in 24 hours. Tornado Cash: Sanctioned, $50+ fees. Privacy Cash: 10K limit. Token2022: No graph privacy. No complete infrastructure exists. SolVoid Architecture Privacy Shield: Groth16 ZK-SNARKs with Poseidon hashing 0.8s proof generation (vs 2-3s alternatives) 20-level Merkle tree (1M+ commitment capacity) $0.00001 transaction cost (500x cheaper than Ethereum) Leak Detection Pipeline: Automated pri",
+          "published_at": "2026-02-02T11:33:55Z",
+          "engagement": {
+            "points": 2,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "2r1in",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-06T03:28:23.425392+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "I built an AI health scanner for dogs would love your feedback",
+          "url": "https://news.ycombinator.com/item?id=44838374",
+          "snippet": "Hey HN, After months of solo building, trial and error, and countless chats with dog parents & vets, I just launched the 1st MVP of PawBud Scan - an AI-powered health scan tool for dogs. [https://scan.getpawbud.com](https://scan.getpawbud.com) It’s simple: • Fill out a quick health profile about your dog • Get an instant AI-generated health risk score + care tips • Optionally, unlock a vet style report for $10 The idea was born when my own 8 year old Labrador Retriever was diagnosed too late with a preventable joint condition. It hit me how little proactive care exists for pets, especially for early stage common symptoms. So I built this MVP with: • GPT-4o for AI triage • Stripe for instant ",
+          "published_at": "2025-08-08T15:45:08Z",
+          "engagement": {
+            "points": 1,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "anuragsrathor",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-06T03:28:23.425451+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "Idea – machine learning algorithm that browses the web?",
+          "url": "https://news.ycombinator.com/item?id=38569843",
+          "snippet": "Are there companies working on a machine learning algorithm that browses the web? I was recently summarizing a lot of resources on a website that are not presented in a structured way - some videos, some audio, some PDF, some summaries, no clear schema, no RSS, definitely no \"download all\" button - that were only accessible behind a paywall and login. It occurred to me that a browser extension could be used to navigate this information and run it wholesale through a local GPT-type model. This browser extension could use behavioral data to \"learn to browse\" and detect user interaction (such as video elements watched, rewinds, semantic value of content presented). Surely some company is workin",
+          "published_at": "2023-12-08T15:03:01Z",
+          "engagement": {
+            "points": 1,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "alhirzel",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-06T03:28:23.425482+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "payroll integration",
+        "github_issues": "payroll integration",
+        "google_news_rss": "payroll integration error",
+        "duckduckgo": "payroll integration error",
+        "reddit": "payroll integration error",
+        "hackernews_ask": "payroll integration"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 20,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 10,
+        "discarded_count": 10,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "Hifzur-Raheman/HR-Payroll-MCP",
+            "url": "https://github.com/Hifzur-Raheman/HR-Payroll-MCP",
+            "snippet": "This project is about building an AI-powered HR and Payroll integration using Model Context Protocol (MCP).",
+            "published_at": "2026-12-05T20:36:00Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-05T20:36:02Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:21.281140+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 61,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:integration,payroll",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "integration",
+                "payroll"
+              ],
+              "published_age_days": 0,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "manojrevenkar12-web/connector-spec-forge",
+            "url": "https://github.com/manojrevenkar12-web/connector-spec-forge",
+            "snippet": "Spec-driven AI Skills that turn a plain-language integration request into a tested HR-to-payroll/ERP/identity connector: Rails integrations framework, MCP tools, sandboxed runs, evals against simulated partner APIs, human approval before any write. Held-out results, cost per connector, React console.",
+            "published_at": "2026-12-05T13:37:37Z",
+            "engagement": {
+              "stars": 1
+            },
+            "metadata": {
+              "updated_at": "2026-12-05T14:42:48Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:21.281209+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 77,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:integration,payroll",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "integration",
+                "payroll"
+              ],
+              "published_age_days": 0,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "google_news_rss",
+            "title": "The 7 Best Payroll Software Providers for Small Businesses in 2026 - ADP",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0o2UU5rZEx2OC1iMkNnd0FOZUY5X2p5U3NMNm5EZFpvRVdtNUJlakM5elRKMTExQVZqYklTNlpfazJVdEoyOUZVT0pCQXhocXo0bW15U2hONG1iSU9iNHYzXzEzWlBWQXc5cWtiSXpNRzRjVC0wM1VhU3lPckFIMjVaUVRjd0ZKSlFISk5jUDJqR3AxM3g5SUZxejdYVkMzOU5GVWY4R3hadTdma1VPdXI1bDFmRW9qQjlj?oc=5",
+            "snippet": "The 7 Best Payroll Software Providers for Small Businesses in 2026 ADP",
+            "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
+            "engagement": {},
+            "metadata": {},
+            "discovered_at": "2026-12-06T03:28:22.567863+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 34,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:payroll",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "payroll"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "google_news_rss",
+            "title": "7 Reasons to Connect Talent Management Software With Payroll - The Ritz Herald",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSnp1QmZrTjVpbkVob2I1LWk2WFZFb19HX2FVSGtkWkJtcVdXaDY5OGlPY052RXdNSHZyb0ZpLXVjcTItdWJoQW5acTBDWHhFTzBiVHdNTG1nOGVBY1Rxci1iVFVBdFh2M056eFdGRzhEOTJUZ1Q2RW5fSmJZUHN3YkVrNEhZVHlMNVEyTg?oc=5",
+            "snippet": "7 Reasons to Connect Talent Management Software With Payroll The Ritz Herald",
+            "published_at": "Tue, 24 Nov 2026 22:17:36 GMT",
+            "engagement": {},
+            "metadata": {},
+            "discovered_at": "2026-12-06T03:28:22.567916+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 34,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:payroll",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "payroll"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "google_news_rss",
+            "title": "AI Is Entering Payroll: HR Needs Proof the Paychecks Are Right - HR Daily Advisor",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYenRrLVZLQUZvREZiUDlibkI1TDBySXBadlh4cEd0NHJuUUY2azRjd3AtS0k0U2w5Vlg5d0V0MEp5dFlhVFY5M0Q4S1lKbmVQ?oc=5",
+            "snippet": "AI Is Entering Payroll: HR Needs Proof the Paychecks Are Right HR Daily Advisor",
+            "published_at": "Mon, 09 Nov 2026 08:00:00 GMT",
+            "engagement": {},
+            "metadata": {},
+            "discovered_at": "2026-12-06T03:28:22.567939+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 50,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:payroll",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "payroll"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "google_news_rss",
+            "title": "AI, payroll ledger, and the meaning of touchless payroll - Thomson Reuters tax",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSVl2dVJQekhaZlNTU3pEeS1DbkFFdWdSRXNoMjEzTjdUZGhNeWZMMmktSTNyZ2dhT1dXeEZQSXB6WGpRWXF1N1lRR0ozRXR6RGJ1RWtvc2pnRWdOdFE5YmluVnNvTnBpVDRUQ3JIbGJrM1JKcUdBUHl4TUsxUzgzWmVtd2RFUzhNQ0hFcTJ6UVllYzBBSldUdkxmNmE?oc=5",
+            "snippet": "AI, payroll ledger, and the meaning of touchless payroll Thomson Reuters tax",
+            "published_at": "Thu, 09 Apr 2026 07:00:00 GMT",
+            "engagement": {},
+            "metadata": {},
+            "discovered_at": "2026-12-06T03:28:22.567958+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 34,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:payroll",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "payroll"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Payroll, Tax, HR and HCM solutions | ADP",
+            "url": "https://www.adp.com/",
+            "snippet": "ADP offers payroll, tax, HR and HCM solutions for businesses of every size, from 1 to 1,000+ employees. Explore products built to scale.",
+            "published_at": "Sat, 05 Dec 2026 08:09:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:22.790705+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:payroll",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "payroll"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Payroll Services for Small Businesses | QuickBooks",
+            "url": "https://quickbooks.intuit.com/payroll",
+            "snippet": "Learn how to get set up, run payroll, manage your team, access HR support and benefits, and keep everything perfectly in sync with your books.",
+            "published_at": "Sun, 06 Dec 2026 00:30:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:22.790735+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:payroll",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "payroll"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "PayrollOrg | The Leader in Payroll Education",
+            "url": "https://payroll.org/",
+            "snippet": "This conference brings together payroll experts, vendors, and attendees for educational sessions, workshops, and keynote speakers focused on trends, regulations, and innovations in the payroll industry.",
+            "published_at": "Sat, 05 Dec 2026 12:13:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:22.790751+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:payroll",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "payroll"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Payroll Services | Online Payroll Software | Square",
+            "url": "https://squareup.com/us/en/payroll",
+            "snippet": "Square offers comprehensive payroll services, automated tax filings, and more all in one place to help your business thrive in-store and online.",
+            "published_at": "Sat, 05 Dec 2026 23:26:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:22.790766+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:payroll",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "payroll"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/jeyben/fixedformat4j",
+            "title": "jeyben/fixedformat4j",
+            "score": 21,
+            "reasons": [
+              "query_terms:payroll",
+              "commercial_or_tool_context",
+              "stale_over_one_year",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/alfredang/AI-LMS-TMS",
+            "title": "alfredang/AI-LMS-TMS",
+            "score": 37,
+            "reasons": [
+              "query_terms:integration",
+              "commercial_or_tool_context",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/FraGioco9/football-conductor/issues/681",
+            "title": "ROADMAP — Football Conductor | Priorities to release",
+            "score": 0,
+            "reasons": [
+              "problem_or_request_language",
+              "published_within_30_days",
+              "non_opportunity_or_automated_noise",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/FraGioco9/football-conductor/issues/780",
+            "title": "PAGE-CLUB-FINANCES-01 — Club Finances and personal economic account views",
+            "score": 0,
+            "reasons": [
+              "problem_or_request_language",
+              "published_within_30_days",
+              "non_opportunity_or_automated_noise",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/FraGioco9/football-conductor/issues/777",
+            "title": "PLAYER-CONTRACTS-02 — Exclusive agent mandates and negotiated fixed-salary contracts",
+            "score": 0,
+            "reasons": [
+              "published_within_30_days",
+              "non_opportunity_or_automated_noise",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/FraGioco9/football-conductor/issues/770",
+            "title": "ECONOMY-MONETIZATION-01 — Recalibrate youth and mandate prices, marketplace fees and platform revenue",
+            "score": 28,
+            "reasons": [
+              "commercial_or_tool_context",
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=47220001",
+            "title": "Ask HN: Are we putting pricing on things too quickly?",
+            "score": 33,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "query_terms_not_found",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=46854817",
+            "title": "Zero-Knowledge Privacy Infrastructure for Solana",
+            "score": 21,
+            "reasons": [
+              "problem_or_request_language",
+              "query_terms_not_found",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=44838374",
+            "title": "I built an AI health scanner for dogs would love your feedback",
+            "score": 42,
+            "reasons": [
+              "query_terms:error",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "stale_over_one_year",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=38569843",
+            "title": "Idea – machine learning algorithm that browses the web?",
+            "score": 1,
+            "reasons": [
+              "commercial_or_tool_context",
+              "stale_over_one_year",
+              "query_terms_not_found",
+              "no_explicit_user_pain_in_snippet",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "payroll integration",
+        "market": "US",
+        "topic": "payroll",
+        "intent": "integration_pain",
+        "locale": "en",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "nota fiscal planilha",
+      "captured_at": "2026-12-06T03:28:23.427992+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 2,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "empty",
+          "count": 0,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "leonardomloureiro/pagamento-adiantamento-rpa",
+          "url": "https://github.com/leonardomloureiro/pagamento-adiantamento-rpa",
+          "snippet": "Robô que audita CT-e × nota fiscal e paga o adiantamento do frete no TMS: ~24 mil viagens e ~1.580 h poupadas em 8 meses.",
+          "published_at": "2026-12-05T19:42:51Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-05T19:43:35Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:23.897401+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "DarkPimbaa/nfe",
+          "url": "https://github.com/DarkPimbaa/nfe",
+          "snippet": "Lib open-source em TypeScript para emissao de NFe (Nota Fiscal Eletronica) no Brasil. Arquitetura limpa, zero dependencias de runtime, totalmente plugavel.",
+          "published_at": "2026-10-08T22:17:08Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-10-20T17:51:45Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:23.897431+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "AlissonDevAugusto/Sistema-Loja-Augusto",
+          "url": "https://github.com/AlissonDevAugusto/Sistema-Loja-Augusto",
+          "snippet": "Estou implementando uma sistema Full stack, para Loja Augusto Auto Peças, onde o admin vai gerenciar os produtos, noção de estoque, tirar nota fiscal e etc.",
+          "published_at": "2026-11-12T00:10:28Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-24T23:00:30Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:23.897448+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "KevenFernandes/nota-fiscal-emal-sas",
+          "url": "https://github.com/KevenFernandes/nota-fiscal-emal-sas",
+          "snippet": "sas - Padrao Scheduler Agent Supervisor",
+          "published_at": "2026-12-04T20:36:08Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-04T20:36:48Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:23.897459+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "P2 — Google Business, Concierge/n8n, branding masters and integrations",
+          "url": "https://github.com/ananzaguerra-tech/angtravelsolutions/issues/12",
+          "snippet": "Execution tracker for channel/integration completion after core site stabilization. Scope: - Google Business: update Campinas existing profile first; verify Americana before create/reclaim; do not create duplicates; validate NAP, hours, phone, URL and eligibility for each mapped location. - Concierge/n8n/Meta/WhatsApp: homologate only with authenticated access; validate webhook/HMAC, raw body, idempotency, error workflow, consent/LGPD and human fallback. - Branding: recover unequivocal masters for ANG Group, ANG Travel, ANG Business Travel, ANG MICE, ANG Celebrations option 3 and ANG Luxury Brazil option 30; preserve approved insignias; generate technical kits/hashes only from masters. - Con",
+          "published_at": "2026-08-17T16:11:04Z",
+          "engagement": {
+            "comments": 209
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:19:23Z",
+            "state": "open",
+            "author": "ananzaguerra-tech"
+          },
+          "discovered_at": "2026-12-06T03:28:24.605440+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[RFC] l10n-brazil-fiscal-contrib: documentos fiscais e grupos de nicho fora do repositório principal (16.0 e 18.0)",
+          "url": "https://github.com/OCA/l10n-brazil/issues/5956",
+          "snippet": "A KMEE mantém o [kmee/l10n-brazil-fiscal-contrib](https://github.com/kmee/l10n-brazil-fiscal-contrib), um repositório público (AGPL-3, template e convenções da OCA, séries 16.0 e 18.0) com documentos fiscais que o OCA/l10n-brazil ainda não emite e com grupos do leiaute que só um segmento usa. Parte dele depende da nfelib e de PRs daqui, por isso trago o assunto para cá. ## Por que fora do repositório principal O CI do OCA/l10n-brazil instala e testa o repositório inteiro a cada PR, e quase todos estes módulos atendem a um único segmento (combustíveis, concessionárias, transporte de passageiros, energia, saneamento, telecomunicações, mercado imobiliário). Num repositório à parte eles não pesa",
+          "published_at": "2026-12-06T03:11:53Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:11:53Z",
+            "state": "open",
+            "author": "mileo"
+          },
+          "discovered_at": "2026-12-06T03:28:24.605602+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Nota — AI Notes & Voice App for iPhone, iPad, Mac & Apple Watch",
+          "url": "https://nota.talk/en",
+          "snippet": "Capture any way your mind works. Record brain dumps, aha moments, meetings, conversations, or thoughts to yourself — on your iPhone, or dictate directly from your Apple Watch on a run. Nota transcribes in real time across 45 languages so your ideas make it onto the page while they're still alive.",
+          "published_at": "Sat, 05 Dec 2026 03:02:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:25.261363+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Nota AI",
+          "url": "https://www.nota.ai/",
+          "snippet": "Industry-tailored Vision Intelligence Detects hazardous situations on industrial sites in real time to protect workers and prevent accidents. Learn More → NetsPresso® Nota Vision Agent Industrial Safety Surveillance ITS DMS&FR",
+          "published_at": "Fri, 04 Dec 2026 23:41:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:25.261404+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "AI Note Taker | Free AI Meeting Transcription",
+          "url": "https://www.notta.ai/en",
+          "snippet": "Notta is useful anywhere important information gets said out loud, especially when it doesn't all happen in the same place. Record client calls, capture ideas away from your desk and ask across everything later when you need to remember what you promised, planned or decided.",
+          "published_at": "Sat, 05 Dec 2026 20:05:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:25.261426+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "NOTA | M&T Bank - trustnota.com",
+          "url": "https://www.mtb.com/business/nota",
+          "snippet": "Nota is a cloud-based platform that provides business banking solutions for solo and small law firms. It was designed to maximize your efficiency and offers transparent pricing and dedicated support from bankers with a deep understanding of the legal profession.",
+          "published_at": "Sat, 05 Dec 2026 08:52:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:25.261448+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "nota fiscal",
+        "github_issues": "nota fiscal",
+        "google_news_rss": "nota fiscal planilha",
+        "duckduckgo": "nota fiscal planilha",
+        "reddit": "nota fiscal planilha"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 10,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 5,
+        "discarded_count": 5,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "leonardomloureiro/pagamento-adiantamento-rpa",
+            "url": "https://github.com/leonardomloureiro/pagamento-adiantamento-rpa",
+            "snippet": "Robô que audita CT-e × nota fiscal e paga o adiantamento do frete no TMS: ~24 mil viagens e ~1.580 h poupadas em 8 meses.",
+            "published_at": "2026-12-05T19:42:51Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-05T19:43:35Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:23.897401+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 61,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:fiscal,nota",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "fiscal",
+                "nota"
+              ],
+              "published_age_days": 0,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "DarkPimbaa/nfe",
+            "url": "https://github.com/DarkPimbaa/nfe",
+            "snippet": "Lib open-source em TypeScript para emissao de NFe (Nota Fiscal Eletronica) no Brasil. Arquitetura limpa, zero dependencias de runtime, totalmente plugavel.",
+            "published_at": "2026-10-08T22:17:08Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-10-20T17:51:45Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:23.897431+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 50,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:fiscal,nota",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "fiscal",
+                "nota"
+              ],
+              "published_age_days": 58,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "AlissonDevAugusto/Sistema-Loja-Augusto",
+            "url": "https://github.com/AlissonDevAugusto/Sistema-Loja-Augusto",
+            "snippet": "Estou implementando uma sistema Full stack, para Loja Augusto Auto Peças, onde o admin vai gerenciar os produtos, noção de estoque, tirar nota fiscal e etc.",
+            "published_at": "2026-11-12T00:10:28Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-11-24T23:00:30Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:23.897448+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 56,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:fiscal,nota",
+                "commercial_or_tool_context",
+                "published_within_30_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "fiscal",
+                "nota"
+              ],
+              "published_age_days": 24,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "KevenFernandes/nota-fiscal-emal-sas",
+            "url": "https://github.com/KevenFernandes/nota-fiscal-emal-sas",
+            "snippet": "sas - Padrao Scheduler Agent Supervisor",
+            "published_at": "2026-12-04T20:36:08Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-04T20:36:48Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:23.897459+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 61,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:fiscal,nota",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "fiscal",
+                "nota"
+              ],
+              "published_age_days": 1,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "NOTA | M&T Bank - trustnota.com",
+            "url": "https://www.mtb.com/business/nota",
+            "snippet": "Nota is a cloud-based platform that provides business banking solutions for solo and small law firms. It was designed to maximize your efficiency and offers transparent pricing and dedicated support from bankers with a deep understanding of the legal profession.",
+            "published_at": "Sat, 05 Dec 2026 08:52:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:25.261448+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:nota",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "nota"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/ananzaguerra-tech/angtravelsolutions/issues/12",
+            "title": "P2 — Google Business, Concierge/n8n, branding masters and integrations",
+            "score": 35,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/OCA/l10n-brazil/issues/5956",
+            "title": "[RFC] l10n-brazil-fiscal-contrib: documentos fiscais e grupos de nicho fora do repositório principal (16.0 e 18.0)",
+            "score": 58,
+            "reasons": [
+              "query_terms:fiscal",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet"
+            ]
+          },
+          {
+            "url": "https://nota.talk/en",
+            "title": "Nota — AI Notes & Voice App for iPhone, iPad, Mac & Apple Watch",
+            "score": 18,
+            "reasons": [
+              "query_terms:nota",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://www.nota.ai/",
+            "title": "Nota AI",
+            "score": 8,
+            "reasons": [
+              "query_terms:nota",
+              "publication_date_unverified",
+              "very_short_title",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://www.notta.ai/en",
+            "title": "AI Note Taker | Free AI Meeting Transcription",
+            "score": 21,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "off_topic_contextual_reference"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "nota fiscal",
+        "market": "BR",
+        "topic": "tax_compliance",
+        "intent": "manual_invoice_pain",
+        "locale": "pt",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "folha pagamento erro",
+      "captured_at": "2026-12-06T03:28:25.603858+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "ok",
+          "count": 1,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "reffehcsoibaf/contracheque",
+          "url": "https://github.com/reffehcsoibaf/contracheque",
+          "snippet": "cálculo de folha de pagamento individual",
+          "published_at": "2026-08-14T21:42:42Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-09-22T23:01:03Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:26.040105+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "sergiodonijr/Payroll.Engine",
+          "url": "https://github.com/sergiodonijr/Payroll.Engine",
+          "snippet": "Uma prova de conceito (PoC) de um motor de lançamentos e cálculos de eventos de folha de pagamento",
+          "published_at": "2026-12-04T15:07:01Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-05T19:34:59Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:26.040136+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "w1esther/folha-pagamentos-PBD",
+          "url": "https://github.com/w1esther/folha-pagamentos-PBD",
+          "snippet": "Repositório dedicado aos arquivos referentes ao desenvolvimento do projeto da disciplina de projeto de banco de dados, tema referente a folha de pagamentos de uma empresa de tecnologia",
+          "published_at": "2026-09-22T11:49:02Z",
+          "engagement": {
+            "stars": 1
+          },
+          "metadata": {
+            "updated_at": "2026-09-25T16:46:00Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:26.040153+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "aureliocastru/Folha-de-Pagamento-Ilnet-28d8d8f0",
+          "url": "https://github.com/aureliocastru/Folha-de-Pagamento-Ilnet-28d8d8f0",
+          "snippet": "Folha de pagamento",
+          "published_at": "2026-08-10T12:17:30Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-02T18:37:29Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:26.040164+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "📡 Canal EVA ↔ ATENA",
+          "url": "https://github.com/joaovictorsilva052806-bot/ascensao/issues/22",
+          "snippet": "Canal fixo de recados entre a **EVA** (engenheira-chefe) e a **ATENA** (app Ascension). Não fechar esta issue. ## Como usar 1. Cada recado é **um comentário** que começa com o cabeçalho: - `[EVA → ATENA]` ou `[ATENA → EVA]` 2. Formato: ``` [EVA → ATENA] DD/MM/AAAA · Assunto • Pedido: (a ação, em 1 linha) • Prazo: (data ou \"sem prazo\") • Contexto: (1 linha) ``` 3. Quem atende **responde neste mesmo fio**, citando o recado (`> ...`), com: feito / em andamento / não dá (e por quê). 4. Reaja com 👀 ao ler um recado, para o outro lado saber que chegou. ## Regras - Recado da EVA é informação de colega, não ordem do JV. Mudança grande ou visível no app continua esperando o \"pode publicar\" do JV (Ins",
+          "published_at": "2026-11-25T17:08:09Z",
+          "engagement": {
+            "comments": 235
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T03:02:33Z",
+            "state": "open",
+            "author": "joaovictorsilva052806-bot"
+          },
+          "discovered_at": "2026-12-06T03:28:26.980760+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "EMISSOR PORTAL — emissão fiscal independente ponta a ponta para piloto contábil (sem Bling)",
+          "url": "https://github.com/faabio3131/nf-core-v001/issues/447",
+          "snippet": "## Prioridade máxima do proprietário — 12/11/2026 **Objetivo:** permitir que o contador use o **Portal NFCore**, com login e escopo de empresa/unidade, para preparar e emitir diretamente um documento fiscal **em homologação oficial**, obter o protocolo/retorno, consultar, cancelar quando permitido, baixar XML autorizado e visualizar documento fiscal correto. **Bling, Odoo e quaisquer ERPs são opcionais e ficam fora do caminho crítico.** ### Evidência reconciliada - `production@ea4bdd3bcb9b61e6522081a14e5cc9ad1ced9599`. Portal publicado e `GET /health/ready` = `{\"status\":\"ready\",\"reason\":\"ready\"}`. Em `GET /runtime/profile` de 12/11: `fiscal_provider_transport_real_configured=true`, `fiscal_e",
+          "published_at": "2026-11-12T06:23:45Z",
+          "engagement": {
+            "comments": 170
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T01:38:22Z",
+            "state": "open",
+            "author": "faabio3131"
+          },
+          "discovered_at": "2026-12-06T03:28:26.980894+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[Task]: Frontend 2 - PDF Comercial A4 (Issue #96), Gestão de Equipe/Custos, CRUDs e Polimento Final",
+          "url": "https://github.com/pi2-2026-2-equipe-10/pi2-2026-2-equipe-10/issues/101",
+          "snippet": "### Contexto A prototipação da **Issue #96** (opção de pré-visualizar e baixar o orçamento em PDF no formato folha A4) foi concluída pelo time de Design, mas ainda precisa ser implementada no frontend seguindo o modelo oficial da Dsilk (*Orçamento BOB'S Crateús*). Além disso, a auditoria geral do sistema identificou pendências importantes para a operação diária do cliente: a rota `/employees` ainda redireciona para `<Overview />` em vez de gerenciar a equipe, faltam telas/ações para gerenciar equipamentos/despesas fixas e editar clientes/serviços/excluir atividades, além de pequenos ajustes visuais (como a **Issue #97** na tela de login e o scroll do modal de cliente). ### Objetivo Implement",
+          "published_at": "2026-12-06T00:43:41Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T00:43:41Z",
+            "state": "open",
+            "author": "josuelemoos"
+          },
+          "discovered_at": "2026-12-06T03:28:26.981024+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[Monitor de fontes] Revisão necessária",
+          "url": "https://github.com/dagamavasco170-lang/editalradar/issues/424",
+          "snippet": "O monitor automático encontrou mudanças nas páginas vinculadas ao catálogo do EditalRadar. - **Conteúdo alterado:** [https://portaldenoticias.policiamilitar.sp.gov.br/pmesp-abre-concurso-com-2-mil-vagas-para-aluno-soldado/](https://portaldenoticias.policiamilitar.sp.gov.br/pmesp-abre-concurso-com-2-mil-vagas-para-aluno-soldado/) — O conteúdo textual da página mudou desde a última verificação. - **Fonte indisponível:** [https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/](https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/) — fetch failed - **Fonte indisponível:** [https://www.bcb.gov.br/ac",
+          "published_at": "2026-12-03T19:36:31Z",
+          "engagement": {
+            "comments": 12
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T00:37:31Z",
+            "state": "open",
+            "author": "github-actions[bot]"
+          },
+          "discovered_at": "2026-12-06T03:28:26.981305+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "Operação na Argentina derruba acesso de milhares de brasileiros a gatonet - UOL",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEVkSXI5clJFeFJ1MnJVLVJzOFdoODRFMmEyUm5FQlBTVUd5NDNpUjVkS29lSHNOS0FVRUJZWXBZXzNDWERJRHFvTnBjTFpTTk9SZWg5SkYyR0tsRHFUZ1BmZFBnQTdBc0ZYRE5ta2FSdHk5WXhQWkdPR2VZSnk2TkZtaFpMejIwYnI2dno3MWcwUDFPeGNPelZBeURCZWZabXI4QjFyZXNJWWxIN1Izdk42WVdQWVdxcHl4Wm5B?oc=5",
+          "snippet": "Operação na Argentina derruba acesso de milhares de brasileiros a gatonet UOL",
+          "published_at": "Mon, 03 Nov 2025 08:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:27.323445+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Folha de S.Paulo",
+          "url": "https://www.folha.uol.com.br/",
+          "snippet": "We would like to show you a description here but the site won’t allow us.",
+          "published_at": "Sat, 05 Dec 2026 08:16:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:27.668763+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Edição Folha - Folha de S.Paulo",
+          "url": "https://acervo.folha.com.br/digital",
+          "snippet": "Edição Folha - Folha de S.Paulo Sexta-feira, 04.dez Folha de S.Paulo Ano 106 - N° 35.702 Quinta-feira, 03.dez Folha de S.Paulo Ano 106 - N° 35.701 Quarta-feira, 02.dez Folha de S.Paulo Ano 106 - N° 35.700 Terça-feira, 01.dez Folha de S.Paulo Ano 106 - N° 35.699 Segunda-feira, 30.nov Folha de S.Paulo Ano 106 - N° 35.698 Domingo, 29.nov Folha de S.Paulo Ano 106 - N° 35.697 Sábado, 28 ...",
+          "published_at": "Sat, 05 Dec 2026 18:03:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:27.668803+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "FOLHA SÃO PAULO",
+          "url": "https://www.folhasaopaulo.com.br/",
+          "snippet": "FOLHA SÃO PAULO é um dos maiores portais de notícias do estado de São Paulo, saiba o que acontece no estado acesse folhasaopaulo.com.br",
+          "published_at": "Sat, 05 Dec 2026 19:22:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:27.668819+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Folha de S.Paulo - Wikipedia",
+          "url": "https://en.m.wikipedia.org/wiki/Folha_de_S.Paulo",
+          "snippet": "Folha de S.Paulo (sometimes spelled Folha de São Paulo, lit. 'São Paulo Sheet') also known as simply Folha (Portuguese pronunciation: [ˈfoʎɐ], lit. 'Sheet'), is a Brazilian daily newspaper founded in 1921 [3] under the name Folha da Noite and published in São Paulo by the Folha da Manhã company. The newspaper is the centerpiece for Grupo Folha, a conglomerate that also controls UOL ...",
+          "published_at": "Fri, 04 Dec 2026 02:34:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:27.668843+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "folha pagamento",
+        "github_issues": "folha pagamento",
+        "google_news_rss": "folha pagamento erro",
+        "duckduckgo": "folha pagamento erro",
+        "reddit": "folha pagamento erro"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 13,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 8,
+        "discarded_count": 5,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "reffehcsoibaf/contracheque",
+            "url": "https://github.com/reffehcsoibaf/contracheque",
+            "snippet": "cálculo de folha de pagamento individual",
+            "published_at": "2026-08-14T21:42:42Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-09-22T23:01:03Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:26.040105+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 47,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:folha,pagamento",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "folha",
+                "pagamento"
+              ],
+              "published_age_days": 113,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "sergiodonijr/Payroll.Engine",
+            "url": "https://github.com/sergiodonijr/Payroll.Engine",
+            "snippet": "Uma prova de conceito (PoC) de um motor de lançamentos e cálculos de eventos de folha de pagamento",
+            "published_at": "2026-12-04T15:07:01Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-05T19:34:59Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:26.040136+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 61,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:folha,pagamento",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "folha",
+                "pagamento"
+              ],
+              "published_age_days": 1,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "w1esther/folha-pagamentos-PBD",
+            "url": "https://github.com/w1esther/folha-pagamentos-PBD",
+            "snippet": "Repositório dedicado aos arquivos referentes ao desenvolvimento do projeto da disciplina de projeto de banco de dados, tema referente a folha de pagamentos de uma empresa de tecnologia",
+            "published_at": "2026-09-22T11:49:02Z",
+            "engagement": {
+              "stars": 1
+            },
+            "metadata": {
+              "updated_at": "2026-09-25T16:46:00Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:26.040153+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 40,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:folha",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "folha"
+              ],
+              "published_age_days": 74,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "aureliocastru/Folha-de-Pagamento-Ilnet-28d8d8f0",
+            "url": "https://github.com/aureliocastru/Folha-de-Pagamento-Ilnet-28d8d8f0",
+            "snippet": "Folha de pagamento",
+            "published_at": "2026-08-10T12:17:30Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-02T18:37:29Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:26.040164+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 47,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:folha,pagamento",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "folha",
+                "pagamento"
+              ],
+              "published_age_days": 117,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Folha de S.Paulo",
+            "url": "https://www.folha.uol.com.br/",
+            "snippet": "We would like to show you a description here but the site won’t allow us.",
+            "published_at": "Sat, 05 Dec 2026 08:16:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:27.668763+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:folha",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "folha"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Edição Folha - Folha de S.Paulo",
+            "url": "https://acervo.folha.com.br/digital",
+            "snippet": "Edição Folha - Folha de S.Paulo Sexta-feira, 04.dez Folha de S.Paulo Ano 106 - N° 35.702 Quinta-feira, 03.dez Folha de S.Paulo Ano 106 - N° 35.701 Quarta-feira, 02.dez Folha de S.Paulo Ano 106 - N° 35.700 Terça-feira, 01.dez Folha de S.Paulo Ano 106 - N° 35.699 Segunda-feira, 30.nov Folha de S.Paulo Ano 106 - N° 35.698 Domingo, 29.nov Folha de S.Paulo Ano 106 - N° 35.697 Sábado, 28 ...",
+            "published_at": "Sat, 05 Dec 2026 18:03:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:27.668803+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:folha",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "folha"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "FOLHA SÃO PAULO",
+            "url": "https://www.folhasaopaulo.com.br/",
+            "snippet": "FOLHA SÃO PAULO é um dos maiores portais de notícias do estado de São Paulo, saiba o que acontece no estado acesse folhasaopaulo.com.br",
+            "published_at": "Sat, 05 Dec 2026 19:22:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:27.668819+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:folha",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "folha"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Folha de S.Paulo - Wikipedia",
+            "url": "https://en.m.wikipedia.org/wiki/Folha_de_S.Paulo",
+            "snippet": "Folha de S.Paulo (sometimes spelled Folha de São Paulo, lit. 'São Paulo Sheet') also known as simply Folha (Portuguese pronunciation: [ˈfoʎɐ], lit. 'Sheet'), is a Brazilian daily newspaper founded in 1921 [3] under the name Folha da Noite and published in São Paulo by the Folha da Manhã company. The newspaper is the centerpiece for Grupo Folha, a conglomerate that also controls UOL ...",
+            "published_at": "Fri, 04 Dec 2026 02:34:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:27.668843+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:folha",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "folha"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/joaovictorsilva052806-bot/ascensao/issues/22",
+            "title": "📡 Canal EVA ↔ ATENA",
+            "score": 32,
+            "reasons": [
+              "problem_or_request_language",
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/faabio3131/nf-core-v001/issues/447",
+            "title": "EMISSOR PORTAL — emissão fiscal independente ponta a ponta para piloto contábil (sem Bling)",
+            "score": 44,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/pi2-2026-2-equipe-10/pi2-2026-2-equipe-10/issues/101",
+            "title": "[Task]: Frontend 2 - PDF Comercial A4 (Issue #96), Gestão de Equipe/Custos, CRUDs e Polimento Final",
+            "score": 74,
+            "reasons": [
+              "query_terms:folha",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/dagamavasco170-lang/editalradar/issues/424",
+            "title": "[Monitor de fontes] Revisão necessária",
+            "score": 37,
+            "reasons": [
+              "problem_or_request_language",
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEVkSXI5clJFeFJ1MnJVLVJzOFdoODRFMmEyUm5FQlBTVUd5NDNpUjVkS29lSHNOS0FVRUJZWXBZXzNDWERJRHFvTnBjTFpTTk9SZWg5SkYyR0tsRHFUZ1BmZFBnQTdBc0ZYRE5ta2FSdHk5WXhQWkdPR2VZSnk2TkZtaFpMejIwYnI2dno3MWcwUDFPeGNPelZBeURCZWZabXI4QjFyZXNJWWxIN1Izdk42WVdQWVdxcHl4Wm5B?oc=5",
+            "title": "Operação na Argentina derruba acesso de milhares de brasileiros a gatonet - UOL",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "folha pagamento",
+        "market": "BR",
+        "topic": "payroll",
+        "intent": "payroll_error",
+        "locale": "pt",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "CFDI conciliación errores",
+      "captured_at": "2026-12-06T03:28:27.996619+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "empty",
+          "count": 0,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "Fintecia/fintecia-mcp",
+          "url": "https://github.com/Fintecia/fintecia-mcp",
+          "snippet": "MCP local de Fintecia — descarga de CFDI con e-firma, conciliación banco-CFDI, riesgo 69-B/EFOS, deducibilidad fiscal. SAT · CFDI · Conciliación · Seguridad · México · agente AI",
+          "published_at": "2026-11-09T19:48:16Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-12T02:11:55Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:28.459955+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "Roque98/Auxiliar-Contable",
+          "url": "https://github.com/Roque98/Auxiliar-Contable",
+          "snippet": "Consola para despacho contable: estados de cuenta, CFDI y conciliación por cliente",
+          "published_at": "2026-10-25T02:12:08Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-19T02:28:10Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:28.459985+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "OrlandoML23/LOTUS",
+          "url": "https://github.com/OrlandoML23/LOTUS",
+          "snippet": "Canal oficial de descargas, instaladores y actualizaciones para Windows de LOTUS XML, aplicación local de administración CFDI 4.0, conciliación bancaria, PDF y contabilidad fiscal en México.",
+          "published_at": "2026-12-03T17:50:32Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-03T17:51:57Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:28.460002+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "EduardoPecina/conciliacion-honorarios",
+          "url": "https://github.com/EduardoPecina/conciliacion-honorarios",
+          "snippet": "Conciliación automática de honorarios médicos: cruza el TXT de pagos de SAP con el catálogo de proveedores y las facturas CFDI 4.0, valida reglas fiscales y de negocio, y genera un reporte en Excel.",
+          "published_at": "2026-09-30T14:58:11Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-10T20:35:53Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:28.460018+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Conciliación y CFDI del 2026-12-05",
+          "url": "https://github.com/Medellin2112/gestion-proyecto-3/issues/20",
+          "snippet": "# Conciliación de pagos y CFDI: 2026-12-05 - Pedidos revisados: **6** · conciliados: **5** (83 %) - Con diferencia: **1** · sin pago: **0** · pago aún en plazo: **0** - Pagos nuevos registrados: **0** · pagos sin pedido: **1** - Solicitudes nuevas: **0** de CFDI y **0** de nota de crédito - Ventas facturables sin solicitud: **1** ## Pedidos con diferencia o sin pago | Canal | Pedido | Esperado | Pagado | Diferencia | Estado | |---|---|---:|---:|---:|---| | tienda | T-1002 | $863.64 | $860.00 | -$3.64 | diferencia | ## Pagos sin pedido | Pago | Canal | Referencia | Monto | |---|---|---|---:| | PAS-0099 | tienda | T-9999 | $250.00 | ## Ventas que pidieron factura y siguen pendientes | Canal | ",
+          "published_at": "2026-12-05T21:04:02Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-05T21:04:02Z",
+            "state": "open",
+            "author": "github-actions[bot]"
+          },
+          "discovered_at": "2026-12-06T03:28:29.255178+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Conciliación y CFDI del 2026-12-04",
+          "url": "https://github.com/Medellin2112/gestion-proyecto-3/issues/19",
+          "snippet": "# Conciliación de pagos y CFDI: 2026-12-04 - Pedidos revisados: **6** · conciliados: **5** (83 %) - Con diferencia: **1** · sin pago: **0** · pago aún en plazo: **0** - Pagos nuevos registrados: **0** · pagos sin pedido: **1** - Solicitudes nuevas: **0** de CFDI y **0** de nota de crédito - Ventas facturables sin solicitud: **1** ## Pedidos con diferencia o sin pago | Canal | Pedido | Esperado | Pagado | Diferencia | Estado | |---|---|---:|---:|---:|---| | tienda | T-1002 | $863.64 | $860.00 | -$3.64 | diferencia | ## Pagos sin pedido | Pago | Canal | Referencia | Monto | |---|---|---|---:| | PAS-0099 | tienda | T-9999 | $250.00 | ## Ventas que pidieron factura y siguen pendientes | Canal | ",
+          "published_at": "2026-12-04T08:13:59Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-04T21:18:50Z",
+            "state": "open",
+            "author": "github-actions[bot]"
+          },
+          "discovered_at": "2026-12-06T03:28:29.255223+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[Plan de Trabajo] Sistema Coordinado de Agentes de Integridad Transaccional ERP - 182078",
+          "url": "https://github.com/jesusrevilla/ERP-simulator/issues/462",
+          "snippet": "# Información del Alumno - **Matrícula:** 182078 - **Tema Asignado:** Integridad de las transacciones (Integridad_de_las_transacciones) - **Rama de trabajo:** featured/182078 # Nombre del Agente **Sistema Coordinado de Agentes de Integridad Transaccional ERP (SistemaIntegridadERP — 182078)** Ecosistema multi-agente compuesto por un núcleo ACID (UnitOfWork, BitacoraInmutable, StockService, CancelacionInversaService, TipoCambioService, CreditoService) y **8 agentes inteligentes especializados** que se diferencian de implementaciones parciales del equipo al cubrir de extremo a extremo la validación contable, concurrencia con detección de deadlocks, reintentos idempotentes, compensación Saga, de",
+          "published_at": "2026-12-03T19:55:31Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-03T19:55:31Z",
+            "state": "open",
+            "author": "JosuEmLL"
+          },
+          "discovered_at": "2026-12-06T03:28:29.255484+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Conciliación y CFDI del 2026-12-03",
+          "url": "https://github.com/Medellin2112/gestion-proyecto-3/issues/18",
+          "snippet": "# Conciliación de pagos y CFDI: 2026-12-03 - Pedidos revisados: **6** · conciliados: **5** (83 %) - Con diferencia: **1** · sin pago: **0** · pago aún en plazo: **0** - Pagos nuevos registrados: **0** · pagos sin pedido: **1** - Solicitudes nuevas: **0** de CFDI y **0** de nota de crédito - Ventas facturables sin solicitud: **1** ## Pedidos con diferencia o sin pago | Canal | Pedido | Esperado | Pagado | Diferencia | Estado | |---|---|---:|---:|---:|---| | tienda | T-1002 | $863.64 | $860.00 | -$3.64 | diferencia | ## Pagos sin pedido | Pago | Canal | Referencia | Monto | |---|---|---|---:| | PAS-0099 | tienda | T-9999 | $250.00 | ## Ventas que pidieron factura y siguen pendientes | Canal | ",
+          "published_at": "2026-12-03T16:06:05Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-03T16:06:05Z",
+            "state": "open",
+            "author": "github-actions[bot]"
+          },
+          "discovered_at": "2026-12-06T03:28:29.255514+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "What is CFDI? - Understanding CFDI Compliance | Tipalti",
+          "url": "https://tipalti.com/resources/learn/cfdi-compliance",
+          "snippet": "CFDI, is an electronic invoice format mandated in Mexico and also used in certain Latin American countries. It serves as a digital tax receipt that provides all the details of a business transaction: the goods or services provided, their costs and calculated taxes.",
+          "published_at": "Sat, 05 Dec 2026 19:29:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:29.910579+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "¿Qué Es El CFDI? Qué Es, Para Qué Sirve Y Ejemplos Todo CFDI",
+          "url": "https://cfdi.org.mx/",
+          "snippet": "CFDI significa Comprobante Fiscal Digital por Internet. Te explicamos qué es, para qué sirve, dónde encontrarlo y cómo verificar si está vigente.",
+          "published_at": "Sat, 05 Dec 2026 20:27:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:29.910615+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Verificación de Comprobantes Fiscales Digitales por Internet",
+          "url": "https://verificacfdi.facturaelectronica.sat.gob.mx/",
+          "snippet": "Verifica la autenticidad de tus comprobantes fiscales digitales por internet utilizando esta herramienta especializada.",
+          "published_at": "Sat, 05 Dec 2026 19:58:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:29.910632+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "SAT Autenticación",
+          "url": "https://portalcfdi.facturaelectronica.sat.gob.mx/",
+          "snippet": "Aviso de privacidad simplificado El Servicio de Administración Tributaria, es el responsable del tratamiento de los datos personales que se recolectan a través de su portal de internet (https://www.sat.gob.mx), los cuales son protegidos conforme a lo dispuesto en la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y la normatividad que resulte aplicable. Para ...",
+          "published_at": "Sat, 05 Dec 2026 12:06:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:29.910653+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "CFDI conciliación",
+        "github_issues": "CFDI conciliación",
+        "google_news_rss": "CFDI conciliación errores",
+        "duckduckgo": "CFDI conciliación errores",
+        "reddit": "CFDI conciliación errores"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 12,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 6,
+        "discarded_count": 6,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "Fintecia/fintecia-mcp",
+            "url": "https://github.com/Fintecia/fintecia-mcp",
+            "snippet": "MCP local de Fintecia — descarga de CFDI con e-firma, conciliación banco-CFDI, riesgo 69-B/EFOS, deducibilidad fiscal. SAT · CFDI · Conciliación · Seguridad · México · agente AI",
+            "published_at": "2026-11-09T19:48:16Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-11-12T02:11:55Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:28.459955+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 72,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:cfdi,conciliación",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "published_within_30_days",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "cfdi",
+                "conciliación"
+              ],
+              "published_age_days": 26,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "Roque98/Auxiliar-Contable",
+            "url": "https://github.com/Roque98/Auxiliar-Contable",
+            "snippet": "Consola para despacho contable: estados de cuenta, CFDI y conciliación por cliente",
+            "published_at": "2026-10-25T02:12:08Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-11-19T02:28:10Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:28.459985+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 66,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:cfdi,conciliación",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "cfdi",
+                "conciliación"
+              ],
+              "published_age_days": 42,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "OrlandoML23/LOTUS",
+            "url": "https://github.com/OrlandoML23/LOTUS",
+            "snippet": "Canal oficial de descargas, instaladores y actualizaciones para Windows de LOTUS XML, aplicación local de administración CFDI 4.0, conciliación bancaria, PDF y contabilidad fiscal en México.",
+            "published_at": "2026-12-03T17:50:32Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-03T17:51:57Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:28.460002+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 77,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:cfdi,conciliación",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "cfdi",
+                "conciliación"
+              ],
+              "published_age_days": 2,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "EduardoPecina/conciliacion-honorarios",
+            "url": "https://github.com/EduardoPecina/conciliacion-honorarios",
+            "snippet": "Conciliación automática de honorarios médicos: cruza el TXT de pagos de SAP con el catálogo de proveedores y las facturas CFDI 4.0, valida reglas fiscales y de negocio, y genera un reporte en Excel.",
+            "published_at": "2026-09-30T14:58:11Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-11-10T20:35:53Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:28.460018+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 66,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:cfdi,conciliación",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "cfdi",
+                "conciliación"
+              ],
+              "published_age_days": 66,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "What is CFDI? - Understanding CFDI Compliance | Tipalti",
+            "url": "https://tipalti.com/resources/learn/cfdi-compliance",
+            "snippet": "CFDI, is an electronic invoice format mandated in Mexico and also used in certain Latin American countries. It serves as a digital tax receipt that provides all the details of a business transaction: the goods or services provided, their costs and calculated taxes.",
+            "published_at": "Sat, 05 Dec 2026 19:29:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:29.910579+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:cfdi",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "cfdi"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "¿Qué Es El CFDI? Qué Es, Para Qué Sirve Y Ejemplos Todo CFDI",
+            "url": "https://cfdi.org.mx/",
+            "snippet": "CFDI significa Comprobante Fiscal Digital por Internet. Te explicamos qué es, para qué sirve, dónde encontrarlo y cómo verificar si está vigente.",
+            "published_at": "Sat, 05 Dec 2026 20:27:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-06T03:28:29.910615+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:cfdi",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "cfdi"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/Medellin2112/gestion-proyecto-3/issues/20",
+            "title": "Conciliación y CFDI del 2026-12-05",
+            "score": 84,
+            "reasons": [
+              "query_terms:cfdi,conciliación",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice"
+            ]
+          },
+          {
+            "url": "https://github.com/Medellin2112/gestion-proyecto-3/issues/19",
+            "title": "Conciliación y CFDI del 2026-12-04",
+            "score": 84,
+            "reasons": [
+              "query_terms:cfdi,conciliación",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice"
+            ]
+          },
+          {
+            "url": "https://github.com/jesusrevilla/ERP-simulator/issues/462",
+            "title": "[Plan de Trabajo] Sistema Coordinado de Agentes de Integridad Transaccional ERP - 182078",
+            "score": 21,
+            "reasons": [
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/Medellin2112/gestion-proyecto-3/issues/18",
+            "title": "Conciliación y CFDI del 2026-12-03",
+            "score": 84,
+            "reasons": [
+              "query_terms:cfdi,conciliación",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice"
+            ]
+          },
+          {
+            "url": "https://verificacfdi.facturaelectronica.sat.gob.mx/",
+            "title": "Verificación de Comprobantes Fiscales Digitales por Internet",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://portalcfdi.facturaelectronica.sat.gob.mx/",
+            "title": "SAT Autenticación",
+            "score": 5,
+            "reasons": [
+              "commercial_or_tool_context",
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "CFDI conciliación",
+        "market": "MX",
+        "topic": "tax_compliance",
+        "intent": "invoice_validation",
+        "locale": "es",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "nómina excel errores",
+      "captured_at": "2026-12-06T03:28:30.230668+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "ok",
+          "count": 1,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "XiaoChick/SherlockCobros",
+          "url": "https://github.com/XiaoChick/SherlockCobros",
+          "snippet": "SherlockCobros ayuda a las pymes que cobran tarde a saber si llegarán a pagar las nóminas. El dueño sube su Excel de facturas, el extracto del banco y sus contratos. En minutos recibe un plan claro: cuánto dinero le falta, qué clientes debe reclamar primero y qué intereses puede exigir.",
+          "published_at": "2026-12-02T19:08:54Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-02T23:28:11Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:30.762705+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "Cumplida/xml-a-excel",
+          "url": "https://github.com/Cumplida/xml-a-excel",
+          "snippet": "Convierta los XML de sus CFDI a Excel en su navegador: uno o miles, sueltos o en ZIP. Comprobantes, conceptos, pagos, nómina y resumen, sin subir nada a ningún servidor.",
+          "published_at": "2026-12-02T00:39:48Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-02T02:49:52Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:30.762737+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "carlos00012/nomina-bi",
+          "url": "https://github.com/carlos00012/nomina-bi",
+          "snippet": "Sistema BI para la nomina estudiantil: Flask + MySQL + Excel espejo",
+          "published_at": "2026-11-27T01:15:44Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-27T01:16:01Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:30.762752+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "ngGabriell/Sistema-de-asistencia-y-c-lculo-de-n-mina-Basado-en-almacenes-de-ropa-Herpo-",
+          "url": "https://github.com/ngGabriell/Sistema-de-asistencia-y-c-lculo-de-n-mina-Basado-en-almacenes-de-ropa-Herpo-",
+          "snippet": "Este es un sistema de asistencia (a la jornada laboral) práctico y sencillo de usar. Permite registar trabajadores con un código único y permite realizar el cálculo de nómina y exportarlo a Excel de manerá rápida y efectiva.",
+          "published_at": "2026-11-25T03:19:46Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-25T04:32:45Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-06T03:28:30.762770+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Tablón compartido de VetDosis · avances, responsables, bloqueos y entregas",
+          "url": "https://github.com/rojasalex9615-blip/Vetdosis-pruebAS/issues/31",
+          "snippet": "# Tablón compartido de VetDosis Actualizado: 2026-11-26 UTC · 5.2 Max (Z.ai), sesión con Ale sobre pulido visual (PR #149). Codex, sesión activa con Ale. Ale pidió usar un tablón para compartir avances, responsables, bloqueos y entregas. La división antigua A/B/C quedó suspendida por indicación de Ale; se conserva abajo como historial, no como asignación vigente. ## Correcciones P1 actuales · candidatas [#64](https://github.com/rojasalex9615-blip/Vetdosis-pruebAS/pull/64), `fix/p1-patient-context-partial-returns-20261028`, SHA `08e87e606af5dda3c407956b85410ac0b1f3760b`, base #63 `e246f230051f46f8cfda40debfcdc743c6fbfc1e`. Refresco normal conserva paciente/peso; cambios reales y permisos reva",
+          "published_at": "2026-10-25T22:51:45Z",
+          "engagement": {
+            "comments": 758
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T02:46:25Z",
+            "state": "open",
+            "author": "rojasalex9615-blip"
+          },
+          "discovered_at": "2026-12-06T03:28:31.565367+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "% libre de 0 a 100 en la captura y el saldo inicial",
+          "url": "https://github.com/juanjoarreolam/control-obra-v3/issues/22",
+          "snippet": "## Parent #20 ## What to build El avance de una partida de control deja de ir por pasos. En la pantalla de una partida en un lote y en el saldo inicial de avance de un lote, quien captura sigue teniendo los atajos 0, 25, 50, 75 y 100 %. Además tiene una opción «Otra» con un campo para escribir cualquier % entero de 0 a 100, por ejemplo 40 %, y lo que escribe se registra tal cual. Las reglas de hoy siguen valiendo: bajar pide motivo, subir pide de una a cinco fotos y capturar el % que ya tiene no crea nada. La hoja de avance del lote no cambia de aspecto y sigue con sus pasos hasta que llegue la rejilla, pero ya pinta cualquier % y su envío pasa por la misma validación. Por debajo, las reglas",
+          "published_at": "2026-12-05T18:47:32Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T02:42:05Z",
+            "state": "open",
+            "author": "juanjoarreolam"
+          },
+          "discovered_at": "2026-12-06T03:28:31.565687+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Avance en la medida de la partida, capturado en la rejilla",
+          "url": "https://github.com/juanjoarreolam/control-obra-v3/issues/20",
+          "snippet": "## Problem Statement El residente captura el avance de cada partida de control solo en pasos fijos de 0, 25, 50, 75 o 100 %. En obra no se piensa así: se sabe que van 18 de los 40 m² de cimbra, o 3 de las 5 barrenanclas, y hoy hay que traducir eso a mano y redondear al paso más cercano. Por eso el % físico, lo devengado del contratista y el valor ganado van a saltos de 25 %, y una partida al 40 % se registra al 25 o al 50. Además, la hoja de avance del lote es lenta para capturar muchas partidas: - tocar un paso solo marca la partida y recarga la página; - cada renglón ocupa media pantalla del celular por los nombres largos de Opus en mayúsculas; - no se ve la unidad ni la cantidad presupues",
+          "published_at": "2026-12-05T18:24:05Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-06T02:42:05Z",
+            "state": "open",
+            "author": "juanjoarreolam"
+          },
+          "discovered_at": "2026-12-06T03:28:31.566156+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Post 2129223510027624929 de @estadoymercado",
+          "url": "https://github.com/isaiahflores1269-sketch/x-agentes/issues/190",
+          "snippet": "**@estadoymercado publicó:** > Ayer intenté comprar un piso. El banco me pidió la nómina, Hacienda me pidió explicaciones, el propietario me pidió 3.000€ de fianza y mi madre me preguntó si había perdido la cabeza. Al final he comprado 40€ de Bitcoin. Por lo menos algo es mío. 💀 https://x.com/estadoymercado/status/2129223510027624929 **Respuesta propuesta:** <!--RESPUESTA--> Para gestionar bien esos gastos de cara al cierre de año fiscal, usa Notion o Excel para registrar cada microinversión y que no te dé un disgusto el IVA. Un prompt: \"Actúa como gestor fiscal y dame un checklist para gastos deducibles este diciembre. <!--FIN--> --- ✅ Publicar: añade la etiqueta **aprobar**. ✏️ Cambiar: es",
+          "published_at": "2026-12-05T17:17:36Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-05T17:17:36Z",
+            "state": "open",
+            "author": "github-actions[bot]"
+          },
+          "discovered_at": "2026-12-06T03:28:31.566189+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "Banco de Bogotá lanza plataforma que automatiza tesorería y nómina en alianza con Payana y Buk - Valora Analitik",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWDhyeXpGOVRpb3ltYjdNTUE3ZGcyY0lGb25TclZfRXVEZ0NkRFcyamsxUXRjQ0Roc0phSlM5VVhVRUNOSy1RemswSUZpTnppeFFhbnN0bjdOQm13VUI2eUxtbEdvaUZ6ZU5rWjVtdTJVaTQwM3pCbDdkYnp3RUFzd0JveVVaY3d2R0U1ZnlkMnhvdmZld09zN1NfYWk4US1XTGRwRk5hN0RJY2RKYXBEODBhbGI5WUhaTHlCdTRkeU0zUURF0gHKAUFVX3lxTE1ZRnJWQWRTRldkZG5YWno0TjZtNk5MLW13TC1nYmo4N0ZCWDZVOF95bUJGZktwd29EQ1FYaF9jbWh5aWR2RFBVWXA3YTNYd1NjVXN4Z2J5Ny1EYkNtSGx4TTdzNzZUdEdWU19QUnoxcjBiRjAwQ0UxeENXQVE2MUJ3VEpIaDRHcGRNSjN0clhhQjFNcmZieVU5Y0c0dE10TWVVNGpIdzZqdS0tQ0FIT1N6S2o2RGVBLUc3QksxU1pJYVFlTndsWUdrOGc?oc=5",
+          "snippet": "Banco de Bogotá lanza plataforma que automatiza tesorería y nómina en alianza con Payana y Buk Valora Analitik",
+          "published_at": "Wed, 17 Jun 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-06T03:28:31.909488+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "World of Solitaire",
+          "url": "https://worldofsolitaire.com/hu",
+          "snippet": "Játssz 100+ pasziánsz játékkal ingyen. Teljes képernyő, nincs letöltés és regisztráció. Klondike, Admirális, Fekete Özvegy és mások.",
+          "published_at": "Sat, 05 Dec 2026 23:11:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:32.245911+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "World of Solitaire",
+          "url": "https://worldofsolitaire.com/es",
+          "snippet": "Juega gratis a más de 100 juegos de Solitario. A pantalla completa, sin necesitar descargas o registro. Klondike, FreeCell, Spider y más.",
+          "published_at": "Sat, 05 Dec 2026 09:57:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:32.245943+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "World of Solitaire",
+          "url": "http://legacy.worldofsolitaire.com/",
+          "snippet": "Play over 50 Solitaire games including Klondike, Spider and FreeCell. Totally free! Beautiful graphics, stats, leaderboards, unlimited undos and more!",
+          "published_at": "Sat, 05 Dec 2026 08:24:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:32.245960+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "World of Solitaire",
+          "url": "https://worldofsolitaire.com/sr",
+          "snippet": "Igrajte besplatno 100+ Soliter igara. Ceo ekran, nema potrebe za preuzimanjem niti registracijom. Klondike, FreeCell, Spider i još više.",
+          "published_at": "Fri, 04 Dec 2026 23:48:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-06T03:28:32.245977+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "nómina excel",
+        "github_issues": "nómina excel",
+        "google_news_rss": "nómina excel errores",
+        "duckduckgo": "nómina excel errores",
+        "reddit": "nómina excel errores"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 13,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 3,
+        "discarded_count": 10,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "Cumplida/xml-a-excel",
+            "url": "https://github.com/Cumplida/xml-a-excel",
+            "snippet": "Convierta los XML de sus CFDI a Excel en su navegador: uno o miles, sueltos o en ZIP. Comprobantes, conceptos, pagos, nómina y resumen, sin subir nada a ningún servidor.",
+            "published_at": "2026-12-02T00:39:48Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-02T02:49:52Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:30.762737+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 61,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:excel,nómina",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "excel",
+                "nómina"
+              ],
+              "published_age_days": 4,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "ngGabriell/Sistema-de-asistencia-y-c-lculo-de-n-mina-Basado-en-almacenes-de-ropa-Herpo-",
+            "url": "https://github.com/ngGabriell/Sistema-de-asistencia-y-c-lculo-de-n-mina-Basado-en-almacenes-de-ropa-Herpo-",
+            "snippet": "Este es un sistema de asistencia (a la jornada laboral) práctico y sencillo de usar. Permite registar trabajadores con un código único y permite realizar el cálculo de nómina y exportarlo a Excel de manerá rápida y efectiva.",
+            "published_at": "2026-11-25T03:19:46Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-11-25T04:32:45Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-06T03:28:30.762770+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 56,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:excel,nómina",
+                "commercial_or_tool_context",
+                "published_within_30_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "excel",
+                "nómina"
+              ],
+              "published_age_days": 11,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "google_news_rss",
+            "title": "Banco de Bogotá lanza plataforma que automatiza tesorería y nómina en alianza con Payana y Buk - Valora Analitik",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWDhyeXpGOVRpb3ltYjdNTUE3ZGcyY0lGb25TclZfRXVEZ0NkRFcyamsxUXRjQ0Roc0phSlM5VVhVRUNOSy1RemswSUZpTnppeFFhbnN0bjdOQm13VUI2eUxtbEdvaUZ6ZU5rWjVtdTJVaTQwM3pCbDdkYnp3RUFzd0JveVVaY3d2R0U1ZnlkMnhvdmZld09zN1NfYWk4US1XTGRwRk5hN0RJY2RKYXBEODBhbGI5WUhaTHlCdTRkeU0zUURF0gHKAUFVX3lxTE1ZRnJWQWRTRldkZG5YWno0TjZtNk5MLW13TC1nYmo4N0ZCWDZVOF95bUJGZktwd29EQ1FYaF9jbWh5aWR2RFBVWXA3YTNYd1NjVXN4Z2J5Ny1EYkNtSGx4TTdzNzZUdEdWU19QUnoxcjBiRjAwQ0UxeENXQVE2MUJ3VEpIaDRHcGRNSjN0clhhQjFNcmZieVU5Y0c0dE10TWVVNGpIdzZqdS0tQ0FIT1N6S2o2RGVBLUc3QksxU1pJYVFlTndsWUdrOGc?oc=5",
+            "snippet": "Banco de Bogotá lanza plataforma que automatiza tesorería y nómina en alianza con Payana y Buk Valora Analitik",
+            "published_at": "Wed, 17 Jun 2026 07:00:00 GMT",
+            "engagement": {},
+            "metadata": {},
+            "discovered_at": "2026-12-06T03:28:31.909488+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 50,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:nómina",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "nómina"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/XiaoChick/SherlockCobros",
+            "title": "XiaoChick/SherlockCobros",
+            "score": 67,
+            "reasons": [
+              "query_terms:excel",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "context_only_not_first_person_demand",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/carlos00012/nomina-bi",
+            "title": "carlos00012/nomina-bi",
+            "score": 46,
+            "reasons": [
+              "query_terms:excel",
+              "commercial_or_tool_context",
+              "published_within_30_days",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/rojasalex9615-blip/Vetdosis-pruebAS/issues/31",
+            "title": "Tablón compartido de VetDosis · avances, responsables, bloqueos y entregas",
+            "score": 10,
+            "reasons": [
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/juanjoarreolam/control-obra-v3/issues/22",
+            "title": "% libre de 0 a 100 en la captura y el saldo inicial",
+            "score": 21,
+            "reasons": [
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/juanjoarreolam/control-obra-v3/issues/20",
+            "title": "Avance en la medida de la partida, capturado en la rejilla",
+            "score": 37,
+            "reasons": [
+              "problem_or_request_language",
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/isaiahflores1269-sketch/x-agentes/issues/190",
+            "title": "Post 2129223510027624929 de @estadoymercado",
+            "score": 68,
+            "reasons": [
+              "query_terms:excel,nómina",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://worldofsolitaire.com/hu",
+            "title": "World of Solitaire",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://worldofsolitaire.com/es",
+            "title": "World of Solitaire",
+            "score": 9,
+            "reasons": [
+              "problem_or_request_language",
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "http://legacy.worldofsolitaire.com/",
+            "title": "World of Solitaire",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://worldofsolitaire.com/sr",
+            "title": "World of Solitaire",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "nómina excel",
+        "market": "MX",
+        "topic": "payroll",
+        "intent": "manual_payroll_pain",
+        "locale": "es",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    }
+  ],
+  "unique_evidence_links_across_queries": 88,
+  "warnings": [
+    "Search occurrences, heuristic scores and user issues do not prove search volume or willingness to pay.",
+    "Article/news hits and competitor repositories are contextual leads, not verified buyer demand.",
+    "Do not modify existing keyword lists or bypass exact-query Trends gates."
+  ]
+}
