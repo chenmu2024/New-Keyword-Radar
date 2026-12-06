@@ -1,39 +1,39 @@
 # New Keyword Opportunity Ledger (V3)
 
-- Updated (UTC): 2026-12-06T03:26:59.433989+00:00
-- Historical candidates: 9255
-- Newly recorded from pending: 96
+- Updated (UTC): 2026-12-06T15:33:32.662786+00:00
+- Historical candidates: 9360
+- Newly recorded from pending: 105
 - Awaiting 7/14/30-day evidence review: 8315
 - WARNING: Trending queries are not verified buyer demand, paid sales, or ranking opportunities.
 - This report does NOT confirm the 24h/72h trends or SERP window; those require dated external evidence.
 
 ## Recent tracked queries (not build recommendations)
 
+- kubernetes orchestration [Global] — discovered — first 2026-12-06, last 2026-12-06
+- spanish medical interpreter jobs [Global] — discovered — first 2026-12-06, last 2026-12-06
+- navigator login [Global] — discovered — first 2026-12-06, last 2026-12-06
+- steam gutschein [Global] — discovered — first 2026-12-06, last 2026-12-06
 - apa format generator [Global] — discovered — first 2026-12-06, last 2026-12-06
+- platinum planner [Global] — discovered — first 2026-12-06, last 2026-12-06
 - india ka top 10 creator 2026 [Global] — discovered — first 2026-12-06, last 2026-12-06
+- dummylab [Global] — discovered — first 2026-12-06, last 2026-12-06
+- electrica furnizare [Global] — discovered — first 2026-12-06, last 2026-12-06
+- flux sleep [Global] — discovered — first 2026-12-06, last 2026-12-06
+- sheru bhai life simulator game new update [Global] — discovered — first 2026-12-06, last 2026-12-06
+- snake game google [Global] — discovered — first 2026-12-06, last 2026-12-06
+- javascript libraries [Global] — discovered — first 2026-12-06, last 2026-12-06
 - paragraph symbol [Global] — discovered — first 2026-12-06, last 2026-12-06
 - grofe composer [Global] — discovered — first 2026-12-06, last 2026-12-06
+- define comparator [Global] — discovered — first 2026-12-06, last 2026-12-06
+- which information helps track a financial transaction? [Global] — discovered — first 2026-12-06, last 2026-12-06
+- tanita body composition analyzer [Global] — discovered — first 2026-12-06, last 2026-12-06
+- tornado tracker [Global] — discovered — first 2026-12-06, last 2026-12-06
 - casino online 🇮🇹 casinoazzurri.best [Global] — discovered — first 2026-12-06, last 2026-12-06
 - free roblox [Global] — discovered — first 2026-12-06, last 2026-12-06
 - casino utan svensk licens 🇸🇪 se.casinoberra.sbs [Global] — discovered — first 2026-12-06, last 2026-12-06
+- contact manager herroyalguardian [Global] — discovered — first 2026-12-06, last 2026-12-06
 - discord goddess [Global] — discovered — first 2026-12-06, last 2026-12-06
-- canva ai image generator [Global] — discovered — first 2026-12-06, last 2026-12-06
-- hinduism symbol [Global] — discovered — first 2026-12-06, last 2026-12-06
-- vehemence crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- casino online 🇪🇸 espansino.com 🇪🇸 [Global] — discovered — first 2026-12-06, last 2026-12-06
-- india ke top 10 creator [Global] — discovered — first 2026-12-06, last 2026-12-06
-- stint crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- ingersoll rand air compressor [Global] — discovered — first 2026-12-06, last 2026-12-06
-- medley crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- casino utan licens 🇸🇪 se.casinoberra.sbs [Global] — discovered — first 2026-12-06, last 2026-12-06
-- confuse crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- online casino 🇩🇪 deutschecasinos.blog 🇩🇪 [Global] — discovered — first 2026-12-06, last 2026-12-06
-- days in spanish [Global] — discovered — first 2026-12-06, last 2026-12-06
-- silly person crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- youtube video downloader to mp4 player [Global] — discovered — first 2026-12-06, last 2026-12-06
-- prevalent crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- flap on a cap crossword clue [Global] — discovered — first 2026-12-06, last 2026-12-06
-- elf name generator [Global] — discovered — first 2026-12-06, last 2026-12-06
+- residency explorer [Global] — discovered — first 2026-12-06, last 2026-12-06
 
 ## Due for follow-up
 
