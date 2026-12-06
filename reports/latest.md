@@ -1,29 +1,29 @@
 # New Keyword Radar — Latest
 
-Generated: 2026-12-05T04:10:29.769047+00:00
+Generated: 2026-12-06T03:44:59.434152+00:00
 
 ## Formal candidates
 
-### 1. hillcrest high school football schedule 2026
+### 1. killdozer simulator
 
-- Newness **88/100**; money **86/100** (repeat-data).
-- 90d baseline avg **0.0**, recent peak **100**, first rise 2026-11-21T00:00:00+00:00, retention **0.0%**.
+- Newness **100/100**; money **94/100** (tool).
+- 90d baseline avg **0.0**, recent peak **100**, first rise 2026-11-30T00:00:00+00:00, retention **74.0%**.
 - 5y old-history gate: avg **0.0**, peak **0**, material ratio (>= 5) **0.0**; raw non-zero ratio **0.0**.
-- Source suggest:US:hillcrest high school football; geo US.
+- Source seed-rising:simulator; geo Worldwide.
 
 ## Watch / rejected
 
-- letter to santa template — **old-history** — newness 100, money 86; 5y peak 100
-- dylan riley stats — **old-history** — newness 95, money 86; 5y peak 67
-- hillcrest high school football schedule — **old-history** — newness 95, money 86; 5y peak 100
-- new microsoft windows 11 optimizer app — **trend-watch** — newness 88, money 49
-- julian champagnie stats — **commercial-watch** — newness 83, money 92
-- best seo tool — **trend-watch** — newness 83, money 49
-- fitbit air notifier app features — **reject** — newness 46, money 49
-- stradaos open source car dashboard — **reject** — newness 46, money 26
-- bet calculator — **reject** — newness 40, money 100
-- bra size calculator — **reject** — newness 40, money 100
-- christmas card template — **reject** — newness 40, money 86
-- capcut pro template — **reject** — newness 35, money 86
-- capcut template video — **reject** — newness 35, money 86
-- cup cut template — **reject** — newness 35, money 80
+- bed slam simulator — **old-history** — newness 100, money 100; 5y peak 73
+- spotify wrapped template 2026 — **old-history** — newness 100, money 86; 5y peak 13
+- dominant planet calculator — **old-history** — newness 96, money 94; 5y peak 21
+- crs simulator — **old-history** — newness 95, money 94; 5y peak 25
+- sheru bhai life simulator game new update — **history-unchecked** — newness 95, money 94
+- tobii eye tracker 6 — **history-unchecked** — newness 95, money 94
+- wide receiver rankings week 13 — **history-unchecked** — newness 95, money 86
+- tracker hide and seek — **history-unchecked** — newness 91, money 94
+- home assistant new integrations marketplace — **history-unchecked** — newness 91, money 90
+- tracker s4e8 — **history-unchecked** — newness 87, money 94
+- editor roddelpraat — **commercial-watch** — newness 84, money 100
+- spidey tracker — **reject** — newness 41, money 100
+- advent of code — **reject** — newness 40, money 92
+- premium bonds checker — **reject** — newness 36, money 100

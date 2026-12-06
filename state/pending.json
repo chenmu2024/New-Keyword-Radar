@@ -7,7 +7,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "receiver",
-    "rise_value": 90.0
+    "rise_value": 90.0,
+    "last_checked": ""
   },
   "2027 color of the year": {
     "query": "2027 color of the year",
@@ -39,7 +40,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "format",
-    "rise_value": 110.0
+    "rise_value": 110.0,
+    "last_checked": ""
   },
   "aba scheduler": {
     "query": "aba scheduler",
@@ -49,7 +51,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "scheduler",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "acc championship game": {
     "query": "acc championship game",
@@ -62,16 +65,13 @@
     "rise_value": 450.0,
     "last_checked": ""
   },
-  "advent of code": {
-    "query": "advent of code",
+  "advent of code subreddit": {
+    "query": "advent of code subreddit",
     "geo": "",
-    "source": "seed-rising:comparator",
-    "first_seen": "2026-12-05",
+    "source": "explore-related:advent of code",
+    "first_seen": "2026-12-06",
     "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "comparator",
-    "rise_value": 9150.0,
-    "last_checked": ""
+    "last_seen": "2026-12-06"
   },
   "ahs uploader vermont": {
     "query": "ahs uploader vermont",
@@ -81,7 +81,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "uploader",
-    "rise_value": 11700.0
+    "rise_value": 11700.0,
+    "last_checked": ""
   },
   "ai movie 2026": {
     "query": "ai movie 2026",
@@ -91,7 +92,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "ai",
-    "rise_value": 150.0
+    "rise_value": 150.0,
+    "last_checked": ""
   },
   "akc cgc evaluator": {
     "query": "akc cgc evaluator",
@@ -126,6 +128,14 @@
     "rise_value": 100.0,
     "last_checked": ""
   },
+  "ambiguous signature sign": {
+    "query": "ambiguous signature sign",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "amd ryzen 9 9950x3d2 16-core processor": {
     "query": "amd ryzen 9 9950x3d2 16-core processor",
     "geo": "",
@@ -136,6 +146,14 @@
     "seed_source": "processor",
     "rise_value": 600.0,
     "last_checked": ""
+  },
+  "andrés montaño": {
+    "query": "andrés montaño",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "anesthesia scheduler": {
     "query": "anesthesia scheduler",
@@ -167,7 +185,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "comparator",
-    "rise_value": 300.0
+    "rise_value": 300.0,
+    "last_checked": ""
   },
   "anre comparator preturi energie electrica": {
     "query": "anre comparator preturi energie electrica",
@@ -190,6 +209,14 @@
     "seed_source": "comparator",
     "rise_value": 51400.0,
     "last_checked": ""
+  },
+  "aoc advent of code": {
+    "query": "aoc advent of code",
+    "geo": "",
+    "source": "explore-related:advent of code",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "apa format generator": {
     "query": "apa format generator",
@@ -287,7 +314,24 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "uploader",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
+  },
+  "astrology planet symbols": {
+    "query": "astrology planet symbols",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "astrology symbols": {
+    "query": "astrology symbols",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "autonomous crossword clue": {
     "query": "autonomous crossword clue",
@@ -300,6 +344,14 @@
     "rise_value": 5550.0,
     "last_checked": ""
   },
+  "axis advent of code": {
+    "query": "axis advent of code",
+    "geo": "",
+    "source": "explore-related:advent of code",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "az games": {
     "query": "az games",
     "geo": "",
@@ -308,7 +360,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 100.0
+    "rise_value": 100.0,
+    "last_checked": ""
+  },
+  "azteca 7": {
+    "query": "azteca 7",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "backlink analyzer": {
     "query": "backlink analyzer",
@@ -318,7 +379,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "analyzer",
-    "rise_value": 120.0
+    "rise_value": 120.0,
+    "last_checked": ""
   },
   "barsha scheme": {
     "query": "barsha scheme",
@@ -331,16 +393,13 @@
     "rise_value": 400.0,
     "last_checked": ""
   },
-  "bed slam simulator": {
-    "query": "bed slam simulator",
+  "bed slam simulator github": {
+    "query": "bed slam simulator github",
     "geo": "",
-    "source": "seed-rising:simulator",
-    "first_seen": "2026-12-05",
+    "source": "explore-related:bed slam simulator",
+    "first_seen": "2026-12-06",
     "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "simulator",
-    "rise_value": 9450.0,
-    "last_checked": ""
+    "last_seen": "2026-12-06"
   },
   "best budget phone": {
     "query": "best budget phone",
@@ -438,7 +497,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "scheme",
-    "rise_value": 500.0
+    "rise_value": 500.0,
+    "last_checked": ""
   },
   "bharsha scheme": {
     "query": "bharsha scheme",
@@ -503,7 +563,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "explorer",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "blackrock tax evaluator": {
     "query": "blackrock tax evaluator",
@@ -524,7 +585,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "blooket dashboard": {
     "query": "blooket dashboard",
@@ -603,6 +665,30 @@
     "rise_value": 150.0,
     "last_checked": ""
   },
+  "brady quinn": {
+    "query": "brady quinn",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "brady quinn stats": {
+    "query": "brady quinn stats",
+    "geo": "US",
+    "source": "suggest:US:brady quinn",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "brian mendoza": {
+    "query": "brian mendoza",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "bricklink designer program": {
     "query": "bricklink designer program",
     "geo": "",
@@ -625,6 +711,14 @@
     "rise_value": 350.0,
     "last_checked": ""
   },
+  "bucaramanga - millonarios": {
+    "query": "bucaramanga - millonarios",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "campus net constructor": {
     "query": "campus net constructor",
     "geo": "",
@@ -633,7 +727,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "canva ai image generator": {
     "query": "canva ai image generator",
@@ -720,7 +815,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "evaluator",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "chancellor miners pension scheme update": {
     "query": "chancellor miners pension scheme update",
@@ -766,6 +862,30 @@
     "rise_value": 70.0,
     "last_checked": ""
   },
+  "check my premium bonds prize checker online": {
+    "query": "check my premium bonds prize checker online",
+    "geo": "",
+    "source": "explore-related:premium bonds checker",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "check my premium bonds prize checker online free": {
+    "query": "check my premium bonds prize checker online free",
+    "geo": "",
+    "source": "explore-related:premium bonds checker",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "chenoa": {
+    "query": "chenoa",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "chess com": {
     "query": "chess com",
     "geo": "",
@@ -774,7 +894,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 170.0
+    "rise_value": 170.0,
+    "last_checked": ""
   },
   "chess move analyzer": {
     "query": "chess move analyzer",
@@ -784,7 +905,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "analyzer",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "christmas card": {
     "query": "christmas card",
@@ -840,6 +962,14 @@
     "seed_source": "template",
     "rise_value": 60.0,
     "last_checked": ""
+  },
+  "cidade": {
+    "query": "cidade",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "citation generator": {
     "query": "citation generator",
@@ -959,7 +1089,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "constructor de horario": {
     "query": "constructor de horario",
@@ -991,7 +1122,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "contact manager herroyalguardian": {
     "query": "contact manager herroyalguardian",
@@ -1001,7 +1133,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "manager",
-    "rise_value": 140.0
+    "rise_value": 140.0,
+    "last_checked": ""
   },
   "contact manager networkfinds wesbite blog": {
     "query": "contact manager networkfinds wesbite blog",
@@ -1069,6 +1202,14 @@
     "rise_value": 50.0,
     "last_checked": ""
   },
+  "copa intercontinental": {
+    "query": "copa intercontinental",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "core app dashboard": {
     "query": "core app dashboard",
     "geo": "",
@@ -1088,7 +1229,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "calculator",
-    "rise_value": 4750.0
+    "rise_value": 4750.0,
+    "last_checked": ""
   },
   "cron evaluator": {
     "query": "cron evaluator",
@@ -1098,18 +1240,24 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "evaluator",
-    "rise_value": 80.0
-  },
-  "crs simulator": {
-    "query": "crs simulator",
-    "geo": "",
-    "source": "seed-rising:simulator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "simulator",
-    "rise_value": 1450.0,
+    "rise_value": 80.0,
     "last_checked": ""
+  },
+  "cruz azul": {
+    "query": "cruz azul",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "cuando es la final de la liga mx": {
+    "query": "cuando es la final de la liga mx",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "custom home builder near me": {
     "query": "custom home builder near me",
@@ -1121,6 +1269,14 @@
     "seed_source": "builder",
     "rise_value": 60.0,
     "last_checked": ""
+  },
+  "cyberpunk 2077": {
+    "query": "cyberpunk 2077",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "daily monitor": {
     "query": "daily monitor",
@@ -1196,7 +1352,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "comparator",
-    "rise_value": 250.0
+    "rise_value": 250.0,
+    "last_checked": ""
   },
   "degree navigator": {
     "query": "degree navigator",
@@ -1206,7 +1363,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "navigator",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "degree navigator rutgers": {
     "query": "degree navigator rutgers",
@@ -1216,7 +1374,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "navigator",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
+  },
+  "deportivo cali - américa": {
+    "query": "deportivo cali - américa",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "desmos": {
     "query": "desmos",
@@ -1270,7 +1437,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 170.0
+    "rise_value": 170.0,
+    "last_checked": ""
   },
   "dia del constructor en cuba": {
     "query": "dia del constructor en cuba",
@@ -1280,7 +1448,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 750.0
+    "rise_value": 750.0,
+    "last_checked": ""
+  },
+  "dictionary python": {
+    "query": "dictionary python",
+    "geo": "",
+    "source": "explore-related:advent of code",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "dillards first responder discount": {
     "query": "dillards first responder discount",
@@ -1334,18 +1511,24 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "itch.io",
-    "rise_value": 70.0
-  },
-  "dominant planet calculator": {
-    "query": "dominant planet calculator",
-    "geo": "",
-    "source": "seed-rising:calculator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "calculator",
-    "rise_value": 3250.0,
+    "rise_value": 70.0,
     "last_checked": ""
+  },
+  "dokkum": {
+    "query": "dokkum",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "dominant meaning": {
+    "query": "dominant meaning",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "drift boss": {
     "query": "drift boss",
@@ -1355,7 +1538,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
   },
   "droid optimizer": {
     "query": "droid optimizer",
@@ -1398,7 +1582,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "optimizer",
-    "rise_value": 130.0
+    "rise_value": 130.0,
+    "last_checked": ""
   },
   "dummylab": {
     "query": "dummylab",
@@ -1408,7 +1593,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "itch.io",
-    "rise_value": 650.0
+    "rise_value": 650.0,
+    "last_checked": ""
   },
   "dummylab itch.io": {
     "query": "dummylab itch.io",
@@ -1418,7 +1604,32 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "itch.io",
-    "rise_value": 300.0
+    "rise_value": 300.0,
+    "last_checked": ""
+  },
+  "dutch fork football": {
+    "query": "dutch fork football",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "dutch fork football schedule": {
+    "query": "dutch fork football schedule",
+    "geo": "US",
+    "source": "suggest:US:dutch fork football",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "dutch fork football schedule 2026": {
+    "query": "dutch fork football schedule 2026",
+    "geo": "US",
+    "source": "suggest:US:dutch fork football",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "día del constructor": {
     "query": "día del constructor",
@@ -1428,7 +1639,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 250.0
+    "rise_value": 250.0,
+    "last_checked": ""
   },
   "earthquake tracker": {
     "query": "earthquake tracker",
@@ -1441,16 +1653,21 @@
     "rise_value": 700.0,
     "last_checked": ""
   },
-  "editor roddelpraat": {
-    "query": "editor roddelpraat",
+  "editor klaus roddelpraat": {
+    "query": "editor klaus roddelpraat",
     "geo": "",
-    "source": "seed-rising:editor",
-    "first_seen": "2026-12-05",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
     "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "editor",
-    "rise_value": 10100.0,
-    "last_checked": ""
+    "last_seen": "2026-12-06"
+  },
+  "editor roddelpraat opgepakt": {
+    "query": "editor roddelpraat opgepakt",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "electric coconut scraper": {
     "query": "electric coconut scraper",
@@ -1471,7 +1688,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "comparator",
-    "rise_value": 200.0
+    "rise_value": 200.0,
+    "last_checked": ""
   },
   "electrica furnizare": {
     "query": "electrica furnizare",
@@ -1481,7 +1699,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "comparator",
-    "rise_value": 250.0
+    "rise_value": 250.0,
+    "last_checked": ""
   },
   "elf letter template": {
     "query": "elf letter template",
@@ -1524,7 +1743,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "extractor",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
+  },
+  "emiliano vargas": {
+    "query": "emiliano vargas",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "emma ai": {
     "query": "emma ai",
@@ -1534,7 +1762,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "ai",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "employee navigator": {
     "query": "employee navigator",
@@ -1588,7 +1817,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "ai",
-    "rise_value": 4200.0
+    "rise_value": 4200.0,
+    "last_checked": ""
+  },
+  "ernie premium bonds checker": {
+    "query": "ernie premium bonds checker",
+    "geo": "",
+    "source": "explore-related:premium bonds checker",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "extractor philips avent": {
     "query": "extractor philips avent",
@@ -1642,7 +1880,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "cataloger",
-    "rise_value": 170.0
+    "rise_value": 170.0,
+    "last_checked": ""
+  },
+  "fernando arce": {
+    "query": "fernando arce",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "final exam calculator": {
     "query": "final exam calculator",
@@ -1665,6 +1912,14 @@
     "seed_source": "calculator",
     "rise_value": 300.0,
     "last_checked": ""
+  },
+  "firefighter": {
+    "query": "firefighter",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "first responder bowl": {
     "query": "first responder bowl",
@@ -1707,7 +1962,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "extractor",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "flap on a cap crossword clue": {
     "query": "flap on a cap crossword clue",
@@ -1720,6 +1976,14 @@
     "rise_value": 14050.0,
     "last_checked": ""
   },
+  "flequillo": {
+    "query": "flequillo",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "flex scheduler": {
     "query": "flex scheduler",
     "geo": "",
@@ -1730,6 +1994,14 @@
     "seed_source": "scheduler",
     "rise_value": 110.0,
     "last_checked": ""
+  },
+  "floor slam simulator": {
+    "query": "floor slam simulator",
+    "geo": "",
+    "source": "explore-related:bed slam simulator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "flux 3.1": {
     "query": "flux 3.1",
@@ -1794,7 +2066,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "flux",
-    "rise_value": 130.0
+    "rise_value": 130.0,
+    "last_checked": ""
   },
   "flux theory": {
     "query": "flux theory",
@@ -1804,7 +2077,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "flux",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
   },
   "fnpf pension scheme hardship assistance": {
     "query": "fnpf pension scheme hardship assistance",
@@ -1858,7 +2132,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "detector",
-    "rise_value": 500.0
+    "rise_value": 500.0,
+    "last_checked": ""
   },
   "fortnite treasure tracker": {
     "query": "fortnite treasure tracker",
@@ -1937,6 +2212,14 @@
     "rise_value": 3350.0,
     "last_checked": ""
   },
+  "fusilamiento": {
+    "query": "fusilamiento",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "gas analyzer": {
     "query": "gas analyzer",
     "geo": "",
@@ -1945,7 +2228,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "analyzer",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "geoguessr": {
     "query": "geoguessr",
@@ -1955,7 +2239,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 80.0
+    "rise_value": 80.0,
+    "last_checked": ""
   },
   "georgia game": {
     "query": "georgia game",
@@ -1965,7 +2250,56 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "game",
-    "rise_value": 140.0
+    "rise_value": 140.0,
+    "last_checked": ""
+  },
+  "gerben de j": {
+    "query": "gerben de j",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "gerben de j roddelpraat": {
+    "query": "gerben de j roddelpraat",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "gerben de jong": {
+    "query": "gerben de jong",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "gerben de jong editor": {
+    "query": "gerben de jong editor",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "gerben de jong roddelpraat": {
+    "query": "gerben de jong roddelpraat",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "gerben dokkum": {
+    "query": "gerben dokkum",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "gif uploader for discord": {
     "query": "gif uploader for discord",
@@ -1975,7 +2309,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "uploader",
-    "rise_value": 90.0
+    "rise_value": 90.0,
+    "last_checked": ""
   },
   "gimkit dashboard": {
     "query": "gimkit dashboard",
@@ -2018,7 +2353,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "receiver",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "google creator page": {
     "query": "google creator page",
@@ -2039,7 +2375,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "detector",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "google docs": {
     "query": "google docs",
@@ -2049,7 +2386,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "checker",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "google doodles": {
     "query": "google doodles",
@@ -2059,7 +2397,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
   },
   "google santa tracker": {
     "query": "google santa tracker",
@@ -2080,7 +2419,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "google translate interpreter mode": {
     "query": "google translate interpreter mode",
@@ -2101,7 +2441,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "processor",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "gpa calculator": {
     "query": "gpa calculator",
@@ -2166,7 +2507,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "builder",
-    "rise_value": 200.0
+    "rise_value": 200.0,
+    "last_checked": ""
   },
   "groundwork simulator": {
     "query": "groundwork simulator",
@@ -2198,7 +2540,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "monitor",
-    "rise_value": 80.0
+    "rise_value": 80.0,
+    "last_checked": ""
   },
   "gtc dashboard": {
     "query": "gtc dashboard",
@@ -2288,6 +2631,14 @@
     "rise_value": 800.0,
     "last_checked": ""
   },
+  "harrison ford": {
+    "query": "harrison ford",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "heat flux": {
     "query": "heat flux",
     "geo": "",
@@ -2351,7 +2702,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "verifier",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "home assistant 2026.12": {
     "query": "home assistant 2026.12",
@@ -2364,17 +2716,6 @@
     "rise_value": 130.0,
     "last_checked": ""
   },
-  "home assistant new integrations marketplace": {
-    "query": "home assistant new integrations marketplace",
-    "geo": "",
-    "source": "seed-rising:assistant",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "assistant",
-    "rise_value": 19950.0,
-    "last_checked": ""
-  },
   "home builder near me": {
     "query": "home builder near me",
     "geo": "",
@@ -2383,7 +2724,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "builder",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
+  },
+  "how hard is advent of code": {
+    "query": "how hard is advent of code",
+    "geo": "",
+    "source": "explore-related:advent of code",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "how much is fruit notifier in blox fruits": {
     "query": "how much is fruit notifier in blox fruits",
@@ -2428,6 +2778,14 @@
     "seed_source": "steam",
     "rise_value": 150.0,
     "last_checked": ""
+  },
+  "hurling": {
+    "query": "hurling",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "hvem sender håndball em 2026": {
     "query": "hvem sender håndball em 2026",
@@ -2483,6 +2841,14 @@
     "seed_source": "sender",
     "rise_value": 130.0,
     "last_checked": ""
+  },
+  "impôt": {
+    "query": "impôt",
+    "geo": "",
+    "source": "explore-related:tracker s4e8",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "in a lively manner crossword clue": {
     "query": "in a lively manner crossword clue",
@@ -2561,6 +2927,14 @@
     "rise_value": 60.0,
     "last_checked": ""
   },
+  "instrument sans": {
+    "query": "instrument sans",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "integral evaluator": {
     "query": "integral evaluator",
     "geo": "",
@@ -2569,7 +2943,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "evaluator",
-    "rise_value": 140.0
+    "rise_value": 140.0,
+    "last_checked": ""
   },
   "interpreter def": {
     "query": "interpreter def",
@@ -2579,7 +2954,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "interpreter",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "interpreter foundation": {
     "query": "interpreter foundation",
@@ -2666,7 +3042,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "sender",
-    "rise_value": 7050.0
+    "rise_value": 7050.0,
+    "last_checked": ""
   },
   "island constructor": {
     "query": "island constructor",
@@ -2676,7 +3053,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "itch.io down": {
     "query": "itch.io down",
@@ -2708,7 +3086,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "crazy games",
-    "rise_value": 100.0
+    "rise_value": 100.0,
+    "last_checked": ""
   },
   "jabber crossword clue": {
     "query": "jabber crossword clue",
@@ -2740,7 +3119,56 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 140.0
+    "rise_value": 140.0,
+    "last_checked": ""
+  },
+  "jennifer aniston": {
+    "query": "jennifer aniston",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "jesús gallardo": {
+    "query": "jesús gallardo",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "joel huiqui": {
+    "query": "joel huiqui",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "john mulaney": {
+    "query": "john mulaney",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "jonny lee miller": {
+    "query": "jonny lee miller",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "josé rocha": {
+    "query": "josé rocha",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "jpeg to pdf converter i love pdf": {
     "query": "jpeg to pdf converter i love pdf",
@@ -2753,6 +3181,14 @@
     "rise_value": 90.0,
     "last_checked": ""
   },
+  "juan carlos i": {
+    "query": "juan carlos i",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "junior assistant / commercial assistant-ii admit card": {
     "query": "junior assistant / commercial assistant-ii admit card",
     "geo": "",
@@ -2763,6 +3199,38 @@
     "seed_source": "assistant",
     "rise_value": 170.0,
     "last_checked": ""
+  },
+  "jupiter": {
+    "query": "jupiter",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "kapwing": {
+    "query": "kapwing",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "kapwing spotify wrapped": {
+    "query": "kapwing spotify wrapped",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "kapwing spotify wrapped 2026": {
+    "query": "kapwing spotify wrapped 2026",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "kazumi coffee maker": {
     "query": "kazumi coffee maker",
@@ -2783,7 +3251,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "scheme",
-    "rise_value": 1700.0
+    "rise_value": 1700.0,
+    "last_checked": ""
+  },
+  "kevin mier": {
+    "query": "kevin mier",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "keyword competition analyzer": {
     "query": "keyword competition analyzer",
@@ -2793,7 +3270,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "analyzer",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "khaite sample sale": {
     "query": "khaite sample sale",
@@ -2805,16 +3283,6 @@
     "seed_source": "sample",
     "rise_value": 750.0,
     "last_checked": ""
-  },
-  "killdozer simulator": {
-    "query": "killdozer simulator",
-    "geo": "",
-    "source": "seed-rising:simulator",
-    "first_seen": "2026-12-06",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "simulator",
-    "rise_value": 950.0
   },
   "kingshot gear optimizer": {
     "query": "kingshot gear optimizer",
@@ -2837,6 +3305,30 @@
     "seed_source": "optimizer",
     "rise_value": 140.0,
     "last_checked": ""
+  },
+  "klaus": {
+    "query": "klaus",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "klaus editor roddelpraat": {
+    "query": "klaus editor roddelpraat",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "klaus roddelpraat": {
+    "query": "klaus roddelpraat",
+    "geo": "",
+    "source": "explore-related:editor roddelpraat",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "klein dashboard": {
     "query": "klein dashboard",
@@ -2868,7 +3360,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 80.0
+    "rise_value": 80.0,
+    "last_checked": ""
+  },
+  "la na minha terra": {
+    "query": "la na minha terra",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "leo scraper": {
     "query": "leo scraper",
@@ -2891,6 +3392,14 @@
     "seed_source": "scraper",
     "rise_value": 21700.0,
     "last_checked": ""
+  },
+  "leonardo dicaprio": {
+    "query": "leonardo dicaprio",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "letter to santa template": {
     "query": "letter to santa template",
@@ -2922,7 +3431,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "scheduler",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "lip syncer": {
     "query": "lip syncer",
@@ -2932,7 +3442,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "syncer",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "loop recorder implant": {
     "query": "loop recorder implant",
@@ -2997,7 +3508,24 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "receiver",
-    "rise_value": 800.0
+    "rise_value": 800.0,
+    "last_checked": ""
+  },
+  "marlon": {
+    "query": "marlon",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "mars symbol": {
+    "query": "mars symbol",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "math solver": {
     "query": "math solver",
@@ -3051,7 +3579,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "scheduler",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "memorial designer maya": {
     "query": "memorial designer maya",
@@ -3063,6 +3592,22 @@
     "seed_source": "designer",
     "rise_value": 5900.0,
     "last_checked": ""
+  },
+  "mercury symbol": {
+    "query": "mercury symbol",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "meta muse": {
+    "query": "meta muse",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "metaphor example": {
     "query": "metaphor example",
@@ -3083,7 +3628,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "flux",
-    "rise_value": 550.0
+    "rise_value": 550.0,
+    "last_checked": ""
   },
   "mineworkers pension scheme transfer 1.2bn": {
     "query": "mineworkers pension scheme transfer 1.2bn",
@@ -3093,7 +3639,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "scheme",
-    "rise_value": 1450.0
+    "rise_value": 1450.0,
+    "last_checked": ""
   },
   "mjpru admit card": {
     "query": "mjpru admit card",
@@ -3224,7 +3771,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "evaluator",
-    "rise_value": 15850.0
+    "rise_value": 15850.0,
+    "last_checked": ""
   },
   "mlbb creator base": {
     "query": "mlbb creator base",
@@ -3256,7 +3804,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "sample",
-    "rise_value": 800.0
+    "rise_value": 800.0,
+    "last_checked": ""
   },
   "monitor lizards singapore": {
     "query": "monitor lizards singapore",
@@ -3277,7 +3826,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "assistant",
-    "rise_value": 950.0
+    "rise_value": 950.0,
+    "last_checked": ""
   },
   "mp police constable admit card 2026": {
     "query": "mp police constable admit card 2026",
@@ -3309,7 +3859,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "gumroad",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "mybib": {
     "query": "mybib",
@@ -3319,7 +3870,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "format",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
+  },
+  "météo": {
+    "query": "météo",
+    "geo": "",
+    "source": "explore-related:tracker s4e8",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "nana's green tea": {
     "query": "nana's green tea",
@@ -3340,7 +3900,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "verifier",
-    "rise_value": 100.0
+    "rise_value": 100.0,
+    "last_checked": ""
   },
   "natural waterway crossword clue": {
     "query": "natural waterway crossword clue",
@@ -3350,7 +3911,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "connector",
-    "rise_value": 4100.0
+    "rise_value": 4100.0,
+    "last_checked": ""
   },
   "navigator login": {
     "query": "navigator login",
@@ -3360,7 +3922,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "navigator",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "ncc checker": {
     "query": "ncc checker",
@@ -3370,7 +3933,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "checker",
-    "rise_value": 80.0
+    "rise_value": 80.0,
+    "last_checked": ""
   },
   "ncc device checker": {
     "query": "ncc device checker",
@@ -3383,6 +3947,22 @@
     "rise_value": 300.0,
     "last_checked": ""
   },
+  "neptune symbol": {
+    "query": "neptune symbol",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "new england vs columbus": {
+    "query": "new england vs columbus",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "new york times": {
     "query": "new york times",
     "geo": "",
@@ -3391,7 +3971,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "evaluator",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "newcastle manager": {
     "query": "newcastle manager",
@@ -3401,7 +3982,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "manager",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "nigeria capital": {
     "query": "nigeria capital",
@@ -3477,7 +4059,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "notifier",
-    "rise_value": 170.0
+    "rise_value": 170.0,
+    "last_checked": ""
   },
   "notifier pull station": {
     "query": "notifier pull station",
@@ -3487,7 +4070,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "notifier",
-    "rise_value": 100.0
+    "rise_value": 100.0,
+    "last_checked": ""
   },
   "ns&i prize checker": {
     "query": "ns&i prize checker",
@@ -3541,7 +4125,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "ai",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "nuke simulator": {
     "query": "nuke simulator",
@@ -3639,7 +4224,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "game",
-    "rise_value": 2300.0
+    "rise_value": 2300.0,
+    "last_checked": ""
   },
   "olo color": {
     "query": "olo color",
@@ -3770,7 +4356,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "scheduler",
-    "rise_value": 5400.0
+    "rise_value": 5400.0,
+    "last_checked": ""
   },
   "optimizer duck github": {
     "query": "optimizer duck github",
@@ -3802,7 +4389,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "analyzer",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "p2rled": {
     "query": "p2rled",
@@ -3812,7 +4400,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "notifier",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
   },
   "pacman": {
     "query": "pacman",
@@ -3822,7 +4411,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 160.0
+    "rise_value": 160.0,
+    "last_checked": ""
   },
   "panasonic hdr optimizer 4k player review": {
     "query": "panasonic hdr optimizer 4k player review",
@@ -3887,7 +4477,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "color",
-    "rise_value": 1100.0
+    "rise_value": 1100.0,
+    "last_checked": ""
   },
   "papikos simulator": {
     "query": "papikos simulator",
@@ -3930,7 +4521,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "pattern",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "pattern in spanish": {
     "query": "pattern in spanish",
@@ -3987,6 +4579,22 @@
     "rise_value": 7600.0,
     "last_checked": ""
   },
+  "pistons - celtics": {
+    "query": "pistons - celtics",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "pistons vs celtics": {
+    "query": "pistons vs celtics",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "pizza maker": {
     "query": "pizza maker",
     "geo": "",
@@ -4006,7 +4614,24 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "responder",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
+  },
+  "planets signs": {
+    "query": "planets signs",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "planets symbols": {
+    "query": "planets symbols",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "platinum planner": {
     "query": "platinum planner",
@@ -4016,7 +4641,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "planner",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "playlist analyzer": {
     "query": "playlist analyzer",
@@ -4028,6 +4654,14 @@
     "seed_source": "analyzer",
     "rise_value": 50.0,
     "last_checked": ""
+  },
+  "poatan": {
+    "query": "poatan",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "pokemon champions team builder": {
     "query": "pokemon champions team builder",
@@ -4081,7 +4715,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "builder",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "poop sender": {
     "query": "poop sender",
@@ -4094,6 +4729,14 @@
     "rise_value": 300.0,
     "last_checked": ""
   },
+  "power mod calculator": {
+    "query": "power mod calculator",
+    "geo": "US",
+    "source": "sitemap:calculator-soup",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "powerwash simulator": {
     "query": "powerwash simulator",
     "geo": "",
@@ -4102,7 +4745,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "simulator",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "premium bond checker": {
     "query": "premium bond checker",
@@ -4124,17 +4768,6 @@
     "last_seen": "2026-12-06",
     "seed_source": "checker",
     "rise_value": 2000.0,
-    "last_checked": ""
-  },
-  "premium bonds checker": {
-    "query": "premium bonds checker",
-    "geo": "",
-    "source": "seed-rising:checker",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "checker",
-    "rise_value": 1800.0,
     "last_checked": ""
   },
   "premium bonds prize checker": {
@@ -4181,6 +4814,14 @@
     "rise_value": 160.0,
     "last_checked": ""
   },
+  "prize checker": {
+    "query": "prize checker",
+    "geo": "",
+    "source": "explore-related:premium bonds checker",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "professor layton and the new world of steam": {
     "query": "professor layton and the new world of steam",
     "geo": "",
@@ -4200,7 +4841,32 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
+  },
+  "python map": {
+    "query": "python map",
+    "geo": "",
+    "source": "explore-related:advent of code",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "python product of list": {
+    "query": "python product of list",
+    "geo": "",
+    "source": "explore-related:advent of code",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "python read file": {
+    "query": "python read file",
+    "geo": "",
+    "source": "explore-related:advent of code",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "radiology assistant jobs": {
     "query": "radiology assistant jobs",
@@ -4210,7 +4876,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "assistant",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "rapids appointment scheduler": {
     "query": "rapids appointment scheduler",
@@ -4220,7 +4887,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "scheduler",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "raul sender": {
     "query": "raul sender",
@@ -4263,7 +4931,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "evaluator",
-    "rise_value": 110.0
+    "rise_value": 110.0,
+    "last_checked": ""
   },
   "receiver crossword clue": {
     "query": "receiver crossword clue",
@@ -4284,7 +4953,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "evaluator",
-    "rise_value": 130.0
+    "rise_value": 130.0,
+    "last_checked": ""
   },
   "residency explorer": {
     "query": "residency explorer",
@@ -4294,7 +4964,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "explorer",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "responder tool": {
     "query": "responder tool",
@@ -4304,7 +4975,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "responder",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
+  },
+  "resumo novela quem ama cuida": {
+    "query": "resumo novela quem ama cuida",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "retro bowl": {
     "query": "retro bowl",
@@ -4314,7 +4994,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
   },
   "road rockets of the 1960s": {
     "query": "road rockets of the 1960s",
@@ -4326,6 +5007,14 @@
     "seed_source": "creator",
     "rise_value": 8350.0,
     "last_checked": ""
+  },
+  "roberto salvarezza": {
+    "query": "roberto salvarezza",
+    "geo": "ES",
+    "source": "rss:ES:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "roblox plus": {
     "query": "roblox plus",
@@ -4401,7 +5090,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "notifier",
-    "rise_value": 5200.0
+    "rise_value": 5200.0,
+    "last_checked": ""
   },
   "roy editor video": {
     "query": "roy editor video",
@@ -4477,7 +5167,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "compiler",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "rvunl junior assistant admit card 2026": {
     "query": "rvunl junior assistant admit card 2026",
@@ -4575,7 +5266,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "calculator",
-    "rise_value": 130.0
+    "rise_value": 130.0,
+    "last_checked": ""
   },
   "schedule builder uc davis": {
     "query": "schedule builder uc davis",
@@ -4618,7 +5310,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "game",
-    "rise_value": 200.0
+    "rise_value": 200.0,
+    "last_checked": ""
   },
   "sec championship game score": {
     "query": "sec championship game score",
@@ -4628,7 +5321,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "game",
-    "rise_value": 1100.0
+    "rise_value": 1100.0,
+    "last_checked": ""
   },
   "secret crossword clue": {
     "query": "secret crossword clue",
@@ -4640,6 +5334,14 @@
     "seed_source": "receiver",
     "rise_value": 5700.0,
     "last_checked": ""
+  },
+  "servicio de administración tributaria": {
+    "query": "servicio de administración tributaria",
+    "geo": "MX",
+    "source": "rss:MX:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "servpro first responder bowl": {
     "query": "servpro first responder bowl",
@@ -4685,16 +5387,6 @@
     "rise_value": 50.0,
     "last_checked": ""
   },
-  "sheru bhai life simulator game new update": {
-    "query": "sheru bhai life simulator game new update",
-    "geo": "",
-    "source": "seed-rising:simulator",
-    "first_seen": "2026-12-06",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "simulator",
-    "rise_value": 1150.0
-  },
   "shy safari noise monitor": {
     "query": "shy safari noise monitor",
     "geo": "",
@@ -4714,7 +5406,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "tracker",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "silent killer simulator codes": {
     "query": "silent killer simulator codes",
@@ -4748,6 +5441,14 @@
     "seed_source": "composer",
     "rise_value": 5250.0,
     "last_checked": ""
+  },
+  "singer": {
+    "query": "singer",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "skip for example nyt": {
     "query": "skip for example nyt",
@@ -4793,6 +5494,38 @@
     "rise_value": 9450.0,
     "last_checked": ""
   },
+  "smu volleyball": {
+    "query": "smu volleyball",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "smu volleyball ranking": {
+    "query": "smu volleyball ranking",
+    "geo": "US",
+    "source": "suggest:US:smu volleyball",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "smu volleyball schedule": {
+    "query": "smu volleyball schedule",
+    "geo": "US",
+    "source": "suggest:US:smu volleyball",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "smu volleyball schedule 2026": {
+    "query": "smu volleyball schedule 2026",
+    "geo": "US",
+    "source": "suggest:US:smu volleyball",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "snake game google": {
     "query": "snake game google",
     "geo": "",
@@ -4801,7 +5534,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "slope game",
-    "rise_value": 80.0
+    "rise_value": 80.0,
+    "last_checked": ""
   },
   "snap exam pattern": {
     "query": "snap exam pattern",
@@ -4858,6 +5592,14 @@
     "rise_value": 9600.0,
     "last_checked": ""
   },
+  "sony": {
+    "query": "sony",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "sosmed evaluator": {
     "query": "sosmed evaluator",
     "geo": "",
@@ -4866,7 +5608,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "evaluator",
-    "rise_value": 8450.0
+    "rise_value": 8450.0,
+    "last_checked": ""
   },
   "south africa vehicle registration scheme": {
     "query": "south africa vehicle registration scheme",
@@ -4887,7 +5630,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "interpreter",
-    "rise_value": 40.0
+    "rise_value": 40.0,
+    "last_checked": ""
   },
   "spanish medical interpreter jobs": {
     "query": "spanish medical interpreter jobs",
@@ -4897,7 +5641,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "interpreter",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "speeh hidroelectrica": {
     "query": "speeh hidroelectrica",
@@ -4907,7 +5652,16 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "comparator",
-    "rise_value": 7350.0
+    "rise_value": 7350.0,
+    "last_checked": ""
+  },
+  "spider man": {
+    "query": "spider man",
+    "geo": "",
+    "source": "explore-related:spidey tracker",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "spider tracker": {
     "query": "spider tracker",
@@ -4920,16 +5674,29 @@
     "rise_value": 750.0,
     "last_checked": ""
   },
-  "spidey tracker": {
-    "query": "spidey tracker",
+  "spidey and his amazing friends": {
+    "query": "spidey and his amazing friends",
     "geo": "",
-    "source": "seed-rising:tracker",
-    "first_seen": "2026-12-05",
+    "source": "explore-related:spidey tracker",
+    "first_seen": "2026-12-06",
     "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "tracker",
-    "rise_value": 2000.0,
-    "last_checked": ""
+    "last_seen": "2026-12-06"
+  },
+  "spidey tracker logo": {
+    "query": "spidey tracker logo",
+    "geo": "",
+    "source": "explore-related:spidey tracker",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "spidey tracker website": {
+    "query": "spidey tracker website",
+    "geo": "",
+    "source": "explore-related:spidey tracker",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "spotify creator": {
     "query": "spotify creator",
@@ -4942,6 +5709,54 @@
     "rise_value": 70.0,
     "last_checked": ""
   },
+  "spotify wrapped 2026 background": {
+    "query": "spotify wrapped 2026 background",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "spotify wrapped 2026 templates": {
+    "query": "spotify wrapped 2026 templates",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "spotify wrapped background": {
+    "query": "spotify wrapped background",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "spotify wrapped background template": {
+    "query": "spotify wrapped background template",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "spotify wrapped meme": {
+    "query": "spotify wrapped meme",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "spotify wrapped meme template": {
+    "query": "spotify wrapped meme template",
+    "geo": "",
+    "source": "explore-related:spotify wrapped template 2026",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "spotify wrapped template": {
     "query": "spotify wrapped template",
     "geo": "",
@@ -4952,16 +5767,6 @@
     "seed_source": "template",
     "rise_value": 4450.0,
     "last_checked": ""
-  },
-  "spotify wrapped template 2026": {
-    "query": "spotify wrapped template 2026",
-    "geo": "",
-    "source": "seed-rising:template",
-    "first_seen": "2026-12-06",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "template",
-    "rise_value": 9350.0
   },
   "spotify wrapped template canva": {
     "query": "spotify wrapped template canva",
@@ -5007,6 +5812,22 @@
     "rise_value": 2250.0,
     "last_checked": ""
   },
+  "star academy": {
+    "query": "star academy",
+    "geo": "",
+    "source": "explore-related:tracker s4e8",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "steam": {
+    "query": "steam",
+    "geo": "",
+    "source": "explore-related:killdozer simulator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "steam free single player game": {
     "query": "steam free single player game",
     "geo": "",
@@ -5026,7 +5847,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "steam",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
   },
   "steam next fest": {
     "query": "steam next fest",
@@ -5127,6 +5949,14 @@
     "rise_value": 40.0,
     "last_checked": ""
   },
+  "tabloid": {
+    "query": "tabloid",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "tanaris field sample wow forever": {
     "query": "tanaris field sample wow forever",
     "geo": "",
@@ -5146,7 +5976,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "analyzer",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "target gift card sale": {
     "query": "target gift card sale",
@@ -5167,7 +5998,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "color",
-    "rise_value": 450.0
+    "rise_value": 450.0,
+    "last_checked": ""
   },
   "tea candy": {
     "query": "tea candy",
@@ -5199,7 +6031,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "game",
-    "rise_value": 1700.0
+    "rise_value": 1700.0,
+    "last_checked": ""
   },
   "texture analyzer": {
     "query": "texture analyzer",
@@ -5253,7 +6086,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "designer",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
   },
   "the drivetrain comparator": {
     "query": "the drivetrain comparator",
@@ -5274,7 +6108,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "game",
-    "rise_value": 140.0
+    "rise_value": 140.0,
+    "last_checked": ""
   },
   "the interpreter 2005": {
     "query": "the interpreter 2005",
@@ -5284,7 +6119,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "interpreter",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "the interpreter foundation": {
     "query": "the interpreter foundation",
@@ -5294,7 +6130,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "interpreter",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "the interpreter of maladies": {
     "query": "the interpreter of maladies",
@@ -5306,6 +6143,14 @@
     "seed_source": "interpreter",
     "rise_value": 60.0,
     "last_checked": ""
+  },
+  "the spidey tracker": {
+    "query": "the spidey tracker",
+    "geo": "",
+    "source": "explore-related:spidey tracker",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "thesis example": {
     "query": "thesis example",
@@ -5351,16 +6196,13 @@
     "rise_value": 120.0,
     "last_checked": ""
   },
-  "tobii eye tracker 6": {
-    "query": "tobii eye tracker 6",
-    "geo": "",
-    "source": "seed-rising:tracker",
-    "first_seen": "2026-12-05",
+  "toluca vs palmeiras": {
+    "query": "toluca vs palmeiras",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
     "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "tracker",
-    "rise_value": 1900.0,
-    "last_checked": ""
+    "last_seen": "2026-12-06"
   },
   "tornado tracker": {
     "query": "tornado tracker",
@@ -5370,7 +6212,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "tracker",
-    "rise_value": 140.0
+    "rise_value": 140.0,
+    "last_checked": ""
   },
   "torque symbol": {
     "query": "torque symbol",
@@ -5405,28 +6248,6 @@
     "rise_value": 100.0,
     "last_checked": ""
   },
-  "tracker hide and seek": {
-    "query": "tracker hide and seek",
-    "geo": "",
-    "source": "seed-rising:tracker",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "tracker",
-    "rise_value": 5000.0,
-    "last_checked": ""
-  },
-  "tracker s4e8": {
-    "query": "tracker s4e8",
-    "geo": "",
-    "source": "seed-rising:tracker",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "tracker",
-    "rise_value": 6150.0,
-    "last_checked": ""
-  },
   "tradeify": {
     "query": "tradeify",
     "geo": "",
@@ -5435,7 +6256,24 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "syncer",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
+  },
+  "tudo pode ser visto": {
+    "query": "tudo pode ser visto",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "tudo pode ser visto onde assistir": {
+    "query": "tudo pode ser visto onde assistir",
+    "geo": "BR",
+    "source": "rss:BR:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "tushop constructor": {
     "query": "tushop constructor",
@@ -5489,7 +6327,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "sender",
-    "rise_value": 2500.0
+    "rise_value": 2500.0,
+    "last_checked": ""
   },
   "ufc welcher sender": {
     "query": "ufc welcher sender",
@@ -5499,7 +6338,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "sender",
-    "rise_value": 9000.0
+    "rise_value": 9000.0,
+    "last_checked": ""
   },
   "uiuc course explorer": {
     "query": "uiuc course explorer",
@@ -5509,7 +6349,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "explorer",
-    "rise_value": 140.0
+    "rise_value": 140.0,
+    "last_checked": ""
   },
   "ulta credit card login": {
     "query": "ulta credit card login",
@@ -5544,6 +6385,14 @@
     "rise_value": 70.0,
     "last_checked": ""
   },
+  "urban meyer": {
+    "query": "urban meyer",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "urbe": {
     "query": "urbe",
     "geo": "",
@@ -5552,7 +6401,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "us drought monitor": {
     "query": "us drought monitor",
@@ -5565,6 +6415,14 @@
     "rise_value": 70.0,
     "last_checked": ""
   },
+  "usc bowl game participation stance": {
+    "query": "usc bowl game participation stance",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "utsa document uploader": {
     "query": "utsa document uploader",
     "geo": "",
@@ -5573,7 +6431,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "uploader",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "valve cancels steam next fest": {
     "query": "valve cancels steam next fest",
@@ -5596,6 +6455,30 @@
     "seed_source": "composer",
     "rise_value": 13050.0,
     "last_checked": ""
+  },
+  "venus": {
+    "query": "venus",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "venus symbol": {
+    "query": "venus symbol",
+    "geo": "",
+    "source": "explore-related:dominant planet calculator",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
+  "vergil ortiz jr": {
+    "query": "vergil ortiz jr",
+    "geo": "US",
+    "source": "rss:US:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "vertov screen recorder github": {
     "query": "vertov screen recorder github",
@@ -5652,6 +6535,14 @@
     "rise_value": 80.0,
     "last_checked": ""
   },
+  "violent night 2": {
+    "query": "violent night 2",
+    "geo": "GB",
+    "source": "rss:GB:keyword",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "vn code template trending": {
     "query": "vn code template trending",
     "geo": "",
@@ -5660,7 +6551,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "template",
-    "rise_value": 180.0
+    "rise_value": 180.0,
+    "last_checked": ""
   },
   "voice pitch analyzer": {
     "query": "voice pitch analyzer",
@@ -5714,7 +6606,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "scheduler",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "wetten dass": {
     "query": "wetten dass",
@@ -5724,7 +6617,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "sender",
-    "rise_value": 2550.0
+    "rise_value": 2550.0,
+    "last_checked": ""
   },
   "wetten dass 2026": {
     "query": "wetten dass 2026",
@@ -5734,7 +6628,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "sender",
-    "rise_value": 900.0
+    "rise_value": 900.0,
+    "last_checked": ""
   },
   "wetten dass sender": {
     "query": "wetten dass sender",
@@ -5744,7 +6639,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "sender",
-    "rise_value": 2350.0
+    "rise_value": 2350.0,
+    "last_checked": ""
   },
   "wetten dass welcher sender": {
     "query": "wetten dass welcher sender",
@@ -5754,7 +6650,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "sender",
-    "rise_value": 4450.0
+    "rise_value": 4450.0,
+    "last_checked": ""
   },
   "what is a comparator": {
     "query": "what is a comparator",
@@ -5775,7 +6672,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "constructor",
-    "rise_value": 50.0
+    "rise_value": 50.0,
+    "last_checked": ""
   },
   "what is an anagram example": {
     "query": "what is an anagram example",
@@ -5796,7 +6694,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "interpreter",
-    "rise_value": 60.0
+    "rise_value": 60.0,
+    "last_checked": ""
   },
   "what is comparator": {
     "query": "what is comparator",
@@ -5886,6 +6785,14 @@
     "rise_value": 300.0,
     "last_checked": ""
   },
+  "when does advent of code start": {
+    "query": "when does advent of code start",
+    "geo": "",
+    "source": "explore-related:advent of code",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
+  },
   "when you forward an email does the sender know": {
     "query": "when you forward an email does the sender know",
     "geo": "",
@@ -5894,7 +6801,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "sender",
-    "rise_value": 70.0
+    "rise_value": 70.0,
+    "last_checked": ""
   },
   "where is the acc championship game": {
     "query": "where is the acc championship game",
@@ -5904,7 +6812,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "game",
-    "rise_value": 1000.0
+    "rise_value": 1000.0,
+    "last_checked": ""
   },
   "where is the first responder bowl": {
     "query": "where is the first responder bowl",
@@ -5936,17 +6845,7 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "responder",
-    "rise_value": 70.0
-  },
-  "wide receiver rankings week 13": {
-    "query": "wide receiver rankings week 13",
-    "geo": "",
-    "source": "seed-rising:receiver",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-06",
-    "seed_source": "receiver",
-    "rise_value": 13100.0,
+    "rise_value": 70.0,
     "last_checked": ""
   },
   "winter resort simulator 3": {
@@ -5968,7 +6867,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "steam",
-    "rise_value": 90.0
+    "rise_value": 90.0,
+    "last_checked": ""
   },
   "woolworths manager unfair dismissal ruling": {
     "query": "woolworths manager unfair dismissal ruling",
@@ -5978,7 +6878,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "manager",
-    "rise_value": 3950.0
+    "rise_value": 3950.0,
+    "last_checked": ""
   },
   "works cited generator": {
     "query": "works cited generator",
@@ -6021,7 +6922,8 @@
     "checks": 0,
     "last_seen": "2026-12-06",
     "seed_source": "uploader",
-    "rise_value": 160.0
+    "rise_value": 160.0,
+    "last_checked": ""
   },
   "xat exam pattern": {
     "query": "xat exam pattern",
@@ -6033,6 +6935,14 @@
     "seed_source": "pattern",
     "rise_value": 300.0,
     "last_checked": ""
+  },
+  "youtube description generator": {
+    "query": "youtube description generator",
+    "geo": "US",
+    "source": "sitemap:aitoolboard-tools",
+    "first_seen": "2026-12-06",
+    "checks": 0,
+    "last_seen": "2026-12-06"
   },
   "youtube to mp3 player convert online free": {
     "query": "youtube to mp3 player convert online free",
@@ -6956,1079 +7866,5 @@
     "last_seen": "2026-12-05",
     "last_checked": "",
     "rise_value": 0.0
-  },
-  "each way bet calculator william hill": {
-    "query": "each way bet calculator william hill",
-    "geo": "",
-    "source": "explore-related:bet calculator",
-    "first_seen": "2026-12-03",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "ect manager": {
-    "query": "ect manager",
-    "geo": "",
-    "source": "seed-rising:manager",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "manager",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "el día": {
-    "query": "el día",
-    "geo": "ES",
-    "source": "rss:ES:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "emma corrin": {
-    "query": "emma corrin",
-    "geo": "MX",
-    "source": "rss:MX:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "essaypay essay checker": {
-    "query": "essaypay essay checker",
-    "geo": "US",
-    "source": "sitemap:aitoptools-tools",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "estatísticas de jogadores da partida atlanta hawks x 76ers": {
-    "query": "estatísticas de jogadores da partida atlanta hawks x 76ers",
-    "geo": "BR",
-    "source": "rss:BR:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "example of": {
-    "query": "example of",
-    "geo": "",
-    "source": "seed-rising:example",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "example",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "example of metaphor": {
-    "query": "example of metaphor",
-    "geo": "",
-    "source": "seed-rising:example",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "example",
-    "rise_value": 70.0,
-    "last_checked": ""
-  },
-  "example synonym": {
-    "query": "example synonym",
-    "geo": "",
-    "source": "seed-rising:example",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "example",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
-  "fender stratocaster": {
-    "query": "fender stratocaster",
-    "geo": "",
-    "source": "explore-related:best seo tool",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "find my bra size calculator": {
-    "query": "find my bra size calculator",
-    "geo": "",
-    "source": "explore-related:bra size calculator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "flu cases": {
-    "query": "flu cases",
-    "geo": "GB",
-    "source": "rss:GB:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "fmm-101": {
-    "query": "fmm-101",
-    "geo": "",
-    "source": "seed-rising:notifier",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "notifier",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
-  "for example synonym": {
-    "query": "for example synonym",
-    "geo": "",
-    "source": "seed-rising:example",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "example",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "ford capri": {
-    "query": "ford capri",
-    "geo": "",
-    "source": "seed-rising:explorer",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "explorer",
-    "rise_value": 300.0,
-    "last_checked": ""
-  },
-  "ford explorer elektro": {
-    "query": "ford explorer elektro",
-    "geo": "",
-    "source": "seed-rising:explorer",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "explorer",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "forensic evaluator jobs": {
-    "query": "forensic evaluator jobs",
-    "geo": "",
-    "source": "seed-rising:evaluator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "evaluator",
-    "rise_value": 250.0,
-    "last_checked": ""
-  },
-  "fraction calculator": {
-    "query": "fraction calculator",
-    "geo": "",
-    "source": "seed-rising:calculator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "calculator",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
-  "free image uploader": {
-    "query": "free image uploader",
-    "geo": "",
-    "source": "seed-rising:uploader",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "uploader",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "gb news": {
-    "query": "gb news",
-    "geo": "GB",
-    "source": "rss:GB:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "general evaluator script": {
-    "query": "general evaluator script",
-    "geo": "",
-    "source": "seed-rising:evaluator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "evaluator",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "geometric pattern": {
-    "query": "geometric pattern",
-    "geo": "",
-    "source": "seed-rising:pattern",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "pattern",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "happymod download": {
-    "query": "happymod download",
-    "geo": "",
-    "source": "seed-rising:download",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "download",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "hawks - 76ers": {
-    "query": "hawks - 76ers",
-    "geo": "ES",
-    "source": "rss:ES:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "health connector phone number": {
-    "query": "health connector phone number",
-    "geo": "",
-    "source": "seed-rising:connector",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "connector",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
-  "hidroelectrica": {
-    "query": "hidroelectrica",
-    "geo": "",
-    "source": "seed-rising:comparator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "comparator",
-    "rise_value": 250.0,
-    "last_checked": ""
-  },
-  "hillcrest high school football": {
-    "query": "hillcrest high school football",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "houndstooth pattern": {
-    "query": "houndstooth pattern",
-    "geo": "",
-    "source": "seed-rising:pattern",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "pattern",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "how to add an email to safe sender list": {
-    "query": "how to add an email to safe sender list",
-    "geo": "",
-    "source": "seed-rising:sender",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "sender",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "how to do mla format on google docs": {
-    "query": "how to do mla format on google docs",
-    "geo": "",
-    "source": "seed-rising:format",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "format",
-    "rise_value": 100.0,
-    "last_checked": ""
-  },
-  "how to get roblox plus for free": {
-    "query": "how to get roblox plus for free",
-    "geo": "",
-    "source": "seed-rising:roblox",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "roblox",
-    "rise_value": 2200.0,
-    "last_checked": ""
-  },
-  "ibps rrb clerk admit card 2026": {
-    "query": "ibps rrb clerk admit card 2026",
-    "geo": "",
-    "source": "seed-rising:card",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "card",
-    "rise_value": 200.0,
-    "last_checked": ""
-  },
-  "ima celebrity": {
-    "query": "ima celebrity",
-    "geo": "GB",
-    "source": "rss:GB:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "instagram reel download application": {
-    "query": "instagram reel download application",
-    "geo": "",
-    "source": "seed-rising:instagram",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "instagram",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
-  "internet safety evaluator": {
-    "query": "internet safety evaluator",
-    "geo": "",
-    "source": "seed-rising:evaluator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "evaluator",
-    "rise_value": 80.0,
-    "last_checked": ""
-  },
-  "invisalign near me": {
-    "query": "invisalign near me",
-    "geo": "",
-    "source": "explore-related:best seo tool",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "iphone": {
-    "query": "iphone",
-    "geo": "ES",
-    "source": "rss:ES:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "j'koby williams": {
-    "query": "j'koby williams",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "jazzmaster": {
-    "query": "jazzmaster",
-    "geo": "",
-    "source": "explore-related:best seo tool",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "jeremiah smith": {
-    "query": "jeremiah smith",
-    "geo": "",
-    "source": "seed-rising:receiver",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "receiver",
-    "rise_value": 90.0,
-    "last_checked": ""
-  },
-  "jsonpath evaluator": {
-    "query": "jsonpath evaluator",
-    "geo": "",
-    "source": "seed-rising:evaluator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "evaluator",
-    "rise_value": 100.0,
-    "last_checked": ""
-  },
-  "juegos h itch.io": {
-    "query": "juegos h itch.io",
-    "geo": "",
-    "source": "seed-rising:itch.io",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "itch.io",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
-  "julian champagnie": {
-    "query": "julian champagnie",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "julian champagnie stats tonight": {
-    "query": "julian champagnie stats tonight",
-    "geo": "US",
-    "source": "suggest:US:julian champagnie",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "justin thomas": {
-    "query": "justin thomas",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "kseab": {
-    "query": "kseab",
-    "geo": "",
-    "source": "seed-rising:evaluator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "evaluator",
-    "rise_value": 60.0,
-    "last_checked": ""
-  },
-  "ladbrokes free bet calculator": {
-    "query": "ladbrokes free bet calculator",
-    "geo": "",
-    "source": "explore-related:bet calculator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "layers": {
-    "query": "layers",
-    "geo": "",
-    "source": "seed-rising:pattern",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "pattern",
-    "rise_value": 130.0,
-    "last_checked": ""
-  },
-  "letter of recommendation template": {
-    "query": "letter of recommendation template",
-    "geo": "",
-    "source": "seed-rising:template",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "template",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
-  "letter to santa preschool template": {
-    "query": "letter to santa preschool template",
-    "geo": "",
-    "source": "explore-related:letter to santa template",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "letter to santa template for kindergarten": {
-    "query": "letter to santa template for kindergarten",
-    "geo": "",
-    "source": "explore-related:letter to santa template",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "letters to santa": {
-    "query": "letters to santa",
-    "geo": "",
-    "source": "explore-related:letter to santa template",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "letters to santa template": {
-    "query": "letters to santa template",
-    "geo": "",
-    "source": "explore-related:letter to santa template",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "lewis hall": {
-    "query": "lewis hall",
-    "geo": "GB",
-    "source": "rss:GB:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "lincoln navigator 2027": {
-    "query": "lincoln navigator 2027",
-    "geo": "",
-    "source": "seed-rising:navigator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "navigator",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
-  "mac": {
-    "query": "mac",
-    "geo": "GB",
-    "source": "rss:GB:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "mafia italiana": {
-    "query": "mafia italiana",
-    "geo": "MX",
-    "source": "rss:MX:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "magical explorer manga": {
-    "query": "magical explorer manga",
-    "geo": "",
-    "source": "seed-rising:explorer",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "explorer",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "mavericks - spurs": {
-    "query": "mavericks - spurs",
-    "geo": "ES",
-    "source": "rss:ES:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "mavericks vs spurs": {
-    "query": "mavericks vs spurs",
-    "geo": "GB",
-    "source": "rss:GB:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "max christie": {
-    "query": "max christie",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "max christie stats": {
-    "query": "max christie stats",
-    "geo": "US",
-    "source": "suggest:US:max christie",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "medical assistant jobs near me": {
-    "query": "medical assistant jobs near me",
-    "geo": "",
-    "source": "seed-rising:assistant",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "assistant",
-    "rise_value": 50.0,
-    "last_checked": ""
-  },
-  "mendaki ready for school scheme": {
-    "query": "mendaki ready for school scheme",
-    "geo": "",
-    "source": "seed-rising:scheme",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "scheme",
-    "rise_value": 300.0,
-    "last_checked": ""
-  },
-  "miners pension scheme": {
-    "query": "miners pension scheme",
-    "geo": "",
-    "source": "seed-rising:scheme",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "scheme",
-    "rise_value": 300.0,
-    "last_checked": ""
-  },
-  "mla": {
-    "query": "mla",
-    "geo": "",
-    "source": "seed-rising:format",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "format",
-    "rise_value": 90.0,
-    "last_checked": ""
-  },
-  "mlb free agent tracker": {
-    "query": "mlb free agent tracker",
-    "geo": "",
-    "source": "seed-rising:tracker",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "tracker",
-    "rise_value": 100.0,
-    "last_checked": ""
-  },
-  "monitor lizards": {
-    "query": "monitor lizards",
-    "geo": "",
-    "source": "seed-rising:monitor",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "monitor",
-    "rise_value": 60.0,
-    "last_checked": ""
-  },
-  "monitor rfi": {
-    "query": "monitor rfi",
-    "geo": "",
-    "source": "seed-rising:monitor",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "monitor",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "muon optimizer": {
-    "query": "muon optimizer",
-    "geo": "",
-    "source": "seed-rising:optimizer",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "optimizer",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "muse instagram": {
-    "query": "muse instagram",
-    "geo": "",
-    "source": "seed-rising:instagram",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "instagram",
-    "rise_value": 100.0,
-    "last_checked": ""
-  },
-  "myelectrica": {
-    "query": "myelectrica",
-    "geo": "",
-    "source": "seed-rising:comparator",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "comparator",
-    "rise_value": 350.0,
-    "last_checked": ""
-  },
-  "mysterious crossword clue": {
-    "query": "mysterious crossword clue",
-    "geo": "",
-    "source": "seed-rising:composer",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "composer",
-    "rise_value": 1950.0,
-    "last_checked": ""
-  },
-  "nathan fielder": {
-    "query": "nathan fielder",
-    "geo": "BR",
-    "source": "rss:BR:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "new world scheduler": {
-    "query": "new world scheduler",
-    "geo": "",
-    "source": "seed-rising:scheduler",
-    "first_seen": "2026-12-02",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "scheduler",
-    "rise_value": 110.0,
-    "last_checked": ""
-  },
-  "newham recorder": {
-    "query": "newham recorder",
-    "geo": "",
-    "source": "seed-rising:recorder",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "recorder",
-    "rise_value": 90.0,
-    "last_checked": ""
-  },
-  "nickeil alexander-walker": {
-    "query": "nickeil alexander-walker",
-    "geo": "BR",
-    "source": "rss:BR:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "nile monitor gta 6": {
-    "query": "nile monitor gta 6",
-    "geo": "",
-    "source": "seed-rising:monitor",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "monitor",
-    "rise_value": 110.0,
-    "last_checked": ""
-  },
-  "nockbone itch.io": {
-    "query": "nockbone itch.io",
-    "geo": "",
-    "source": "seed-rising:itch.io",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "itch.io",
-    "rise_value": 70.0,
-    "last_checked": ""
-  },
-  "notifier définition": {
-    "query": "notifier définition",
-    "geo": "",
-    "source": "seed-rising:notifier",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "notifier",
-    "rise_value": 110.0,
-    "last_checked": ""
-  },
-  "notifier nfs-320": {
-    "query": "notifier nfs-320",
-    "geo": "",
-    "source": "seed-rising:notifier",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "notifier",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "nuance labs ai": {
-    "query": "nuance labs ai",
-    "geo": "",
-    "source": "seed-rising:ai",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "ai",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "og sample": {
-    "query": "og sample",
-    "geo": "",
-    "source": "seed-rising:sample",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "sample",
-    "rise_value": 40.0,
-    "last_checked": ""
-  },
-  "ohio state bowl game": {
-    "query": "ohio state bowl game",
-    "geo": "",
-    "source": "seed-rising:game",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "game",
-    "rise_value": 1300.0,
-    "last_checked": ""
-  },
-  "online casino ohne oasis 🇩🇪 spieltresor.one": {
-    "query": "online casino ohne oasis 🇩🇪 spieltresor.one",
-    "geo": "",
-    "source": "seed-rising:online",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "online",
-    "rise_value": 13050.0,
-    "last_checked": ""
-  },
-  "online casino 🇩🇪 deutschecasinos.blog": {
-    "query": "online casino 🇩🇪 deutschecasinos.blog",
-    "geo": "",
-    "source": "seed-rising:online",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "online",
-    "rise_value": 56400.0,
-    "last_checked": ""
-  },
-  "online casino 🇳🇿 uncaged.best": {
-    "query": "online casino 🇳🇿 uncaged.best",
-    "geo": "",
-    "source": "seed-rising:online",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "online",
-    "rise_value": 20650.0,
-    "last_checked": ""
-  },
-  "online casinos 🇦🇹 atboni.blog": {
-    "query": "online casinos 🇦🇹 atboni.blog",
-    "geo": "",
-    "source": "seed-rising:online",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "online",
-    "rise_value": 15100.0,
-    "last_checked": ""
-  },
-  "optimizer duck": {
-    "query": "optimizer duck",
-    "geo": "",
-    "source": "seed-rising:optimizer",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "optimizer",
-    "rise_value": 110.0,
-    "last_checked": ""
-  },
-  "oregon state receiver": {
-    "query": "oregon state receiver",
-    "geo": "",
-    "source": "seed-rising:receiver",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "receiver",
-    "rise_value": 60.0,
-    "last_checked": ""
-  },
-  "oregon state wide receiver": {
-    "query": "oregon state wide receiver",
-    "geo": "",
-    "source": "seed-rising:receiver",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "receiver",
-    "rise_value": 60.0,
-    "last_checked": ""
-  },
-  "orthodontist near me": {
-    "query": "orthodontist near me",
-    "geo": "",
-    "source": "explore-related:best seo tool",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "osu michigan game": {
-    "query": "osu michigan game",
-    "geo": "",
-    "source": "seed-rising:game",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "game",
-    "rise_value": 160.0,
-    "last_checked": ""
-  },
-  "p.j. washington": {
-    "query": "p.j. washington",
-    "geo": "US",
-    "source": "rss:US:keyword",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "p.j. washington stats": {
-    "query": "p.j. washington stats",
-    "geo": "US",
-    "source": "suggest:US:p.j. washington",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "pantone": {
-    "query": "pantone",
-    "geo": "",
-    "source": "seed-rising:color",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "color",
-    "rise_value": 450.0,
-    "last_checked": ""
-  },
-  "pantone 2027 color of the year": {
-    "query": "pantone 2027 color of the year",
-    "geo": "",
-    "source": "seed-rising:color",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "color",
-    "rise_value": 1100.0,
-    "last_checked": ""
-  },
-  "papi kos simulator": {
-    "query": "papi kos simulator",
-    "geo": "",
-    "source": "seed-rising:simulator",
-    "first_seen": "2026-11-30",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 40.0,
-    "seed_source": "simulator"
-  },
-  "papikost simulator": {
-    "query": "papikost simulator",
-    "geo": "",
-    "source": "seed-rising:simulator",
-    "first_seen": "2026-11-30",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 50.0,
-    "seed_source": "simulator"
-  },
-  "partial dentures": {
-    "query": "partial dentures",
-    "geo": "",
-    "source": "explore-related:best seo tool",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "last_checked": "",
-    "rise_value": 0.0
-  },
-  "patriots game": {
-    "query": "patriots game",
-    "geo": "",
-    "source": "seed-rising:game",
-    "first_seen": "2026-12-05",
-    "checks": 0,
-    "last_seen": "2026-12-05",
-    "seed_source": "game",
-    "rise_value": 140.0,
-    "last_checked": ""
   }
 }

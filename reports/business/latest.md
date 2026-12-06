@@ -1,6 +1,6 @@
 # OPC-inspired business evidence review
 
-Generated: 2026-12-05T04:11:30.601741+00:00
+Generated: 2026-12-06T03:45:47.777938+00:00
 
 **Advisory only.** The module does not collect keyword metrics, prove demand,
 approve a launch, or change the radar's formal verdict.
@@ -8,7 +8,7 @@ approve a launch, or change the radar's formal verdict.
 Formal radar candidates: 1.
 No candidate may be recommended for development without external source evidence.
 
-## hillcrest high school football schedule 2026 (US)
+## killdozer simulator (Worldwide)
 
 - Status: **needs-evidence** (never automatic approval)
 - Volume: UNVERIFIED; KD: UNVERIFIED; CPC: UNVERIFIED
