@@ -213,9 +213,9 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "gamepix-pt",
+            "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/wizarder",
+            "url": "https://www.gamepix.com/play/wizarder",
             "first_seen": "2026-12-04",
             "observed_query": "wizarder",
             "source_category": "games"
@@ -651,6 +651,34 @@
         ]
       },
       {
+        "query": "bloxy santa rush",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "playgama-en",
+            "website": "playgama.com",
+            "url": "https://playgama.com/game/bloxy-santa-rush",
+            "first_seen": "2026-12-02",
+            "observed_query": "bloxy santa rush",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/bloxy_santa_rush",
+            "first_seen": "2026-12-06",
+            "observed_query": "bloxy santa rush",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "bus driver legends",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -707,6 +735,34 @@
         ]
       },
       {
+        "query": "drone attack",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "playgama-en",
+            "website": "playgama.com",
+            "url": "https://playgama.com/game/drone-attack",
+            "first_seen": "2026-12-02",
+            "observed_query": "drone attack",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/drone_attack",
+            "first_seen": "2026-12-06",
+            "observed_query": "drone attack",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "funny rescue rider",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -758,6 +814,34 @@
             "url": "https://www.minijuegos.com/juego/warlord",
             "first_seen": "2026-12-04",
             "observed_query": "warlord",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "egg escape tycoon",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamepix-en",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/play/egg-escape-tycoon",
+            "first_seen": "2026-12-01",
+            "observed_query": "egg escape tycoon",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/egg_escape_tycoon",
+            "first_seen": "2026-12-06",
+            "observed_query": "egg escape tycoon",
             "source_category": "games"
           }
         ]
@@ -1693,6 +1777,34 @@
         ]
       },
       {
+        "query": "fricle",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/fricle",
+            "first_seen": "2026-12-04",
+            "observed_query": "fricle",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/fricle",
+            "first_seen": "2026-12-06",
+            "observed_query": "fricle",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "kyanu ai",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -2225,6 +2337,34 @@
         ]
       },
       {
+        "query": "mindbrawl",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/mindbrawl",
+            "first_seen": "2026-12-02",
+            "observed_query": "mindbrawl",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/mindbrawl",
+            "first_seen": "2026-12-06",
+            "observed_query": "mindbrawl",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "orbyte labs",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -2249,6 +2389,34 @@
             "first_seen": "2026-12-04",
             "observed_query": "orbyte labs",
             "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "argus",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/argus",
+            "first_seen": "2026-12-01",
+            "observed_query": "argus",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "apify-actors-z",
+            "website": "apify.com",
+            "url": "https://apify.com/noniner/argus",
+            "first_seen": "2026-12-06",
+            "observed_query": "argus",
+            "source_category": "developer"
           }
         ]
       },
@@ -2313,8 +2481,8 @@
     "functions": []
   },
   "group_counts": {
-    "games": 27,
-    "products": 54,
+    "games": 30,
+    "products": 57,
     "tools": 0,
     "functions": 0
   },
@@ -2882,9 +3050,9 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "gamepix-pt",
+            "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/wizarder",
+            "url": "https://www.gamepix.com/play/wizarder",
             "first_seen": "2026-12-04",
             "observed_query": "wizarder",
             "source_category": "games"
@@ -2924,6 +3092,35 @@
             "url": "https://www.onlinegames.io/blockcraft-shooter-2027/",
             "first_seen": "2026-12-04",
             "observed_query": "blockcraft shooter 2027",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "bloxy santa rush",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "playgama-en",
+            "website": "playgama.com",
+            "url": "https://playgama.com/game/bloxy-santa-rush",
+            "first_seen": "2026-12-02",
+            "observed_query": "bloxy santa rush",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/bloxy_santa_rush",
+            "first_seen": "2026-12-06",
+            "observed_query": "bloxy santa rush",
             "source_category": "games"
           }
         ],
@@ -3040,6 +3237,64 @@
             "url": "https://www.gamepix.com/pt/play/drift-courier",
             "first_seen": "2026-12-05",
             "observed_query": "drift courier",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "drone attack",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "playgama-en",
+            "website": "playgama.com",
+            "url": "https://playgama.com/game/drone-attack",
+            "first_seen": "2026-12-02",
+            "observed_query": "drone attack",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/drone_attack",
+            "first_seen": "2026-12-06",
+            "observed_query": "drone attack",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "egg escape tycoon",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamepix-en",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/play/egg-escape-tycoon",
+            "first_seen": "2026-12-01",
+            "observed_query": "egg escape tycoon",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/egg_escape_tycoon",
+            "first_seen": "2026-12-06",
+            "observed_query": "egg escape tycoon",
             "source_category": "games"
           }
         ],
@@ -3789,6 +4044,35 @@
         "cross_signal_origin": "products"
       },
       {
+        "query": "mindbrawl",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/mindbrawl",
+            "first_seen": "2026-12-02",
+            "observed_query": "mindbrawl",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/mindbrawl",
+            "first_seen": "2026-12-06",
+            "observed_query": "mindbrawl",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
         "query": "orbyte labs",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -3913,17 +4197,17 @@
     "brazil": []
   },
   "by_type_counts": {
-    "games": 27,
-    "saas": 26,
+    "games": 30,
+    "saas": 27,
     "ai": 1,
     "calculators": 0,
     "files": 0,
     "developer": 0,
     "brazil": 0
   },
-  "delta_ledger_count": 12347,
+  "delta_ledger_count": 13511,
   "delta_ledger_limit": 30000,
-  "generated_at": "2026-12-06T05:59:24.302978+08:00",
+  "generated_at": "2026-12-06T18:47:50.060777+08:00",
   "coverage": {
     "games": {
       "configured_sources": 33,
@@ -3933,8 +4217,8 @@
       "baselines": 0,
       "delta_scans": 28,
       "failed": 5,
-      "new_urls": 414,
-      "over_scan_cap": 163,
+      "new_urls": 186,
+      "over_scan_cap": 4,
       "failed_sources": [
         {
           "source_id": "playgama-en",
@@ -3966,7 +4250,7 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 30,
+      "new_urls": 163,
       "over_scan_cap": 0,
       "failed_sources": []
     },
@@ -4028,8 +4312,8 @@
       "baselines": 0,
       "delta_scans": 16,
       "failed": 1,
-      "new_urls": 818,
-      "over_scan_cap": 693,
+      "new_urls": 941,
+      "over_scan_cap": 574,
       "failed_sources": [
         {
           "source_id": "pipedream-actions",
