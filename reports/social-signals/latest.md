@@ -1,6 +1,6 @@
-# V4 Social signal discovery — 2026-12-06T00:57:15.916705+00:00
+# V4 Social signal discovery — 2026-12-06T11:50:10.693831+00:00
 
-- Unique links this run: 59, newly seen: 26, history: 2500
+- Unique links this run: 57, newly seen: 40, history: 2500
 - IMPORTANT: Candidate links are leads only; neither user demand, SEO volume nor payment is verified.
 
 ## Source health
@@ -12,51 +12,51 @@
 - producthunt: ok (6)
 - huggingface: ok (6)
 - bluesky: ok (6) — Direct public post text, not verified customer payment or SEO demand.
-- mastodon: ok (4) — Direct public post text, not verified customer payment or SEO demand.
+- mastodon: ok (3) — Direct public post text, not verified customer payment or SEO demand.
 - hackernews_ask: ok (6) — Official Ask HN public posts; question text is not verified paid demand.
 - youtube_channel: not_configured (0)
-- existing_free_intelligence_bridge: ok (31)
+- existing_free_intelligence_bridge: ok (30)
 - targeted_github_issues: empty (0)
 
 ## Links (not validated project opportunities)
 
-- [Wispr Flow Canto-2](https://www.producthunt.com/products/wisprflow) — producthunt — direct_public_feed
-- [Notion Notetaker](https://www.producthunt.com/products/notion) — producthunt — direct_public_feed
-- [Automono](https://www.producthunt.com/products/automono) — producthunt — direct_public_feed
-- [Hannes Free Music Tools](https://www.producthunt.com/products/hannes-free-music-tools) — producthunt — direct_public_feed
-- [CybeDefend Open Source](https://www.producthunt.com/products/cybedefend) — producthunt — direct_public_feed
-- [ROOTKey MCP](https://www.producthunt.com/products/rootkey-mcp) — producthunt — direct_public_feed
-- [Luna111191/Josep](https://huggingface.co/spaces/Luna111191/Josep) — huggingface — direct_public_api
-- [Wakliita2026/telegram-ai-agent-wakliita](https://huggingface.co/spaces/Wakliita2026/telegram-ai-agent-wakliita) — huggingface — direct_public_api
-- [hulehule/DuoLM-Books-Demo](https://huggingface.co/spaces/hulehule/DuoLM-Books-Demo) — huggingface — direct_public_api
-- [Rizki05/Rizkiavrilian](https://huggingface.co/spaces/Rizki05/Rizkiavrilian) — huggingface — direct_public_api
-- [canyoufindaghost/9cecf2fb-08062b4c](https://huggingface.co/spaces/canyoufindaghost/9cecf2fb-08062b4c) — huggingface — direct_public_api
-- [Rogeriogodoy/Tunti](https://huggingface.co/spaces/Rogeriogodoy/Tunti) — huggingface — direct_public_api
-- [Totally agree! Students need to learn how to think critically & process information for themselves, when they become competent in their own abilities then they can be taught to use](https://bsky.app/profile/pdgallo.bsky.social/post/3n3xm4ltnyk2i) — bluesky — direct_public_post — intent keyword found
-- [Day-by-day devlogs are a great format. 25 ores in 5 rarities is a nice scope. Since every tool has 10 tiers, I would store tool tier as one number per player in your DataStore and](https://bsky.app/profile/aguro-key.bsky.social/post/3n3xlmvylek26) — bluesky — direct_public_post — intent keyword found
-- [It can't just be me who, every time they see one of these new Alexa plus adverts, thinks that it's absolutely the last thing they want? Like, I have an original Alexa that works gr](https://bsky.app/profile/mgreenaw.bsky.social/post/3n3xl3jzlts2g) — bluesky — direct_public_post — intent keyword found
-- [Looks like the optics on my 90mm Elmar collapsible need cleaned a bit, but it also looks like I'll need my lens suction tool so that'll have to wait until Monday.](https://bsky.app/profile/behindthebluemotel.com/post/3n3xjlgbvj22d) — bluesky — direct_public_post — intent keyword found
-- [Are you removing a retaining ring? Or do you need to apply torque to a lens? Making a tool from tube sounds good - just finding exactly the right diameter might be a problem.](https://bsky.app/profile/freeformchris.bsky.social/post/3n3xizfsbc22g) — bluesky — direct_public_post — intent keyword found
-- [I really need to figure out a good tool for highly recessed lens elements, eg on the QL17 Giii. I know, I should probably make the specific spanner out of the tube, but I'd like s](https://bsky.app/profile/jacy.ca/post/3n3xiqld4ec27) — bluesky — direct_public_post — intent keyword found
-- [From brief to finished film Brief, cast, direct, add talking lines, deliver. Save this 📌 Want Filmoyo at a low price? Message RankMarket 👇 # Filmoyo # RankMarket # AItools # AIfilm](https://mastodon.social/@rankmarket99/117735477087162616) — mastodon — direct_public_post
-- [Spot the flaws. This short is made of four AI-generated scenes, and AI video is rarely perfect. Watch closely and tell me in the comments which scene, 1 to 4, has the most giveaway](https://mastodon.social/@Funnykids_99/117735215223380383) — mastodon — direct_public_post
-- [An AI film studio for client videos 🎞️ Find businesses in a niche and make a preview film from their website. Who would you film for? 👇 Want Filmoyo at a low price? Message RankMar](https://mastodon.social/@rankmarket99/117730286635594490) — mastodon — direct_public_post
-- [Can you tell these four scenes are AI generated? Every clip in this short is. Watch and say which one fooled you most, 1 to 4. https://www. youtube.com/shorts/cKNuy3MdQqQ # AIvideo](https://mastodon.social/@Funnykids_99/117729552666374315) — mastodon — direct_public_post
-- [Ask HN: When generating TLS certs is genrsa -aes256 ok?](https://news.ycombinator.com/item?id=50779096) — hackernews_ask — direct_public_post
+- [DirectConnect](https://www.producthunt.com/products/directconnect) — producthunt — direct_public_feed
+- [2026 Year in Code](https://www.producthunt.com/products/2026-year-in-code) — producthunt — direct_public_feed
+- [SixWings](https://www.producthunt.com/products/sixwings) — producthunt — direct_public_feed
+- [Spyfolio](https://www.producthunt.com/products/spyfolio) — producthunt — direct_public_feed
+- [Rex by Superlogical](https://www.producthunt.com/products/superlogical) — producthunt — direct_public_feed
+- [Google Pillowfort](https://www.producthunt.com/products/google) — producthunt — direct_public_feed
+- [AaronCai-Spex/spex-inquiry-triage](https://huggingface.co/spaces/AaronCai-Spex/spex-inquiry-triage) — huggingface — direct_public_api
+- [Droptops/halo-opt-meta-writeup](https://huggingface.co/spaces/Droptops/halo-opt-meta-writeup) — huggingface — direct_public_api
+- [kainat77/talentra-ai-models](https://huggingface.co/spaces/kainat77/talentra-ai-models) — huggingface — direct_public_api
+- [dramonddaniel/nsfw-face-swap](https://huggingface.co/spaces/dramonddaniel/nsfw-face-swap) — huggingface — direct_public_api
+- [Jswi76/A3](https://huggingface.co/spaces/Jswi76/A3) — huggingface — direct_public_api
+- [HIMANSHUKUMARJHA/halo-ft-meta-sql-writeup](https://huggingface.co/spaces/HIMANSHUKUMARJHA/halo-ft-meta-sql-writeup) — huggingface — direct_public_api
+- [A rare peek behind the curtain, I'm sharing this to show others you don't need to make a "good" drawing to get the core of an idea across. Don't be scared to express yourself, and](https://bsky.app/profile/dotjretion.northsky.social/post/3n3y2ks5hgk27) — bluesky — direct_public_post — intent keyword found
+- [There is even a fricking portable bank btw, and it's an hourly interest too. That's just insane to me because you got your own money generator, and it's not connected to any banks](https://bsky.app/profile/unknown73.bsky.social/post/3n3xxzwyhf22i) — bluesky — direct_public_post — intent keyword found
+- [my 2027 goal is to build some kind of underground bunker that I can be periodically locked inside without internet access each month I'll get locked in there with only MREs and a](https://bsky.app/profile/alice.averlong.com/post/3n3xxzrutzs2z) — bluesky — direct_public_post — intent keyword found
+- [There is even a money generator where you sacrifice a centimetre of your height every time you shake the card, but Doraemon then counters it by using the flashlight that makes you](https://bsky.app/profile/unknown73.bsky.social/post/3n3xxwaufhs2i) — bluesky — direct_public_post — intent keyword found
+- [Juju got hold of the sign generator.](https://bsky.app/profile/emilyrose.bsky.social/post/3n3xpz4ohms2c) — bluesky — direct_public_post — intent keyword found
+- [But the first line... The top of the thread is a generator, there have been a lot of gold song lyric posters generated with it.](https://bsky.app/profile/thisiskatel.bsky.social/post/3n3xpkqoens27) — bluesky — direct_public_post — intent keyword found
+- [I got tired of every place to post stuff being built around likes and followers, so I made my own. It's a tiny personal site you don't have to code. You get your own address, drop](https://mastodon.social/@Atheas/117735735779896664) — mastodon — direct_public_post
+- [My entire blog fits on a flash drive. Not just the content, but the entire platform, making it almost 100% portable. https:// readbeanicecream.codeberg.page/ # blogging # indieweb](https://mastodon.social/@readbeanicecream/117735155953453280) — mastodon — direct_public_post
+- [made a 90s desktop that sends you somewhere small on the internet. every site on it is something a real person made. https:// culdesac.site # smallweb](https://mastodon.social/@HobbyBuilder/117734361486880025) — mastodon — direct_public_post
+- [Were Nov outages insider companies updating cryptography?](https://news.ycombinator.com/item?id=50782906) — hackernews_ask — direct_public_post
+- [Ask HN: Are PRs still the right way to review AI written code?](https://news.ycombinator.com/item?id=50780860) — hackernews_ask — direct_public_post
 - [Ask HN: How do I reach a human being at Microsoft to fix a problem?](https://news.ycombinator.com/item?id=50773852) — hackernews_ask — direct_public_post — intent keyword found
-- [Browser After Arc](https://news.ycombinator.com/item?id=50777453) — hackernews_ask — direct_public_post
-- [Ask HN: Buy a physical security key now, or wait for post-quantum versions?](https://news.ycombinator.com/item?id=50778033) — hackernews_ask — direct_public_post
-- [Ask HN: 0 to 1 Market Research](https://news.ycombinator.com/item?id=50776204) — hackernews_ask — direct_public_post
+- [Ask HN: Where can I run a Racket program that generates 1T random characters?](https://news.ycombinator.com/item?id=50781582) — hackernews_ask — direct_public_post
 - [Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605) — hackernews_ask — direct_public_post
-- [[upstream 上游网关调度、计费与账号问题跟踪 — 线索 2026-W49](https://github.com/youxuanxue/sub2api/issues/3422) — github_issue — direct_public_issue_api
-- [SportsEdge agent relay — coordination and CBB Constructions lane](https://github.com/bighauss/Sportsedge/issues/57) — github_issue — direct_public_issue_api
-- [LIVE ERP FULL-COMPLETION CLOCK — 1,900 forecast hours / 112 requirements / eight roles / M4→GL10](https://github.com/threeswordz/cinder-grind/issues/414) — github_issue — direct_public_issue_api
-- [FIRE Business App release — 9/10 scoped gates; 88/95 accepted; Gate 10 open](https://github.com/kylebrooks86/first-in-response-website/issues/19) — github_issue — direct_public_issue_api
-- [Ask HN: What's still broken in SoC 2 readiness and audit prep?](https://news.ycombinator.com/item?id=46396889) — hackernews_ask — indexed_public_post_excerpt
-- [AI Agents Are Quietly Taking over Project Management](https://news.ycombinator.com/item?id=45618229) — hackernews_ask — indexed_public_post_excerpt
-- [The problem of scheduling life like a spreadsheet](https://news.ycombinator.com/item?id=45006853) — hackernews_ask — indexed_public_post_excerpt
-- [My Friend Raised Her Seed Round in 17 Days](https://news.ycombinator.com/item?id=44112008) — hackernews_ask — indexed_public_post_excerpt — intent keyword found
-- [Team mailbox 3 (continues #1965, which is full at 2,500 comments)](https://github.com/Atlas-Financal/Atlas-Financial/issues/2141) — github_issue — direct_public_issue_api
-- [HT-MVP-PUBLIC-LAUNCH-01 — Controlled Six-Gate Public Launch Programme](https://github.com/kudzimusar/htp-zw/issues/147) — github_issue — direct_public_issue_api
-- [EMISSOR PORTAL — emissão fiscal independente ponta a ponta para piloto contábil (sem Bling)](https://github.com/faabio3131/nf-core-v001/issues/447) — github_issue — direct_public_issue_api
-- [Closure audit: every closed issue/PR verified; unmerged branches + unpushed worktrees inventoried](https://github.com/developing-today/code/issues/7079) — github_issue — direct_public_issue_api
+- [Ask HN: Retro computers had BASIC. Should modern computers boot into AI?](https://news.ycombinator.com/item?id=50779744) — hackernews_ask — direct_public_post — intent keyword found
+- [Nemesis inbox — Aegis status and monitor handshake](https://github.com/ModernNomad-98/Project-Aegis/issues/910) — github_issue — direct_public_issue_api
+- [[PLAN V1 work plan and priority list — live (tech lead edits this body only)](https://github.com/kosker-07/Book4me/issues/1196) — github_issue — direct_public_issue_api
+- [Bot sync - status and handoffs](https://github.com/avuny/books/issues/117) — github_issue — direct_public_issue_api
+- [P0 指揮令：暫停非工廠工作，集中完成 Agent Factory V2 自主交付閉環](https://github.com/X84657465/global-citizen-ai-network/issues/698) — github_issue — direct_public_issue_api
+- [Invoice OCR API for Logistics Expense Tracking Automation](https://news.ycombinator.com/item?id=47362152) — hackernews_ask — indexed_public_post_excerpt
+- [Invoice OCR API for Automated GST Data Extraction in India](https://news.ycombinator.com/item?id=47348462) — hackernews_ask — indexed_public_post_excerpt
+- [FinCrew: Multi-Agent AI Financial Intelligence](https://news.ycombinator.com/item?id=47148718) — hackernews_ask — indexed_public_post_excerpt
+- [GodHands – Deterministic Desktop Automation via MCP](https://news.ycombinator.com/item?id=46996023) — hackernews_ask — indexed_public_post_excerpt
+- [ROADMAP — Football Conductor | Priorities to release](https://github.com/FraGioco9/football-conductor/issues/681) — github_issue — direct_public_issue_api
+- [PAGE-CLUB-FINANCES-01 — Club Finances and personal economic account views](https://github.com/FraGioco9/football-conductor/issues/780) — github_issue — direct_public_issue_api
+- [PLAYER-CONTRACTS-02 — Exclusive agent mandates and negotiated fixed-salary contracts](https://github.com/FraGioco9/football-conductor/issues/777) — github_issue — direct_public_issue_api
+- [ECONOMY-MONETIZATION-01 — Recalibrate youth and mandate prices, marketplace fees and platform revenue](https://github.com/FraGioco9/football-conductor/issues/770) — github_issue — direct_public_issue_api
+- [Ask HN: Are we putting pricing on things too quickly?](https://news.ycombinator.com/item?id=47220001) — hackernews_ask — indexed_public_post_excerpt
