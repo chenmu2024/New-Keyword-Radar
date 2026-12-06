@@ -1,13 +1,13 @@
 # V4 exact query × social-source linkage
 
-- Generated: 2026-12-05T16:20:43.193505+00:00
-- Source last updated: 2026-12-05T16:20:43.193505+00:00
-- Trends archive: 2026-12-05 (74/74; complete=True)
-- Eligible multiword rising queries: 490
+- Generated: 2026-12-06T00:57:15.916705+00:00
+- Source last updated: 2026-12-06T00:57:15.916705+00:00
+- Trends archive: 2026-12-06 (20/74; complete=False)
+- Eligible multiword rising queries: 98
 - Cross-source matches within 72h review window: 1
-- Social current-run links: 61, prior recent sightings: 148
-- Search archives examined: 2026-12-05
-- Direct-post question-derived QUERY HYPOTHESES: 2
+- Social current-run links: 59, prior recent sightings: 176
+- Search archives examined: 2026-12-06, 2026-12-05
+- Direct-post question-derived QUERY HYPOTHESES: 4
 - Direct-post author self-reported payments (NOT processor verified): 1
 - Both question-derived hypotheses and phrase matches are research leads ONLY; no SEO volume, demand, or payment is verified.
 
@@ -20,6 +20,12 @@
 
 ## Original public-post question hints (NOT validated search keywords)
 
+- Proposed query: **think critically process information for themselves when they become competent in**
+  - Original public post: https://bsky.app/profile/pdgallo.bsky.social/post/3n3xm4ltnyk2i
+  - Status: unverified_question_hint (not measured Volume/KD, no payment confirmation)
+- Proposed query: **to figure out a highly recessed lens elements eg on the**
+  - Original public post: https://bsky.app/profile/jacy.ca/post/3n3xiqld4ec27
+  - Status: unverified_question_hint (not measured Volume/KD, no payment confirmation)
 - Proposed query: **jpg png webp and heic with fast high quality output and**
   - Original public post: https://mastodon.social/@digitoly/117732410525364575
   - Status: unverified_question_hint (not measured Volume/KD, no payment confirmation)
