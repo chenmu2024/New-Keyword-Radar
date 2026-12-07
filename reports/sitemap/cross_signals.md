@@ -8,11 +8,11 @@
 日期精度仅为日历日，同日/连续3日不是严格24/72小时时间跨度。
 首次抓取建立基线，重新出现的旧URL不计新增。
 
-配置Sitemap来源：135；最新成功来源：126/135；数据生成：2026-12-07T06:01:48.679181+08:00；详细候选：12000；7日轻量URL证据：10566/30000。轻量证据可覆盖研究队列采样之外的URL，但仍受单源2500条/总量30000条安全上限。
+配置Sitemap来源：135；最新成功来源：127/135；数据生成：2026-12-07T20:00:17.593801+08:00；详细候选：12000；7日轻量URL证据：12582/30000。轻量证据可覆盖研究队列采样之外的URL，但仍受单源2500条/总量30000条安全上限。
 
 ## 游戏平台
 
-采集：28/33来源，配置根域 30，新建基线 0，失败 5，新增 URL 99，采样上限遗漏 0。
+采集：30/33来源，配置根域 30，新建基线 0，失败 3，新增 URL 190，采样上限遗漏 21。
 
 - **arclune**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - y8.com · y8-en · 2026-12-04 · https://www.y8.com/games/arclune · 原词 arclune
@@ -45,19 +45,30 @@
   - minijuegos.com · minijuegos-es · 2026-12-02 · https://www.minijuegos.com/juego/jelly-sandbox-playground · 原词 jelly sandbox playground
   - onlinegames.io · onlinegames-en · 2026-12-02 · https://www.onlinegames.io/jelly-sandbox-playground/ · 原词 jelly sandbox playground
 
-失败来源：playgama-en (ValueError: Response exceeds size limit)；gamesgames-en (HTTPError: HTTP Error 403: Forbidden)；agame-en (HTTPError: HTTP Error 403: Forbidden)；gamecomets-en (HTTPError: HTTP Error 403: Forbidden)；girlsgogames-en (HTTPError: HTTP Error 403: Forbidden)
+失败来源：playgama-en (ValueError: Response exceeds size limit)；armorgames-en (HTTPError: HTTP Error 403: Forbidden)；gamecomets-en (HTTPError: HTTP Error 403: Forbidden)
 
 ## SaaS 产品发布目录
 
-采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 30，采样上限遗漏 0。
+采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 296，采样上限遗漏 5。
 
+- **artisanclo**：不同根域 3 家；同一天峰值 3 家、连续3日 3 家、7日共 3 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - fazier.com · fazier-launches · 2026-12-07 · https://fazier.com/launches/artisanclo · 原词 artisanclo
+  - microlaunch.net · microlaunch-products · 2026-12-07 · https://microlaunch.net/p/artisanclo · 原词 artisanclo
+  - startupbase.io · startupbase-products · 2026-12-07 · https://startupbase.io/products/artisanclo · 原词 artisanclo
 - **bifura**：不同根域 3 家；同一天峰值 2 家、连续3日 3 家、7日共 3 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - saasworthy.com · saasworthy-products · 2026-12-04 · https://www.saasworthy.com/product/bifura · 原词 bifura
   - uneed.best · uneed-products · 2026-12-04 · https://www.uneed.best/tool/bifura · 原词 bifura
   - fridayhunt.com · fridayhunt-projects · 2026-12-05 · https://fridayhunt.com/projects/bifura · 原词 bifura
+- **mipha**：不同根域 3 家；同一天峰值 2 家、连续3日 2 家、7日共 3 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - uneed.best · uneed-products · 2026-12-04 · https://www.uneed.best/tool/mipha · 原词 mipha
+  - saascity.io · saascity-products · 2026-12-07 · https://saascity.io/live/mipha · 原词 mipha
+  - startupbase.io · startupbase-products · 2026-12-07 · https://startupbase.io/products/mipha · 原词 mipha
 - **advent with friends**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - productperch.com · productperch-products · 2026-12-04 · https://productperch.com/products/advent-with-friends/ · 原词 advent with friends
   - fazier.com · fazier-launches · 2026-12-05 · https://fazier.com/launches/advent-with-friends · 原词 advent with friends
+- **agentcenter**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - microlaunch.net · microlaunch-products · 2026-12-07 · https://microlaunch.net/p/agentcenter · 原词 agentcenter
+  - saascity.io · saascity-products · 2026-12-07 · https://saascity.io/live/agentcenter · 原词 agentcenter
 - **aideaflow ai podcast generator**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - pitchwall.co · pitchwall-products · 2026-12-04 · https://pitchwall.co/product/aideaflow-ai-podcast-generator · 原词 aideaflow ai podcast generator
   - fazier.com · fazier-launches · 2026-12-05 · https://fazier.com/launches/aideaflow-ai-podcast-generator · 原词 aideaflow ai podcast generator
@@ -73,23 +84,17 @@
 - **hishab**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - smollaunch.com · smollaunch-products · 2026-12-01 · https://smollaunch.com/products/hishab · 原词 hishab
   - startupbase.io · startupbase-products · 2026-12-02 · https://startupbase.io/products/hishab · 原词 hishab
-- **jobs every hour**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - startupbase.io · startupbase-products · 2026-12-04 · https://startupbase.io/products/jobs-every-hour · 原词 jobs every hour
-  - pitchwall.co · pitchwall-products · 2026-12-05 · https://pitchwall.co/product/jobs-every-hour · 原词 jobs every hour
-- **kyanu ai**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - uneed.best · uneed-products · 2026-12-02 · https://www.uneed.best/tool/kyanu-ai · 原词 kyanu ai
-  - indieneed.com · indieneed-products · 2026-12-04 · https://www.indieneed.com/products/kyanu-ai · 原词 kyanu ai
-- **mateflow**：不同根域 2 家；同一天峰值 2 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
-  - smollaunch.com · smollaunch-products · 2026-12-01 · https://smollaunch.com/products/mateflow · 原词 mateflow
-  - uneed.best · uneed-products · 2026-12-01 · https://www.uneed.best/tool/mateflow · 原词 mateflow
 
 ## AI 工具和 Agent 目录
 
-采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 13，采样上限遗漏 0。
+采集：20/20来源，配置根域 20，新建基线 0，失败 0，新增 URL 74，采样上限遗漏 0。
 
 - **grok build**：不同根域 2 家；同一天峰值 1 家、连续3日 2 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
   - toolworthy.ai · toolworthy-ai-tools · 2026-12-02 · https://www.toolworthy.ai/tool/grok-build · 原词 grok build
   - futurepedia.io · futurepedia-tools · 2026-12-04 · https://www.futurepedia.io/tool/grok-build · 原词 grok build
+- **nametastic**：不同根域 2 家；同一天峰值 1 家、连续3日 1 家、7日共 2 家；匹配 normalized_exact_title_only，但仍须复核游戏/产品是否同款及运营主体。
+  - aitoptools.com · aitoptools-tools · 2026-12-04 · https://aitoptools.com/tool/nametastic/ · 原词 nametastic
+  - toolveyor.com · toolveyor-tools · 2026-12-07 · https://toolveyor.com/nametastic · 原词 nametastic
 
 ## 计算器
 
@@ -101,7 +106,7 @@
 
 ## PDF / 文件 / 图片工具
 
-采集：18/20来源，配置根域 20，新建基线 0，失败 2，新增 URL 0，采样上限遗漏 0。
+采集：18/20来源，配置根域 20，新建基线 0，失败 2，新增 URL 1，采样上限遗漏 0。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
@@ -109,7 +114,7 @@
 
 ## 开发者和自动化
 
-采集：16/17来源，配置根域 15，新建基线 0，失败 1，新增 URL 17，采样上限遗漏 0。
+采集：16/17来源，配置根域 15，新建基线 0，失败 1，新增 URL 2037，采样上限遗漏 1834。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
 
@@ -117,22 +122,25 @@
 
 ## 巴西在线工具
 
-采集：10/10来源，配置根域 10，新建基线 0，失败 0，新增 URL 0，采样上限遗漏 0。
+采集：9/10来源，配置根域 10，新建基线 0，失败 1，新增 URL 4，采样上限遗漏 0。
 
 **0：本类尚无两家以上不同域名的同步新增证据。**
+
+失败来源：freedevs-br (URLError: <urlopen error timed out>)
 
 ## 跨类别同名或同向文件转换（仅作人工复核）
 
 ### 跨SaaS和AI的同名产品
 
+- mipha：独立根域 4 家；类别 ai, saas
+  - saas · uneed-products · 2026-12-04 · https://www.uneed.best/tool/mipha
+  - ai · aitoolnet-tools · 2026-12-05 · https://www.aitoolnet.com/mipha
+  - saas · saascity-products · 2026-12-07 · https://saascity.io/live/mipha
+  - saas · startupbase-products · 2026-12-07 · https://startupbase.io/products/mipha
 - grok build：独立根域 3 家；类别 ai, saas
   - ai · toolworthy-ai-tools · 2026-12-02 · https://www.toolworthy.ai/tool/grok-build
   - ai · futurepedia-tools · 2026-12-04 · https://www.futurepedia.io/tool/grok-build
   - saas · producthunt-products · 2026-12-04 · https://www.producthunt.com/products/grok-build
-- mipha：独立根域 3 家；类别 ai, saas
-  - saas · uneed-products · 2026-12-04 · https://www.uneed.best/tool/mipha
-  - ai · aitoolnet-tools · 2026-12-05 · https://www.aitoolnet.com/mipha
-  - saas · saascity-products · 2026-12-07 · https://saascity.io/live/mipha
 - besydr：独立根域 2 家；类别 developer, saas
   - developer · devhunt-tools · 2026-12-02 · https://devhunt.org/tool/besydr
   - saas · producthunt-products · 2026-12-02 · https://www.producthunt.com/products/besydr

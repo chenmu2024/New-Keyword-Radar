@@ -735,6 +735,62 @@
         ]
       },
       {
+        "query": "cookie crush christmas 3",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/match-3/cookie-crush-christmas-3",
+            "first_seen": "2026-12-02",
+            "observed_query": "cookie crush christmas 3",
+            "source_category": "games"
+          },
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/cookie-crush-christmas-3/",
+            "first_seen": "2026-12-07",
+            "observed_query": "cookie crush christmas 3",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "doodledash",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamepix-en",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/play/doodledash",
+            "first_seen": "2026-12-02",
+            "observed_query": "doodledash",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/doodledash",
+            "first_seen": "2026-12-07",
+            "observed_query": "doodledash",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "egg escape tycoon",
         "independent_websites": 2,
         "date_span_days": 5,
@@ -764,6 +820,86 @@
       }
     ],
     "products": [
+      {
+        "query": "mipha",
+        "independent_websites": 4,
+        "date_span_days": 3,
+        "priority": "high",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 4,
+        "evidence": [
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/mipha",
+            "first_seen": "2026-12-04",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/mipha",
+            "first_seen": "2026-12-05",
+            "observed_query": "mipha",
+            "source_category": "ai"
+          },
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/mipha",
+            "first_seen": "2026-12-07",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/mipha",
+            "first_seen": "2026-12-07",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "artisanclo",
+        "independent_websites": 3,
+        "date_span_days": 0,
+        "priority": "high",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 3,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/artisanclo",
+            "first_seen": "2026-12-07",
+            "observed_query": "artisanclo",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "microlaunch-products",
+            "website": "microlaunch.net",
+            "url": "https://microlaunch.net/p/artisanclo",
+            "first_seen": "2026-12-07",
+            "observed_query": "artisanclo",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/artisanclo",
+            "first_seen": "2026-12-07",
+            "observed_query": "artisanclo",
+            "source_category": "saas"
+          }
+        ]
+      },
       {
         "query": "bifura",
         "independent_websites": 3,
@@ -837,37 +973,29 @@
         ]
       },
       {
-        "query": "mipha",
-        "independent_websites": 3,
-        "date_span_days": 3,
+        "query": "agentcenter",
+        "independent_websites": 2,
+        "date_span_days": 0,
         "priority": "medium",
         "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
+        "same_calendar_day_peak": 2,
         "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 3,
+        "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mipha",
-            "first_seen": "2026-12-04",
-            "observed_query": "mipha",
+            "source_id": "microlaunch-products",
+            "website": "microlaunch.net",
+            "url": "https://microlaunch.net/p/agentcenter",
+            "first_seen": "2026-12-07",
+            "observed_query": "agentcenter",
             "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/mipha",
-            "first_seen": "2026-12-05",
-            "observed_query": "mipha",
-            "source_category": "ai"
           },
           {
             "source_id": "saascity-products",
             "website": "saascity.io",
-            "url": "https://saascity.io/live/mipha",
+            "url": "https://saascity.io/live/agentcenter",
             "first_seen": "2026-12-07",
-            "observed_query": "mipha",
+            "observed_query": "agentcenter",
             "source_category": "saas"
           }
         ]
@@ -980,6 +1108,34 @@
             "url": "https://startupbase.io/products/hilton-aspire-resort-credit-map-list",
             "first_seen": "2026-12-02",
             "observed_query": "hilton aspire resort credit map list",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "lionbox",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/lionbox",
+            "first_seen": "2026-12-07",
+            "observed_query": "lionbox",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/lionbox",
+            "first_seen": "2026-12-07",
+            "observed_query": "lionbox",
             "source_category": "saas"
           }
         ]
@@ -1461,6 +1617,34 @@
         ]
       },
       {
+        "query": "writer mode",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "producthunt-products",
+            "website": "producthunt.com",
+            "url": "https://www.producthunt.com/products/writer-mode",
+            "first_seen": "2026-12-06",
+            "observed_query": "writer mode",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/writer-mode",
+            "first_seen": "2026-12-07",
+            "observed_query": "writer mode",
+            "source_category": "ai"
+          }
+        ]
+      },
+      {
         "query": "corestory",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -1512,6 +1696,34 @@
             "url": "https://www.uneed.best/tool/fricle",
             "first_seen": "2026-12-06",
             "observed_query": "fricle",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "happywan",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/happywan",
+            "first_seen": "2026-12-05",
+            "observed_query": "happywan",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/happywan",
+            "first_seen": "2026-12-07",
+            "observed_query": "happywan",
             "source_category": "saas"
           }
         ]
@@ -1569,6 +1781,34 @@
             "first_seen": "2026-12-04",
             "observed_query": "landbase",
             "source_category": "ai"
+          }
+        ]
+      },
+      {
+        "query": "magicvio",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/magicvio",
+            "first_seen": "2026-12-05",
+            "observed_query": "magicvio",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/magicvio",
+            "first_seen": "2026-12-07",
+            "observed_query": "magicvio",
+            "source_category": "saas"
           }
         ]
       },
@@ -1797,6 +2037,34 @@
         ]
       },
       {
+        "query": "clipzo",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "producthunt-products",
+            "website": "producthunt.com",
+            "url": "https://www.producthunt.com/products/clipzo",
+            "first_seen": "2026-12-04",
+            "observed_query": "clipzo",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/clipzo",
+            "first_seen": "2026-12-07",
+            "observed_query": "clipzo",
+            "source_category": "ai"
+          }
+        ]
+      },
+      {
         "query": "heyarlo",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -1848,6 +2116,90 @@
             "url": "https://fazier.com/launches/launch-roulette",
             "first_seen": "2026-12-05",
             "observed_query": "launch roulette",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "nametastic",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "aitoptools-tools",
+            "website": "aitoptools.com",
+            "url": "https://aitoptools.com/tool/nametastic/",
+            "first_seen": "2026-12-04",
+            "observed_query": "nametastic",
+            "source_category": "ai"
+          },
+          {
+            "source_id": "toolveyor-tools",
+            "website": "toolveyor.com",
+            "url": "https://toolveyor.com/nametastic",
+            "first_seen": "2026-12-07",
+            "observed_query": "nametastic",
+            "source_category": "ai"
+          }
+        ]
+      },
+      {
+        "query": "oniconnect",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/oniconnect",
+            "first_seen": "2026-12-04",
+            "observed_query": "oniconnect",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/oniconnect/",
+            "first_seen": "2026-12-07",
+            "observed_query": "oniconnect",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "plancaliber",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/plancaliber/",
+            "first_seen": "2026-12-04",
+            "observed_query": "plancaliber",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/plancaliber",
+            "first_seen": "2026-12-07",
+            "observed_query": "plancaliber",
             "source_category": "saas"
           }
         ]
@@ -2047,14 +2399,98 @@
             "source_category": "developer"
           }
         ]
+      },
+      {
+        "query": "rankrescuer",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/rankrescuer",
+            "first_seen": "2026-12-01",
+            "observed_query": "rankrescuer",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/rankrescuer",
+            "first_seen": "2026-12-07",
+            "observed_query": "rankrescuer",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "var80",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/var80",
+            "first_seen": "2026-12-01",
+            "observed_query": "var80",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/var80",
+            "first_seen": "2026-12-07",
+            "observed_query": "var80",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "watchfor",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/watchfor",
+            "first_seen": "2026-12-01",
+            "observed_query": "watchfor",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/watchfor",
+            "first_seen": "2026-12-07",
+            "observed_query": "watchfor",
+            "source_category": "saas"
+          }
+        ]
       }
     ],
     "tools": [],
     "functions": []
   },
   "group_counts": {
-    "games": 27,
-    "products": 45,
+    "games": 29,
+    "products": 58,
     "tools": 0,
     "functions": 0
   },
@@ -2699,6 +3135,35 @@
         "cross_signal_origin": "games"
       },
       {
+        "query": "cookie crush christmas 3",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/match-3/cookie-crush-christmas-3",
+            "first_seen": "2026-12-02",
+            "observed_query": "cookie crush christmas 3",
+            "source_category": "games"
+          },
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/cookie-crush-christmas-3/",
+            "first_seen": "2026-12-07",
+            "observed_query": "cookie crush christmas 3",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
         "query": "dogfight squadron",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -2722,6 +3187,35 @@
             "url": "https://playgama.com/game/dogfight-squadron",
             "first_seen": "2026-12-04",
             "observed_query": "dogfight squadron",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "doodledash",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamepix-en",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/play/doodledash",
+            "first_seen": "2026-12-02",
+            "observed_query": "doodledash",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/doodledash",
+            "first_seen": "2026-12-07",
+            "observed_query": "doodledash",
             "source_category": "games"
           }
         ],
@@ -2846,6 +3340,43 @@
     ],
     "saas": [
       {
+        "query": "artisanclo",
+        "independent_websites": 3,
+        "date_span_days": 0,
+        "priority": "high",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 3,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/artisanclo",
+            "first_seen": "2026-12-07",
+            "observed_query": "artisanclo",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "microlaunch-products",
+            "website": "microlaunch.net",
+            "url": "https://microlaunch.net/p/artisanclo",
+            "first_seen": "2026-12-07",
+            "observed_query": "artisanclo",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/artisanclo",
+            "first_seen": "2026-12-07",
+            "observed_query": "artisanclo",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
         "query": "bifura",
         "independent_websites": 3,
         "date_span_days": 1,
@@ -2883,6 +3414,43 @@
         "cross_signal_origin": "products"
       },
       {
+        "query": "mipha",
+        "independent_websites": 3,
+        "date_span_days": 3,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/mipha",
+            "first_seen": "2026-12-04",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/mipha",
+            "first_seen": "2026-12-07",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/mipha",
+            "first_seen": "2026-12-07",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
         "query": "advent with friends",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -2906,6 +3474,35 @@
             "url": "https://fazier.com/launches/advent-with-friends",
             "first_seen": "2026-12-05",
             "observed_query": "advent with friends",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "agentcenter",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "microlaunch-products",
+            "website": "microlaunch.net",
+            "url": "https://microlaunch.net/p/agentcenter",
+            "first_seen": "2026-12-07",
+            "observed_query": "agentcenter",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/agentcenter",
+            "first_seen": "2026-12-07",
+            "observed_query": "agentcenter",
             "source_category": "saas"
           }
         ],
@@ -3109,6 +3706,35 @@
             "url": "https://www.indieneed.com/products/kyanu-ai",
             "first_seen": "2026-12-04",
             "observed_query": "kyanu ai",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "lionbox",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/lionbox",
+            "first_seen": "2026-12-07",
+            "observed_query": "lionbox",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/lionbox",
+            "first_seen": "2026-12-07",
+            "observed_query": "lionbox",
             "source_category": "saas"
           }
         ],
@@ -3405,7 +4031,7 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "mipha",
+        "query": "oniconnect",
         "independent_websites": 2,
         "date_span_days": 3,
         "priority": "watch",
@@ -3415,19 +4041,77 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mipha",
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/oniconnect",
             "first_seen": "2026-12-04",
-            "observed_query": "mipha",
+            "observed_query": "oniconnect",
             "source_category": "saas"
           },
           {
-            "source_id": "saascity-products",
-            "website": "saascity.io",
-            "url": "https://saascity.io/live/mipha",
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/oniconnect/",
             "first_seen": "2026-12-07",
-            "observed_query": "mipha",
+            "observed_query": "oniconnect",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "plancaliber",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/plancaliber/",
+            "first_seen": "2026-12-04",
+            "observed_query": "plancaliber",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/plancaliber",
+            "first_seen": "2026-12-07",
+            "observed_query": "plancaliber",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "rankrescuer",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/rankrescuer",
+            "first_seen": "2026-12-01",
+            "observed_query": "rankrescuer",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/rankrescuer",
+            "first_seen": "2026-12-07",
+            "observed_query": "rankrescuer",
             "source_category": "saas"
           }
         ],
@@ -3457,6 +4141,35 @@
             "url": "https://www.uneed.best/tool/tuktukvpn",
             "first_seen": "2026-12-05",
             "observed_query": "tuktukvpn",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "watchfor",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/watchfor",
+            "first_seen": "2026-12-01",
+            "observed_query": "watchfor",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/watchfor",
+            "first_seen": "2026-12-07",
+            "observed_query": "watchfor",
             "source_category": "saas"
           }
         ],
@@ -3521,6 +4234,35 @@
           }
         ],
         "cross_signal_origin": "products"
+      },
+      {
+        "query": "nametastic",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "aitoptools-tools",
+            "website": "aitoptools.com",
+            "url": "https://aitoptools.com/tool/nametastic/",
+            "first_seen": "2026-12-04",
+            "observed_query": "nametastic",
+            "source_category": "ai"
+          },
+          {
+            "source_id": "toolveyor-tools",
+            "website": "toolveyor.com",
+            "url": "https://toolveyor.com/nametastic",
+            "first_seen": "2026-12-07",
+            "observed_query": "nametastic",
+            "source_category": "ai"
+          }
+        ],
+        "cross_signal_origin": "products"
       }
     ],
     "calculators": [],
@@ -3529,47 +4271,39 @@
     "brazil": []
   },
   "by_type_counts": {
-    "games": 27,
-    "saas": 22,
-    "ai": 1,
+    "games": 29,
+    "saas": 29,
+    "ai": 2,
     "calculators": 0,
     "files": 0,
     "developer": 0,
     "brazil": 0
   },
-  "delta_ledger_count": 10566,
+  "delta_ledger_count": 12582,
   "delta_ledger_limit": 30000,
-  "generated_at": "2026-12-07T06:01:48.679181+08:00",
+  "generated_at": "2026-12-07T20:00:17.593801+08:00",
   "coverage": {
     "games": {
       "configured_sources": 33,
       "configured_domains": 30,
       "reported": 33,
-      "successful": 28,
+      "successful": 30,
       "baselines": 0,
-      "delta_scans": 28,
-      "failed": 5,
-      "new_urls": 99,
-      "over_scan_cap": 0,
+      "delta_scans": 30,
+      "failed": 3,
+      "new_urls": 190,
+      "over_scan_cap": 21,
       "failed_sources": [
         {
           "source_id": "playgama-en",
           "error": "ValueError: Response exceeds size limit"
         },
         {
-          "source_id": "gamesgames-en",
-          "error": "HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "source_id": "agame-en",
+          "source_id": "armorgames-en",
           "error": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source_id": "gamecomets-en",
-          "error": "HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "source_id": "girlsgogames-en",
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ]
@@ -3582,8 +4316,8 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 30,
-      "over_scan_cap": 0,
+      "new_urls": 296,
+      "over_scan_cap": 5,
       "failed_sources": []
     },
     "ai": {
@@ -3594,7 +4328,7 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 13,
+      "new_urls": 74,
       "over_scan_cap": 0,
       "failed_sources": []
     },
@@ -3623,7 +4357,7 @@
       "baselines": 0,
       "delta_scans": 18,
       "failed": 2,
-      "new_urls": 0,
+      "new_urls": 1,
       "over_scan_cap": 0,
       "failed_sources": [
         {
@@ -3644,8 +4378,8 @@
       "baselines": 0,
       "delta_scans": 16,
       "failed": 1,
-      "new_urls": 17,
-      "over_scan_cap": 0,
+      "new_urls": 2037,
+      "over_scan_cap": 1834,
       "failed_sources": [
         {
           "source_id": "pipedream-actions",
@@ -3657,13 +4391,18 @@
       "configured_sources": 10,
       "configured_domains": 10,
       "reported": 10,
-      "successful": 10,
+      "successful": 9,
       "baselines": 0,
-      "delta_scans": 10,
-      "failed": 0,
-      "new_urls": 0,
+      "delta_scans": 9,
+      "failed": 1,
+      "new_urls": 4,
       "over_scan_cap": 0,
-      "failed_sources": []
+      "failed_sources": [
+        {
+          "source_id": "freedevs-br",
+          "error": "URLError: <urlopen error timed out>"
+        }
+      ]
     }
   }
 }
