@@ -1,29 +1,24 @@
 # New Keyword Radar — Latest
 
-Generated: 2026-12-06T03:44:59.434152+00:00
+Generated: 2026-12-07T04:06:35.752856+00:00
 
 ## Formal candidates
 
-### 1. killdozer simulator
-
-- Newness **100/100**; money **94/100** (tool).
-- 90d baseline avg **0.0**, recent peak **100**, first rise 2026-11-30T00:00:00+00:00, retention **74.0%**.
-- 5y old-history gate: avg **0.0**, peak **0**, material ratio (>= 5) **0.0**; raw non-zero ratio **0.0**.
-- Source seed-rising:simulator; geo Worldwide.
-
+**今日无合格可变现新词。**
 ## Watch / rejected
 
-- bed slam simulator — **old-history** — newness 100, money 100; 5y peak 73
-- spotify wrapped template 2026 — **old-history** — newness 100, money 86; 5y peak 13
-- dominant planet calculator — **old-history** — newness 96, money 94; 5y peak 21
-- crs simulator — **old-history** — newness 95, money 94; 5y peak 25
-- sheru bhai life simulator game new update — **history-unchecked** — newness 95, money 94
-- tobii eye tracker 6 — **history-unchecked** — newness 95, money 94
-- wide receiver rankings week 13 — **history-unchecked** — newness 95, money 86
-- tracker hide and seek — **history-unchecked** — newness 91, money 94
-- home assistant new integrations marketplace — **history-unchecked** — newness 91, money 90
-- tracker s4e8 — **history-unchecked** — newness 87, money 94
-- editor roddelpraat — **commercial-watch** — newness 84, money 100
-- spidey tracker — **reject** — newness 41, money 100
-- advent of code — **reject** — newness 40, money 92
-- premium bonds checker — **reject** — newness 36, money 100
+- zzz pull tracker — **old-history** — newness 100, money 100; 5y peak 49
+- backlink analyzer — **old-history** — newness 95, money 100; 5y peak 100
+- silent killer simulator codes — **history-error** — newness 95, money 94
+- spotify wrapped template canva — **old-history** — newness 95, money 86; 5y peak 66
+- silksong save analyzer — **old-history** — newness 88, money 100; 5y peak 100
+- norad santa tracker — **commercial-watch** — newness 88, money 100
+- final exam calculator — **commercial-watch** — newness 78, money 100
+- ncc device checker — **commercial-watch** — newness 73, money 94
+- final grade calculator — **commercial-watch** — newness 46, money 100
+- grok builder — **commercial-watch** — newness 45, money 94
+- desmos scientific calculator — **reject** — newness 35, money 100
+- spider tracker — **error** — newness 0, money 94 — RateLimitError: Google rate-limited the Explore data request; stop and back off.
+- tornado tracker — **error** — newness 0, money 94 — RateLimitError: Google rate-limited the Explore data request; stop and back off.
+- roblox snipe for animals codes — **error** — newness 0, money 86 — RateLimitError: Google rate-limited the Explore data request; stop and back off.
+- spotify wrapped template — **error** — newness 0, money 80 — RateLimitError: Google rate-limited the Explore data request; stop and back off.
