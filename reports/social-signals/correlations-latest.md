@@ -1,22 +1,15 @@
 # V4 exact query × social-source linkage
 
-- Generated: 2026-12-07T04:15:25.055598+00:00
-- Source last updated: 2026-12-07T04:15:25.055598+00:00
-- Trends archive: 2026-12-06 (74/74; complete=True)
-- Eligible multiword rising queries: 525
-- Cross-source matches within 72h review window: 2
-- Social current-run links: 55, prior recent sightings: 245
-- Search archives examined: 2026-12-06, 2026-12-05
+- Generated: 2026-12-07T20:44:48.098714+00:00
+- Source last updated: 2026-12-07T20:44:48.098714+00:00
+- Trends archive: 2026-12-07 (5/74; complete=False)
+- Eligible multiword rising queries: 13
+- Cross-source matches within 72h review window: 1
+- Social current-run links: 53, prior recent sightings: 191
+- Search archives examined: 2026-12-07, 2026-12-06
 - Direct-post question-derived QUERY HYPOTHESES: 4
 - Direct-post author self-reported payments (NOT processor verified): 2
 - Both question-derived hypotheses and phrase matches are research leads ONLY; no SEO volume, demand, or payment is verified.
-
-## iron man game
-
-- Relative Trends rising value: 1950.0 (NOT Volume)
-- Distinct matched platforms: 1
-- Direct public-post question hints: 1
-- bluesky: https://bsky.app/profile/gundroog.bsky.social/post/3n3tamz2qjc2n (direct_public_post)
 
 ## new york times
 
