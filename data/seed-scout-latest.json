@@ -1,25 +1,25 @@
 {
-  "batch_id": "2026-12-07T00:07:21.691587+00:00-69-70-71-72-73",
-  "generated_at": "2026-12-07T00:07:21.691587+00:00",
-  "local_generated_at": "2026-12-07T08:07:21.691587+08:00",
+  "batch_id": "2026-12-07T11:26:40.009841+00:00-5-6-7-8-9",
+  "generated_at": "2026-12-07T11:26:40.009841+00:00",
+  "local_generated_at": "2026-12-07T19:26:40.009841+08:00",
   "timezone": "Asia/Shanghai",
   "timeframe": "now 7-d",
   "geo": "Worldwide",
   "seed_batch": [
-    "card",
-    "symbol",
-    "instagram",
-    "tea",
-    "download"
+    "downloader",
+    "maker",
+    "creator",
+    "editor",
+    "processor"
   ],
   "seed_indices": [
-    69,
-    70,
-    71,
-    72,
-    73
+    5,
+    6,
+    7,
+    8,
+    9
   ],
-  "start_index": 69,
+  "start_index": 5,
   "discoveries": [],
   "status": "error",
   "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."

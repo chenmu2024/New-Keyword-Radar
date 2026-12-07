@@ -1,39 +1,39 @@
 # New Keyword Opportunity Ledger (V3)
 
-- Updated (UTC): 2026-12-07T00:08:24.877571+00:00
-- Historical candidates: 9360
-- Newly recorded from pending: 0
+- Updated (UTC): 2026-12-07T11:27:28.701406+00:00
+- Historical candidates: 9452
+- Newly recorded from pending: 92
 - Awaiting 7/14/30-day evidence review: 8385
 - WARNING: Trending queries are not verified buyer demand, paid sales, or ranking opportunities.
 - This report does NOT confirm the 24h/72h trends or SERP window; those require dated external evidence.
 
 ## Recent tracked queries (not build recommendations)
 
-- kubernetes orchestration [Global] — discovered — first 2026-12-06, last 2026-12-06
-- gerben de jong roddelpraat [Global] — discovered — first 2026-12-06, last 2026-12-06
-- spanish medical interpreter jobs [Global] — discovered — first 2026-12-06, last 2026-12-06
-- navigator login [Global] — discovered — first 2026-12-06, last 2026-12-06
-- flequillo [ES] — discovered — first 2026-12-06, last 2026-12-06
-- steam gutschein [Global] — discovered — first 2026-12-06, last 2026-12-06
-- apa format generator [Global] — discovered — first 2026-12-06, last 2026-12-06
-- gerben de jong [Global] — discovered — first 2026-12-06, last 2026-12-06
-- platinum planner [Global] — discovered — first 2026-12-06, last 2026-12-06
-- india ka top 10 creator 2026 [Global] — discovered — first 2026-12-06, last 2026-12-06
-- dummylab [Global] — discovered — first 2026-12-06, last 2026-12-06
-- electrica furnizare [Global] — discovered — first 2026-12-06, last 2026-12-06
-- bucaramanga - millonarios [ES] — discovered — first 2026-12-06, last 2026-12-06
-- python product of list [Global] — discovered — first 2026-12-06, last 2026-12-06
-- smu volleyball schedule 2026 [US] — discovered — first 2026-12-06, last 2026-12-06
-- the spidey tracker [Global] — discovered — first 2026-12-06, last 2026-12-06
-- firefighter [GB] — discovered — first 2026-12-06, last 2026-12-06
-- flux sleep [Global] — discovered — first 2026-12-06, last 2026-12-06
-- star academy [Global] — discovered — first 2026-12-06, last 2026-12-06
-- sheru bhai life simulator game new update [Global] — discovered — first 2026-12-06, last 2026-12-06
-- new england vs columbus [GB] — discovered — first 2026-12-06, last 2026-12-06
-- editor roddelpraat opgepakt [Global] — discovered — first 2026-12-06, last 2026-12-06
-- snake game google [Global] — discovered — first 2026-12-06, last 2026-12-06
-- tabloid [GB] — discovered — first 2026-12-06, last 2026-12-06
-- jesús gallardo [MX] — discovered — first 2026-12-06, last 2026-12-06
+- 2026 spotify wrapped [Global] — discovered — first 2026-12-07, last 2026-12-07
+- 2026 spotify wrapped template [Global] — discovered — first 2026-12-07, last 2026-12-07
+- apostas loterias caixa [BR] — discovered — first 2026-12-07, last 2026-12-07
+- argentine primera división [US] — discovered — first 2026-12-07, last 2026-12-07
+- argentine primera división schedule [US] — discovered — first 2026-12-07, last 2026-12-07
+- argentine primera división stats [US] — discovered — first 2026-12-07, last 2026-12-07
+- backlink gap analyzer [Global] — discovered — first 2026-12-07, last 2026-12-07
+- bbb 27 [BR] — discovered — first 2026-12-07, last 2026-12-07
+- ben roethlisberger [US] — discovered — first 2026-12-07, last 2026-12-07
+- ben roethlisberger stats [US] — discovered — first 2026-12-07, last 2026-12-07
+- bobby petrino [US] — discovered — first 2026-12-07, last 2026-12-07
+- brandon ingram [BR] — discovered — first 2026-12-07, last 2026-12-07
+- campanha riachuelo gloss [BR] — discovered — first 2026-12-07, last 2026-12-07
+- campillo [MX] — discovered — first 2026-12-07, last 2026-12-07
+- canva spotify wrapped template 2026 [Global] — discovered — first 2026-12-07, last 2026-12-07
+- carnatal [BR] — discovered — first 2026-12-07, last 2026-12-07
+- casino online 🇮🇹 casinita.best [Global] — discovered — first 2026-12-07, last 2026-12-07
+- cavaliers - magic [ES] — discovered — first 2026-12-07, last 2026-12-07
+- cavaliers vs magic [GB] — discovered — first 2026-12-07, last 2026-12-07
+- chivas guadalajara [BR] — discovered — first 2026-12-07, last 2026-12-07
+- chuvas [MX] — discovered — first 2026-12-07, last 2026-12-07
+- cuando seria la final de la liga mx 2026 [MX] — discovered — first 2026-12-07, last 2026-12-07
+- cuba [MX] — discovered — first 2026-12-07, last 2026-12-07
+- david corenswet [ES] — discovered — first 2026-12-07, last 2026-12-07
+- david montgomery [MX] — discovered — first 2026-12-07, last 2026-12-07
 
 ## Due for follow-up
 
