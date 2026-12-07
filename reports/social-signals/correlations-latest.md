@@ -1,11 +1,11 @@
 # V4 exact query × social-source linkage
 
-- Generated: 2026-12-06T22:22:09.029793+00:00
-- Source last updated: 2026-12-06T22:22:09.029793+00:00
+- Generated: 2026-12-07T04:15:25.055598+00:00
+- Source last updated: 2026-12-07T04:15:25.055598+00:00
 - Trends archive: 2026-12-06 (74/74; complete=True)
 - Eligible multiword rising queries: 525
 - Cross-source matches within 72h review window: 2
-- Social current-run links: 58, prior recent sightings: 203
+- Social current-run links: 55, prior recent sightings: 245
 - Search archives examined: 2026-12-06, 2026-12-05
 - Direct-post question-derived QUERY HYPOTHESES: 4
 - Direct-post author self-reported payments (NOT processor verified): 2
@@ -42,9 +42,9 @@
 
 ## First-person payment mentions (author reports, NOT verified orders)
 
-- Original post: https://github.com/isaiahflores1269-sketch/x-agentes/issues/190
+- Original post: https://github.com/ERPlora/saas/issues/751
   - Author-reported amount: not specified
   - Evidence level: author statement only; not independently confirmed transaction.
-- Original post: https://github.com/ERPlora/saas/issues/751
+- Original post: https://github.com/isaiahflores1269-sketch/x-agentes/issues/190
   - Author-reported amount: not specified
   - Evidence level: author statement only; not independently confirmed transaction.

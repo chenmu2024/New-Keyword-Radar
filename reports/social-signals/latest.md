@@ -1,6 +1,6 @@
-# V4 Social signal discovery — 2026-12-06T22:22:09.029793+00:00
+# V4 Social signal discovery — 2026-12-07T04:15:25.055598+00:00
 
-- Unique links this run: 58, newly seen: 17, history: 2500
+- Unique links this run: 55, newly seen: 34, history: 2500
 - IMPORTANT: Candidate links are leads only; neither user demand, SEO volume nor payment is verified.
 
 ## Source health
@@ -12,51 +12,51 @@
 - producthunt: ok (6)
 - huggingface: ok (6)
 - bluesky: ok (6) — Direct public post text, not verified customer payment or SEO demand.
-- mastodon: ok (4) — Direct public post text, not verified customer payment or SEO demand.
+- mastodon: ok (3) — Direct public post text, not verified customer payment or SEO demand.
 - hackernews_ask: ok (6) — Official Ask HN public posts; question text is not verified paid demand.
 - youtube_channel: not_configured (0)
-- existing_free_intelligence_bridge: ok (30)
+- existing_free_intelligence_bridge: ok (28)
 - targeted_github_issues: empty (0)
 
 ## Links (not validated project opportunities)
 
-- [Ultramock](https://www.producthunt.com/products/ultramock) — producthunt — direct_public_feed
-- [Qwen4-35B-A3B](https://www.producthunt.com/products/qwen3) — producthunt — direct_public_feed
-- [Mira](https://www.producthunt.com/products/mirasim) — producthunt — direct_public_feed
-- [the kluc](https://www.producthunt.com/products/the-kluc) — producthunt — direct_public_feed
-- [TixSight](https://www.producthunt.com/products/tixsight) — producthunt — direct_public_feed
 - [SixWings](https://www.producthunt.com/products/sixwings) — producthunt — direct_public_feed
-- [gangr3ne/Unlimited-SVG-ZeroGPU](https://huggingface.co/spaces/gangr3ne/Unlimited-SVG-ZeroGPU) — huggingface — direct_public_api
-- [hfresearch2/w2-infer-b](https://huggingface.co/spaces/hfresearch2/w2-infer-b) — huggingface — direct_public_api
-- [hfresearch2/w2-infer-a](https://huggingface.co/spaces/hfresearch2/w2-infer-a) — huggingface — direct_public_api
-- [leehack/llamadart-chat-pr-2855](https://huggingface.co/spaces/leehack/llamadart-chat-pr-2855) — huggingface — direct_public_api
-- [KOTETSU7/app-2d32c8c2-9b6a-41d7-9c69-45c3205ad294](https://huggingface.co/spaces/KOTETSU7/app-2d32c8c2-9b6a-41d7-9c69-45c3205ad294) — huggingface — direct_public_api
-- [obkm/First_agent_template](https://huggingface.co/spaces/obkm/First_agent_template) — huggingface — direct_public_api
-- [Para eso necesito ver el código porque es la herramienta. Si no veo el código, no sé si lo está haciendo bien o si lo puede hacer mejor. Las reglas se las salta. Prefiere repetir](https://bsky.app/profile/xurxodev.com/post/3n3afedi6ic26) — bluesky — direct_public_post
-- [Yo he escrito un PFC, un TFM, una tesis y una docena de artículos científicos. Diría que como herramienta es válida. Mejorable como cualquiera, pero cumplió su propósito. No necesi](https://bsky.app/profile/felixstdp.bsky.social/post/3n2m73jw4ac2m) — bluesky — direct_public_post
-- [Antes de recomendarte una solución, necesito saber esto. Muchos negocios compran la herramienta antes de entender el problema. 3 preguntas clave: tiempo, clientes, tareas a mano.](https://bsky.app/profile/byledifj.bsky.social/post/3mzx5g3lf5u25) — bluesky — direct_public_post
-- [Con dinero de la empresa. Vamos, que no le pido herramienta al jefe, compro lo que necesito y le paso la factura.](https://bsky.app/profile/infilanak.satan.social/post/3mzizkmmrz22e) — bluesky — direct_public_post
-- [Si os dijera que estoy pensando compartir la herramienta que he creado autores ¿Qué os parecería? Estoy pensando en dejársela probar a algunas personas para comprobar que lo que a](https://bsky.app/profile/piramidedeespejo.bsky.social/post/3mzboeus6ik2a) — bluesky — direct_public_post
-- [Yo no necesito valoración sobre el tamaño de mi "herramienta" está muy bien, no he tenido quejas ni las tengo yo.. hay quien dice que es grande, para mí es medio normal, también es](https://bsky.app/profile/brokench.bsky.social/post/3mz3trit4622f) — bluesky — direct_public_post
-- [Weeknote 49/2026 https:// yeechie.nl/weeknote-49-2026 # weeknotes # blog # life # indieweb](https://mastodon.social/@yeechie/117741541956581419) — mastodon — direct_public_post
-- [Quietly opening Early Adopter #1-#10,000 spots while keeping every feed chronological. If you put 3 anchors on a personal B-side page—a record, a photo, and a project link—what goe](https://mastodon.social/@bsideme/117741244980636043) — mastodon — direct_public_post
-- [Grab your clean username before everyone else shows up. Chronological feeds, plain-English feed reasons, $0 Market fees, and numbered founding badges at https:// bsideme.com (Code](https://mastodon.social/@bsideme/117741082888509605) — mastodon — direct_public_post
-- [Advice is judged by results, not by intentions. -- Cicero, Ad Atticum IX Click here to see this quote, and many more. https:// lzon.ca/quotes/000246/ # IndieWeb # PersonalWeb # Blo](https://mastodon.social/@lzon/117740965509651811) — mastodon — direct_public_post
+- [Mira](https://www.producthunt.com/products/mirasim) — producthunt — direct_public_feed
+- [Where Did I Go? Travel Recap](https://www.producthunt.com/products/where-did-i-go-travel-recap) — producthunt — direct_public_feed
+- [2026 Year in Code](https://www.producthunt.com/products/2026-year-in-code) — producthunt — direct_public_feed
+- [Nibbu](https://www.producthunt.com/products/nibbu) — producthunt — direct_public_feed
+- [musicrank](https://www.producthunt.com/products/musicrank) — producthunt — direct_public_feed
+- [Rrenne/QWEN_EDIT_IMAGE](https://huggingface.co/spaces/Rrenne/QWEN_EDIT_IMAGE) — huggingface — direct_public_api
+- [saivineethks/proseflow-halo-writeup](https://huggingface.co/spaces/saivineethks/proseflow-halo-writeup) — huggingface — direct_public_api
+- [naira-kids-film-studio/daralqalm-lesson-6-v8-mcq](https://huggingface.co/spaces/naira-kids-film-studio/daralqalm-lesson-6-v8-mcq) — huggingface — direct_public_api
+- [Shape/dalle-dream-morph](https://huggingface.co/spaces/Shape/dalle-dream-morph) — huggingface — direct_public_api
+- [Tanmaysai/agri-ai-fertilizer](https://huggingface.co/spaces/Tanmaysai/agri-ai-fertilizer) — huggingface — direct_public_api
+- [sahrahul918-ops/toxblock-api](https://huggingface.co/spaces/sahrahul918-ops/toxblock-api) — huggingface — direct_public_api
+- [ALSO i think humans do have some powers...like how psychics exists in the canon verse. probably also relates to how their bonds with pkg can make the pkg stronger. i was thinking j](https://bsky.app/profile/reveritas.bsky.social/post/3n42htmiurs2w) — bluesky — direct_public_post
+- [Hah! As if a mutt's diaper could EVER compare to a dragon's! Our elders SPECIALIZED SPECIFICALLY in how we can make our hatchypants bigger and stinkier! Like I said, it's all we do](https://bsky.app/profile/dareer.bsky.social/post/3n42hloqiak2r) — bluesky — direct_public_post
+- [Weehhh I needa work on commissions so gotta take a break from gunshow (sobbing), but here's a rough concept of a lil comic I wanna do. I don't make comics so bare with me while I f](https://bsky.app/profile/mallowsmelt.bsky.social/post/3n42hkpr2ns2x) — bluesky — direct_public_post
+- [... I do wonder, despite how much I keep it all down in the open, it's all so obviously written on my face to those that can read that kind of thing. ... Does make me a little anx](https://bsky.app/profile/pryzmusplace.bsky.social/post/3n42hdewa2c2w) — bluesky — direct_public_post
+- [I’m haven’t posted here in a while. How do i do this again? “Uh… i demand all the food, make me bigger, and rounder, im going to grow bigger than the world!… yeah nailed it!”](https://bsky.app/profile/kuyalion.bsky.social/post/3n42h3ebr7s2b) — bluesky — direct_public_post — intent keyword found
+- [I can't see why private equity would buy Chronicle. How do squeeze it to make money?](https://bsky.app/profile/lcrl1961.bsky.social/post/3n42gslujo224) — bluesky — direct_public_post
+- [Some interests include: # Linux # OpenSource # Blender # IndieGames # GameDev # GameAssets # IndieDev # B3d # Blender3d](https://mastodon.social/@ophelia_nx/117742931512569614) — mastodon — direct_public_post
+- [A few months ago, I shared my desire to revisit a game that defined part of my gaming childhood. Today, CMR 5 Evolution is finally here! A personal passion project bringing togethe](https://mastodon.social/@tolotra/117742902950712037) — mastodon — direct_public_post
+- [Have you ever been way in over you head? These game making companies sure know the feeling. https:// updatesontheupdates.wordpress. com/2026/12/06/the-inevitable-human-error/ # COM](https://mastodon.social/@UOTU/117742872569387532) — mastodon — direct_public_post
+- [If SaaS is dead, what's next?](https://news.ycombinator.com/item?id=50789145) — hackernews_ask — direct_public_post
 - [Ask HN: Any Prompt Injection?](https://news.ycombinator.com/item?id=50787779) — hackernews_ask — direct_public_post
+- [How to get Agents to verify their work on their own?](https://news.ycombinator.com/item?id=50788601) — hackernews_ask — direct_public_post — intent keyword found
 - [Were Nov outages insider companies updating cryptography?](https://news.ycombinator.com/item?id=50782906) — hackernews_ask — direct_public_post
-- [Ask HN: Worth switching back from Cursor to Antigravity](https://news.ycombinator.com/item?id=50784899) — hackernews_ask — direct_public_post
-- [Ask HN: Are PRs still the right way to review AI written code?](https://news.ycombinator.com/item?id=50780860) — hackernews_ask — direct_public_post
-- [Ask HN: How do I reach a human being at Microsoft to fix a problem?](https://news.ycombinator.com/item?id=50773852) — hackernews_ask — direct_public_post — intent keyword found
-- [Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605) — hackernews_ask — direct_public_post
-- [Nemesis inbox — Aegis status and monitor handshake](https://github.com/ModernNomad-98/Project-Aegis/issues/910) — github_issue — direct_public_issue_api
-- [[PLAN V1 work plan and priority list — live (tech lead edits this body only)](https://github.com/kosker-07/Book4me/issues/1196) — github_issue — direct_public_issue_api
-- [Bot sync - status and handoffs](https://github.com/avuny/books/issues/117) — github_issue — direct_public_issue_api
-- [P0 指揮令：暫停非工廠工作，集中完成 Agent Factory V2 自主交付閉環](https://github.com/X84657465/global-citizen-ai-network/issues/698) — github_issue — direct_public_issue_api
-- [Invoice OCR API for Logistics Expense Tracking Automation](https://news.ycombinator.com/item?id=47362152) — hackernews_ask — indexed_public_post_excerpt
-- [Invoice OCR API for Automated GST Data Extraction in India](https://news.ycombinator.com/item?id=47348462) — hackernews_ask — indexed_public_post_excerpt
-- [FinCrew: Multi-Agent AI Financial Intelligence](https://news.ycombinator.com/item?id=47148718) — hackernews_ask — indexed_public_post_excerpt
-- [GodHands – Deterministic Desktop Automation via MCP](https://news.ycombinator.com/item?id=46996023) — hackernews_ask — indexed_public_post_excerpt
-- [ROADMAP — Football Conductor | Priorities to release](https://github.com/FraGioco9/football-conductor/issues/681) — github_issue — direct_public_issue_api
-- [PAGE-CLUB-FINANCES-01 — Club Finances and personal economic account views](https://github.com/FraGioco9/football-conductor/issues/780) — github_issue — direct_public_issue_api
-- [PLAYER-CONTRACTS-02 — Exclusive agent mandates and negotiated fixed-salary contracts](https://github.com/FraGioco9/football-conductor/issues/777) — github_issue — direct_public_issue_api
-- [ECONOMY-MONETIZATION-01 — Recalibrate youth and mandate prices, marketplace fees and platform revenue](https://github.com/FraGioco9/football-conductor/issues/770) — github_issue — direct_public_issue_api
+- [Ask HN: What Happened to Model Hardware Standard?](https://news.ycombinator.com/item?id=50788290) — hackernews_ask — direct_public_post
+- [2023 Elson Ethics Lecture by John Tasioulas, Institute for Ethics in AI,Oxford](https://news.ycombinator.com/item?id=50788266) — hackernews_ask — direct_public_post
+- [Team mailbox 3 (continues #1965, which is full at 2,500 comments)](https://github.com/Atlas-Financal/Atlas-Financial/issues/2141) — github_issue — direct_public_issue_api
+- [Cross-agent coordination — active assignments, ownership and checkpoints](https://github.com/QuanKing20/Republic/issues/65) — github_issue — direct_public_issue_api
+- [PAIRING SURFACE — CONTINUATION 03 · successor to #3472 (rollover at the 2,500-comment cap)](https://github.com/StegVerse-Labs/.github/issues/3477) — github_issue — direct_public_issue_api
+- [Owner goals: dial in the main Budget page (waterfall, future periods, savings, bills, sorting)](https://github.com/Atlas-Financal/Atlas-Financial/issues/821) — github_issue — direct_public_issue_api
+- [Zero-Knowledge Privacy Infrastructure for Solana](https://news.ycombinator.com/item?id=46854817) — hackernews_ask — indexed_public_post_excerpt
+- [Ask HN: ERP system suggestions](https://news.ycombinator.com/item?id=17709117) — hackernews_ask — indexed_public_post_excerpt
+- [Apply HN: HR Partner – human resource management for small businesses](https://news.ycombinator.com/item?id=11445068) — hackernews_ask — indexed_public_post_excerpt
+- [Ask HN: Small business bank account – who do you use?](https://news.ycombinator.com/item?id=11438973) — hackernews_ask — indexed_public_post_excerpt
+- [Manager-owned app footprints and one complete new-flow component](https://github.com/ThomasMichon/copilot-extensions/issues/12905) — github_issue — direct_public_issue_api
+- [[V1.0 实现 ChatGPT ↔ WorkBuddy 双向通信闭环](https://github.com/dahailideyu2012/a2a-hub/issues/5) — github_issue — direct_public_issue_api
+- [Item-10 inventory re-lists the gate's commands by hand and has drifted: point it at a toolchain-free scripts/check.sh group](https://github.com/2AMLogic/gf180-riscv-soc/issues/158) — github_issue — direct_public_issue_api
+- [Ask HN: Building KasirCepat, an offline-first POS for Indonesia](https://news.ycombinator.com/item?id=49692067) — hackernews_ask — indexed_public_post_excerpt
+- [A 30 Year OG Application Developer Available](https://news.ycombinator.com/item?id=48668766) — hackernews_ask — indexed_public_post_excerpt
