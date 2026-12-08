@@ -1,0 +1,26 @@
+{
+  "batch_id": "2026-12-08T18:14:24.960369+00:00-29-30-31-32-33",
+  "generated_at": "2026-12-08T18:14:24.960369+00:00",
+  "local_generated_at": "2026-12-09T02:14:24.960369+08:00",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "seed_batch": [
+    "explorer",
+    "dashboard",
+    "planner",
+    "tracker",
+    "recorder"
+  ],
+  "seed_indices": [
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "start_index": 29,
+  "discoveries": [],
+  "status": "error",
+  "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+}
