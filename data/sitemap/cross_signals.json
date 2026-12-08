@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "window_start": "2026-12-01",
+  "date": "2026-12-08",
+  "window_start": "2026-12-02",
   "source_count": 135,
   "queue_count": 12000,
   "ignored_unverifiable_proofs": 0,
@@ -567,34 +567,6 @@
         ]
       },
       {
-        "query": "dogfight squadron",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/dogfight-squadron",
-            "first_seen": "2026-12-01",
-            "observed_query": "dogfight squadron",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/dogfight-squadron",
-            "first_seen": "2026-12-04",
-            "observed_query": "dogfight squadron",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "drift courier",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -618,6 +590,34 @@
             "url": "https://www.gamepix.com/play/drift-courier",
             "first_seen": "2026-12-05",
             "observed_query": "drift courier",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "funny rescue rider",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamepix-en",
+            "website": "gamepix.com",
+            "url": "https://www.gamepix.com/play/funny-rescue-rider",
+            "first_seen": "2026-12-02",
+            "observed_query": "funny rescue rider",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/funny_rescue_rider",
+            "first_seen": "2026-12-05",
+            "observed_query": "funny rescue rider",
             "source_category": "games"
           }
         ]
@@ -669,9 +669,9 @@
             "source_category": "games"
           },
           {
-            "source_id": "gamepix-pt",
+            "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/bus-driver-legends",
+            "url": "https://www.gamepix.com/play/bus-driver-legends",
             "first_seen": "2026-12-06",
             "observed_query": "bus driver legends",
             "source_category": "games"
@@ -707,7 +707,7 @@
         ]
       },
       {
-        "query": "funny rescue rider",
+        "query": "jurassic monster world",
         "independent_websites": 2,
         "date_span_days": 4,
         "priority": "watch",
@@ -717,19 +717,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/funny-rescue-rider",
-            "first_seen": "2026-12-01",
-            "observed_query": "funny rescue rider",
+            "source_id": "minijuegos-es",
+            "website": "minijuegos.com",
+            "url": "https://www.minijuegos.com/juego/jurassic-monster-world",
+            "first_seen": "2026-12-04",
+            "observed_query": "jurassic monster world",
             "source_category": "games"
           },
           {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/funny_rescue_rider",
-            "first_seen": "2026-12-05",
-            "observed_query": "funny rescue rider",
+            "source_id": "gamenora-en",
+            "website": "gamenora.com",
+            "url": "https://www.gamenora.com/game/jurassic-monster-world/",
+            "first_seen": "2026-12-08",
+            "observed_query": "jurassic monster world",
             "source_category": "games"
           }
         ]
@@ -789,46 +789,18 @@
             "source_category": "games"
           }
         ]
-      },
-      {
-        "query": "egg escape tycoon",
-        "independent_websites": 2,
-        "date_span_days": 5,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/egg-escape-tycoon",
-            "first_seen": "2026-12-01",
-            "observed_query": "egg escape tycoon",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/egg_escape_tycoon",
-            "first_seen": "2026-12-06",
-            "observed_query": "egg escape tycoon",
-            "source_category": "games"
-          }
-        ]
       }
     ],
     "products": [
       {
         "query": "mipha",
-        "independent_websites": 4,
-        "date_span_days": 3,
+        "independent_websites": 5,
+        "date_span_days": 4,
         "priority": "high",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 2,
         "three_calendar_day_peak": 3,
-        "seven_calendar_day_total": 4,
+        "seven_calendar_day_total": 5,
         "evidence": [
           {
             "source_id": "uneed-products",
@@ -860,6 +832,58 @@
             "url": "https://startupbase.io/products/mipha",
             "first_seen": "2026-12-07",
             "observed_query": "mipha",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/mipha",
+            "first_seen": "2026-12-08",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "happywan",
+        "independent_websites": 4,
+        "date_span_days": 3,
+        "priority": "high",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 4,
+        "evidence": [
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/happywan",
+            "first_seen": "2026-12-05",
+            "observed_query": "happywan",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/happywan",
+            "first_seen": "2026-12-07",
+            "observed_query": "happywan",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/happywan/",
+            "first_seen": "2026-12-08",
+            "observed_query": "happywan",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/happywan",
+            "first_seen": "2026-12-08",
+            "observed_query": "happywan",
             "source_category": "saas"
           }
         ]
@@ -973,6 +997,114 @@
         ]
       },
       {
+        "query": "advent with friends",
+        "independent_websites": 3,
+        "date_span_days": 4,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/advent-with-friends/",
+            "first_seen": "2026-12-04",
+            "observed_query": "advent with friends",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/advent-with-friends",
+            "first_seen": "2026-12-05",
+            "observed_query": "advent with friends",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/advent-with-friends",
+            "first_seen": "2026-12-08",
+            "observed_query": "advent with friends",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "tickerlayer",
+        "independent_websites": 3,
+        "date_span_days": 4,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/tickerlayer",
+            "first_seen": "2026-12-04",
+            "observed_query": "tickerlayer",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/tickerlayer",
+            "first_seen": "2026-12-05",
+            "observed_query": "tickerlayer",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/tickerlayer",
+            "first_seen": "2026-12-08",
+            "observed_query": "tickerlayer",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "am i posted awdtsg and tea checker",
+        "independent_websites": 3,
+        "date_span_days": 6,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/am-i-posted-awdtsg-and-tea-checker",
+            "first_seen": "2026-12-02",
+            "observed_query": "am i posted awdtsg and tea checker",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/am-i-posted---awdtsg-and-tea-checker",
+            "first_seen": "2026-12-02",
+            "observed_query": "am i posted awdtsg and tea checker",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/am-i-posted-awdtsg-and-tea-checker",
+            "first_seen": "2026-12-08",
+            "observed_query": "am i posted awdtsg and tea checker",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "agentcenter",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -996,34 +1128,6 @@
             "url": "https://saascity.io/live/agentcenter",
             "first_seen": "2026-12-07",
             "observed_query": "agentcenter",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "am i posted awdtsg and tea checker",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/am-i-posted-awdtsg-and-tea-checker",
-            "first_seen": "2026-12-02",
-            "observed_query": "am i posted awdtsg and tea checker",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "saascity-products",
-            "website": "saascity.io",
-            "url": "https://saascity.io/live/am-i-posted---awdtsg-and-tea-checker",
-            "first_seen": "2026-12-02",
-            "observed_query": "am i posted awdtsg and tea checker",
             "source_category": "saas"
           }
         ]
@@ -1169,34 +1273,6 @@
         ]
       },
       {
-        "query": "mateflow",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/mateflow",
-            "first_seen": "2026-12-01",
-            "observed_query": "mateflow",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mateflow",
-            "first_seen": "2026-12-01",
-            "observed_query": "mateflow",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "movo ai",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -1253,62 +1329,6 @@
         ]
       },
       {
-        "query": "united renowned hotels map",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/united-renowned-hotels-map",
-            "first_seen": "2026-12-01",
-            "observed_query": "united renowned hotels map",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/united-renowned-hotels-map",
-            "first_seen": "2026-12-01",
-            "observed_query": "united renowned hotels map",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "advent with friends",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/advent-with-friends/",
-            "first_seen": "2026-12-04",
-            "observed_query": "advent with friends",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/advent-with-friends",
-            "first_seen": "2026-12-05",
-            "observed_query": "advent with friends",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "aideaflow ai podcast generator",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -1333,6 +1353,62 @@
             "first_seen": "2026-12-05",
             "observed_query": "aideaflow ai podcast generator",
             "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "artlist ai",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "opentools-tools",
+            "website": "opentools.ai",
+            "url": "https://opentools.ai/tools/artlist-ai",
+            "first_seen": "2026-12-07",
+            "observed_query": "artlist ai",
+            "source_category": "ai"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/artlist-ai",
+            "first_seen": "2026-12-08",
+            "observed_query": "artlist ai",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "careerpine",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "microlaunch-products",
+            "website": "microlaunch.net",
+            "url": "https://microlaunch.net/p/careerpine",
+            "first_seen": "2026-12-07",
+            "observed_query": "careerpine",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/careerpine",
+            "first_seen": "2026-12-08",
+            "observed_query": "careerpine",
+            "source_category": "developer"
           }
         ]
       },
@@ -1365,7 +1441,7 @@
         ]
       },
       {
-        "query": "demoly ai",
+        "query": "drawnlocal",
         "independent_websites": 2,
         "date_span_days": 1,
         "priority": "medium",
@@ -1375,20 +1451,20 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/demoly-ai",
-            "first_seen": "2026-12-01",
-            "observed_query": "demoly ai",
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/drawnlocal",
+            "first_seen": "2026-12-07",
+            "observed_query": "drawnlocal",
             "source_category": "saas"
           },
           {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/demoly-ai",
-            "first_seen": "2026-12-02",
-            "observed_query": "demoly ai",
-            "source_category": "developer"
+            "source_id": "indieneed-products",
+            "website": "indieneed.com",
+            "url": "https://www.indieneed.com/products/drawnlocal",
+            "first_seen": "2026-12-08",
+            "observed_query": "drawnlocal",
+            "source_category": "saas"
           }
         ]
       },
@@ -1421,7 +1497,7 @@
         ]
       },
       {
-        "query": "hishab",
+        "query": "fireworth",
         "independent_websites": 2,
         "date_span_days": 1,
         "priority": "medium",
@@ -1431,19 +1507,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/hishab",
-            "first_seen": "2026-12-01",
-            "observed_query": "hishab",
-            "source_category": "saas"
+            "source_id": "aitoptools-tools",
+            "website": "aitoptools.com",
+            "url": "https://aitoptools.com/tool/fireworth/",
+            "first_seen": "2026-12-07",
+            "observed_query": "fireworth",
+            "source_category": "ai"
           },
           {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/hishab",
-            "first_seen": "2026-12-02",
-            "observed_query": "hishab",
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/fireworth",
+            "first_seen": "2026-12-08",
+            "observed_query": "fireworth",
             "source_category": "saas"
           }
         ]
@@ -1505,34 +1581,6 @@
         ]
       },
       {
-        "query": "tickerlayer",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/tickerlayer",
-            "first_seen": "2026-12-04",
-            "observed_query": "tickerlayer",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/tickerlayer",
-            "first_seen": "2026-12-05",
-            "observed_query": "tickerlayer",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
         "query": "tiktok video downloader",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -1584,34 +1632,6 @@
             "url": "https://fazier.com/launches/typefill",
             "first_seen": "2026-12-05",
             "observed_query": "typefill",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "upgaze",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/upgaze",
-            "first_seen": "2026-12-01",
-            "observed_query": "upgaze",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/upgaze",
-            "first_seen": "2026-12-02",
-            "observed_query": "upgaze",
             "source_category": "saas"
           }
         ]
@@ -1673,6 +1693,34 @@
         ]
       },
       {
+        "query": "face rating",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/face-rating",
+            "first_seen": "2026-12-06",
+            "observed_query": "face rating",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/face-rating",
+            "first_seen": "2026-12-08",
+            "observed_query": "face rating",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "fricle",
         "independent_websites": 2,
         "date_span_days": 2,
@@ -1696,34 +1744,6 @@
             "url": "https://www.uneed.best/tool/fricle",
             "first_seen": "2026-12-06",
             "observed_query": "fricle",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "happywan",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/happywan",
-            "first_seen": "2026-12-05",
-            "observed_query": "happywan",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/happywan",
-            "first_seen": "2026-12-07",
-            "observed_query": "happywan",
             "source_category": "saas"
           }
         ]
@@ -1897,90 +1917,6 @@
         ]
       },
       {
-        "query": "adctrl",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/adctrl",
-            "first_seen": "2026-12-01",
-            "observed_query": "adctrl",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/adctrl",
-            "first_seen": "2026-12-04",
-            "observed_query": "adctrl",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
-        "query": "addot",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/addot",
-            "first_seen": "2026-12-01",
-            "observed_query": "addot",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/addot",
-            "first_seen": "2026-12-04",
-            "observed_query": "addot",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "aeosome",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/aeosome",
-            "first_seen": "2026-12-01",
-            "observed_query": "aeosome",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/aeosome",
-            "first_seen": "2026-12-04",
-            "observed_query": "aeosome",
-            "source_category": "ai"
-          }
-        ]
-      },
-      {
         "query": "amazon ergo",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -2009,7 +1945,7 @@
         ]
       },
       {
-        "query": "august cyber",
+        "query": "autotouch ai",
         "independent_websites": 2,
         "date_span_days": 3,
         "priority": "watch",
@@ -2019,20 +1955,20 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/august-cyber",
-            "first_seen": "2026-12-01",
-            "observed_query": "august cyber",
-            "source_category": "saas"
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/autotouch-ai",
+            "first_seen": "2026-12-05",
+            "observed_query": "autotouch ai",
+            "source_category": "developer"
           },
           {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/august-cyber",
-            "first_seen": "2026-12-04",
-            "observed_query": "august cyber",
-            "source_category": "ai"
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/autotouch-ai",
+            "first_seen": "2026-12-08",
+            "observed_query": "autotouch ai",
+            "source_category": "saas"
           }
         ]
       },
@@ -2065,7 +2001,7 @@
         ]
       },
       {
-        "query": "heyarlo",
+        "query": "draftout",
         "independent_websites": 2,
         "date_span_days": 3,
         "priority": "watch",
@@ -2075,20 +2011,76 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "producthunt-products",
-            "website": "producthunt.com",
-            "url": "https://www.producthunt.com/products/heyarlo",
-            "first_seen": "2026-12-01",
-            "observed_query": "heyarlo",
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/draftout",
+            "first_seen": "2026-12-05",
+            "observed_query": "draftout",
             "source_category": "saas"
           },
           {
-            "source_id": "aitoolnet-tools",
-            "website": "aitoolnet.com",
-            "url": "https://www.aitoolnet.com/heyarlo",
-            "first_seen": "2026-12-04",
-            "observed_query": "heyarlo",
-            "source_category": "ai"
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/draftout",
+            "first_seen": "2026-12-08",
+            "observed_query": "draftout",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "electrician toolbox",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/electrician-toolbox",
+            "first_seen": "2026-12-05",
+            "observed_query": "electrician toolbox",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/electrician-toolbox",
+            "first_seen": "2026-12-08",
+            "observed_query": "electrician toolbox",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "hr crm",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/hr-crm",
+            "first_seen": "2026-12-05",
+            "observed_query": "hr crm",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/hr-crm",
+            "first_seen": "2026-12-08",
+            "observed_query": "hr crm",
+            "source_category": "saas"
           }
         ]
       },
@@ -2116,6 +2108,62 @@
             "url": "https://fazier.com/launches/launch-roulette",
             "first_seen": "2026-12-05",
             "observed_query": "launch roulette",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "magi2",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/magi2/",
+            "first_seen": "2026-12-05",
+            "observed_query": "magi2",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/magi2",
+            "first_seen": "2026-12-08",
+            "observed_query": "magi2",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "myqrfree",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "indieneed-products",
+            "website": "indieneed.com",
+            "url": "https://www.indieneed.com/products/myqrfree",
+            "first_seen": "2026-12-05",
+            "observed_query": "myqrfree",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/myqrfree",
+            "first_seen": "2026-12-08",
+            "observed_query": "myqrfree",
             "source_category": "saas"
           }
         ]
@@ -2177,6 +2225,34 @@
         ]
       },
       {
+        "query": "paperanimationlab",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/paperanimationlab",
+            "first_seen": "2026-12-05",
+            "observed_query": "paperanimationlab",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/paperanimationlab",
+            "first_seen": "2026-12-08",
+            "observed_query": "paperanimationlab",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "plancaliber",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -2205,7 +2281,7 @@
         ]
       },
       {
-        "query": "rankin ai",
+        "query": "portal messenger",
         "independent_websites": 2,
         "date_span_days": 3,
         "priority": "watch",
@@ -2215,19 +2291,75 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "toolworthy-ai-tools",
-            "website": "toolworthy.ai",
-            "url": "https://www.toolworthy.ai/tool/rankin-ai",
-            "first_seen": "2026-12-01",
-            "observed_query": "rankin ai",
-            "source_category": "ai"
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/portal-messenger/",
+            "first_seen": "2026-12-05",
+            "observed_query": "portal messenger",
+            "source_category": "saas"
           },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/portal-messenger",
+            "first_seen": "2026-12-08",
+            "observed_query": "portal messenger",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "statementsight",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
           {
             "source_id": "uneed-products",
             "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/rankin-ai",
-            "first_seen": "2026-12-04",
-            "observed_query": "rankin ai",
+            "url": "https://www.uneed.best/tool/statementsight",
+            "first_seen": "2026-12-05",
+            "observed_query": "statementsight",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/statementsight",
+            "first_seen": "2026-12-08",
+            "observed_query": "statementsight",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "the artificial organisation",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/the-artificial-organisation",
+            "first_seen": "2026-12-05",
+            "observed_query": "the artificial organisation",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/the-artificial-organisation",
+            "first_seen": "2026-12-08",
+            "observed_query": "the artificial organisation",
             "source_category": "saas"
           }
         ]
@@ -2289,7 +2421,7 @@
         ]
       },
       {
-        "query": "imagey",
+        "query": "ai visibility",
         "independent_websites": 2,
         "date_span_days": 4,
         "priority": "watch",
@@ -2299,25 +2431,25 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/imagey",
-            "first_seen": "2026-12-01",
-            "observed_query": "imagey",
-            "source_category": "saas"
+            "source_id": "apify-actors-z",
+            "website": "apify.com",
+            "url": "https://apify.com/nebulacolors/ai-visibility",
+            "first_seen": "2026-12-04",
+            "observed_query": "ai visibility",
+            "source_category": "developer"
           },
           {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/imagey",
-            "first_seen": "2026-12-05",
-            "observed_query": "imagey",
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/ai-visibility",
+            "first_seen": "2026-12-08",
+            "observed_query": "ai visibility",
             "source_category": "saas"
           }
         ]
       },
       {
-        "query": "magi2",
+        "query": "feature1",
         "independent_websites": 2,
         "date_span_days": 4,
         "priority": "watch",
@@ -2329,17 +2461,17 @@
           {
             "source_id": "uneed-products",
             "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/magi2",
-            "first_seen": "2026-12-01",
-            "observed_query": "magi2",
+            "url": "https://www.uneed.best/tool/feature1",
+            "first_seen": "2026-12-04",
+            "observed_query": "feature1",
             "source_category": "saas"
           },
           {
-            "source_id": "productperch-products",
-            "website": "productperch.com",
-            "url": "https://productperch.com/products/magi2/",
-            "first_seen": "2026-12-05",
-            "observed_query": "magi2",
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/feature1",
+            "first_seen": "2026-12-08",
+            "observed_query": "feature1",
             "source_category": "saas"
           }
         ]
@@ -2373,9 +2505,9 @@
         ]
       },
       {
-        "query": "argus",
+        "query": "mistral vibe",
         "independent_websites": 2,
-        "date_span_days": 5,
+        "date_span_days": 4,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -2383,27 +2515,27 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/argus",
-            "first_seen": "2026-12-01",
-            "observed_query": "argus",
-            "source_category": "saas"
+            "source_id": "futurepedia-tools",
+            "website": "futurepedia.io",
+            "url": "https://www.futurepedia.io/tool/mistral-vibe",
+            "first_seen": "2026-12-04",
+            "observed_query": "mistral vibe",
+            "source_category": "ai"
           },
           {
-            "source_id": "apify-actors-z",
-            "website": "apify.com",
-            "url": "https://apify.com/noniner/argus",
-            "first_seen": "2026-12-06",
-            "observed_query": "argus",
-            "source_category": "developer"
+            "source_id": "opentools-tools",
+            "website": "opentools.ai",
+            "url": "https://opentools.ai/tools/mistral-vibe",
+            "first_seen": "2026-12-08",
+            "observed_query": "mistral vibe",
+            "source_category": "ai"
           }
         ]
       },
       {
-        "query": "rankrescuer",
+        "query": "saypix",
         "independent_websites": 2,
-        "date_span_days": 6,
+        "date_span_days": 4,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -2411,55 +2543,27 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/rankrescuer",
-            "first_seen": "2026-12-01",
-            "observed_query": "rankrescuer",
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/saypix",
+            "first_seen": "2026-12-04",
+            "observed_query": "saypix",
             "source_category": "saas"
           },
           {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/rankrescuer",
-            "first_seen": "2026-12-07",
-            "observed_query": "rankrescuer",
-            "source_category": "saas"
-          }
-        ]
-      },
-      {
-        "query": "var80",
-        "independent_websites": 2,
-        "date_span_days": 6,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "devhunt-tools",
-            "website": "devhunt.org",
-            "url": "https://devhunt.org/tool/var80",
-            "first_seen": "2026-12-01",
-            "observed_query": "var80",
-            "source_category": "developer"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/var80",
-            "first_seen": "2026-12-07",
-            "observed_query": "var80",
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/saypix/",
+            "first_seen": "2026-12-08",
+            "observed_query": "saypix",
             "source_category": "saas"
           }
         ]
       },
       {
-        "query": "watchfor",
+        "query": "video guest book",
         "independent_websites": 2,
-        "date_span_days": 6,
+        "date_span_days": 4,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -2467,19 +2571,159 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/watchfor",
-            "first_seen": "2026-12-01",
-            "observed_query": "watchfor",
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/video-guest-book/",
+            "first_seen": "2026-12-04",
+            "observed_query": "video guest book",
             "source_category": "saas"
           },
           {
             "source_id": "saasworthy-products",
             "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/watchfor",
-            "first_seen": "2026-12-07",
-            "observed_query": "watchfor",
+            "url": "https://www.saasworthy.com/product/video-guest-book",
+            "first_seen": "2026-12-08",
+            "observed_query": "video guest book",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "buildrship",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "producthunt-products",
+            "website": "producthunt.com",
+            "url": "https://www.producthunt.com/products/buildrship",
+            "first_seen": "2026-12-02",
+            "observed_query": "buildrship",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/buildrship",
+            "first_seen": "2026-12-08",
+            "observed_query": "buildrship",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "hermoso",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "railway-templates",
+            "website": "railway.com",
+            "url": "https://railway.com/deploy/hermoso",
+            "first_seen": "2026-12-02",
+            "observed_query": "hermoso",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/hermoso",
+            "first_seen": "2026-12-08",
+            "observed_query": "hermoso",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "mouse jiggler for mac",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/mouse-jiggler-for-mac",
+            "first_seen": "2026-12-02",
+            "observed_query": "mouse jiggler for mac",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/mouse-jiggler-for-mac",
+            "first_seen": "2026-12-08",
+            "observed_query": "mouse jiggler for mac",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "truedraft cad",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "producthunt-products",
+            "website": "producthunt.com",
+            "url": "https://www.producthunt.com/products/truedraft-cad",
+            "first_seen": "2026-12-02",
+            "observed_query": "truedraft cad",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/truedraft-cad",
+            "first_seen": "2026-12-08",
+            "observed_query": "truedraft cad",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "wavelength",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/wavelength",
+            "first_seen": "2026-12-02",
+            "observed_query": "wavelength",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/wavelength",
+            "first_seen": "2026-12-08",
+            "observed_query": "wavelength",
             "source_category": "saas"
           }
         ]
@@ -2489,8 +2733,8 @@
     "functions": []
   },
   "group_counts": {
-    "games": 29,
-    "products": 58,
+    "games": 28,
+    "products": 66,
     "tools": 0,
     "functions": 0
   },
@@ -3124,9 +3368,9 @@
             "source_category": "games"
           },
           {
-            "source_id": "gamepix-pt",
+            "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/bus-driver-legends",
+            "url": "https://www.gamepix.com/play/bus-driver-legends",
             "first_seen": "2026-12-06",
             "observed_query": "bus driver legends",
             "source_category": "games"
@@ -3158,35 +3402,6 @@
             "url": "https://gamedistribution.com/games/cookie-crush-christmas-3/",
             "first_seen": "2026-12-07",
             "observed_query": "cookie crush christmas 3",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "dogfight squadron",
-        "independent_websites": 2,
-        "date_span_days": 3,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-en",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/dogfight-squadron",
-            "first_seen": "2026-12-01",
-            "observed_query": "dogfight squadron",
-            "source_category": "games"
-          },
-          {
-            "source_id": "playgama-en",
-            "website": "playgama.com",
-            "url": "https://playgama.com/game/dogfight-squadron",
-            "first_seen": "2026-12-04",
-            "observed_query": "dogfight squadron",
             "source_category": "games"
           }
         ],
@@ -3280,9 +3495,9 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "egg escape tycoon",
+        "query": "funny rescue rider",
         "independent_websites": 2,
-        "date_span_days": 5,
+        "date_span_days": 3,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -3292,37 +3507,8 @@
           {
             "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/play/egg-escape-tycoon",
-            "first_seen": "2026-12-01",
-            "observed_query": "egg escape tycoon",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/egg_escape_tycoon",
-            "first_seen": "2026-12-06",
-            "observed_query": "egg escape tycoon",
-            "source_category": "games"
-          }
-        ],
-        "cross_signal_origin": "games"
-      },
-      {
-        "query": "funny rescue rider",
-        "independent_websites": 2,
-        "date_span_days": 4,
-        "priority": "watch",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 1,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "gamepix-pt",
-            "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/funny-rescue-rider",
-            "first_seen": "2026-12-01",
+            "url": "https://www.gamepix.com/play/funny-rescue-rider",
+            "first_seen": "2026-12-02",
             "observed_query": "funny rescue rider",
             "source_category": "games"
           },
@@ -3336,9 +3522,83 @@
           }
         ],
         "cross_signal_origin": "games"
+      },
+      {
+        "query": "jurassic monster world",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "minijuegos-es",
+            "website": "minijuegos.com",
+            "url": "https://www.minijuegos.com/juego/jurassic-monster-world",
+            "first_seen": "2026-12-04",
+            "observed_query": "jurassic monster world",
+            "source_category": "games"
+          },
+          {
+            "source_id": "gamenora-en",
+            "website": "gamenora.com",
+            "url": "https://www.gamenora.com/game/jurassic-monster-world/",
+            "first_seen": "2026-12-08",
+            "observed_query": "jurassic monster world",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
       }
     ],
     "saas": [
+      {
+        "query": "mipha",
+        "independent_websites": 4,
+        "date_span_days": 4,
+        "priority": "high",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 4,
+        "evidence": [
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/mipha",
+            "first_seen": "2026-12-04",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/mipha",
+            "first_seen": "2026-12-07",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/mipha",
+            "first_seen": "2026-12-07",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/mipha",
+            "first_seen": "2026-12-08",
+            "observed_query": "mipha",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
       {
         "query": "artisanclo",
         "independent_websites": 3,
@@ -3414,37 +3674,37 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "mipha",
+        "query": "happywan",
         "independent_websites": 3,
-        "date_span_days": 3,
-        "priority": "medium",
+        "date_span_days": 1,
+        "priority": "high",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
+        "three_calendar_day_peak": 3,
         "seven_calendar_day_total": 3,
         "evidence": [
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mipha",
-            "first_seen": "2026-12-04",
-            "observed_query": "mipha",
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/happywan",
+            "first_seen": "2026-12-07",
+            "observed_query": "happywan",
             "source_category": "saas"
           },
           {
-            "source_id": "saascity-products",
-            "website": "saascity.io",
-            "url": "https://saascity.io/live/mipha",
-            "first_seen": "2026-12-07",
-            "observed_query": "mipha",
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/happywan/",
+            "first_seen": "2026-12-08",
+            "observed_query": "happywan",
             "source_category": "saas"
           },
           {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/mipha",
-            "first_seen": "2026-12-07",
-            "observed_query": "mipha",
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/happywan",
+            "first_seen": "2026-12-08",
+            "observed_query": "happywan",
             "source_category": "saas"
           }
         ],
@@ -3452,13 +3712,13 @@
       },
       {
         "query": "advent with friends",
-        "independent_websites": 2,
-        "date_span_days": 1,
+        "independent_websites": 3,
+        "date_span_days": 4,
         "priority": "medium",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
         "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
+        "seven_calendar_day_total": 3,
         "evidence": [
           {
             "source_id": "productperch-products",
@@ -3474,6 +3734,51 @@
             "url": "https://fazier.com/launches/advent-with-friends",
             "first_seen": "2026-12-05",
             "observed_query": "advent with friends",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/advent-with-friends",
+            "first_seen": "2026-12-08",
+            "observed_query": "advent with friends",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "am i posted awdtsg and tea checker",
+        "independent_websites": 3,
+        "date_span_days": 6,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/am-i-posted-awdtsg-and-tea-checker",
+            "first_seen": "2026-12-02",
+            "observed_query": "am i posted awdtsg and tea checker",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/am-i-posted---awdtsg-and-tea-checker",
+            "first_seen": "2026-12-02",
+            "observed_query": "am i posted awdtsg and tea checker",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/am-i-posted-awdtsg-and-tea-checker",
+            "first_seen": "2026-12-08",
+            "observed_query": "am i posted awdtsg and tea checker",
             "source_category": "saas"
           }
         ],
@@ -3538,35 +3843,6 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "am i posted awdtsg and tea checker",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/am-i-posted-awdtsg-and-tea-checker",
-            "first_seen": "2026-12-02",
-            "observed_query": "am i posted awdtsg and tea checker",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "saascity-products",
-            "website": "saascity.io",
-            "url": "https://saascity.io/live/am-i-posted---awdtsg-and-tea-checker",
-            "first_seen": "2026-12-02",
-            "observed_query": "am i posted awdtsg and tea checker",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
         "query": "cryptocardex",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -3596,6 +3872,64 @@
         "cross_signal_origin": "products"
       },
       {
+        "query": "drawnlocal",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/drawnlocal",
+            "first_seen": "2026-12-07",
+            "observed_query": "drawnlocal",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "indieneed-products",
+            "website": "indieneed.com",
+            "url": "https://www.indieneed.com/products/drawnlocal",
+            "first_seen": "2026-12-08",
+            "observed_query": "drawnlocal",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "face rating",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/face-rating",
+            "first_seen": "2026-12-06",
+            "observed_query": "face rating",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/face-rating",
+            "first_seen": "2026-12-08",
+            "observed_query": "face rating",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
         "query": "hilton aspire resort credit map list",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -3619,35 +3953,6 @@
             "url": "https://startupbase.io/products/hilton-aspire-resort-credit-map-list",
             "first_seen": "2026-12-02",
             "observed_query": "hilton aspire resort credit map list",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "hishab",
-        "independent_websites": 2,
-        "date_span_days": 1,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/hishab",
-            "first_seen": "2026-12-01",
-            "observed_query": "hishab",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "startupbase-products",
-            "website": "startupbase.io",
-            "url": "https://startupbase.io/products/hishab",
-            "first_seen": "2026-12-02",
-            "observed_query": "hishab",
             "source_category": "saas"
           }
         ],
@@ -3735,35 +4040,6 @@
             "url": "https://startupbase.io/products/lionbox",
             "first_seen": "2026-12-07",
             "observed_query": "lionbox",
-            "source_category": "saas"
-          }
-        ],
-        "cross_signal_origin": "products"
-      },
-      {
-        "query": "mateflow",
-        "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/mateflow",
-            "first_seen": "2026-12-01",
-            "observed_query": "mateflow",
-            "source_category": "saas"
-          },
-          {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/mateflow",
-            "first_seen": "2026-12-01",
-            "observed_query": "mateflow",
             "source_category": "saas"
           }
         ],
@@ -3886,36 +4162,94 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "united renowned hotels map",
+        "query": "buildrship",
         "independent_websites": 2,
-        "date_span_days": 0,
-        "priority": "medium",
+        "date_span_days": 6,
+        "priority": "watch",
         "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/united-renowned-hotels-map",
-            "first_seen": "2026-12-01",
-            "observed_query": "united renowned hotels map",
+            "source_id": "producthunt-products",
+            "website": "producthunt.com",
+            "url": "https://www.producthunt.com/products/buildrship",
+            "first_seen": "2026-12-02",
+            "observed_query": "buildrship",
             "source_category": "saas"
           },
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/united-renowned-hotels-map",
-            "first_seen": "2026-12-01",
-            "observed_query": "united renowned hotels map",
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/buildrship",
+            "first_seen": "2026-12-08",
+            "observed_query": "buildrship",
             "source_category": "saas"
           }
         ],
         "cross_signal_origin": "products"
       },
       {
-        "query": "imagey",
+        "query": "draftout",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/draftout",
+            "first_seen": "2026-12-05",
+            "observed_query": "draftout",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/draftout",
+            "first_seen": "2026-12-08",
+            "observed_query": "draftout",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "electrician toolbox",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/electrician-toolbox",
+            "first_seen": "2026-12-05",
+            "observed_query": "electrician toolbox",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/electrician-toolbox",
+            "first_seen": "2026-12-08",
+            "observed_query": "electrician toolbox",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "feature1",
         "independent_websites": 2,
         "date_span_days": 4,
         "priority": "watch",
@@ -3927,17 +4261,46 @@
           {
             "source_id": "uneed-products",
             "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/imagey",
-            "first_seen": "2026-12-01",
-            "observed_query": "imagey",
+            "url": "https://www.uneed.best/tool/feature1",
+            "first_seen": "2026-12-04",
+            "observed_query": "feature1",
             "source_category": "saas"
           },
           {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/feature1",
+            "first_seen": "2026-12-08",
+            "observed_query": "feature1",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "hr crm",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
             "source_id": "fazier-launches",
             "website": "fazier.com",
-            "url": "https://fazier.com/launches/imagey",
+            "url": "https://fazier.com/launches/hr-crm",
             "first_seen": "2026-12-05",
-            "observed_query": "imagey",
+            "observed_query": "hr crm",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/hr-crm",
+            "first_seen": "2026-12-08",
+            "observed_query": "hr crm",
             "source_category": "saas"
           }
         ],
@@ -3975,7 +4338,7 @@
       {
         "query": "magi2",
         "independent_websites": 2,
-        "date_span_days": 4,
+        "date_span_days": 3,
         "priority": "watch",
         "match_basis": "normalized_exact_title_only",
         "same_calendar_day_peak": 1,
@@ -3983,18 +4346,18 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/magi2",
-            "first_seen": "2026-12-01",
-            "observed_query": "magi2",
-            "source_category": "saas"
-          },
-          {
             "source_id": "productperch-products",
             "website": "productperch.com",
             "url": "https://productperch.com/products/magi2/",
             "first_seen": "2026-12-05",
+            "observed_query": "magi2",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/magi2",
+            "first_seen": "2026-12-08",
             "observed_query": "magi2",
             "source_category": "saas"
           }
@@ -4031,6 +4394,64 @@
         "cross_signal_origin": "products"
       },
       {
+        "query": "mouse jiggler for mac",
+        "independent_websites": 2,
+        "date_span_days": 6,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/mouse-jiggler-for-mac",
+            "first_seen": "2026-12-02",
+            "observed_query": "mouse jiggler for mac",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/mouse-jiggler-for-mac",
+            "first_seen": "2026-12-08",
+            "observed_query": "mouse jiggler for mac",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "myqrfree",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "indieneed-products",
+            "website": "indieneed.com",
+            "url": "https://www.indieneed.com/products/myqrfree",
+            "first_seen": "2026-12-05",
+            "observed_query": "myqrfree",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/myqrfree",
+            "first_seen": "2026-12-08",
+            "observed_query": "myqrfree",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
         "query": "oniconnect",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -4054,6 +4475,35 @@
             "url": "https://productperch.com/products/oniconnect/",
             "first_seen": "2026-12-07",
             "observed_query": "oniconnect",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "paperanimationlab",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/paperanimationlab",
+            "first_seen": "2026-12-05",
+            "observed_query": "paperanimationlab",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/paperanimationlab",
+            "first_seen": "2026-12-08",
+            "observed_query": "paperanimationlab",
             "source_category": "saas"
           }
         ],
@@ -4089,7 +4539,152 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "rankrescuer",
+        "query": "portal messenger",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/portal-messenger/",
+            "first_seen": "2026-12-05",
+            "observed_query": "portal messenger",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/portal-messenger",
+            "first_seen": "2026-12-08",
+            "observed_query": "portal messenger",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "saypix",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/saypix",
+            "first_seen": "2026-12-04",
+            "observed_query": "saypix",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/saypix/",
+            "first_seen": "2026-12-08",
+            "observed_query": "saypix",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "statementsight",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/statementsight",
+            "first_seen": "2026-12-05",
+            "observed_query": "statementsight",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/statementsight",
+            "first_seen": "2026-12-08",
+            "observed_query": "statementsight",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "the artificial organisation",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/the-artificial-organisation",
+            "first_seen": "2026-12-05",
+            "observed_query": "the artificial organisation",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/the-artificial-organisation",
+            "first_seen": "2026-12-08",
+            "observed_query": "the artificial organisation",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "tickerlayer",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/tickerlayer",
+            "first_seen": "2026-12-05",
+            "observed_query": "tickerlayer",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "smollaunch-products",
+            "website": "smollaunch.com",
+            "url": "https://smollaunch.com/products/tickerlayer",
+            "first_seen": "2026-12-08",
+            "observed_query": "tickerlayer",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "truedraft cad",
         "independent_websites": 2,
         "date_span_days": 6,
         "priority": "watch",
@@ -4099,19 +4694,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "smollaunch-products",
-            "website": "smollaunch.com",
-            "url": "https://smollaunch.com/products/rankrescuer",
-            "first_seen": "2026-12-01",
-            "observed_query": "rankrescuer",
+            "source_id": "producthunt-products",
+            "website": "producthunt.com",
+            "url": "https://www.producthunt.com/products/truedraft-cad",
+            "first_seen": "2026-12-02",
+            "observed_query": "truedraft cad",
             "source_category": "saas"
           },
           {
-            "source_id": "fazier-launches",
-            "website": "fazier.com",
-            "url": "https://fazier.com/launches/rankrescuer",
-            "first_seen": "2026-12-07",
-            "observed_query": "rankrescuer",
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/truedraft-cad",
+            "first_seen": "2026-12-08",
+            "observed_query": "truedraft cad",
             "source_category": "saas"
           }
         ],
@@ -4147,7 +4742,36 @@
         "cross_signal_origin": "products"
       },
       {
-        "query": "watchfor",
+        "query": "video guest book",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/video-guest-book/",
+            "first_seen": "2026-12-04",
+            "observed_query": "video guest book",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/video-guest-book",
+            "first_seen": "2026-12-08",
+            "observed_query": "video guest book",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "wavelength",
         "independent_websites": 2,
         "date_span_days": 6,
         "priority": "watch",
@@ -4157,19 +4781,19 @@
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "uneed-products",
-            "website": "uneed.best",
-            "url": "https://www.uneed.best/tool/watchfor",
-            "first_seen": "2026-12-01",
-            "observed_query": "watchfor",
+            "source_id": "startupbase-products",
+            "website": "startupbase.io",
+            "url": "https://startupbase.io/products/wavelength",
+            "first_seen": "2026-12-02",
+            "observed_query": "wavelength",
             "source_category": "saas"
           },
           {
             "source_id": "saasworthy-products",
             "website": "saasworthy.com",
-            "url": "https://www.saasworthy.com/product/watchfor",
-            "first_seen": "2026-12-07",
-            "observed_query": "watchfor",
+            "url": "https://www.saasworthy.com/product/wavelength",
+            "first_seen": "2026-12-08",
+            "observed_query": "wavelength",
             "source_category": "saas"
           }
         ],
@@ -4236,6 +4860,35 @@
         "cross_signal_origin": "products"
       },
       {
+        "query": "mistral vibe",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "futurepedia-tools",
+            "website": "futurepedia.io",
+            "url": "https://www.futurepedia.io/tool/mistral-vibe",
+            "first_seen": "2026-12-04",
+            "observed_query": "mistral vibe",
+            "source_category": "ai"
+          },
+          {
+            "source_id": "opentools-tools",
+            "website": "opentools.ai",
+            "url": "https://opentools.ai/tools/mistral-vibe",
+            "first_seen": "2026-12-08",
+            "observed_query": "mistral vibe",
+            "source_category": "ai"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
         "query": "nametastic",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -4271,39 +4924,51 @@
     "brazil": []
   },
   "by_type_counts": {
-    "games": 29,
-    "saas": 29,
-    "ai": 2,
+    "games": 28,
+    "saas": 42,
+    "ai": 3,
     "calculators": 0,
     "files": 0,
     "developer": 0,
     "brazil": 0
   },
-  "delta_ledger_count": 12582,
+  "delta_ledger_count": 12663,
   "delta_ledger_limit": 30000,
-  "generated_at": "2026-12-07T20:00:17.593801+08:00",
+  "generated_at": "2026-12-08T11:45:25.670998+08:00",
   "coverage": {
     "games": {
       "configured_sources": 33,
       "configured_domains": 30,
       "reported": 33,
-      "successful": 30,
+      "successful": 27,
       "baselines": 0,
-      "delta_scans": 30,
-      "failed": 3,
-      "new_urls": 190,
-      "over_scan_cap": 21,
+      "delta_scans": 27,
+      "failed": 6,
+      "new_urls": 345,
+      "over_scan_cap": 55,
       "failed_sources": [
         {
           "source_id": "playgama-en",
           "error": "ValueError: Response exceeds size limit"
         },
         {
-          "source_id": "armorgames-en",
+          "source_id": "gamesgames-en",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source_id": "agame-en",
           "error": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source_id": "gamecomets-en",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source_id": "gamedistribution-games",
+          "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        },
+        {
+          "source_id": "girlsgogames-en",
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ]
@@ -4316,8 +4981,8 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 296,
-      "over_scan_cap": 5,
+      "new_urls": 674,
+      "over_scan_cap": 300,
       "failed_sources": []
     },
     "ai": {
@@ -4328,7 +4993,7 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 74,
+      "new_urls": 22,
       "over_scan_cap": 0,
       "failed_sources": []
     },
@@ -4378,8 +5043,8 @@
       "baselines": 0,
       "delta_scans": 16,
       "failed": 1,
-      "new_urls": 2037,
-      "over_scan_cap": 1834,
+      "new_urls": 310,
+      "over_scan_cap": 153,
       "failed_sources": [
         {
           "source_id": "pipedream-actions",
@@ -4391,18 +5056,13 @@
       "configured_sources": 10,
       "configured_domains": 10,
       "reported": 10,
-      "successful": 9,
+      "successful": 10,
       "baselines": 0,
-      "delta_scans": 9,
-      "failed": 1,
-      "new_urls": 4,
+      "delta_scans": 10,
+      "failed": 0,
+      "new_urls": 0,
       "over_scan_cap": 0,
-      "failed_sources": [
-        {
-          "source_id": "freedevs-br",
-          "error": "URLError: <urlopen error timed out>"
-        }
-      ]
+      "failed_sources": []
     }
   }
 }
