@@ -1,0 +1,2537 @@
+{
+  "local_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "target_seed_count": 74,
+  "batches": [
+    {
+      "batch_id": "2026-12-08T03:28:38.322809+00:00-2-3-4-5-6",
+      "start_index": 2,
+      "seed_indices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "generated_at": "2026-12-08T03:28:38.322809+00:00",
+      "local_generated_at": "2026-12-08T11:28:38.322809+08:00",
+      "seed_batch": [
+        "example",
+        "convert",
+        "online",
+        "downloader",
+        "maker"
+      ],
+      "discovery_count": 28,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-08T03:30:16.635064+00:00-7-8-9-10-11",
+      "start_index": 7,
+      "seed_indices": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "generated_at": "2026-12-08T03:30:16.635064+00:00",
+      "local_generated_at": "2026-12-08T11:30:16.635064+08:00",
+      "seed_batch": [
+        "creator",
+        "editor",
+        "processor",
+        "designer",
+        "compiler"
+      ],
+      "discovery_count": 31,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-08T03:31:54.180244+00:00-12-13-14-15-16",
+      "start_index": 12,
+      "seed_indices": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "generated_at": "2026-12-08T03:31:54.180244+00:00",
+      "local_generated_at": "2026-12-08T11:31:54.180244+08:00",
+      "seed_batch": [
+        "analyzer",
+        "evaluator",
+        "sender",
+        "receiver",
+        "interpreter"
+      ],
+      "discovery_count": 46,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-08T03:34:21.979458+00:00-17-18-19-20-21",
+      "start_index": 17,
+      "seed_indices": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "generated_at": "2026-12-08T03:34:21.979458+00:00",
+      "local_generated_at": "2026-12-08T11:34:21.979458+08:00",
+      "seed_batch": [
+        "uploader",
+        "calculator",
+        "sample",
+        "template",
+        "format"
+      ],
+      "discovery_count": 53,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-08T03:36:46.210727+00:00-22-23-24-25-26",
+      "start_index": 22,
+      "seed_indices": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "generated_at": "2026-12-08T03:36:46.210727+00:00",
+      "local_generated_at": "2026-12-08T11:36:46.210727+08:00",
+      "seed_batch": [
+        "builder",
+        "scheme",
+        "pattern",
+        "checker",
+        "detector"
+      ],
+      "discovery_count": 42,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-08T03:38:32.396213+00:00-27-28-29-30-31",
+      "start_index": 27,
+      "seed_indices": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "generated_at": "2026-12-08T03:38:32.396213+00:00",
+      "local_generated_at": "2026-12-08T11:38:32.396213+08:00",
+      "seed_batch": [
+        "scraper",
+        "manager",
+        "explorer",
+        "dashboard",
+        "planner"
+      ],
+      "discovery_count": 42,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-08T03:40:11.265131+00:00-32-33-34-35-36",
+      "start_index": 32,
+      "seed_indices": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "generated_at": "2026-12-08T03:40:11.265131+00:00",
+      "local_generated_at": "2026-12-08T11:40:11.265131+08:00",
+      "seed_batch": [
+        "tracker",
+        "recorder",
+        "optimizer",
+        "scheduler",
+        "converter"
+      ],
+      "discovery_count": 45,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-08T03:41:47.662479+00:00-37-38-39-40-41",
+      "start_index": 37,
+      "seed_indices": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "generated_at": "2026-12-08T03:41:47.662479+00:00",
+      "local_generated_at": "2026-12-08T11:41:47.662479+08:00",
+      "seed_batch": [
+        "viewer",
+        "extractor",
+        "monitor",
+        "notifier",
+        "verifier"
+      ],
+      "discovery_count": 20,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-08T03:43:24.215742+00:00-42-43-44-45-46",
+      "start_index": 42,
+      "seed_indices": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "generated_at": "2026-12-08T03:43:24.215742+00:00",
+      "local_generated_at": "2026-12-08T11:43:24.215742+08:00",
+      "seed_batch": [
+        "simulator",
+        "assistant",
+        "constructor",
+        "comparator",
+        "navigator"
+      ],
+      "discovery_count": 68,
+      "status": "ok"
+    }
+  ],
+  "errors": [
+    {
+      "generated_at": "2026-12-08T03:45:54.308333+00:00",
+      "local_generated_at": "2026-12-08T11:45:54.308333+08:00",
+      "start_index": 47,
+      "seed_indices": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "seed_batch": [
+        "syncer",
+        "connector",
+        "cataloger",
+        "responder",
+        "color"
+      ],
+      "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+    }
+  ],
+  "scanned_seeds": [
+    "example",
+    "convert",
+    "online",
+    "downloader",
+    "maker",
+    "creator",
+    "editor",
+    "processor",
+    "designer",
+    "compiler",
+    "analyzer",
+    "evaluator",
+    "sender",
+    "receiver",
+    "interpreter",
+    "uploader",
+    "calculator",
+    "sample",
+    "template",
+    "format",
+    "builder",
+    "scheme",
+    "pattern",
+    "checker",
+    "detector",
+    "scraper",
+    "manager",
+    "explorer",
+    "dashboard",
+    "planner",
+    "tracker",
+    "recorder",
+    "optimizer",
+    "scheduler",
+    "converter",
+    "viewer",
+    "extractor",
+    "monitor",
+    "notifier",
+    "verifier",
+    "simulator",
+    "assistant",
+    "constructor",
+    "comparator",
+    "navigator"
+  ],
+  "discoveries": [
+    {
+      "seed": "creator",
+      "query": "india ke top 10 creator 2026",
+      "rise_value": 217950.0,
+      "raw_value": 217950
+    },
+    {
+      "seed": "creator",
+      "query": "india ke top creator 2026",
+      "rise_value": 156950.0,
+      "raw_value": 156950
+    },
+    {
+      "seed": "creator",
+      "query": "india top 10 creator 2026",
+      "rise_value": 115450.0,
+      "raw_value": 115450
+    },
+    {
+      "seed": "creator",
+      "query": "india ke top 10 creator",
+      "rise_value": 103150.0,
+      "raw_value": 103150
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇸🇪 se.casinoberra.sbs",
+      "rise_value": 99200.0,
+      "raw_value": 99200
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇩🇪 deutschecasinos.blog",
+      "rise_value": 98650.0,
+      "raw_value": 98650
+    },
+    {
+      "seed": "online",
+      "query": "online casino atboni.blog 🇦🇹",
+      "rise_value": 92300.0,
+      "raw_value": 92300
+    },
+    {
+      "seed": "online",
+      "query": "casino utan licens 🇸🇪 se.casinoberra.sbs",
+      "rise_value": 86000.0,
+      "raw_value": 86000
+    },
+    {
+      "seed": "scheme",
+      "query": "afl managed investment scheme collapse",
+      "rise_value": 66750.0,
+      "raw_value": 66750
+    },
+    {
+      "seed": "creator",
+      "query": "india ke top creator",
+      "rise_value": 65250.0,
+      "raw_value": 65250
+    },
+    {
+      "seed": "optimizer",
+      "query": "panasonic hdr optimizer 4k player review",
+      "rise_value": 52250.0,
+      "raw_value": 52250
+    },
+    {
+      "seed": "designer",
+      "query": "farah agarwal designer",
+      "rise_value": 50950.0,
+      "raw_value": 50950
+    },
+    {
+      "seed": "online",
+      "query": "online casino utan svensk licens 🇸🇪 se.casinoberra.sbs",
+      "rise_value": 49400.0,
+      "raw_value": 49400
+    },
+    {
+      "seed": "scheme",
+      "query": "support at home scheme overcharging",
+      "rise_value": 44800.0,
+      "raw_value": 44800
+    },
+    {
+      "seed": "designer",
+      "query": "farah agarwal interior designer",
+      "rise_value": 44550.0,
+      "raw_value": 44550
+    },
+    {
+      "seed": "online",
+      "query": "online casino österreich 🇦🇹 atboni.blog",
+      "rise_value": 40200.0,
+      "raw_value": 40200
+    },
+    {
+      "seed": "manager",
+      "query": "james henderson ricky ponting manager",
+      "rise_value": 38550.0,
+      "raw_value": 38550
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇩🇪 casinod.pro",
+      "rise_value": 33900.0,
+      "raw_value": 33900
+    },
+    {
+      "seed": "receiver",
+      "query": "49ers wide receiver deebo samuel out",
+      "rise_value": 32100.0,
+      "raw_value": 32100
+    },
+    {
+      "seed": "creator",
+      "query": "top 10 creator 2026",
+      "rise_value": 30000.0,
+      "raw_value": 30000
+    },
+    {
+      "seed": "creator",
+      "query": "india top 10 creator",
+      "rise_value": 27150.0,
+      "raw_value": 27150
+    },
+    {
+      "seed": "online",
+      "query": "online casino österreich 🇦🇹 www.atboni.blog",
+      "rise_value": 27100.0,
+      "raw_value": 27100
+    },
+    {
+      "seed": "optimizer",
+      "query": "neural deformable optimizer",
+      "rise_value": 26500.0,
+      "raw_value": 26500
+    },
+    {
+      "seed": "creator",
+      "query": "india ka top 10 creator",
+      "rise_value": 26000.0,
+      "raw_value": 26000
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇩🇪 bonusgala.com",
+      "rise_value": 24950.0,
+      "raw_value": 24950
+    },
+    {
+      "seed": "online",
+      "query": "casino online 🇮🇹 casinoazzurri.best",
+      "rise_value": 23900.0,
+      "raw_value": 23900
+    },
+    {
+      "seed": "creator",
+      "query": "india ka top 10 creator 2026",
+      "rise_value": 23350.0,
+      "raw_value": 23350
+    },
+    {
+      "seed": "scraper",
+      "query": "leo scraper gta",
+      "rise_value": 22600.0,
+      "raw_value": 22600
+    },
+    {
+      "seed": "online",
+      "query": "online casino 🇳🇱 www.gokkompas.live",
+      "rise_value": 22300.0,
+      "raw_value": 22300
+    },
+    {
+      "seed": "scheme",
+      "query": "epfo amnesty scheme 2026 eligibility",
+      "rise_value": 21800.0,
+      "raw_value": 21800
+    },
+    {
+      "seed": "scheme",
+      "query": "woolworths everyday rewards scheme paused",
+      "rise_value": 20500.0,
+      "raw_value": 20500
+    },
+    {
+      "seed": "online",
+      "query": "online casinos 🇦🇹 atboni.blog",
+      "rise_value": 20450.0,
+      "raw_value": 20450
+    },
+    {
+      "seed": "creator",
+      "query": "india ke top 10 cricketer 2026",
+      "rise_value": 14150.0,
+      "raw_value": 14150
+    },
+    {
+      "seed": "scheme",
+      "query": "chancellor miners pension scheme update",
+      "rise_value": 14050.0,
+      "raw_value": 14050
+    },
+    {
+      "seed": "creator",
+      "query": "crunch creator 2",
+      "rise_value": 13850.0,
+      "raw_value": 13850
+    },
+    {
+      "seed": "assistant",
+      "query": "home assistant new integrations marketplace",
+      "rise_value": 13250.0,
+      "raw_value": 13250
+    },
+    {
+      "seed": "recorder",
+      "query": "galaxy s26 voice recorder update",
+      "rise_value": 12350.0,
+      "raw_value": 12350
+    },
+    {
+      "seed": "comparator",
+      "query": "myelectrica",
+      "rise_value": 12200.0,
+      "raw_value": 12200
+    },
+    {
+      "seed": "creator",
+      "query": "india ke top 10 creator in 2026",
+      "rise_value": 10650.0,
+      "raw_value": 10650
+    },
+    {
+      "seed": "assistant",
+      "query": "his assistant tortured my mom to death",
+      "rise_value": 10050.0,
+      "raw_value": 10050
+    },
+    {
+      "seed": "uploader",
+      "query": "gif uploader for discord",
+      "rise_value": 9450.0,
+      "raw_value": 9450
+    },
+    {
+      "seed": "constructor",
+      "query": "dia del constructor en cuba",
+      "rise_value": 9250.0,
+      "raw_value": 9250
+    },
+    {
+      "seed": "scheduler",
+      "query": "openfuture world",
+      "rise_value": 9050.0,
+      "raw_value": 9050
+    },
+    {
+      "seed": "tracker",
+      "query": "tracker s4e9",
+      "rise_value": 8700.0,
+      "raw_value": 8700
+    },
+    {
+      "seed": "simulator",
+      "query": "bed slam simulator",
+      "rise_value": 7600.0,
+      "raw_value": 7600
+    },
+    {
+      "seed": "creator",
+      "query": "content creator with dramatic makeup",
+      "rise_value": 7500.0,
+      "raw_value": 7500
+    },
+    {
+      "seed": "scraper",
+      "query": "james earl gta",
+      "rise_value": 7400.0,
+      "raw_value": 7400
+    },
+    {
+      "seed": "evaluator",
+      "query": "sosmed evaluator",
+      "rise_value": 7350.0,
+      "raw_value": 7350
+    },
+    {
+      "seed": "scheme",
+      "query": "fnpf pension scheme hardship assistance",
+      "rise_value": 7300.0,
+      "raw_value": 7300
+    },
+    {
+      "seed": "scheme",
+      "query": "north korean remote worker scheme",
+      "rise_value": 7250.0,
+      "raw_value": 7250
+    },
+    {
+      "seed": "template",
+      "query": "spotify wrapped 2026 template",
+      "rise_value": 7100.0,
+      "raw_value": 7100
+    },
+    {
+      "seed": "creator",
+      "query": "content creator with dramatic makeup nyt",
+      "rise_value": 6700.0,
+      "raw_value": 6700
+    },
+    {
+      "seed": "processor",
+      "query": "nikon z70 sensor and processor",
+      "rise_value": 6550.0,
+      "raw_value": 6550
+    },
+    {
+      "seed": "creator",
+      "query": "indian top 10 creator 2026",
+      "rise_value": 6100.0,
+      "raw_value": 6100
+    },
+    {
+      "seed": "manager",
+      "query": "woolworths manager unfair dismissal ruling",
+      "rise_value": 6000.0,
+      "raw_value": 6000
+    },
+    {
+      "seed": "scheduler",
+      "query": "apparently sir cameron needs to die controversy",
+      "rise_value": 5850.0,
+      "raw_value": 5850
+    },
+    {
+      "seed": "receiver",
+      "query": "secret crossword clue",
+      "rise_value": 5850.0,
+      "raw_value": 5850
+    },
+    {
+      "seed": "calculator",
+      "query": "cracku score calculator",
+      "rise_value": 5450.0,
+      "raw_value": 5450
+    },
+    {
+      "seed": "scraper",
+      "query": "leo scraper",
+      "rise_value": 5200.0,
+      "raw_value": 5200
+    },
+    {
+      "seed": "tracker",
+      "query": "tracker the retreat",
+      "rise_value": 5150.0,
+      "raw_value": 5150
+    },
+    {
+      "seed": "navigator",
+      "query": "ashp navigator",
+      "rise_value": 5000.0,
+      "raw_value": 5000
+    },
+    {
+      "seed": "simulator",
+      "query": "tabletop simulator 2.0 ai update denial",
+      "rise_value": 4800.0,
+      "raw_value": 4800
+    },
+    {
+      "seed": "scheme",
+      "query": "lidl free food distribution scheme",
+      "rise_value": 4550.0,
+      "raw_value": 4550
+    },
+    {
+      "seed": "comparator",
+      "query": "anre comparator preturi energie electrica 2027",
+      "rise_value": 4400.0,
+      "raw_value": 4400
+    },
+    {
+      "seed": "explorer",
+      "query": "ford explorer led headlight defect",
+      "rise_value": 3700.0,
+      "raw_value": 3700
+    },
+    {
+      "seed": "template",
+      "query": "spotify wrapped template",
+      "rise_value": 3400.0,
+      "raw_value": 3400
+    },
+    {
+      "seed": "scheme",
+      "query": "south africa vehicle registration scheme",
+      "rise_value": 3150.0,
+      "raw_value": 3150
+    },
+    {
+      "seed": "template",
+      "query": "spotify wrapped template canva",
+      "rise_value": 3150.0,
+      "raw_value": 3150
+    },
+    {
+      "seed": "tracker",
+      "query": "diego klattenhoff",
+      "rise_value": 2850.0,
+      "raw_value": 2850
+    },
+    {
+      "seed": "manager",
+      "query": "frank lampard coventry city manager",
+      "rise_value": 2750.0,
+      "raw_value": 2750
+    },
+    {
+      "seed": "constructor",
+      "query": "f1 abu dhabi",
+      "rise_value": 2600.0,
+      "raw_value": 2600
+    },
+    {
+      "seed": "scheme",
+      "query": "dr rabbani hse payment scheme conviction",
+      "rise_value": 2350.0,
+      "raw_value": 2350
+    },
+    {
+      "seed": "tracker",
+      "query": "tobii eye tracker 6",
+      "rise_value": 2350.0,
+      "raw_value": 2350
+    },
+    {
+      "seed": "tracker",
+      "query": "tracker season 4 episode 9 cast",
+      "rise_value": 2200.0,
+      "raw_value": 2200
+    },
+    {
+      "seed": "sender",
+      "query": "wetten dass welcher sender",
+      "rise_value": 2150.0,
+      "raw_value": 2150
+    },
+    {
+      "seed": "explorer",
+      "query": "ford explorer capri production end",
+      "rise_value": 2050.0,
+      "raw_value": 2050
+    },
+    {
+      "seed": "tracker",
+      "query": "spidey tracker",
+      "rise_value": 2000.0,
+      "raw_value": 2000
+    },
+    {
+      "seed": "designer",
+      "query": "kimchi bacteria microplastics",
+      "rise_value": 1850.0,
+      "raw_value": 1850
+    },
+    {
+      "seed": "scheme",
+      "query": "bharosa scheme list",
+      "rise_value": 1800.0,
+      "raw_value": 1800
+    },
+    {
+      "seed": "manager",
+      "query": "phil parkinson wrexham manager milestone",
+      "rise_value": 1750.0,
+      "raw_value": 1750
+    },
+    {
+      "seed": "receiver",
+      "query": "wide receiver rankings week 13",
+      "rise_value": 1700.0,
+      "raw_value": 1700
+    },
+    {
+      "seed": "pattern",
+      "query": "test pattern display crossword",
+      "rise_value": 1600.0,
+      "raw_value": 1600
+    },
+    {
+      "seed": "sender",
+      "query": "wetten dass sender",
+      "rise_value": 1600.0,
+      "raw_value": 1600
+    },
+    {
+      "seed": "monitor",
+      "query": "monitor samsung odyssey oled g8 32 4k 240hz 0.03 ms",
+      "rise_value": 1550.0,
+      "raw_value": 1550
+    },
+    {
+      "seed": "calculator",
+      "query": "cat score calculator",
+      "rise_value": 1450.0,
+      "raw_value": 1450
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpret 2026",
+      "rise_value": 1400.0,
+      "raw_value": 1400
+    },
+    {
+      "seed": "scheme",
+      "query": "vorsa scheme online application",
+      "rise_value": 1200.0,
+      "raw_value": 1200
+    },
+    {
+      "seed": "optimizer",
+      "query": "zyon optimizer",
+      "rise_value": 1200.0,
+      "raw_value": 1200
+    },
+    {
+      "seed": "example",
+      "query": "giraffe for example crossword",
+      "rise_value": 1100.0,
+      "raw_value": 1100
+    },
+    {
+      "seed": "pattern",
+      "query": "rbi grade a exam pattern",
+      "rise_value": 1050.0,
+      "raw_value": 1050
+    },
+    {
+      "seed": "tracker",
+      "query": "catherine haena kim",
+      "rise_value": 1000.0,
+      "raw_value": 1000
+    },
+    {
+      "seed": "calculator",
+      "query": "dominant planet calculator",
+      "rise_value": 1000.0,
+      "raw_value": 1000
+    },
+    {
+      "seed": "pattern",
+      "query": "rbi grade a syllabus and exam pattern",
+      "rise_value": 1000.0,
+      "raw_value": 1000
+    },
+    {
+      "seed": "editor",
+      "query": "editor roddelpraat",
+      "rise_value": 900.0,
+      "raw_value": 900
+    },
+    {
+      "seed": "example",
+      "query": "giraffe for example crossword clue",
+      "rise_value": 900.0,
+      "raw_value": 900
+    },
+    {
+      "seed": "simulator",
+      "query": "killdozer simulator",
+      "rise_value": 900.0,
+      "raw_value": 900
+    },
+    {
+      "seed": "checker",
+      "query": "ns&i prize checker",
+      "rise_value": 900.0,
+      "raw_value": 900
+    },
+    {
+      "seed": "checker",
+      "query": "nsandi prize checker",
+      "rise_value": 900.0,
+      "raw_value": 900
+    },
+    {
+      "seed": "comparator",
+      "query": "what does a comparator do",
+      "rise_value": 900.0,
+      "raw_value": 900
+    },
+    {
+      "seed": "checker",
+      "query": "premium bonds checker",
+      "rise_value": 850.0,
+      "raw_value": 850
+    },
+    {
+      "seed": "checker",
+      "query": "premium bonds prize checker",
+      "rise_value": 850.0,
+      "raw_value": 850
+    },
+    {
+      "seed": "simulator",
+      "query": "motor drive simulator mod",
+      "rise_value": 800.0,
+      "raw_value": 800
+    },
+    {
+      "seed": "checker",
+      "query": "nsi prize checker",
+      "rise_value": 800.0,
+      "raw_value": 800
+    },
+    {
+      "seed": "checker",
+      "query": "premium bond prize checker",
+      "rise_value": 800.0,
+      "raw_value": 800
+    },
+    {
+      "seed": "simulator",
+      "query": "sheru bhai life simulator game new update",
+      "rise_value": 800.0,
+      "raw_value": 800
+    },
+    {
+      "seed": "tracker",
+      "query": "spider tracker",
+      "rise_value": 800.0,
+      "raw_value": 800
+    },
+    {
+      "seed": "simulator",
+      "query": "super power training simulator",
+      "rise_value": 750.0,
+      "raw_value": 750
+    },
+    {
+      "seed": "simulator",
+      "query": "autobahn police simulator 4",
+      "rise_value": 700.0,
+      "raw_value": 700
+    },
+    {
+      "seed": "sender",
+      "query": "hvilken kanal sender håndball em",
+      "rise_value": 700.0,
+      "raw_value": 700
+    },
+    {
+      "seed": "checker",
+      "query": "premium bond checker",
+      "rise_value": 700.0,
+      "raw_value": 700
+    },
+    {
+      "seed": "example",
+      "query": "habeas corpus for example nyt",
+      "rise_value": 650.0,
+      "raw_value": 650
+    },
+    {
+      "seed": "simulator",
+      "query": "motor drive simulator",
+      "rise_value": 650.0,
+      "raw_value": 650
+    },
+    {
+      "seed": "scraper",
+      "query": "solesmooth foot scraper",
+      "rise_value": 650.0,
+      "raw_value": 650
+    },
+    {
+      "seed": "tracker",
+      "query": "tornado tracker live",
+      "rise_value": 650.0,
+      "raw_value": 650
+    },
+    {
+      "seed": "scheme",
+      "query": "2025 ol buddhism paper marking scheme",
+      "rise_value": 600.0,
+      "raw_value": 600
+    },
+    {
+      "seed": "sender",
+      "query": "heute im tv 20.15 alle sender",
+      "rise_value": 600.0,
+      "raw_value": 600
+    },
+    {
+      "seed": "sample",
+      "query": "khaite sample sale",
+      "rise_value": 600.0,
+      "raw_value": 600
+    },
+    {
+      "seed": "scheme",
+      "query": "bharsha wb gov in",
+      "rise_value": 550.0,
+      "raw_value": 550
+    },
+    {
+      "seed": "optimizer",
+      "query": "alltra optimizer",
+      "rise_value": 500.0,
+      "raw_value": 500
+    },
+    {
+      "seed": "example",
+      "query": "particular or fussy crossword clue",
+      "rise_value": 500.0,
+      "raw_value": 500
+    },
+    {
+      "seed": "sender",
+      "query": "poop sender",
+      "rise_value": 500.0,
+      "raw_value": 500
+    },
+    {
+      "seed": "scraper",
+      "query": "sole smooth foot scraper",
+      "rise_value": 500.0,
+      "raw_value": 500
+    },
+    {
+      "seed": "scheme",
+      "query": "2024 ol buddhism paper marking scheme",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "constructor",
+      "query": "f1 constructor prize money",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "example",
+      "query": "irritable crossword clue",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "checker",
+      "query": "ncc device checker",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "tracker",
+      "query": "tornado tracker",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "explorer",
+      "query": "ford capri",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "detector",
+      "query": "fortnite down detector",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "comparator",
+      "query": "hidroelectrica contract",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "maker",
+      "query": "kazumi coffee maker",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "template",
+      "query": "vn code template trending",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "optimizer",
+      "query": "zzz optimizer",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "comparator",
+      "query": "comparator anr",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "example",
+      "query": "greek gorgon crossword",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "analyzer",
+      "query": "scoopbyte.com",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "scraper",
+      "query": "the institute the scraper",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "assistant",
+      "query": "video assistant referee",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "comparator",
+      "query": "what is a comparator",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "comparator",
+      "query": "comparator preturi anre",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "dashboard",
+      "query": "core app dashboard",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "constructor",
+      "query": "formel 1 constructor championship",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "example",
+      "query": "hidden paradise in lost horizon",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "example",
+      "query": "ludicrous crossword clue",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "pattern",
+      "query": "millie sweater pattern",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "monitor",
+      "query": "monitor samsung odyssey oled g8 32 4k 240hz 0.03ms",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "tracker",
+      "query": "norad santa tracker",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "uploader",
+      "query": "shore",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "comparator",
+      "query": "anre",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "comparator",
+      "query": "anre comparator energie electrica",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "comparator",
+      "query": "anre comparator preturi energie electrica",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "detector",
+      "query": "carbon monoxide detector for car",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "comparator",
+      "query": "comparator anre",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "comparator",
+      "query": "comparator preturi energie",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "comparator",
+      "query": "comparator preturi energie electrica",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "calculator",
+      "query": "final grade calculator",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "builder",
+      "query": "grok builder",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "sender",
+      "query": "hvem sender håndball em 2026",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "comparator",
+      "query": "mechanical comparator",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "optimizer",
+      "query": "octane optimizer download",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "online",
+      "query": "online casino casinoarchie.blog 🇳🇿",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "comparator",
+      "query": "what is comparator",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "tracker",
+      "query": "zzz pull tracker",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "evaluator",
+      "query": "charity evaluator",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "simulator",
+      "query": "engine sound simulator",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "constructor",
+      "query": "f1 constructor championship",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "evaluator",
+      "query": "fairy agent evaluator",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "dashboard",
+      "query": "ocps dashboard",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "checker",
+      "query": "premium bonds prize checker check if you have won ns&i",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "sender",
+      "query": "raul sender",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "calculator",
+      "query": "final exam calculator",
+      "rise_value": 190.0,
+      "raw_value": 190
+    },
+    {
+      "seed": "tracker",
+      "query": "tft tracker",
+      "rise_value": 190.0,
+      "raw_value": 190
+    },
+    {
+      "seed": "constructor",
+      "query": "dia del constructor",
+      "rise_value": 180.0,
+      "raw_value": 180
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpreter 2026",
+      "rise_value": 180.0,
+      "raw_value": 180
+    },
+    {
+      "seed": "dashboard",
+      "query": "blooket join",
+      "rise_value": 170.0,
+      "raw_value": 170
+    },
+    {
+      "seed": "tracker",
+      "query": "santa",
+      "rise_value": 170.0,
+      "raw_value": 170
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpret",
+      "rise_value": 170.0,
+      "raw_value": 170
+    },
+    {
+      "seed": "planner",
+      "query": "tnpsc annual planner 2027",
+      "rise_value": 170.0,
+      "raw_value": 170
+    },
+    {
+      "seed": "constructor",
+      "query": "constructor f1",
+      "rise_value": 160.0,
+      "raw_value": 160
+    },
+    {
+      "seed": "constructor",
+      "query": "f1 constructor standings",
+      "rise_value": 160.0,
+      "raw_value": 160
+    },
+    {
+      "seed": "dashboard",
+      "query": "gimkit dashboard",
+      "rise_value": 160.0,
+      "raw_value": 160
+    },
+    {
+      "seed": "scraper",
+      "query": "hamilton precision scraper",
+      "rise_value": 160.0,
+      "raw_value": 160
+    },
+    {
+      "seed": "dashboard",
+      "query": "klein isd dashboard",
+      "rise_value": 160.0,
+      "raw_value": 160
+    },
+    {
+      "seed": "dashboard",
+      "query": "blooket dashboard",
+      "rise_value": 150.0,
+      "raw_value": 150
+    },
+    {
+      "seed": "calculator",
+      "query": "desmos scientific calculator",
+      "rise_value": 150.0,
+      "raw_value": 150
+    },
+    {
+      "seed": "constructor",
+      "query": "f1 constructor standing",
+      "rise_value": 150.0,
+      "raw_value": 150
+    },
+    {
+      "seed": "constructor",
+      "query": "f1 standings",
+      "rise_value": 150.0,
+      "raw_value": 150
+    },
+    {
+      "seed": "tracker",
+      "query": "santa tracker game",
+      "rise_value": 150.0,
+      "raw_value": 150
+    },
+    {
+      "seed": "constructor",
+      "query": "constructor championship",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "constructor",
+      "query": "f1",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "scheduler",
+      "query": "flex scheduler",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "interpreter",
+      "query": "interpreter ne demek",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "dashboard",
+      "query": "klein dashboard",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "notifier",
+      "query": "notifier tech support",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "receiver",
+      "query": "receiver crossword clue",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "analyzer",
+      "query": "techgarena.com",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "builder",
+      "query": "arnold schwarzenegger body builder",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "scraper",
+      "query": "bloon scraper",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "calculator",
+      "query": "desmos",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "calculator",
+      "query": "desmos calculator",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "dashboard",
+      "query": "freckle student dashboard",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "calculator",
+      "query": "grade calculator",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "checker",
+      "query": "ncc checker",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "format",
+      "query": "24 team playoff format",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "constructor",
+      "query": "f1 constructor champions",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "constructor",
+      "query": "internet of things examples",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "interpreter",
+      "query": "interpreter of maladies pdf",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "builder",
+      "query": "pokemon champions team builder",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "navigator",
+      "query": "prince henry the navigator",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "calculator",
+      "query": "desmos graphing calculator",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "constructor",
+      "query": "island constructor",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "scheduler",
+      "query": "rti scheduler login",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "monitor",
+      "query": "shy safari noise monitor",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "designer",
+      "query": "the designer 2026",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "format",
+      "query": "what is mla format for an essay",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "uploader",
+      "query": "aura web uploader",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "evaluator",
+      "query": "blackrock tax evaluator",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "navigator",
+      "query": "henry the navigator",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "interpreter",
+      "query": "interpret",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "assistant",
+      "query": "junior assistant / commercial assistant-ii admit card",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "navigator",
+      "query": "kuder navigator",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "navigator",
+      "query": "lincoln navigator 2027",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "notifier",
+      "query": "notifier definition",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "scheduler",
+      "query": "rti",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "designer",
+      "query": "the designer movie",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpreter foundation",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "calculator",
+      "query": "ti 84 calculator",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "scheduler",
+      "query": "anesthesia scheduler",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "analyzer",
+      "query": "backlink analyzer",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "optimizer",
+      "query": "droid optimizer",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "optimizer",
+      "query": "fati optimizer",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "calculator",
+      "query": "graphing calculator",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "interpreter",
+      "query": "interpreter of maladies summary",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "format",
+      "query": "mla format generator",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "format",
+      "query": "mla format header",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "scheduler",
+      "query": "rti scheduler",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "evaluator",
+      "query": "used car evaluator",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "editor",
+      "query": "vikas editor",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "format",
+      "query": "what is mla format",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "designer",
+      "query": "bricklink designer program",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "uploader",
+      "query": "carelink uploader",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "navigator",
+      "query": "docket navigator",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "uploader",
+      "query": "document uploader utsa",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "calculator",
+      "query": "gpa calculator",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "scheduler",
+      "query": "hac",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "sender",
+      "query": "if you forward an email does the original sender know",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "optimizer",
+      "query": "kingshot gear optimizer",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "format",
+      "query": "mla citation",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "format",
+      "query": "mla citation format",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "format",
+      "query": "mla citation generator",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "format",
+      "query": "mla format",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "format",
+      "query": "mla format citation",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "format",
+      "query": "mla format citation generator",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "format",
+      "query": "mla format essay",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "format",
+      "query": "mla format example",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "notifier",
+      "query": "notifier définition",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "scheduler",
+      "query": "surgical scheduler jobs",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpreter of maladies",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "sender",
+      "query": "tv heute 20.15 alle sender",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "monitor",
+      "query": "drought monitor",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "assistant",
+      "query": "home assistant 2026.12",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "evaluator",
+      "query": "integral evaluator",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "dashboard",
+      "query": "ipo dashboard",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "converter",
+      "query": "jpeg to pdf converter i love pdf",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "evaluator",
+      "query": "jsonpath evaluator",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "sample",
+      "query": "milano sample sale",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "format",
+      "query": "mla",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "format",
+      "query": "mla format heading",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "optimizer",
+      "query": "octane optimizer",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "simulator",
+      "query": "orang susah simulator",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "processor",
+      "query": "payment processor",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "builder",
+      "query": "pool builder",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "pattern",
+      "query": "rbi grade b exam pattern",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "simulator",
+      "query": "sheru bhai life simulator",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpreter film",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "manager",
+      "query": "tiptoi manager",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "dashboard",
+      "query": "uq dashboard",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "designer",
+      "query": "walmart near me",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "sender",
+      "query": "when you forward an email does the sender know",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "downloader",
+      "query": "youtube video downloader to mp4 player",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "builder",
+      "query": "adu builder",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "explorer",
+      "query": "bitcoin explorer",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "maker",
+      "query": "cabinet maker near me",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "monitor",
+      "query": "cane toad gta 6",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "navigator",
+      "query": "charity navigator",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "uploader",
+      "query": "clip uploader",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "manager",
+      "query": "contact manager herroyalguardian",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "monitor",
+      "query": "daily monitor",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "pattern",
+      "query": "design pattern",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "extractor",
+      "query": "extractor philips avent",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "builder",
+      "query": "fence builder",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "extractor",
+      "query": "fitgirl link extractor",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "calculator",
+      "query": "fraction calculator",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "template",
+      "query": "gingerbread man template",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "simulator",
+      "query": "google earth flight simulator",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "assistant",
+      "query": "high court assistant",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "interpreter",
+      "query": "interpreter of maladies",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "template",
+      "query": "newspaper template",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "monitor",
+      "query": "nile monitor gta 6",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "monitor",
+      "query": "nutria gta 6",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "dashboard",
+      "query": "nysc portal login dashboard",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "optimizer",
+      "query": "platinum optimizer",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "scheduler",
+      "query": "production scheduler",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "compiler",
+      "query": "programiz html online compiler",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "explorer",
+      "query": "residency explorer",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "compiler",
+      "query": "rust compiler",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "navigator",
+      "query": "salem state navigator",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "optimizer",
+      "query": "search engine optimizer software",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "simulator",
+      "query": "sheru bhai life simulator game",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "pattern",
+      "query": "snowflake cutting pattern",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "analyzer",
+      "query": "spotify playlist analyzer",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "monitor",
+      "query": "us drought monitor",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "editor",
+      "query": "vikash editor",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "uploader",
+      "query": "wwe2k26 image uploader",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "uploader",
+      "query": "zero uploader",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "assistant",
+      "query": "anesthesiologist",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "assistant",
+      "query": "anesthesiologist assistant",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "interpreter",
+      "query": "asl interpreter salary",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "template",
+      "query": "avery labels template",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "explorer",
+      "query": "btc explorer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "dashboard",
+      "query": "canvas dashboard",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "maker",
+      "query": "citation maker",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "navigator",
+      "query": "college navigator",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "simulator",
+      "query": "construction simulator 3",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "navigator",
+      "query": "employee navigator login",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "optimizer",
+      "query": "ewww image optimizer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "planner",
+      "query": "financial planner near me",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "explorer",
+      "query": "ford explorer elektro",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "processor",
+      "query": "gestalt language processor",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "template",
+      "query": "gingerbread house template",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "template",
+      "query": "gingerbread template",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "receiver",
+      "query": "gnss receiver",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "processor",
+      "query": "google word processor",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scheduler",
+      "query": "gt scheduler",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "navigator",
+      "query": "housing navigator massachusetts",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "interpreter",
+      "query": "jhumpa lahiri interpreter of maladies",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "recorder",
+      "query": "loop recorder implant",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "planner",
+      "query": "lums pro planner",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "optimizer",
+      "query": "nba draftkings optimizer",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "manager",
+      "query": "newcastle manager",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "dashboard",
+      "query": "nysc dashboard login",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "dashboard",
+      "query": "nysc dashboard login 2026",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "dashboard",
+      "query": "nysc portal login dashboard login password",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "verifier",
+      "query": "philsys verifier",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "monitor",
+      "query": "process monitor",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "assistant",
+      "query": "radiology assistant jobs",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "online",
+      "query": "sabarimala online",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "sample",
+      "query": "sample size",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "sample",
+      "query": "sample standard deviation",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "builder",
+      "query": "schedule builder uc davis",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "navigator",
+      "query": "shark navigator swivel pro",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "template",
+      "query": "snowflake template",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "downloader",
+      "query": "suno ai downloader",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "scheduler",
+      "query": "tiger scheduler",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "verifier",
+      "query": "verifier mon inscription electorale",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "template",
+      "query": "vn template code",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "simulator",
+      "query": "waterpark simulator",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "analyzer",
+      "query": "weakness analyzer wow forever",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "interpreter",
+      "query": "what is an interpreter",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "planner",
+      "query": "bart trip planner",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "explorer",
+      "query": "career explorer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "navigator",
+      "query": "charity navigator ratings",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "interpreter",
+      "query": "court interpreter certification",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "navigator",
+      "query": "degree navigator rutgers",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "receiver",
+      "query": "dexcom g7 receiver",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "monitor",
+      "query": "holter monitor",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "analyzer",
+      "query": "keyword competition analyzer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "optimizer",
+      "query": "kingshot optimizer tool",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "monitor",
+      "query": "nile monitor",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "monitor",
+      "query": "nutria",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "analyzer",
+      "query": "playlist analyzer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "builder",
+      "query": "schedule builder",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "downloader",
+      "query": "suno downloader",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "analyzer",
+      "query": "texture analyzer",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "template",
+      "query": "tpt",
+      "rise_value": 40.0,
+      "raw_value": 40
+    }
+  ],
+  "discovery_count": 375,
+  "updated_at": "2026-12-08T03:45:54.308333+00:00",
+  "scanned_seed_count": 45,
+  "batch_count": 9,
+  "attempted_seed_count": 50,
+  "complete_20_seeds": true,
+  "complete_daily_target": false,
+  "completion_pct": 60.8,
+  "failed_seed_count": 5
+}
