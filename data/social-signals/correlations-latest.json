@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-08T08:11:18.218735+00:00",
-  "social_generated_at": "2026-12-08T08:11:18.218735+00:00",
+  "generated_at": "2026-12-08T22:22:33.871113+00:00",
+  "social_generated_at": "2026-12-08T22:22:33.871113+00:00",
   "trends_coverage": {
-    "archive_date": "2026-12-08",
-    "scanned_seed_count": 45,
+    "archive_date": "2026-12-09",
+    "scanned_seed_count": 20,
     "target_seed_count": 74,
     "complete_daily_target": false,
-    "rising_total": 375,
-    "eligible_exact_queries": 346
+    "rising_total": 165,
+    "eligible_exact_queries": 160
   },
-  "social_unique_in_run": 56,
+  "social_unique_in_run": 55,
   "review_window": {
     "trend_days_evaluated": [
+      {
+        "archive_date": "2026-12-09",
+        "scanned_seed_count": 20,
+        "target_seed_count": 74,
+        "complete_daily_target": false,
+        "rising_total": 165,
+        "eligible_exact_queries": 160
+      },
       {
         "archive_date": "2026-12-08",
         "scanned_seed_count": 45,
@@ -27,25 +35,17 @@
         "complete_daily_target": false,
         "rising_total": 24,
         "eligible_exact_queries": 13
-      },
-      {
-        "archive_date": "2026-12-06",
-        "scanned_seed_count": 74,
-        "target_seed_count": 74,
-        "complete_daily_target": true,
-        "rising_total": 569,
-        "eligible_exact_queries": 525
       }
     ],
-    "exact_queries_in_window": 674,
-    "social_current_run": 56,
-    "social_prior_sightings_72h": 206,
-    "social_reviewable_72h": 262,
+    "exact_queries_in_window": 387,
+    "social_current_run": 55,
+    "social_prior_sightings_72h": 195,
+    "social_reviewable_72h": 250,
     "window_hours": 72,
     "not_new_discoveries_warning": "Window includes older links recently re-seen. Original published_at is not overwritten by last_seen; do not report the entire window as fresh posts."
   },
-  "cross_matches": 1,
-  "public_question_hypotheses": 5,
+  "cross_matches": 0,
+  "public_question_hypotheses": 3,
   "query_hypotheses": [
     {
       "proposed_query": "use every bot 1",
@@ -66,32 +66,6 @@
       "original_platform": "bluesky",
       "original_post_text": "I really need to figure out a good tool for highly recessed lens elements, eg on the QL17 Giii. I know, I should probably make the specific spanner out of the tube, but I'd like something a little more customizable than that.",
       "published_at": "2026-12-05T23:51:49.278000+00:00",
-      "demand_status": "unverified_question_hint",
-      "search_volume": null,
-      "keyword_difficulty": null,
-      "actual_user_paid": false,
-      "ready_to_build": false,
-      "necessary_verification": "Check authentic user intent, independent demand, Trends and current SERP; verify $0 ongoing cost."
-    },
-    {
-      "proposed_query": "jpg png webp and heic with fast high quality output and",
-      "original_post_url": "https://mastodon.social/@digitoly/117732410525364575",
-      "original_platform": "mastodon",
-      "original_post_text": "Convert, compress, resize, and enhance images. 🖼️⚡ Support for JPG, PNG, WEBP, and HEIC with fast, high-quality output and total privacy—your images stay right on your device with Digitoly Image Converter. htps://www.digitoly.com/image-converter # ImageConverter # WebTools # Productivity # Digitoly",
-      "published_at": "2026-12-05T07:00:18.027000+00:00",
-      "demand_status": "unverified_question_hint",
-      "search_volume": null,
-      "keyword_difficulty": null,
-      "actual_user_paid": false,
-      "ready_to_build": false,
-      "necessary_verification": "Check authentic user intent, independent demand, Trends and current SERP; verify $0 ongoing cost."
-    },
-    {
-      "proposed_query": "jpg png webp and heic with high quality output and total",
-      "original_post_url": "https://mastodon.social/@digitoly/117726748151064207",
-      "original_platform": "mastodon",
-      "original_post_text": "Convert, compress, resize, and enhance images in one powerful tool. 🖼️⚡ Support for JPG, PNG, WEBP, and HEIC with high-quality output and total privacy—your images stay right on your device with Digitoly Image Converter. https://www. digitoly.com/image-converter # ImageConverter # WebTools # Productivity # Digitoly",
-      "published_at": "2026-12-04T07:00:17.053000+00:00",
       "demand_status": "unverified_question_hint",
       "search_volume": null,
       "keyword_difficulty": null,
@@ -140,32 +114,6 @@
       "next_check": "Identify product, exact complaint, free alternatives, actual keyword demand and original post context."
     }
   ],
-  "candidates": [
-    {
-      "query": "new york times",
-      "relative_rising_value": 70.0,
-      "seed": "evaluator",
-      "sources": {
-        "hackernews_ask": 1
-      },
-      "links": [
-        {
-          "platform": "hackernews_ask",
-          "url": "https://news.ycombinator.com/item?id=50736332",
-          "title": "The New York Times is shutting down their API",
-          "published_at": "2026-12-02T21:16:21+00:00",
-          "evidence_type": "direct_public_post",
-          "potential_first_person_question": false,
-          "verified_customer_demand": false,
-          "original_comments_verified": false
-        }
-      ],
-      "independent_platforms": 1,
-      "distinct_urls": 1,
-      "original_post_question_hints": 0,
-      "ready_to_build": false,
-      "requires": "Human verification of an explicit user need, complete-query SEO history and current SERP; no API cost."
-    }
-  ],
+  "candidates": [],
   "caveat": "Exact multiword overlap is only a research lead, not verified demand, traffic, money, recent trend trajectory, or easy SERP. No automatic recommendation or modification of pending keywords."
 }
