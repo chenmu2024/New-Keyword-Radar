@@ -1,0 +1,638 @@
+{
+  "local_date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "target_seed_count": 74,
+  "batches": [
+    {
+      "batch_id": "2026-12-09T20:40:25.243683+00:00-16-17-18-19-20",
+      "start_index": 16,
+      "seed_indices": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "generated_at": "2026-12-09T20:40:25.243683+00:00",
+      "local_generated_at": "2026-12-10T04:40:25.243683+08:00",
+      "seed_batch": [
+        "interpreter",
+        "uploader",
+        "calculator",
+        "sample",
+        "template"
+      ],
+      "discovery_count": 48,
+      "status": "ok"
+    },
+    {
+      "batch_id": "2026-12-09T20:42:06.461036+00:00-21-22-23-24-25",
+      "start_index": 21,
+      "seed_indices": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "generated_at": "2026-12-09T20:42:06.461036+00:00",
+      "local_generated_at": "2026-12-10T04:42:06.461036+08:00",
+      "seed_batch": [
+        "format",
+        "builder",
+        "scheme",
+        "pattern",
+        "checker"
+      ],
+      "discovery_count": 42,
+      "status": "ok"
+    }
+  ],
+  "errors": [
+    {
+      "generated_at": "2026-12-09T20:44:41.640988+00:00",
+      "local_generated_at": "2026-12-10T04:44:41.640988+08:00",
+      "start_index": 26,
+      "seed_indices": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "seed_batch": [
+        "detector",
+        "scraper",
+        "manager",
+        "explorer",
+        "dashboard"
+      ],
+      "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+    }
+  ],
+  "scanned_seeds": [
+    "interpreter",
+    "uploader",
+    "calculator",
+    "sample",
+    "template",
+    "format",
+    "builder",
+    "scheme",
+    "pattern",
+    "checker"
+  ],
+  "discoveries": [
+    {
+      "seed": "uploader",
+      "query": "shore",
+      "rise_value": 93150.0,
+      "raw_value": 93150
+    },
+    {
+      "seed": "scheme",
+      "query": "afl managed investment scheme collapse",
+      "rise_value": 69400.0,
+      "raw_value": 69400
+    },
+    {
+      "seed": "scheme",
+      "query": "support at home scheme overcharging",
+      "rise_value": 39350.0,
+      "raw_value": 39350
+    },
+    {
+      "seed": "scheme",
+      "query": "epfo amnesty scheme 2026 eligibility",
+      "rise_value": 21800.0,
+      "raw_value": 21800
+    },
+    {
+      "seed": "scheme",
+      "query": "woolworths everyday rewards scheme paused",
+      "rise_value": 20600.0,
+      "raw_value": 20600
+    },
+    {
+      "seed": "uploader",
+      "query": "warcraftlogs uploader",
+      "rise_value": 17450.0,
+      "raw_value": 17450
+    },
+    {
+      "seed": "scheme",
+      "query": "chancellor miners pension scheme update",
+      "rise_value": 14100.0,
+      "raw_value": 14100
+    },
+    {
+      "seed": "scheme",
+      "query": "bharosa scheme verification list",
+      "rise_value": 10800.0,
+      "raw_value": 10800
+    },
+    {
+      "seed": "scheme",
+      "query": "fnpf pension scheme hardship assistance",
+      "rise_value": 7400.0,
+      "raw_value": 7400
+    },
+    {
+      "seed": "calculator",
+      "query": "cracku score calculator",
+      "rise_value": 4350.0,
+      "raw_value": 4350
+    },
+    {
+      "seed": "scheme",
+      "query": "vorsa scheme list",
+      "rise_value": 3550.0,
+      "raw_value": 3550
+    },
+    {
+      "seed": "scheme",
+      "query": "dr rabbani hse payment scheme conviction",
+      "rise_value": 3150.0,
+      "raw_value": 3150
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpret 2026",
+      "rise_value": 3000.0,
+      "raw_value": 3000
+    },
+    {
+      "seed": "scheme",
+      "query": "bharosa scheme list",
+      "rise_value": 2850.0,
+      "raw_value": 2850
+    },
+    {
+      "seed": "sample",
+      "query": "msg don toliver sample",
+      "rise_value": 1800.0,
+      "raw_value": 1800
+    },
+    {
+      "seed": "sample",
+      "query": "donchella sample",
+      "rise_value": 1750.0,
+      "raw_value": 1750
+    },
+    {
+      "seed": "uploader",
+      "query": "shore uploader",
+      "rise_value": 1450.0,
+      "raw_value": 1450
+    },
+    {
+      "seed": "calculator",
+      "query": "cat score calculator",
+      "rise_value": 1350.0,
+      "raw_value": 1350
+    },
+    {
+      "seed": "format",
+      "query": "premier league darts 2027 format",
+      "rise_value": 1250.0,
+      "raw_value": 1250
+    },
+    {
+      "seed": "scheme",
+      "query": "e bike scheme balloting result 2026",
+      "rise_value": 800.0,
+      "raw_value": 800
+    },
+    {
+      "seed": "scheme",
+      "query": "vorsa scheme status check",
+      "rise_value": 650.0,
+      "raw_value": 650
+    },
+    {
+      "seed": "checker",
+      "query": "ncc device checker",
+      "rise_value": 600.0,
+      "raw_value": 600
+    },
+    {
+      "seed": "builder",
+      "query": "m.a.s.s. builder",
+      "rise_value": 550.0,
+      "raw_value": 550
+    },
+    {
+      "seed": "template",
+      "query": "spotify wrapped template canva",
+      "rise_value": 500.0,
+      "raw_value": 500
+    },
+    {
+      "seed": "scheme",
+      "query": "2025 ol buddhism paper marking scheme",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "scheme",
+      "query": "e bike scheme",
+      "rise_value": 450.0,
+      "raw_value": 450
+    },
+    {
+      "seed": "scheme",
+      "query": "cm punjab e bike scheme",
+      "rise_value": 400.0,
+      "raw_value": 400
+    },
+    {
+      "seed": "builder",
+      "query": "hire a builder construction tycoon codes",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "template",
+      "query": "spotify wrapped template",
+      "rise_value": 350.0,
+      "raw_value": 350
+    },
+    {
+      "seed": "template",
+      "query": "spotify wrapped 2026 template",
+      "rise_value": 300.0,
+      "raw_value": 300
+    },
+    {
+      "seed": "sample",
+      "query": "khaite sample sale",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpreter 2026",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "calculator",
+      "query": "final grade calculator",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "interpreter",
+      "query": "interpreter of maladies by jhumpa lahiri",
+      "rise_value": 190.0,
+      "raw_value": 190
+    },
+    {
+      "seed": "checker",
+      "query": "ncc checker",
+      "rise_value": 190.0,
+      "raw_value": 190
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpret",
+      "rise_value": 180.0,
+      "raw_value": 180
+    },
+    {
+      "seed": "builder",
+      "query": "grok builder",
+      "rise_value": 170.0,
+      "raw_value": 170
+    },
+    {
+      "seed": "interpreter",
+      "query": "our interpreter chinese drama",
+      "rise_value": 160.0,
+      "raw_value": 160
+    },
+    {
+      "seed": "calculator",
+      "query": "final exam calculator",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "builder",
+      "query": "arnold schwarzenegger body builder",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "builder",
+      "query": "deck builder near me",
+      "rise_value": 130.0,
+      "raw_value": 130
+    },
+    {
+      "seed": "builder",
+      "query": "adu builder",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpreter film",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "format",
+      "query": "24 team playoff format",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "calculator",
+      "query": "grade calculator",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "interpreter",
+      "query": "interpret",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "interpreter",
+      "query": "jhumpa lahiri interpreter of maladies",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "calculator",
+      "query": "poshan calculator",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "interpreter",
+      "query": "interpreter of maladies pdf",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "uploader",
+      "query": "video uploader for discord",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "calculator",
+      "query": "college gpa calculator",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "builder",
+      "query": "fence builder",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "sample",
+      "query": "milano sample sale",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "builder",
+      "query": "pool builder near me",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpreter of maladies",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "calculator",
+      "query": "atar calculator",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "pattern",
+      "query": "data pattern share",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "calculator",
+      "query": "desmos",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "calculator",
+      "query": "desmos calculator",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "calculator",
+      "query": "desmos scientific calculator",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "calculator",
+      "query": "gpa calculator",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "pattern",
+      "query": "pattern design",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "pattern",
+      "query": "rbi grade a exam pattern",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "interpreter",
+      "query": "the interpreter of silence",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "calculator",
+      "query": "ti 84 calculator",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "template",
+      "query": "vn template code",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "uploader",
+      "query": "wed uploader",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "uploader",
+      "query": "asset creation failed. uploader is not id verified.",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "interpreter",
+      "query": "interpreter of maladies",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "template",
+      "query": "newspaper template",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "format",
+      "query": "what is mla format for an essay",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "interpreter",
+      "query": "catherine tate interpreter",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "calculator",
+      "query": "desmos graphing calculator",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "uploader",
+      "query": "gif uploader",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "calculator",
+      "query": "graphing calculator",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "sample",
+      "query": "miami sample sale",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "format",
+      "query": "mla",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "format",
+      "query": "mla citation format",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "format",
+      "query": "mla format",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "format",
+      "query": "mla format example",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "format",
+      "query": "mla format header",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "checker",
+      "query": "turn it in ai checker",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "interpreter",
+      "query": "what is an interpreter",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "format",
+      "query": "what is mla format",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "format",
+      "query": "works cited mla format",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "builder",
+      "query": "builder trend",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "uploader",
+      "query": "clip uploader",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "uploader",
+      "query": "document uploader utsa",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "format",
+      "query": "mla format essay",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "builder",
+      "query": "pokemon champions team builder",
+      "rise_value": 40.0,
+      "raw_value": 40
+    }
+  ],
+  "discovery_count": 90,
+  "updated_at": "2026-12-09T20:44:41.640988+00:00",
+  "scanned_seed_count": 10,
+  "batch_count": 2,
+  "attempted_seed_count": 15,
+  "complete_20_seeds": false,
+  "complete_daily_target": false,
+  "completion_pct": 13.5,
+  "failed_seed_count": 5
+}
