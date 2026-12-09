@@ -1,6 +1,6 @@
-# V4 Social signal discovery — 2026-12-08T22:22:33.871113+00:00
+# V4 Social signal discovery — 2026-12-09T07:40:07.473087+00:00
 
-- Unique links this run: 55, newly seen: 16, history: 2500
+- Unique links this run: 60, newly seen: 39, history: 2500
 - IMPORTANT: Candidate links are leads only; neither user demand, SEO volume nor payment is verified.
 
 ## Source health
@@ -12,51 +12,51 @@
 - producthunt: ok (6)
 - huggingface: ok (6)
 - bluesky: ok (6) — Direct public post text, not verified customer payment or SEO demand.
-- mastodon: ok (1) — Direct public post text, not verified customer payment or SEO demand.
+- mastodon: ok (4) — Direct public post text, not verified customer payment or SEO demand.
 - hackernews_ask: ok (6) — Official Ask HN public posts; question text is not verified paid demand.
 - youtube_channel: not_configured (0)
-- existing_free_intelligence_bridge: ok (30)
+- existing_free_intelligence_bridge: ok (32)
 - targeted_github_issues: empty (0)
 
 ## Links (not validated project opportunities)
 
-- [Evals by Agnost AI](https://www.producthunt.com/products/agnost-ai) — producthunt — direct_public_feed
-- [Concourse](https://www.producthunt.com/products/concourse-2) — producthunt — direct_public_feed
-- [Trigger.dev: Agent observability](https://www.producthunt.com/products/trigger-dev) — producthunt — direct_public_feed
-- [Fish Audio Transcribe Stream 2](https://www.producthunt.com/products/fish-speech) — producthunt — direct_public_feed
-- [Aux Browser](https://www.producthunt.com/products/aux-browser) — producthunt — direct_public_feed
-- [Supermux Applets](https://www.producthunt.com/products/supermux-the-mobile-first-ade) — producthunt — direct_public_feed
-- [trackio-tests/bump_in_place_778_0.21.0](https://huggingface.co/spaces/trackio-tests/bump_in_place_778_0.21.0) — huggingface — direct_public_api
-- [Try5eeeerrr/LIKEaRIVER](https://huggingface.co/spaces/Try5eeeerrr/LIKEaRIVER) — huggingface — direct_public_api
-- [trackio-tests/test_781](https://huggingface.co/spaces/trackio-tests/test_781) — huggingface — direct_public_api
-- [trackio-tests/test_782](https://huggingface.co/spaces/trackio-tests/test_782) — huggingface — direct_public_api
-- [trackio-tests/test_780](https://huggingface.co/spaces/trackio-tests/test_780) — huggingface — direct_public_api
-- [trackio-tests/test_778](https://huggingface.co/spaces/trackio-tests/test_778) — huggingface — direct_public_api
-- [Cada vez que me sale este anuncio en Instagram me imagino el diálogo tipo... _ necesito que me desatasque esta tubería ¿ha traído una buena herramienta? _ traigo la mejor herramie](https://bsky.app/profile/japa6691.bsky.social/post/3n43mnjxfhk2b) — bluesky — direct_public_post
-- [Para eso necesito ver el código porque es la herramienta. Si no veo el código, no sé si lo está haciendo bien o si lo puede hacer mejor. Las reglas se las salta. Prefiere repetir](https://bsky.app/profile/xurxodev.com/post/3n3afedi6ic26) — bluesky — direct_public_post
-- [Yo he escrito un PFC, un TFM, una tesis y una docena de artículos científicos. Diría que como herramienta es válida. Mejorable como cualquiera, pero cumplió su propósito. No necesi](https://bsky.app/profile/felixstdp.bsky.social/post/3n2m73jw4ac2m) — bluesky — direct_public_post
-- [Antes de recomendarte una solución, necesito saber esto. Muchos negocios compran la herramienta antes de entender el problema. 3 preguntas clave: tiempo, clientes, tareas a mano.](https://bsky.app/profile/byledifj.bsky.social/post/3mzx5g3lf5u25) — bluesky — direct_public_post
-- [Con dinero de la empresa. Vamos, que no le pido herramienta al jefe, compro lo que necesito y le paso la factura.](https://bsky.app/profile/infilanak.satan.social/post/3mzizkmmrz22e) — bluesky — direct_public_post
-- [Si os dijera que estoy pensando compartir la herramienta que he creado autores ¿Qué os parecería? Estoy pensando en dejársela probar a algunas personas para comprobar que lo que a](https://bsky.app/profile/piramidedeespejo.bsky.social/post/3mzboeus6ik2a) — bluesky — direct_public_post
-- [Of sentences that stir my bile. Of phrases I detest. There's one beyond all others vile, "He did it for the best." -- James Kenneth Stephen Like typing games? Try playing this quot](https://mastodon.social/@lzon/117752611626734462) — mastodon — direct_public_post
+- [Callhome by Casco](https://www.producthunt.com/products/callhome-by-casco) — producthunt — direct_public_feed
+- [ProhostAI](https://www.producthunt.com/products/prohostai) — producthunt — direct_public_feed
+- [Reflex Workflows](https://www.producthunt.com/products/reflex-5) — producthunt — direct_public_feed
+- [Loopback Inbox](https://www.producthunt.com/products/loopback-inbox) — producthunt — direct_public_feed
+- [Makelead](https://www.producthunt.com/products/makelead) — producthunt — direct_public_feed
+- [Weave Code Max](https://www.producthunt.com/products/weave) — producthunt — direct_public_feed
+- [anusonnimnvl/lab02](https://huggingface.co/spaces/anusonnimnvl/lab02) — huggingface — direct_public_api
+- [ravi-kyunhotahai-0612/zaika](https://huggingface.co/spaces/ravi-kyunhotahai-0612/zaika) — huggingface — direct_public_api
+- [ravi-kyunhotahai-0612/passgen](https://huggingface.co/spaces/ravi-kyunhotahai-0612/passgen) — huggingface — direct_public_api
+- [boonpin1975/nyaman](https://huggingface.co/spaces/boonpin1975/nyaman) — huggingface — direct_public_api
+- [ravi-kyunhotahai-0612/techbazar-clone](https://huggingface.co/spaces/ravi-kyunhotahai-0612/techbazar-clone) — huggingface — direct_public_api
+- [arvons/drama-3](https://huggingface.co/spaces/arvons/drama-3) — huggingface — direct_public_api
+- [I guess the problem I'm having with this particular post is that they aren't wanting to stop with saline. They want something to make them "sleepy." But I do see your point. I wou](https://bsky.app/profile/luthien71.bsky.social/post/3n47tfmdl6c2h) — bluesky — direct_public_post — intent keyword found
+- [90% of my day is spent wondering how i can make a decision for me about what to do if ur mad at me if i told u this before i cant differentiate dream from reality](https://bsky.app/profile/muhrobot.bsky.social/post/3n47spaarlv2h) — bluesky — direct_public_post
+- [When it comes to making changes in our lives, how do we know what's right? 🔀](https://bsky.app/profile/reminders.gilespcroft.com.ap.brid.gy/post/3n47s3fom5fz2) — bluesky — direct_public_post
+- [I don’t have kids but if you do, does this mean you would have to switch to, say, tablet form? What about kids that are not your own? Honestly, there is nowhere near enough informa](https://bsky.app/profile/treasa.bsky.social/post/3n47rcf3nak2d) — bluesky — direct_public_post
+- [I don't know how to make the computer do that for me :(](https://bsky.app/profile/lilithalive.bsky.social/post/3n47rba3nkcah) — bluesky — direct_public_post — intent keyword found
+- [In my opinion, if it takes 3 OHSs in a week, some Drs shouldn’t be cardiac specialists… Nothing like hearing before the 3rd… ‘he’s coming too, let’s go and do what we should have](https://bsky.app/profile/robert3welchjr.bsky.social/post/3n47qsapfu22s) — bluesky — direct_public_post
+- [20 % auf alles im Simulated Flow-Shop — nur noch bis Sonntag, 13.12. Dev-Humor und Neon-Motive auf Shirts, Hoodies und Tassen. Der Rabatt zieht im Warenkorb automatisch, kein Code](https://mastodon.social/@silvanteufel/117754999983338514) — mastodon — direct_public_post
+- [Gameplay Video from my Rpg Mage Dream showing me defeating a Snake! # gamedev # games # gaming](https://mastodon.social/@coa100/117754833217046609) — mastodon — direct_public_post
+- [Bob got some new moves. Week 17: perks, combos, British people, dialogue and replay improvements # gamedev # godot # devlog # roguelike # solodev # indiedev # ai # beatemup # wedne](https://mastodon.social/@dropout_dev/117754807129467976) — mastodon — direct_public_post
+- [Would anyone be interested in Beta Testing my game? Not serious testing, I just want to get a few people to play it to make sure its running ok for other people. If interested let](https://mastodon.social/@Spiritech/117754642991526453) — mastodon — direct_public_post
 - [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749) — hackernews_ask — direct_public_post — intent keyword found
-- [Ask HN: How do I make less mistakes?](https://news.ycombinator.com/item?id=50808369) — hackernews_ask — direct_public_post — intent keyword found
 - [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — hackernews_ask — direct_public_post
 - [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) — hackernews_ask — direct_public_post
+- [Ask HN: How do I make less mistakes?](https://news.ycombinator.com/item?id=50808369) — hackernews_ask — direct_public_post — intent keyword found
 - [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) — hackernews_ask — direct_public_post
 - [Ask HN: What is your personal infosec setup?](https://news.ycombinator.com/item?id=50807868) — hackernews_ask — direct_public_post
-- [Process notes](https://github.com/twin-digital/opus/issues/521) — github_issue — direct_public_issue_api
-- [Demo 20 November: plan and checklist](https://github.com/shri-ai-org/SHRI_HEALTH/issues/85) — github_issue — direct_public_issue_api
-- [Studio thread: December 2026](https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775) — github_issue — direct_public_issue_api
-- [[AI Work ACTIVE: three-installer consistency and safety audit](https://github.com/xdr-labs/OpenXDR-KVM-Installer/issues/20) — github_issue — direct_public_issue_api
-- [Ask HN: Where OpenAI's planned Git repository went?](https://news.ycombinator.com/item?id=50800485) — hackernews_ask — indexed_public_post_excerpt
-- [Ask HN: Building KasirCepat, an offline-first POS for Indonesia](https://news.ycombinator.com/item?id=49692067) — hackernews_ask — indexed_public_post_excerpt
-- [A 30 Year OG Application Developer Available](https://news.ycombinator.com/item?id=48668766) — hackernews_ask — indexed_public_post_excerpt
-- [Ask HN: Will we ever do something about patent trolls?](https://news.ycombinator.com/item?id=47718079) — hackernews_ask — indexed_public_post_excerpt
-- [Release controller: v11 taxpayer account / SQL / Office 1:1 parity and production gates](https://github.com/shihab-tech04/nbr-taxpay/issues/230) — github_issue — direct_public_issue_api
-- [AUD-006 | High — Independent HR & Administration architecture, R&D and release acceptance](https://github.com/ebrahimzadehah-svg/parmis-platform/issues/6) — github_issue — direct_public_issue_api
-- [Fleet Sync: questions, blockers, decisions](https://github.com/avuny/books/issues/479) — github_issue — direct_public_issue_api — intent keyword found
-- [P0: verify full automatic White List transformation and governed publication loop](https://github.com/colazeta/italian-anti-mafia-whitelist/issues/225) — github_issue — direct_public_issue_api
+- [XDRIVE: when the client disappears mid-download, the server uploads the rest of the response and keeps the session for minutes](https://github.com/XTLS/Xray-core/issues/7208) — github_issue — direct_public_issue_api — intent keyword found
+- [Plan](https://github.com/inferal-oss/semblance/issues/8) — github_issue — direct_public_issue_api
+- [Genesis OTA execution checkpoint](https://github.com/faust-0612/BUKLOD-Rork/issues/1305) — github_issue — direct_public_issue_api
+- [Revenue reset: prioritize verified cashflow over infrastructure](https://github.com/me-fake-you/clearsheet-offers/issues/3) — github_issue — direct_public_issue_api
 - [Ask HN: What's still broken in SoC 2 readiness and audit prep?](https://news.ycombinator.com/item?id=46396889) — hackernews_ask — indexed_public_post_excerpt
 - [AI Agents Are Quietly Taking over Project Management](https://news.ycombinator.com/item?id=45618229) — hackernews_ask — indexed_public_post_excerpt
 - [The problem of scheduling life like a spreadsheet](https://news.ycombinator.com/item?id=45006853) — hackernews_ask — indexed_public_post_excerpt
+- [My Friend Raised Her Seed Round in 17 Days](https://news.ycombinator.com/item?id=44112008) — hackernews_ask — indexed_public_post_excerpt — intent keyword found
+- [P0/P1: Independent document review — isolated engineering track](https://github.com/jbmeadows26/Model-Gateway/issues/82) — github_issue — direct_public_issue_api
+- [Internal Multi-Model Engineering — independent development track](https://github.com/jbmeadows26/Model-Gateway/issues/79) — github_issue — direct_public_issue_api
+- [WOS-01 — Authorized source bootstrap and neutral product foundation](https://github.com/APReddy-AutoBotz/WorkOS/issues/3) — github_issue — direct_public_issue_api — intent keyword found
+- [Add reproducible goal-alignment and delivery-state projections](https://github.com/ktogias/gnostoa/issues/14) — github_issue — direct_public_issue_api
