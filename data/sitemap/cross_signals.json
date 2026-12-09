@@ -7,6 +7,78 @@
   "groups": {
     "games": [
       {
+        "query": "panic roll",
+        "independent_websites": 3,
+        "date_span_days": 2,
+        "priority": "high",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "onlinegames-en",
+            "website": "onlinegames.io",
+            "url": "https://www.onlinegames.io/panic-roll/",
+            "first_seen": "2026-12-07",
+            "observed_query": "panic roll",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/panic-roll",
+            "first_seen": "2026-12-09",
+            "observed_query": "panic roll",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/panic_roll",
+            "first_seen": "2026-12-09",
+            "observed_query": "panic roll",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "asmr christmas makeover",
+        "independent_websites": 3,
+        "date_span_days": 4,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/asmr_christmas_makeover",
+            "first_seen": "2026-12-05",
+            "observed_query": "asmr christmas makeover",
+            "source_category": "games"
+          },
+          {
+            "source_id": "crazygames-br",
+            "website": "crazygames.com",
+            "url": "https://www.crazygames.com/br/game/asmr-christmas-makeover",
+            "first_seen": "2026-12-09",
+            "observed_query": "asmr christmas makeover",
+            "source_category": "games"
+          },
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/asmr-christmas-makeover/",
+            "first_seen": "2026-12-09",
+            "observed_query": "asmr christmas makeover",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "build a car",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -119,6 +191,34 @@
         ]
       },
       {
+        "query": "screw puzzle mansion makeover",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/think/screw-puzzle-mansion-makeover",
+            "first_seen": "2026-12-09",
+            "observed_query": "screw puzzle mansion makeover",
+            "source_category": "games"
+          },
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/screw-puzzle%3A-mansion-makeover/",
+            "first_seen": "2026-12-09",
+            "observed_query": "screw puzzle: mansion makeover",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "take me to the sea",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -203,6 +303,62 @@
         ]
       },
       {
+        "query": "go little ants",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/think/go-little-ants",
+            "first_seen": "2026-12-08",
+            "observed_query": "go little ants",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/go-little-ants",
+            "first_seen": "2026-12-09",
+            "observed_query": "go little ants",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "i like santa",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "bgames-en",
+            "website": "bgames.com",
+            "url": "https://www.bgames.com/game/i-like-santa/",
+            "first_seen": "2026-12-08",
+            "observed_query": "i like santa",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/i-like-santa",
+            "first_seen": "2026-12-09",
+            "observed_query": "i like santa",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "tower rush neon defense",
         "independent_websites": 2,
         "date_span_days": 1,
@@ -226,6 +382,34 @@
             "url": "https://www.y8.com/games/tower_rush_neon_defense",
             "first_seen": "2026-12-05",
             "observed_query": "tower rush neon defense",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "cookie crush christmas 3",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/cookie-crush-christmas-3/",
+            "first_seen": "2026-12-07",
+            "observed_query": "cookie crush christmas 3",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/cookie-crush-christmas-3",
+            "first_seen": "2026-12-09",
+            "observed_query": "cookie crush christmas 3",
             "source_category": "games"
           }
         ]
@@ -287,34 +471,6 @@
         ]
       },
       {
-        "query": "panic roll",
-        "independent_websites": 2,
-        "date_span_days": 2,
-        "priority": "medium",
-        "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
-        "evidence": [
-          {
-            "source_id": "onlinegames-en",
-            "website": "onlinegames.io",
-            "url": "https://www.onlinegames.io/panic-roll/",
-            "first_seen": "2026-12-07",
-            "observed_query": "panic roll",
-            "source_category": "games"
-          },
-          {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/panic_roll",
-            "first_seen": "2026-12-09",
-            "observed_query": "panic roll",
-            "source_category": "games"
-          }
-        ]
-      },
-      {
         "query": "constancy",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -366,6 +522,34 @@
             "url": "https://www.gamearter.com/game/iso-legend/",
             "first_seen": "2026-12-09",
             "observed_query": "iso legend",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "jingle wings",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/jingle-wings/",
+            "first_seen": "2026-12-06",
+            "observed_query": "jingle wings",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/jingle-wings",
+            "first_seen": "2026-12-09",
+            "observed_query": "jingle wings",
             "source_category": "games"
           }
         ]
@@ -427,6 +611,90 @@
         ]
       },
       {
+        "query": "christmas match",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/think/christmas-match",
+            "first_seen": "2026-12-04",
+            "observed_query": "christmas match",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/christmas-match",
+            "first_seen": "2026-12-09",
+            "observed_query": "christmas match",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "combat bees",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "playgama-en",
+            "website": "playgama.com",
+            "url": "https://playgama.com/game/combat-bees",
+            "first_seen": "2026-12-04",
+            "observed_query": "combat bees",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/combat_bees",
+            "first_seen": "2026-12-09",
+            "observed_query": "combat bees",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "get ready with me for christmas",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/get-ready-with-me-for-christmas/",
+            "first_seen": "2026-12-04",
+            "observed_query": "get ready with me for christmas",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/get-ready-with-me-for-christmas",
+            "first_seen": "2026-12-09",
+            "observed_query": "get ready with me for christmas",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "kickr",
         "independent_websites": 2,
         "date_span_days": 5,
@@ -455,6 +723,62 @@
         ]
       },
       {
+        "query": "paintball squad",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "onlinegames-en",
+            "website": "onlinegames.io",
+            "url": "https://www.onlinegames.io/paintball-squad/",
+            "first_seen": "2026-12-04",
+            "observed_query": "paintball squad",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/paintball-squad",
+            "first_seen": "2026-12-09",
+            "observed_query": "paintball squad",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
+        "query": "santa pins",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/think/santa-pins",
+            "first_seen": "2026-12-04",
+            "observed_query": "santa pins",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/santa-pins",
+            "first_seen": "2026-12-09",
+            "observed_query": "santa pins",
+            "source_category": "games"
+          }
+        ]
+      },
+      {
         "query": "tide twins merge",
         "independent_websites": 2,
         "date_span_days": 5,
@@ -473,9 +797,9 @@
             "source_category": "games"
           },
           {
-            "source_id": "gamepix-pt",
+            "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/tide-twins-merge",
+            "url": "https://www.gamepix.com/play/tide-twins-merge",
             "first_seen": "2026-12-09",
             "observed_query": "tide twins merge",
             "source_category": "games"
@@ -514,13 +838,13 @@
     "products": [
       {
         "query": "happywan",
-        "independent_websites": 7,
+        "independent_websites": 8,
         "date_span_days": 4,
         "priority": "high",
         "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 3,
-        "three_calendar_day_peak": 6,
-        "seven_calendar_day_total": 7,
+        "same_calendar_day_peak": 4,
+        "three_calendar_day_peak": 7,
+        "seven_calendar_day_total": 8,
         "evidence": [
           {
             "source_id": "devhunt-tools",
@@ -553,6 +877,14 @@
             "first_seen": "2026-12-08",
             "observed_query": "happywan",
             "source_category": "saas"
+          },
+          {
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/happywan",
+            "first_seen": "2026-12-09",
+            "observed_query": "happywan",
+            "source_category": "ai"
           },
           {
             "source_id": "opentools-tools",
@@ -777,6 +1109,42 @@
         ]
       },
       {
+        "query": "z api omni",
+        "independent_websites": 3,
+        "date_span_days": 5,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/z-api-omni",
+            "first_seen": "2026-12-04",
+            "observed_query": "z api omni",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "aiapps-tools",
+            "website": "aiapps.com",
+            "url": "https://www.aiapps.com/items/z-api-omni/",
+            "first_seen": "2026-12-09",
+            "observed_query": "z api omni",
+            "source_category": "ai"
+          },
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/z-api-omni",
+            "first_seen": "2026-12-09",
+            "observed_query": "z api omni",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "agentcenter",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -889,6 +1257,34 @@
         ]
       },
       {
+        "query": "math ai",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/math-ai",
+            "first_seen": "2026-12-09",
+            "observed_query": "math ai",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/math-ai",
+            "first_seen": "2026-12-09",
+            "observed_query": "math ai",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "movo ai",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -913,6 +1309,34 @@
             "first_seen": "2026-12-05",
             "observed_query": "movo ai",
             "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "nano banana 3",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "replicate-models",
+            "website": "replicate.com",
+            "url": "https://replicate.com/google/nano-banana-3",
+            "first_seen": "2026-12-09",
+            "observed_query": "nano banana 3",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "toolworthy-ai-tools",
+            "website": "toolworthy.ai",
+            "url": "https://www.toolworthy.ai/tool/nano-banana-3",
+            "first_seen": "2026-12-09",
+            "observed_query": "nano banana 3",
+            "source_category": "ai"
           }
         ]
       },
@@ -1360,6 +1784,62 @@
             "url": "https://www.aitoolnet.com/writer-mode",
             "first_seen": "2026-12-07",
             "observed_query": "writer mode",
+            "source_category": "ai"
+          }
+        ]
+      },
+      {
+        "query": "1rm score",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/1rm-score/",
+            "first_seen": "2026-12-07",
+            "observed_query": "1rm score",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "indieneed-products",
+            "website": "indieneed.com",
+            "url": "https://www.indieneed.com/products/1rm-score",
+            "first_seen": "2026-12-09",
+            "observed_query": "1rm score",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "alesia",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "producthunt-products",
+            "website": "producthunt.com",
+            "url": "https://www.producthunt.com/products/alesia",
+            "first_seen": "2026-12-07",
+            "observed_query": "alesia",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/alesia",
+            "first_seen": "2026-12-09",
+            "observed_query": "alesia",
             "source_category": "ai"
           }
         ]
@@ -1869,6 +2349,34 @@
         ]
       },
       {
+        "query": "billionsend",
+        "independent_websites": 2,
+        "date_span_days": 4,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/billionsend",
+            "first_seen": "2026-12-05",
+            "observed_query": "billionsend",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/billionsend",
+            "first_seen": "2026-12-09",
+            "observed_query": "billionsend",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "feature1",
         "independent_websites": 2,
         "date_span_days": 4,
@@ -2009,6 +2517,34 @@
         ]
       },
       {
+        "query": "lnkflow",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/lnkflow",
+            "first_seen": "2026-12-04",
+            "observed_query": "lnkflow",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/lnkflow",
+            "first_seen": "2026-12-09",
+            "observed_query": "lnkflow",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
         "query": "wanderlust",
         "independent_websites": 2,
         "date_span_days": 5,
@@ -2032,6 +2568,34 @@
             "url": "https://fazier.com/launches/wanderlust",
             "first_seen": "2026-12-09",
             "observed_query": "wanderlust",
+            "source_category": "saas"
+          }
+        ]
+      },
+      {
+        "query": "watch faces mcp",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "devhunt-tools",
+            "website": "devhunt.org",
+            "url": "https://devhunt.org/tool/watch-faces-mcp",
+            "first_seen": "2026-12-04",
+            "observed_query": "watch faces mcp",
+            "source_category": "developer"
+          },
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/watch-faces-mcp",
+            "first_seen": "2026-12-09",
+            "observed_query": "watch faces mcp",
             "source_category": "saas"
           }
         ]
@@ -2069,13 +2633,87 @@
     "functions": []
   },
   "group_counts": {
-    "games": 18,
-    "products": 52,
+    "games": 29,
+    "products": 60,
     "tools": 0,
     "functions": 0
   },
   "by_type": {
     "games": [
+      {
+        "query": "panic roll",
+        "independent_websites": 3,
+        "date_span_days": 2,
+        "priority": "high",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "onlinegames-en",
+            "website": "onlinegames.io",
+            "url": "https://www.onlinegames.io/panic-roll/",
+            "first_seen": "2026-12-07",
+            "observed_query": "panic roll",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/panic-roll",
+            "first_seen": "2026-12-09",
+            "observed_query": "panic roll",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/panic_roll",
+            "first_seen": "2026-12-09",
+            "observed_query": "panic roll",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "asmr christmas makeover",
+        "independent_websites": 3,
+        "date_span_days": 4,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 3,
+        "evidence": [
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/asmr_christmas_makeover",
+            "first_seen": "2026-12-05",
+            "observed_query": "asmr christmas makeover",
+            "source_category": "games"
+          },
+          {
+            "source_id": "crazygames-br",
+            "website": "crazygames.com",
+            "url": "https://www.crazygames.com/br/game/asmr-christmas-makeover",
+            "first_seen": "2026-12-09",
+            "observed_query": "asmr christmas makeover",
+            "source_category": "games"
+          },
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/asmr-christmas-makeover/",
+            "first_seen": "2026-12-09",
+            "observed_query": "asmr christmas makeover",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
       {
         "query": "arclune",
         "independent_websites": 2,
@@ -2164,6 +2802,35 @@
         "cross_signal_origin": "games"
       },
       {
+        "query": "cookie crush christmas 3",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/cookie-crush-christmas-3/",
+            "first_seen": "2026-12-07",
+            "observed_query": "cookie crush christmas 3",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/cookie-crush-christmas-3",
+            "first_seen": "2026-12-09",
+            "observed_query": "cookie crush christmas 3",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
         "query": "craftstrike io",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -2216,6 +2883,64 @@
             "url": "https://gamedistribution.com/games/cute-cards%3A-sort-puzzle/",
             "first_seen": "2026-12-04",
             "observed_query": "cute cards: sort puzzle",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "go little ants",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/think/go-little-ants",
+            "first_seen": "2026-12-08",
+            "observed_query": "go little ants",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/go-little-ants",
+            "first_seen": "2026-12-09",
+            "observed_query": "go little ants",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "i like santa",
+        "independent_websites": 2,
+        "date_span_days": 1,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "bgames-en",
+            "website": "bgames.com",
+            "url": "https://www.bgames.com/game/i-like-santa/",
+            "first_seen": "2026-12-08",
+            "observed_query": "i like santa",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/i-like-santa",
+            "first_seen": "2026-12-09",
+            "observed_query": "i like santa",
             "source_category": "games"
           }
         ],
@@ -2280,29 +3005,29 @@
         "cross_signal_origin": "games"
       },
       {
-        "query": "panic roll",
+        "query": "screw puzzle mansion makeover",
         "independent_websites": 2,
-        "date_span_days": 2,
+        "date_span_days": 0,
         "priority": "medium",
         "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 1,
+        "same_calendar_day_peak": 2,
         "three_calendar_day_peak": 2,
         "seven_calendar_day_total": 2,
         "evidence": [
           {
-            "source_id": "onlinegames-en",
-            "website": "onlinegames.io",
-            "url": "https://www.onlinegames.io/panic-roll/",
-            "first_seen": "2026-12-07",
-            "observed_query": "panic roll",
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/think/screw-puzzle-mansion-makeover",
+            "first_seen": "2026-12-09",
+            "observed_query": "screw puzzle mansion makeover",
             "source_category": "games"
           },
           {
-            "source_id": "y8-en",
-            "website": "y8.com",
-            "url": "https://www.y8.com/games/panic_roll",
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/screw-puzzle%3A-mansion-makeover/",
             "first_seen": "2026-12-09",
-            "observed_query": "panic roll",
+            "observed_query": "screw puzzle: mansion makeover",
             "source_category": "games"
           }
         ],
@@ -2396,6 +3121,64 @@
         "cross_signal_origin": "games"
       },
       {
+        "query": "christmas match",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/think/christmas-match",
+            "first_seen": "2026-12-04",
+            "observed_query": "christmas match",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/christmas-match",
+            "first_seen": "2026-12-09",
+            "observed_query": "christmas match",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "combat bees",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "playgama-en",
+            "website": "playgama.com",
+            "url": "https://playgama.com/game/combat-bees",
+            "first_seen": "2026-12-04",
+            "observed_query": "combat bees",
+            "source_category": "games"
+          },
+          {
+            "source_id": "y8-en",
+            "website": "y8.com",
+            "url": "https://www.y8.com/games/combat_bees",
+            "first_seen": "2026-12-09",
+            "observed_query": "combat bees",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
         "query": "constancy",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -2425,6 +3208,35 @@
         "cross_signal_origin": "games"
       },
       {
+        "query": "get ready with me for christmas",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/get-ready-with-me-for-christmas/",
+            "first_seen": "2026-12-04",
+            "observed_query": "get ready with me for christmas",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/get-ready-with-me-for-christmas",
+            "first_seen": "2026-12-09",
+            "observed_query": "get ready with me for christmas",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
         "query": "iso legend",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -2448,6 +3260,35 @@
             "url": "https://www.gamearter.com/game/iso-legend/",
             "first_seen": "2026-12-09",
             "observed_query": "iso legend",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "jingle wings",
+        "independent_websites": 2,
+        "date_span_days": 3,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "gamedistribution-games",
+            "website": "gamedistribution.com",
+            "url": "https://gamedistribution.com/games/jingle-wings/",
+            "first_seen": "2026-12-06",
+            "observed_query": "jingle wings",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/jingle-wings",
+            "first_seen": "2026-12-09",
+            "observed_query": "jingle wings",
             "source_category": "games"
           }
         ],
@@ -2512,6 +3353,64 @@
         "cross_signal_origin": "games"
       },
       {
+        "query": "paintball squad",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "onlinegames-en",
+            "website": "onlinegames.io",
+            "url": "https://www.onlinegames.io/paintball-squad/",
+            "first_seen": "2026-12-04",
+            "observed_query": "paintball squad",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/paintball-squad",
+            "first_seen": "2026-12-09",
+            "observed_query": "paintball squad",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
+        "query": "santa pins",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "1001games-en",
+            "website": "1001games.com",
+            "url": "https://www.1001games.com/think/santa-pins",
+            "first_seen": "2026-12-04",
+            "observed_query": "santa pins",
+            "source_category": "games"
+          },
+          {
+            "source_id": "kizi-en",
+            "website": "kizi.com",
+            "url": "https://kizi.com/games/santa-pins",
+            "first_seen": "2026-12-09",
+            "observed_query": "santa pins",
+            "source_category": "games"
+          }
+        ],
+        "cross_signal_origin": "games"
+      },
+      {
         "query": "supermarket brawl",
         "independent_websites": 2,
         "date_span_days": 3,
@@ -2559,9 +3458,9 @@
             "source_category": "games"
           },
           {
-            "source_id": "gamepix-pt",
+            "source_id": "gamepix-en",
             "website": "gamepix.com",
-            "url": "https://www.gamepix.com/pt/play/tide-twins-merge",
+            "url": "https://www.gamepix.com/play/tide-twins-merge",
             "first_seen": "2026-12-09",
             "observed_query": "tide twins merge",
             "source_category": "games"
@@ -2788,6 +3687,35 @@
             "url": "https://www.saasworthy.com/product/advent-with-friends",
             "first_seen": "2026-12-08",
             "observed_query": "advent with friends",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "1rm score",
+        "independent_websites": 2,
+        "date_span_days": 2,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "productperch-products",
+            "website": "productperch.com",
+            "url": "https://productperch.com/products/1rm-score/",
+            "first_seen": "2026-12-07",
+            "observed_query": "1rm score",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "indieneed-products",
+            "website": "indieneed.com",
+            "url": "https://www.indieneed.com/products/1rm-score",
+            "first_seen": "2026-12-09",
+            "observed_query": "1rm score",
             "source_category": "saas"
           }
         ],
@@ -3055,6 +3983,35 @@
         "cross_signal_origin": "products"
       },
       {
+        "query": "math ai",
+        "independent_websites": 2,
+        "date_span_days": 0,
+        "priority": "medium",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 2,
+        "three_calendar_day_peak": 2,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "fazier-launches",
+            "website": "fazier.com",
+            "url": "https://fazier.com/launches/math-ai",
+            "first_seen": "2026-12-09",
+            "observed_query": "math ai",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "saascity-products",
+            "website": "saascity.io",
+            "url": "https://saascity.io/live/math-ai",
+            "first_seen": "2026-12-09",
+            "observed_query": "math ai",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
         "query": "movo ai",
         "independent_websites": 2,
         "date_span_days": 0,
@@ -3252,6 +4209,35 @@
             "url": "https://www.saasworthy.com/product/hr-crm",
             "first_seen": "2026-12-08",
             "observed_query": "hr crm",
+            "source_category": "saas"
+          }
+        ],
+        "cross_signal_origin": "products"
+      },
+      {
+        "query": "lnkflow",
+        "independent_websites": 2,
+        "date_span_days": 5,
+        "priority": "watch",
+        "match_basis": "normalized_exact_title_only",
+        "same_calendar_day_peak": 1,
+        "three_calendar_day_peak": 1,
+        "seven_calendar_day_total": 2,
+        "evidence": [
+          {
+            "source_id": "saasworthy-products",
+            "website": "saasworthy.com",
+            "url": "https://www.saasworthy.com/product/lnkflow",
+            "first_seen": "2026-12-04",
+            "observed_query": "lnkflow",
+            "source_category": "saas"
+          },
+          {
+            "source_id": "uneed-products",
+            "website": "uneed.best",
+            "url": "https://www.uneed.best/tool/lnkflow",
+            "first_seen": "2026-12-09",
+            "observed_query": "lnkflow",
             "source_category": "saas"
           }
         ],
@@ -3638,14 +4624,22 @@
     "ai": [
       {
         "query": "happywan",
-        "independent_websites": 2,
+        "independent_websites": 3,
         "date_span_days": 0,
-        "priority": "medium",
+        "priority": "high",
         "match_basis": "normalized_exact_title_only",
-        "same_calendar_day_peak": 2,
-        "three_calendar_day_peak": 2,
-        "seven_calendar_day_total": 2,
+        "same_calendar_day_peak": 3,
+        "three_calendar_day_peak": 3,
+        "seven_calendar_day_total": 3,
         "evidence": [
+          {
+            "source_id": "aitoolnet-tools",
+            "website": "aitoolnet.com",
+            "url": "https://www.aitoolnet.com/happywan",
+            "first_seen": "2026-12-09",
+            "observed_query": "happywan",
+            "source_category": "ai"
+          },
           {
             "source_id": "opentools-tools",
             "website": "opentools.ai",
@@ -3760,17 +4754,17 @@
     "brazil": []
   },
   "by_type_counts": {
-    "games": 18,
-    "saas": 34,
+    "games": 29,
+    "saas": 37,
     "ai": 3,
     "calculators": 0,
     "files": 0,
     "developer": 1,
     "brazil": 0
   },
-  "delta_ledger_count": 12936,
+  "delta_ledger_count": 14345,
   "delta_ledger_limit": 30000,
-  "generated_at": "2026-12-09T08:55:51.964206+08:00",
+  "generated_at": "2026-12-09T23:24:40.454620+08:00",
   "coverage": {
     "games": {
       "configured_sources": 33,
@@ -3780,8 +4774,8 @@
       "baselines": 0,
       "delta_scans": 28,
       "failed": 5,
-      "new_urls": 568,
-      "over_scan_cap": 198,
+      "new_urls": 427,
+      "over_scan_cap": 36,
       "failed_sources": [
         {
           "source_id": "playgama-en",
@@ -3813,7 +4807,7 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 286,
+      "new_urls": 183,
       "over_scan_cap": 0,
       "failed_sources": []
     },
@@ -3825,7 +4819,7 @@
       "baselines": 0,
       "delta_scans": 20,
       "failed": 0,
-      "new_urls": 76,
+      "new_urls": 35,
       "over_scan_cap": 0,
       "failed_sources": []
     },
@@ -3854,7 +4848,7 @@
       "baselines": 0,
       "delta_scans": 18,
       "failed": 2,
-      "new_urls": 46,
+      "new_urls": 7,
       "over_scan_cap": 0,
       "failed_sources": [
         {
@@ -3875,8 +4869,8 @@
       "baselines": 0,
       "delta_scans": 17,
       "failed": 0,
-      "new_urls": 1290,
-      "over_scan_cap": 920,
+      "new_urls": 793,
+      "over_scan_cap": 571,
       "failed_sources": []
     },
     "brazil": {
