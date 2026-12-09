@@ -1,26 +1,217 @@
 {
-  "batch_id": "2026-12-08T18:14:24.960369+00:00-29-30-31-32-33",
-  "generated_at": "2026-12-08T18:14:24.960369+00:00",
-  "local_generated_at": "2026-12-09T02:14:24.960369+08:00",
+  "batch_id": "2026-12-09T03:59:07.984245+00:00-30-31-32-33",
+  "generated_at": "2026-12-09T03:59:07.984245+00:00",
+  "local_generated_at": "2026-12-09T11:59:07.984245+08:00",
   "timezone": "Asia/Shanghai",
   "timeframe": "now 7-d",
   "geo": "Worldwide",
   "seed_batch": [
-    "explorer",
     "dashboard",
     "planner",
     "tracker",
     "recorder"
   ],
   "seed_indices": [
-    29,
     30,
     31,
     32,
     33
   ],
-  "start_index": 29,
-  "discoveries": [],
-  "status": "error",
-  "error": "TooManyRequestsError: Google rate-limited the Explore data request; stop and back off."
+  "start_index": 30,
+  "discoveries": [
+    {
+      "seed": "tracker",
+      "query": "tracker s4e9",
+      "rise_value": 9200.0,
+      "raw_value": 9200
+    },
+    {
+      "seed": "recorder",
+      "query": "galaxy s26 voice recorder update",
+      "rise_value": 6200.0,
+      "raw_value": 6200
+    },
+    {
+      "seed": "tracker",
+      "query": "tracker the retreat",
+      "rise_value": 5900.0,
+      "raw_value": 5900
+    },
+    {
+      "seed": "tracker",
+      "query": "valencia marathon tracker",
+      "rise_value": 5500.0,
+      "raw_value": 5500
+    },
+    {
+      "seed": "tracker",
+      "query": "tracker season 4 episode 9 cast",
+      "rise_value": 3750.0,
+      "raw_value": 3750
+    },
+    {
+      "seed": "tracker",
+      "query": "tornado tracker live",
+      "rise_value": 600.0,
+      "raw_value": 600
+    },
+    {
+      "seed": "planner",
+      "query": "tnpsc annual planner 2027",
+      "rise_value": 500.0,
+      "raw_value": 500
+    },
+    {
+      "seed": "tracker",
+      "query": "tornado tracker",
+      "rise_value": 500.0,
+      "raw_value": 500
+    },
+    {
+      "seed": "tracker",
+      "query": "spider tracker",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "tracker",
+      "query": "tft tracker",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "tracker",
+      "query": "zzz pull tracker",
+      "rise_value": 180.0,
+      "raw_value": 180
+    },
+    {
+      "seed": "dashboard",
+      "query": "gimkit dashboard",
+      "rise_value": 160.0,
+      "raw_value": 160
+    },
+    {
+      "seed": "dashboard",
+      "query": "dashboard blooket",
+      "rise_value": 150.0,
+      "raw_value": 150
+    },
+    {
+      "seed": "dashboard",
+      "query": "core app dashboard",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "dashboard",
+      "query": "ocps dashboard",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "tracker",
+      "query": "santa tracker",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "tracker",
+      "query": "santa tracker game",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "dashboard",
+      "query": "klein dashboard",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "tracker",
+      "query": "spidey tracker",
+      "rise_value": 100.0,
+      "raw_value": 100
+    },
+    {
+      "seed": "dashboard",
+      "query": "klein isd dashboard",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "planner",
+      "query": "louis vuitton planner",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "tracker",
+      "query": "santa tracker 2026",
+      "rise_value": 90.0,
+      "raw_value": 90
+    },
+    {
+      "seed": "tracker",
+      "query": "google santa tracker",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "tracker",
+      "query": "norad santa tracker",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "dashboard",
+      "query": "freckle student dashboard",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "dashboard",
+      "query": "dashboard anywhere",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "dashboard",
+      "query": "ipo dashboard",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "dashboard",
+      "query": "vu dashboard",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "recorder",
+      "query": "talk boy voice recorder",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "dashboard",
+      "query": "www studio youtube com channel dashboard",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "planner",
+      "query": "bart trip planner",
+      "rise_value": 40.0,
+      "raw_value": 40
+    },
+    {
+      "seed": "recorder",
+      "query": "franklin county recorder",
+      "rise_value": 40.0,
+      "raw_value": 40
+    }
+  ],
+  "status": "ok",
+  "discovery_count": 32
 }
