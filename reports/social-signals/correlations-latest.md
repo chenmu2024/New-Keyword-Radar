@@ -1,14 +1,14 @@
 # V4 exact query × social-source linkage
 
-- Generated: 2026-12-09T07:40:07.473087+00:00
-- Source last updated: 2026-12-09T07:40:07.473087+00:00
-- Trends archive: 2026-12-09 (74/74; complete=True)
-- Eligible multiword rising queries: 499
+- Generated: 2026-12-10T01:29:25.018917+00:00
+- Source last updated: 2026-12-10T01:29:25.018917+00:00
+- Trends archive: 2026-12-10 (10/74; complete=False)
+- Eligible multiword rising queries: 86
 - Cross-source matches within 72h review window: 0
-- Social current-run links: 60, prior recent sightings: 188
-- Search archives examined: 2026-12-09, 2026-12-08, 2026-12-07
+- Social current-run links: 58, prior recent sightings: 151
+- Search archives examined: 2026-12-10, 2026-12-09, 2026-12-08
 - Direct-post question-derived QUERY HYPOTHESES: 1
-- Direct-post author self-reported payments (NOT processor verified): 1
+- Direct-post author self-reported payments (NOT processor verified): 0
 - Both question-derived hypotheses and phrase matches are research leads ONLY; no SEO volume, demand, or payment is verified.
 
 No reliable full-query cross-source overlap found in this scan.
@@ -21,6 +21,4 @@ No reliable full-query cross-source overlap found in this scan.
 
 ## First-person payment mentions (author reports, NOT verified orders)
 
-- Original post: https://github.com/isaiahflores1269-sketch/x-agentes/issues/190
-  - Author-reported amount: not specified
-  - Evidence level: author statement only; not independently confirmed transaction.
+- None collected from direct public posts in this run.

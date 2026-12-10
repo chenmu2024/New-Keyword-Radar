@@ -1,6 +1,6 @@
-# V4 Social signal discovery — 2026-12-09T07:40:07.473087+00:00
+# V4 Social signal discovery — 2026-12-10T01:29:25.018917+00:00
 
-- Unique links this run: 60, newly seen: 39, history: 2500
+- Unique links this run: 58, newly seen: 23, history: 2500
 - IMPORTANT: Candidate links are leads only; neither user demand, SEO volume nor payment is verified.
 
 ## Source health
@@ -12,7 +12,7 @@
 - producthunt: ok (6)
 - huggingface: ok (6)
 - bluesky: ok (6) — Direct public post text, not verified customer payment or SEO demand.
-- mastodon: ok (4) — Direct public post text, not verified customer payment or SEO demand.
+- mastodon: ok (2) — Direct public post text, not verified customer payment or SEO demand.
 - hackernews_ask: ok (6) — Official Ask HN public posts; question text is not verified paid demand.
 - youtube_channel: not_configured (0)
 - existing_free_intelligence_bridge: ok (32)
@@ -20,34 +20,32 @@
 
 ## Links (not validated project opportunities)
 
-- [Callhome by Casco](https://www.producthunt.com/products/callhome-by-casco) — producthunt — direct_public_feed
-- [ProhostAI](https://www.producthunt.com/products/prohostai) — producthunt — direct_public_feed
-- [Reflex Workflows](https://www.producthunt.com/products/reflex-5) — producthunt — direct_public_feed
-- [Loopback Inbox](https://www.producthunt.com/products/loopback-inbox) — producthunt — direct_public_feed
-- [Makelead](https://www.producthunt.com/products/makelead) — producthunt — direct_public_feed
-- [Weave Code Max](https://www.producthunt.com/products/weave) — producthunt — direct_public_feed
-- [anusonnimnvl/lab02](https://huggingface.co/spaces/anusonnimnvl/lab02) — huggingface — direct_public_api
-- [ravi-kyunhotahai-0612/zaika](https://huggingface.co/spaces/ravi-kyunhotahai-0612/zaika) — huggingface — direct_public_api
-- [ravi-kyunhotahai-0612/passgen](https://huggingface.co/spaces/ravi-kyunhotahai-0612/passgen) — huggingface — direct_public_api
-- [boonpin1975/nyaman](https://huggingface.co/spaces/boonpin1975/nyaman) — huggingface — direct_public_api
-- [ravi-kyunhotahai-0612/techbazar-clone](https://huggingface.co/spaces/ravi-kyunhotahai-0612/techbazar-clone) — huggingface — direct_public_api
-- [arvons/drama-3](https://huggingface.co/spaces/arvons/drama-3) — huggingface — direct_public_api
-- [I guess the problem I'm having with this particular post is that they aren't wanting to stop with saline. They want something to make them "sleepy." But I do see your point. I wou](https://bsky.app/profile/luthien71.bsky.social/post/3n47tfmdl6c2h) — bluesky — direct_public_post — intent keyword found
-- [90% of my day is spent wondering how i can make a decision for me about what to do if ur mad at me if i told u this before i cant differentiate dream from reality](https://bsky.app/profile/muhrobot.bsky.social/post/3n47spaarlv2h) — bluesky — direct_public_post
-- [When it comes to making changes in our lives, how do we know what's right? 🔀](https://bsky.app/profile/reminders.gilespcroft.com.ap.brid.gy/post/3n47s3fom5fz2) — bluesky — direct_public_post
-- [I don’t have kids but if you do, does this mean you would have to switch to, say, tablet form? What about kids that are not your own? Honestly, there is nowhere near enough informa](https://bsky.app/profile/treasa.bsky.social/post/3n47rcf3nak2d) — bluesky — direct_public_post
-- [I don't know how to make the computer do that for me :(](https://bsky.app/profile/lilithalive.bsky.social/post/3n47rba3nkcah) — bluesky — direct_public_post — intent keyword found
-- [In my opinion, if it takes 3 OHSs in a week, some Drs shouldn’t be cardiac specialists… Nothing like hearing before the 3rd… ‘he’s coming too, let’s go and do what we should have](https://bsky.app/profile/robert3welchjr.bsky.social/post/3n47qsapfu22s) — bluesky — direct_public_post
-- [20 % auf alles im Simulated Flow-Shop — nur noch bis Sonntag, 13.12. Dev-Humor und Neon-Motive auf Shirts, Hoodies und Tassen. Der Rabatt zieht im Warenkorb automatisch, kein Code](https://mastodon.social/@silvanteufel/117754999983338514) — mastodon — direct_public_post
-- [Gameplay Video from my Rpg Mage Dream showing me defeating a Snake! # gamedev # games # gaming](https://mastodon.social/@coa100/117754833217046609) — mastodon — direct_public_post
-- [Bob got some new moves. Week 17: perks, combos, British people, dialogue and replay improvements # gamedev # godot # devlog # roguelike # solodev # indiedev # ai # beatemup # wedne](https://mastodon.social/@dropout_dev/117754807129467976) — mastodon — direct_public_post
-- [Would anyone be interested in Beta Testing my game? Not serious testing, I just want to get a few people to play it to make sure its running ok for other people. If interested let](https://mastodon.social/@Spiritech/117754642991526453) — mastodon — direct_public_post
-- [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749) — hackernews_ask — direct_public_post — intent keyword found
+- [Solid](https://www.producthunt.com/products/solid-3) — producthunt — direct_public_feed
+- [Fencer Intel](https://www.producthunt.com/products/fencer-intel) — producthunt — direct_public_feed
+- [Career Visibility Report by Trove](https://www.producthunt.com/products/career-visibility-report-by-trove) — producthunt — direct_public_feed
+- [StatsRaven](https://www.producthunt.com/products/statsraven) — producthunt — direct_public_feed
+- [Sphere](https://www.producthunt.com/products/sphere-7) — producthunt — direct_public_feed
+- [Mina 2.0](https://www.producthunt.com/products/mina-meeting-assistant) — producthunt — direct_public_feed
+- [kacperwikiel/tokenizer-benchmarks](https://huggingface.co/spaces/kacperwikiel/tokenizer-benchmarks) — huggingface — direct_public_api
+- [Atobulloev/Buzurgmehr](https://huggingface.co/spaces/Atobulloev/Buzurgmehr) — huggingface — direct_public_api
+- [kimhyunwoo/map-game-drive](https://huggingface.co/spaces/kimhyunwoo/map-game-drive) — huggingface — direct_public_api
+- [kimhyunwoo/map-game-citybuilder](https://huggingface.co/spaces/kimhyunwoo/map-game-citybuilder) — huggingface — direct_public_api
+- [llsvwo555/dhammainside-meditation](https://huggingface.co/spaces/llsvwo555/dhammainside-meditation) — huggingface — direct_public_api
+- [blendermaker/yay](https://huggingface.co/spaces/blendermaker/yay) — huggingface — direct_public_api
+- [There’s a common theme here. I want to do something; I go to do it; A company tells me I can have a small trial for free; then; they tell me they have a scarcity problem when I n](https://bsky.app/profile/enkibright.bsky.social/post/3n4bpqjjm3c2o) — bluesky — direct_public_post — intent keyword found
+- [Like, on top of all the panoply of prexisting genocidal, colonial, and imperial technologies of obfuscation/omission/outright lies...AI is now turbo charging the desire - the psyc](https://bsky.app/profile/aragorn-estragon.bsky.social/post/3n4bpaz7jjc26) — bluesky — direct_public_post
+- [if I wanna play around with it some more, it might be a good idea to invest in a simple set of sculpting tools though since trying to round out and blend clay strips with the back](https://bsky.app/profile/diaper.dog/post/3n4bovybn7s2d) — bluesky — direct_public_post — intent keyword found
+- [nano-app-store-shots v100: A Developer-Focused AI Screenshot Optimization Storefront Launches + Video A New Commercial Tool for App Store Screenshot Compliance nano-app-store-shot](https://bsky.app/profile/undercodenews.bsky.social/post/3n4bonqixcj2e) — bluesky — direct_public_post — intent keyword found
+- ["...Samira. I admit that I was wrong. I have been the Warden´s tool for all these years. If we are to earn that freedom, we must fight our way out. But we need a plan. The right mo](https://bsky.app/profile/ivonnecoldwind.bsky.social/post/3n4bomjxsps26) — bluesky — direct_public_post — intent keyword found
+- [today’s festive love spell from my book ❤️🤍](https://bsky.app/profile/neuroticnymph.bsky.social/post/3n4bmlwbrak2a) — bluesky — direct_public_post
+- [A drama series with no camera and no actors 🎬 One sentence becomes written episodes with consistent characters, recorded voices and lip sync. What would your series be about? 👇 Com](https://mastodon.social/@rankmarket99/117759305964751198) — mastodon — direct_public_post
+- [Vidu S3 turns a portrait into a character you can talk to, and restyles live video as it plays, in 1080p and in real time. Shengshu has opened the weights and code. Avatar and Edit](https://mastodon.social/@axylusion/117758947587903089) — mastodon — direct_public_post
+- [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868) — hackernews_ask — direct_public_post
+- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) — hackernews_ask — direct_public_post
 - [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — hackernews_ask — direct_public_post
+- [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749) — hackernews_ask — direct_public_post — intent keyword found
 - [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) — hackernews_ask — direct_public_post
-- [Ask HN: How do I make less mistakes?](https://news.ycombinator.com/item?id=50808369) — hackernews_ask — direct_public_post — intent keyword found
-- [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) — hackernews_ask — direct_public_post
-- [Ask HN: What is your personal infosec setup?](https://news.ycombinator.com/item?id=50807868) — hackernews_ask — direct_public_post
+- [Ask HN: Is there is any open source Hacker News alternative?](https://news.ycombinator.com/item?id=50826155) — hackernews_ask — direct_public_post
 - [XDRIVE: when the client disappears mid-download, the server uploads the rest of the response and keeps the session for minutes](https://github.com/XTLS/Xray-core/issues/7208) — github_issue — direct_public_issue_api — intent keyword found
 - [Plan](https://github.com/inferal-oss/semblance/issues/8) — github_issue — direct_public_issue_api
 - [Genesis OTA execution checkpoint](https://github.com/faust-0612/BUKLOD-Rork/issues/1305) — github_issue — direct_public_issue_api
@@ -60,3 +58,5 @@
 - [Internal Multi-Model Engineering — independent development track](https://github.com/jbmeadows26/Model-Gateway/issues/79) — github_issue — direct_public_issue_api
 - [WOS-01 — Authorized source bootstrap and neutral product foundation](https://github.com/APReddy-AutoBotz/WorkOS/issues/3) — github_issue — direct_public_issue_api — intent keyword found
 - [Add reproducible goal-alignment and delivery-state projections](https://github.com/ktogias/gnostoa/issues/14) — github_issue — direct_public_issue_api
+- [Invoice OCR API for Logistics Expense Tracking Automation](https://news.ycombinator.com/item?id=47362152) — hackernews_ask — indexed_public_post_excerpt
+- [Invoice OCR API for Automated GST Data Extraction in India](https://news.ycombinator.com/item?id=47348462) — hackernews_ask — indexed_public_post_excerpt
