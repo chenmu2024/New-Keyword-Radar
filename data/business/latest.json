@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T07:34:18.819806+00:00",
-  "source_radar_generated_at": "2026-12-09T07:33:17.969306+00:00",
-  "formal_candidate_count": 1,
+  "generated_at": "2026-12-10T11:12:54.369079+00:00",
+  "source_radar_generated_at": "2026-12-10T11:11:37.372227+00:00",
+  "formal_candidate_count": 2,
   "assessments": [
     {
-      "keyword": "tracker season 4 episode 9 cast",
+      "keyword": "motor drive simulator mod",
       "geo": "",
       "radar_verdict": "formal",
       "newness_score": 100,
@@ -37,12 +37,49 @@
         "estimated monthly fixed cost (USD)"
       ],
       "reasons": [],
-      "evidence_key": "tracker season 4 episode 9 cast|",
+      "evidence_key": "motor drive simulator mod|",
+      "advisory_only": true
+    },
+    {
+      "keyword": "tracker the retreat",
+      "geo": "",
+      "radar_verdict": "formal",
+      "newness_score": 100,
+      "money_score": 94,
+      "volume": null,
+      "kd": null,
+      "cpc": null,
+      "six_dimensions": {
+        "pain": null,
+        "leverage": null,
+        "timing": null,
+        "resource_fit": null,
+        "standardization": null,
+        "cashflow": null
+      },
+      "score_total": null,
+      "status": "needs-evidence",
+      "missing": [
+        "dated Volume/KD and source",
+        "dated SERP inspection and notes",
+        "dated reference-site traffic or verified recent-game signal",
+        "evidence-backed score: pain",
+        "evidence-backed score: leverage",
+        "evidence-backed score: timing",
+        "evidence-backed score: resource_fit",
+        "evidence-backed score: standardization",
+        "evidence-backed score: cashflow",
+        "monetization model",
+        "acquisition channel",
+        "estimated monthly fixed cost (USD)"
+      ],
+      "reasons": [],
+      "evidence_key": "tracker the retreat|",
       "advisory_only": true
     }
   ],
   "status_counts": {
-    "needs-evidence": 1
+    "needs-evidence": 2
   },
   "policy": "Evidence-first, human-reviewed; never infer Volume/KD/CPC or auto-launch."
 }
