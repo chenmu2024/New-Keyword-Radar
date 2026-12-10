@@ -1,39 +1,39 @@
 # New Keyword Opportunity Ledger (V3)
 
-- Updated (UTC): 2026-12-09T20:45:19.980150+00:00
-- Historical candidates: 9859
-- Newly recorded from pending: 81
+- Updated (UTC): 2026-12-10T10:30:33.956493+00:00
+- Historical candidates: 9899
+- Newly recorded from pending: 40
 - Awaiting 7/14/30-day evidence review: 8629
 - WARNING: Trending queries are not verified buyer demand, paid sales, or ranking opportunities.
 - This report does NOT confirm the 24h/72h trends or SERP window; those require dated external evidence.
 
 ## Recent tracked queries (not build recommendations)
 
-- atar calculator [Global] — discovered — first 2026-12-10, last 2026-12-10
-- bharosa scheme verification list [Global] — discovered — first 2026-12-10, last 2026-12-10
-- builder trend [Global] — discovered — first 2026-12-10, last 2026-12-10
-- catherine tate interpreter [Global] — discovered — first 2026-12-10, last 2026-12-10
-- cm punjab e bike scheme [Global] — discovered — first 2026-12-10, last 2026-12-10
-- college gpa calculator [Global] — discovered — first 2026-12-10, last 2026-12-10
 - donchella sample [Global] — discovered — first 2026-12-10, last 2026-12-10
 - e bike scheme [Global] — discovered — first 2026-12-10, last 2026-12-10
-- interpreter of maladies by jhumpa lahiri [Global] — discovered — first 2026-12-10, last 2026-12-10
 - premier league darts 2027 format [Global] — discovered — first 2026-12-10, last 2026-12-10
-- shore uploader [Global] — discovered — first 2026-12-10, last 2026-12-10
-- turn it in ai checker [Global] — discovered — first 2026-12-10, last 2026-12-10
-- vorsa scheme list [Global] — discovered — first 2026-12-10, last 2026-12-10
 - vorsa scheme status check [Global] — discovered — first 2026-12-10, last 2026-12-10
-- warcraftlogs uploader [Global] — discovered — first 2026-12-09, last 2026-12-10
-- hire a builder construction tycoon codes [Global] — discovered — first 2026-12-09, last 2026-12-10
-- m.a.s.s. builder [Global] — discovered — first 2026-12-09, last 2026-12-10
-- works cited mla format [Global] — discovered — first 2026-12-09, last 2026-12-10
-- msg don toliver sample [Global] — discovered — first 2026-12-09, last 2026-12-10
-- arnold schwarzenegger body builder [Global] — discovered — first 2026-12-08, last 2026-12-10
-- 2025 ol buddhism paper marking scheme [Global] — discovered — first 2026-12-08, last 2026-12-10
-- the interpret [Global] — discovered — first 2026-12-08, last 2026-12-10
-- the interpreter film [Global] — discovered — first 2026-12-08, last 2026-12-10
-- dr rabbani hse payment scheme conviction [Global] — discovered — first 2026-12-08, last 2026-12-10
-- bharosa scheme list [Global] — discovered — first 2026-12-08, last 2026-12-10
+- builder trend [Global] — discovered — first 2026-12-10, last 2026-12-10
+- bharosa scheme verification list [Global] — discovered — first 2026-12-10, last 2026-12-10
+- cm punjab e bike scheme [Global] — discovered — first 2026-12-10, last 2026-12-10
+- college gpa calculator [Global] — discovered — first 2026-12-10, last 2026-12-10
+- vorsa scheme list [Global] — discovered — first 2026-12-10, last 2026-12-10
+- shore uploader [Global] — discovered — first 2026-12-10, last 2026-12-10
+- atar calculator [Global] — discovered — first 2026-12-10, last 2026-12-10
+- turn it in ai checker [Global] — discovered — first 2026-12-10, last 2026-12-10
+- interpreter of maladies by jhumpa lahiri [Global] — discovered — first 2026-12-10, last 2026-12-10
+- catherine tate interpreter [Global] — discovered — first 2026-12-10, last 2026-12-10
+- 2026 f1 constructors standings [Global] — discovered — first 2026-12-10, last 2026-12-10
+- activity tracker [Global] — discovered — first 2026-12-10, last 2026-12-10
+- android developer verifier o que é [Global] — discovered — first 2026-12-10, last 2026-12-10
+- android system webview [Global] — discovered — first 2026-12-10, last 2026-12-10
+- anesthesiologist assistant programs [Global] — discovered — first 2026-12-10, last 2026-12-10
+- ansos web scheduler login [Global] — discovered — first 2026-12-10, last 2026-12-10
+- aplanadora verde de bob el constructor [Global] — discovered — first 2026-12-10, last 2026-12-10
+- assistant education development officer [Global] — discovered — first 2026-12-10, last 2026-12-10
+- blue is the warmest color [Global] — discovered — first 2026-12-10, last 2026-12-10
+- casino no game stop 🇬🇧 www.casinocairn.com [Global] — discovered — first 2026-12-10, last 2026-12-10
+- chess.com [Global] — discovered — first 2026-12-10, last 2026-12-10
 
 ## Due for follow-up
 
