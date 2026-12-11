@@ -1,103 +1,103 @@
-# Sitemap lead triage — 2026-12-11
+# Sitemap lead triage — 2026-12-12
 
 **Important:** These are *unverified URL leads*, not proven new keywords,
 not Google Trends validation, not Semrush Volume/KD/CPC, and not revenue evidence.
 Raw queue and all main radar settings remain unchanged.
 
 - Sitemap feeds succeeded: 127/135
-- URLs newly observed in the latest scan: 2035
-- Candidate URL rows extracted in latest scan: 1177
-- First-time keyword/geo research leads: 1058
-- Previously removed URLs resurfacing: 433
+- URLs newly observed in the latest scan: 1860
+- Candidate URL rows extracted in latest scan: 1023
+- First-time keyword/geo research leads: 966
+- Previously removed URLs resurfacing: 306
 - Accumulated queue: 12000
-- Human keyword/topic review: 2471
-- Game/general watchlist: 9459
-- Low-quality page-name noise: 70
+- Human keyword/topic review: 2455
+- Game/general watchlist: 9478
+- Low-quality page-name noise: 67
 - **Verified new keywords / search demand / business revenue: not established**
 
 ## Queue composition (by Sitemap source)
 
-- aiagentstore-agents: 291
-- aitoolnet-tools: 291
-- apify-actors-a: 291
-- apify-actors-z: 291
-- crazygames-br: 291
-- crazygames-en: 291
-- crazygames-es: 291
-- dangai-tools: 291
-- devhunt-tools: 291
-- fazier-launches: 290
-- futuretools-products: 290
-- gamedistribution-games: 290
-- gamepix-en: 290
-- gamepix-pt: 290
-- indieneed-products: 290
-- n8n-workflows: 290
-- pitchwall-products: 290
-- playgama-en: 290
-- producthunt-products: 290
-- productperch-products: 290
-- railway-templates: 290
-- saascity-products: 290
-- saasworthy-products: 290
-- smollaunch-products: 290
-- startupbase-products: 290
-- toolveyor-tools: 290
-- uneed-products: 290
-- y8-en: 290
-- vercel-product-watch: 277
+- aiagentstore-agents: 288
+- aitoolnet-tools: 288
+- apify-actors-a: 288
+- apify-actors-z: 288
+- crazygames-br: 288
+- crazygames-en: 287
+- crazygames-es: 287
+- dangai-tools: 287
+- devhunt-tools: 287
+- fazier-launches: 287
+- futuretools-products: 287
+- gamedistribution-games: 287
+- gamepix-en: 287
+- gamepix-pt: 287
+- indieneed-products: 287
+- n8n-workflows: 287
+- pitchwall-products: 287
+- playgama-en: 287
+- producthunt-products: 287
+- productperch-products: 287
+- railway-templates: 287
+- saascity-products: 287
+- saasworthy-products: 287
+- smollaunch-products: 287
+- startupbase-products: 287
+- toolveyor-tools: 287
+- uneed-products: 287
+- y8-en: 287
+- vercel-product-watch: 280
+- playhop-en: 279
 - openhunts-projects: 272
-- playhop-en: 249
 - aitoolboard-tools: 226
-- pdfaid-tools: 213
-- minijuegos-es: 175
-- silvergames-en: 173
-- futurepedia-tools: 153
+- pdfaid-tools: 214
+- minijuegos-es: 181
+- silvergames-en: 176
+- futurepedia-tools: 156
 - toolfound-products: 148
 - startupstash-tools: 121
+- fotor-features: 120
 - convertfiles-tools: 118
-- fotor-features: 118
 - onlinetools-br: 116
 - indietools-products: 115
 - tooldirectory-ai-tools: 95
-- aitoptools-tools: 84
+- aitoptools-tools: 86
 - pipedream-actions: 76
 - ezgif-tools: 71
-- launchscaler-products: 70
-- cokogames-es: 63
+- launchscaler-products: 71
+- cokogames-es: 64
+- fridayhunt-projects: 59
 - aitoolsdirectory-tools: 54
-- fridayhunt-projects: 53
+- poki-en: 52
 - gamearter-en: 50
-- poki-en: 50
-- netlify-product-watch: 48
-- aitoolhouse-tools: 43
+- netlify-product-watch: 49
+- aitoolhouse-tools: 46
+- planetscale-changelog: 44
+- yiv-games: 44
 - pixlr-tools: 43
-- yiv-games: 43
-- planetscale-changelog: 40
 - replicate-models: 40
-- onlinegames-en: 30
-- opentools-tools: 28
-- toolworthy-ai-tools: 28
+- opentools-tools: 35
+- onlinegames-en: 31
+- toolworthy-ai-tools: 29
 - 1001games-en: 26
-- trigger-product: 25
+- trigger-product: 26
+- activepieces-pieces: 24
+- gamenora-en: 24
+- microlaunch-products: 24
 - numcalcx-tools: 24
-- activepieces-pieces: 23
-- gamenora-en: 23
 - jogos360-br: 23
-- microlaunch-products: 21
 - pdfresizer-tools: 21
 - kizi-en: 19
 - modal-changelog: 17
 - startupsfyi-products: 17
 - cicerotools-br: 15
 - nextool-tools: 15
+- tautil-br: 14
 - bgames-en: 12
 - ifttt-services: 12
 - aiagentslist-agents: 11
 - gamezop-en: 11
 - invertexto-br: 11
 - gamegame-en: 10
-- tautil-br: 10
 - aixploria-tools: 9
 - aiapps-tools: 7
 - gamesgames-en: 7
@@ -108,106 +108,106 @@ Raw queue and all main radar settings remain unchanged.
 
 ## Latest scan's leads (routing only)
 
-- [parkour go 2](https://www.crazygames.com/game/parkour-go-2) — watch / game-title-not-search-demand; source=crazygames-en
-- [timber trek idle lumberjack](https://www.crazygames.com/game/timber-trek-idle-lumberjack) — watch / game-title-not-search-demand; source=crazygames-en
-- [bridge disaster](https://www.crazygames.com/game/bridge-disaster) — watch / game-title-not-search-demand; source=crazygames-en
-- [central hospital tycoon](https://www.crazygames.com/game/central-hospital-tycoon) — watch / game-title-not-search-demand; source=crazygames-en
-- [cluckonomics](https://www.crazygames.com/game/cluckonomics) — watch / game-title-not-search-demand; source=crazygames-en
-- [overgrown yard makeover](https://www.crazygames.com/game/overgrown-yard-makeover) — watch / game-title-not-search-demand; source=crazygames-en
-- [tnt demolition pzy](https://www.crazygames.com/game/tnt-demolition-pzy) — watch / game-title-not-search-demand; source=crazygames-en
-- [breaking wall](https://www.crazygames.com/game/breaking-wall) — watch / game-title-not-search-demand; source=crazygames-en
-- [titan breaker](https://www.crazygames.com/game/titan-breaker) — watch / game-title-not-search-demand; source=crazygames-en
-- [lady popular fashion arena](https://www.crazygames.com/game/lady-popular-fashion-arena) — watch / game-title-not-search-demand; source=crazygames-en
-- [driving school get your license jcw](https://www.crazygames.com/game/driving-school-get-your-license-jcw) — watch / game-title-not-search-demand; source=crazygames-en
-- [skate 1 speed](https://www.crazygames.com/game/skate-1-speed) — watch / game-title-not-search-demand; source=crazygames-en
-- [k pop idol dress up](https://www.crazygames.com/game/k-pop-idol-dress-up) — watch / game-title-not-search-demand; source=crazygames-en
-- [mosquito smash arq](https://www.crazygames.com/game/mosquito-smash-arq) — watch / game-title-not-search-demand; source=crazygames-en
-- [toast to the moon uri](https://www.crazygames.com/game/toast-to-the-moon-uri) — watch / game-title-not-search-demand; source=crazygames-en
-- [moo snatch](https://www.crazygames.com/game/moo-snatch) — watch / game-title-not-search-demand; source=crazygames-en
-- [reactor 118](https://www.crazygames.com/game/reactor-118) — watch / game-title-not-search-demand; source=crazygames-en
-- [rope it apart](https://www.crazygames.com/game/rope-it-apart) — watch / game-title-not-search-demand; source=crazygames-en
-- [lady popular fashion arena](https://www.crazygames.com/br/game/lady-popular-fashion-arena) — watch / game-title-not-search-demand; source=crazygames-br
-- [tnt demolition pzy](https://www.crazygames.com/br/game/tnt-demolition-pzy) — watch / game-title-not-search-demand; source=crazygames-br
-- [rope it apart](https://www.crazygames.com/br/game/rope-it-apart) — watch / game-title-not-search-demand; source=crazygames-br
-- [skate 1 speed](https://www.crazygames.com/br/game/skate-1-speed) — watch / game-title-not-search-demand; source=crazygames-br
-- [k pop idol dress up](https://www.crazygames.com/br/game/k-pop-idol-dress-up) — watch / game-title-not-search-demand; source=crazygames-br
-- [mosquito smash arq](https://www.crazygames.com/br/game/mosquito-smash-arq) — watch / game-title-not-search-demand; source=crazygames-br
-- [bridge disaster](https://www.crazygames.com/br/game/bridge-disaster) — watch / game-title-not-search-demand; source=crazygames-br
-- [central hospital tycoon](https://www.crazygames.com/br/game/central-hospital-tycoon) — watch / game-title-not-search-demand; source=crazygames-br
-- [timber trek idle lumberjack](https://www.crazygames.com/br/game/timber-trek-idle-lumberjack) — watch / game-title-not-search-demand; source=crazygames-br
-- [breaking wall](https://www.crazygames.com/br/game/breaking-wall) — watch / game-title-not-search-demand; source=crazygames-br
-- [overgrown yard makeover](https://www.crazygames.com/br/game/overgrown-yard-makeover) — watch / game-title-not-search-demand; source=crazygames-br
-- [cluckonomics](https://www.crazygames.com/br/game/cluckonomics) — watch / game-title-not-search-demand; source=crazygames-br
-- [toast to the moon uri](https://www.crazygames.com/br/game/toast-to-the-moon-uri) — watch / game-title-not-search-demand; source=crazygames-br
-- [parkour go 2](https://www.crazygames.com/br/game/parkour-go-2) — watch / game-title-not-search-demand; source=crazygames-br
-- [driving school get your license jcw](https://www.crazygames.com/br/game/driving-school-get-your-license-jcw) — watch / game-title-not-search-demand; source=crazygames-br
-- [reactor 118](https://www.crazygames.com/br/game/reactor-118) — watch / game-title-not-search-demand; source=crazygames-br
-- [moo snatch](https://www.crazygames.com/br/game/moo-snatch) — watch / game-title-not-search-demand; source=crazygames-br
-- [titan breaker](https://www.crazygames.com/br/game/titan-breaker) — watch / game-title-not-search-demand; source=crazygames-br
-- [bridge disaster](https://www.crazygames.com/es/game/bridge-disaster) — watch / game-title-not-search-demand; source=crazygames-es
-- [overgrown yard makeover](https://www.crazygames.com/es/game/overgrown-yard-makeover) — watch / game-title-not-search-demand; source=crazygames-es
-- [titan breaker](https://www.crazygames.com/es/game/titan-breaker) — watch / game-title-not-search-demand; source=crazygames-es
-- [rope it apart](https://www.crazygames.com/es/game/rope-it-apart) — watch / game-title-not-search-demand; source=crazygames-es
-- [toast to the moon uri](https://www.crazygames.com/es/game/toast-to-the-moon-uri) — watch / game-title-not-search-demand; source=crazygames-es
-- [parkour go 2](https://www.crazygames.com/es/game/parkour-go-2) — watch / game-title-not-search-demand; source=crazygames-es
-- [k pop idol dress up](https://www.crazygames.com/es/game/k-pop-idol-dress-up) — watch / game-title-not-search-demand; source=crazygames-es
-- [breaking wall](https://www.crazygames.com/es/game/breaking-wall) — watch / game-title-not-search-demand; source=crazygames-es
-- [cluckonomics](https://www.crazygames.com/es/game/cluckonomics) — watch / game-title-not-search-demand; source=crazygames-es
-- [lady popular fashion arena](https://www.crazygames.com/es/game/lady-popular-fashion-arena) — watch / game-title-not-search-demand; source=crazygames-es
-- [timber trek idle lumberjack](https://www.crazygames.com/es/game/timber-trek-idle-lumberjack) — watch / game-title-not-search-demand; source=crazygames-es
-- [mosquito smash arq](https://www.crazygames.com/es/game/mosquito-smash-arq) — watch / game-title-not-search-demand; source=crazygames-es
-- [central hospital tycoon](https://www.crazygames.com/es/game/central-hospital-tycoon) — watch / game-title-not-search-demand; source=crazygames-es
-- [skate 1 speed](https://www.crazygames.com/es/game/skate-1-speed) — watch / game-title-not-search-demand; source=crazygames-es
-- [moo snatch](https://www.crazygames.com/es/game/moo-snatch) — watch / game-title-not-search-demand; source=crazygames-es
-- [tnt demolition pzy](https://www.crazygames.com/es/game/tnt-demolition-pzy) — watch / game-title-not-search-demand; source=crazygames-es
-- [driving school get your license jcw](https://www.crazygames.com/es/game/driving-school-get-your-license-jcw) — watch / game-title-not-search-demand; source=crazygames-es
-- [reactor 118](https://www.crazygames.com/es/game/reactor-118) — watch / game-title-not-search-demand; source=crazygames-es
-- [gridmate checkmate move](https://www.gamepix.com/play/gridmate-checkmate-move) — watch / game-title-not-search-demand; source=gamepix-en
-- [critter corner shop](https://www.gamepix.com/play/critter-corner-shop) — watch / game-title-not-search-demand; source=gamepix-en
-- [neon harbor](https://www.gamepix.com/play/neon-harbor) — watch / game-title-not-search-demand; source=gamepix-en
-- [gilded pips](https://www.gamepix.com/play/gilded-pips) — watch / game-title-not-search-demand; source=gamepix-en
-- [zazamagnet](https://www.gamepix.com/play/zazamagnet) — watch / game-title-not-search-demand; source=gamepix-en
-- [tile trio](https://www.gamepix.com/play/tile-trio) — watch / game-title-not-search-demand; source=gamepix-en
-- [neon trace rush](https://www.gamepix.com/play/neon-trace-rush) — watch / game-title-not-search-demand; source=gamepix-en
-- [cinder relay](https://www.gamepix.com/play/cinder-relay) — watch / game-title-not-search-demand; source=gamepix-en
-- [three kingdoms grand stratagem](https://www.gamepix.com/play/three-kingdoms-grand-stratagem) — watch / game-title-not-search-demand; source=gamepix-en
-- [crate escape](https://www.gamepix.com/play/crate-escape) — watch / game-title-not-search-demand; source=gamepix-en
-- [foldwick storybook](https://www.gamepix.com/play/foldwick-storybook) — watch / game-title-not-search-demand; source=gamepix-en
-- [tniy uboat 2](https://www.gamepix.com/play/tniy-uboat-2) — watch / game-title-not-search-demand; source=gamepix-en
-- [tideglass](https://www.gamepix.com/play/tideglass) — watch / game-title-not-search-demand; source=gamepix-en
-- [orb catcher frenzy](https://www.gamepix.com/play/orb-catcher-frenzy) — watch / game-title-not-search-demand; source=gamepix-en
-- [lagoon flipper](https://www.gamepix.com/play/lagoon-flipper) — watch / game-title-not-search-demand; source=gamepix-en
-- [clay kiln](https://www.gamepix.com/play/clay-kiln) — watch / game-title-not-search-demand; source=gamepix-en
-- [frontline soldiers](https://www.gamepix.com/play/frontline-soldiers) — watch / game-title-not-search-demand; source=gamepix-en
-- [sort the chaos](https://www.gamepix.com/play/sort-the-chaos) — watch / game-title-not-search-demand; source=gamepix-en
-- [batch bake](https://www.gamepix.com/play/batch-bake) — watch / game-title-not-search-demand; source=gamepix-en
-- [three kingdoms rush](https://www.gamepix.com/play/three-kingdoms-rush) — watch / game-title-not-search-demand; source=gamepix-en
-- [choo choo train 2](https://www.gamepix.com/play/choo-choo-train-2) — watch / game-title-not-search-demand; source=gamepix-en
-- [powder line slalom](https://www.gamepix.com/play/powder-line-slalom) — watch / game-title-not-search-demand; source=gamepix-en
-- [tic tac toe 2 player free classic board game](https://www.gamepix.com/play/tic-tac-toe-2-player-free-classic-board-game) — watch / game-title-not-search-demand; source=gamepix-en
-- [being the boss is hard](https://www.gamepix.com/play/being-the-boss-is-hard) — watch / game-title-not-search-demand; source=gamepix-en
-- [sky high drop](https://www.gamepix.com/play/sky-high-drop) — watch / game-title-not-search-demand; source=gamepix-en
-- [brewlight vials](https://www.gamepix.com/play/brewlight-vials) — watch / game-title-not-search-demand; source=gamepix-en
-- [growblocks rally](https://www.gamepix.com/play/growblocks-rally) — watch / game-title-not-search-demand; source=gamepix-en
-- [planet merge drop](https://www.gamepix.com/play/planet-merge-drop) — watch / game-title-not-search-demand; source=gamepix-en
-- [steam basket shuffle](https://www.gamepix.com/play/steam-basket-shuffle) — watch / game-title-not-search-demand; source=gamepix-en
-- [laser link](https://www.gamepix.com/play/laser-link) — watch / game-title-not-search-demand; source=gamepix-en
-- [bramble burrow](https://www.gamepix.com/play/bramble-burrow) — watch / game-title-not-search-demand; source=gamepix-en
-- [firefly beacon](https://www.gamepix.com/play/firefly-beacon) — watch / game-title-not-search-demand; source=gamepix-en
-- [the sixth bell](https://www.gamepix.com/play/the-sixth-bell) — watch / game-title-not-search-demand; source=gamepix-en
-- [triora](https://www.gamepix.com/play/triora) — watch / game-title-not-search-demand; source=gamepix-en
-- [screw jam nuts bolts](https://www.gamepix.com/play/screw-jam-nuts-bolts) — watch / game-title-not-search-demand; source=gamepix-en
-- [christmas hidden objects](https://www.gamepix.com/play/christmas-hidden-objects) — watch / game-title-not-search-demand; source=gamepix-en
-- [razefall](https://www.gamepix.com/play/razefall) — watch / game-title-not-search-demand; source=gamepix-en
-- [furoshiki fill](https://www.gamepix.com/play/furoshiki-fill) — watch / game-title-not-search-demand; source=gamepix-en
-- [evergrove](https://www.gamepix.com/play/evergrove) — watch / game-title-not-search-demand; source=gamepix-en
-- [streamer tycoon idle](https://www.gamepix.com/play/streamer-tycoon-idle) — watch / game-title-not-search-demand; source=gamepix-en
-- [word hangman free online hangman word game](https://www.gamepix.com/play/word-hangman-free-online-hangman-word-game) — watch / game-title-not-search-demand; source=gamepix-en
-- [glazeward board](https://www.gamepix.com/play/glazeward-board) — watch / game-title-not-search-demand; source=gamepix-en
-- [capyplop capybara merge](https://www.gamepix.com/play/capyplop-capybara-merge) — watch / game-title-not-search-demand; source=gamepix-en
-- [prism quarry](https://www.gamepix.com/play/prism-quarry) — watch / game-title-not-search-demand; source=gamepix-en
-- [goblin gatewatch](https://www.gamepix.com/play/goblin-gatewatch) — watch / game-title-not-search-demand; source=gamepix-en
-- [crop circus](https://www.gamepix.com/play/crop-circus) — watch / game-title-not-search-demand; source=gamepix-en
+- [sky stunt race](https://www.crazygames.com/game/sky-stunt-race) — watch / game-title-not-search-demand; source=crazygames-en
+- [salt sulfur](https://www.crazygames.com/game/salt-sulfur) — watch / game-title-not-search-demand; source=crazygames-en
+- [kubop](https://www.crazygames.com/game/kubop) — watch / game-title-not-search-demand; source=crazygames-en
+- [blade clicker](https://www.crazygames.com/game/blade-clicker) — watch / game-title-not-search-demand; source=crazygames-en
+- [dig dairy](https://www.crazygames.com/game/dig-dairy) — watch / game-title-not-search-demand; source=crazygames-en
+- [snake eat or run](https://www.crazygames.com/game/snake-eat-or-run) — watch / game-title-not-search-demand; source=crazygames-en
+- [capybara diggers clicker](https://www.crazygames.com/game/capybara-diggers-clicker) — watch / game-title-not-search-demand; source=crazygames-en
+- [bao pile sort the shop](https://www.crazygames.com/game/bao-pile-sort-the-shop) — watch / game-title-not-search-demand; source=crazygames-en
+- [stunt race rec](https://www.crazygames.com/game/stunt-race-rec) — watch / game-title-not-search-demand; source=crazygames-en
+- [fishing empire ino](https://www.crazygames.com/game/fishing-empire-ino) — watch / game-title-not-search-demand; source=crazygames-en
+- [missile attack zzb](https://www.crazygames.com/game/missile-attack-zzb) — watch / game-title-not-search-demand; source=crazygames-en
+- [geography arena](https://www.crazygames.com/game/geography-arena) — watch / game-title-not-search-demand; source=crazygames-en
+- [munch mob hxk](https://www.crazygames.com/game/munch-mob-hxk) — watch / game-title-not-search-demand; source=crazygames-en
+- [wallcrusher jailbreak](https://www.crazygames.com/game/wallcrusher-jailbreak) — watch / game-title-not-search-demand; source=crazygames-en
+- [hungry swarm jhl](https://www.crazygames.com/game/hungry-swarm-jhl) — watch / game-title-not-search-demand; source=crazygames-en
+- [kubop](https://www.crazygames.com/br/game/kubop) — watch / game-title-not-search-demand; source=crazygames-br
+- [wallcrusher jailbreak](https://www.crazygames.com/br/game/wallcrusher-jailbreak) — watch / game-title-not-search-demand; source=crazygames-br
+- [missile attack zzb](https://www.crazygames.com/br/game/missile-attack-zzb) — watch / game-title-not-search-demand; source=crazygames-br
+- [sky stunt race](https://www.crazygames.com/br/game/sky-stunt-race) — watch / game-title-not-search-demand; source=crazygames-br
+- [salt sulfur](https://www.crazygames.com/br/game/salt-sulfur) — watch / game-title-not-search-demand; source=crazygames-br
+- [bao pile sort the shop](https://www.crazygames.com/br/game/bao-pile-sort-the-shop) — watch / game-title-not-search-demand; source=crazygames-br
+- [fishing empire ino](https://www.crazygames.com/br/game/fishing-empire-ino) — watch / game-title-not-search-demand; source=crazygames-br
+- [capybara diggers clicker](https://www.crazygames.com/br/game/capybara-diggers-clicker) — watch / game-title-not-search-demand; source=crazygames-br
+- [blade clicker](https://www.crazygames.com/br/game/blade-clicker) — watch / game-title-not-search-demand; source=crazygames-br
+- [dig dairy](https://www.crazygames.com/br/game/dig-dairy) — watch / game-title-not-search-demand; source=crazygames-br
+- [snake eat or run](https://www.crazygames.com/br/game/snake-eat-or-run) — watch / game-title-not-search-demand; source=crazygames-br
+- [geography arena](https://www.crazygames.com/br/game/geography-arena) — watch / game-title-not-search-demand; source=crazygames-br
+- [munch mob hxk](https://www.crazygames.com/br/game/munch-mob-hxk) — watch / game-title-not-search-demand; source=crazygames-br
+- [hungry swarm jhl](https://www.crazygames.com/br/game/hungry-swarm-jhl) — watch / game-title-not-search-demand; source=crazygames-br
+- [stunt race rec](https://www.crazygames.com/br/game/stunt-race-rec) — watch / game-title-not-search-demand; source=crazygames-br
+- [dig dairy](https://www.crazygames.com/es/game/dig-dairy) — watch / game-title-not-search-demand; source=crazygames-es
+- [fishing empire ino](https://www.crazygames.com/es/game/fishing-empire-ino) — watch / game-title-not-search-demand; source=crazygames-es
+- [wallcrusher jailbreak](https://www.crazygames.com/es/game/wallcrusher-jailbreak) — watch / game-title-not-search-demand; source=crazygames-es
+- [stunt race rec](https://www.crazygames.com/es/game/stunt-race-rec) — watch / game-title-not-search-demand; source=crazygames-es
+- [hungry swarm jhl](https://www.crazygames.com/es/game/hungry-swarm-jhl) — watch / game-title-not-search-demand; source=crazygames-es
+- [capybara diggers clicker](https://www.crazygames.com/es/game/capybara-diggers-clicker) — watch / game-title-not-search-demand; source=crazygames-es
+- [munch mob hxk](https://www.crazygames.com/es/game/munch-mob-hxk) — watch / game-title-not-search-demand; source=crazygames-es
+- [snake eat or run](https://www.crazygames.com/es/game/snake-eat-or-run) — watch / game-title-not-search-demand; source=crazygames-es
+- [blade clicker](https://www.crazygames.com/es/game/blade-clicker) — watch / game-title-not-search-demand; source=crazygames-es
+- [missile attack zzb](https://www.crazygames.com/es/game/missile-attack-zzb) — watch / game-title-not-search-demand; source=crazygames-es
+- [bao pile sort the shop](https://www.crazygames.com/es/game/bao-pile-sort-the-shop) — watch / game-title-not-search-demand; source=crazygames-es
+- [sky stunt race](https://www.crazygames.com/es/game/sky-stunt-race) — watch / game-title-not-search-demand; source=crazygames-es
+- [geography arena](https://www.crazygames.com/es/game/geography-arena) — watch / game-title-not-search-demand; source=crazygames-es
+- [salt sulfur](https://www.crazygames.com/es/game/salt-sulfur) — watch / game-title-not-search-demand; source=crazygames-es
+- [kubop](https://www.crazygames.com/es/game/kubop) — watch / game-title-not-search-demand; source=crazygames-es
+- [another bus simulator](https://www.gamepix.com/play/another-bus-simulator) — review / tool-intent-wording-not-verified; source=gamepix-en
+- [asteroid field free space survival arcade game](https://www.gamepix.com/play/asteroid-field-free-space-survival-arcade-game) — watch / game-title-not-search-demand; source=gamepix-en
+- [tile pulse](https://www.gamepix.com/play/tile-pulse) — watch / game-title-not-search-demand; source=gamepix-en
+- [snowball](https://www.gamepix.com/play/snowball) — watch / game-title-not-search-demand; source=gamepix-en
+- [salleeny carrom](https://www.gamepix.com/play/salleeny-carrom) — watch / game-title-not-search-demand; source=gamepix-en
+- [gem garden](https://www.gamepix.com/play/gem-garden) — watch / game-title-not-search-demand; source=gamepix-en
+- [target rush](https://www.gamepix.com/play/target-rush) — watch / game-title-not-search-demand; source=gamepix-en
+- [vyzhivach](https://www.gamepix.com/play/vyzhivach) — watch / game-title-not-search-demand; source=gamepix-en
+- [neon centipede blaster 3d cyber swarm](https://www.gamepix.com/play/neon-centipede-blaster-3d-cyber-swarm) — watch / game-title-not-search-demand; source=gamepix-en
+- [deep sea bubble pop](https://www.gamepix.com/play/deep-sea-bubble-pop) — watch / game-title-not-search-demand; source=gamepix-en
+- [orbit pulse arcade](https://www.gamepix.com/play/orbit-pulse-arcade) — watch / game-title-not-search-demand; source=gamepix-en
+- [switchback alpine drift](https://www.gamepix.com/play/switchback-alpine-drift) — watch / game-title-not-search-demand; source=gamepix-en
+- [turbo lane rush](https://www.gamepix.com/play/turbo-lane-rush) — watch / game-title-not-search-demand; source=gamepix-en
+- [hookaboo io](https://www.gamepix.com/play/hookaboo-io) — watch / game-title-not-search-demand; source=gamepix-en
+- [match 3 gem swap](https://www.gamepix.com/play/match-3-gem-swap) — watch / game-title-not-search-demand; source=gamepix-en
+- [speed gates racing](https://www.gamepix.com/play/speed-gates-racing) — watch / game-title-not-search-demand; source=gamepix-en
+- [penguin slide](https://www.gamepix.com/play/penguin-slide) — watch / game-title-not-search-demand; source=gamepix-en
+- [pipe link](https://www.gamepix.com/play/pipe-link) — watch / game-title-not-search-demand; source=gamepix-en
+- [neon rift gravity rush](https://www.gamepix.com/play/neon-rift-gravity-rush) — watch / game-title-not-search-demand; source=gamepix-en
+- [zazasling](https://www.gamepix.com/play/zazasling) — watch / game-title-not-search-demand; source=gamepix-en
+- [block puzzle blast quest](https://www.gamepix.com/play/block-puzzle-blast-quest) — watch / game-title-not-search-demand; source=gamepix-en
+- [tap attack frenzy](https://www.gamepix.com/play/tap-attack-frenzy) — watch / game-title-not-search-demand; source=gamepix-en
+- [neon water sort 3d color lab](https://www.gamepix.com/play/neon-water-sort-3d-color-lab) — watch / game-title-not-search-demand; source=gamepix-en
+- [don t sit next to me](https://www.gamepix.com/play/don-t-sit-next-to-me) — watch / game-title-not-search-demand; source=gamepix-en
+- [scale the wall](https://www.gamepix.com/play/scale-the-wall) — watch / game-title-not-search-demand; source=gamepix-en
+- [dotform](https://www.gamepix.com/play/dotform) — watch / game-title-not-search-demand; source=gamepix-en
+- [paper plane rings](https://www.gamepix.com/play/paper-plane-rings) — watch / game-title-not-search-demand; source=gamepix-en
+- [switchworks](https://www.gamepix.com/play/switchworks) — watch / game-title-not-search-demand; source=gamepix-en
+- [salleeny archery](https://www.gamepix.com/play/salleeny-archery) — watch / game-title-not-search-demand; source=gamepix-en
+- [neon tower defense 3d cyber core](https://www.gamepix.com/play/neon-tower-defense-3d-cyber-core) — watch / game-title-not-search-demand; source=gamepix-en
+- [hot plates co op kitchen](https://www.gamepix.com/play/hot-plates-co-op-kitchen) — watch / game-title-not-search-demand; source=gamepix-en
+- [neon bubble pop 3d cosmic shooter](https://www.gamepix.com/play/neon-bubble-pop-3d-cosmic-shooter) — watch / game-title-not-search-demand; source=gamepix-en
+- [ant mosaic](https://www.gamepix.com/play/ant-mosaic) — watch / game-title-not-search-demand; source=gamepix-en
+- [bio hazard outbreak arena](https://www.gamepix.com/play/bio-hazard-outbreak-arena) — watch / game-title-not-search-demand; source=gamepix-en
+- [flip field lite](https://www.gamepix.com/play/flip-field-lite) — watch / game-title-not-search-demand; source=gamepix-en
+- [neon lane rush](https://www.gamepix.com/play/neon-lane-rush) — watch / game-title-not-search-demand; source=gamepix-en
+- [artery command](https://www.gamepix.com/play/artery-command) — watch / game-title-not-search-demand; source=gamepix-en
+- [tower defense kingdom siege](https://www.gamepix.com/play/tower-defense-kingdom-siege) — watch / game-title-not-search-demand; source=gamepix-en
+- [bonkpit](https://www.gamepix.com/play/bonkpit) — watch / game-title-not-search-demand; source=gamepix-en
+- [snake sprint arcade](https://www.gamepix.com/play/snake-sprint-arcade) — watch / game-title-not-search-demand; source=gamepix-en
+- [volt runner](https://www.gamepix.com/play/volt-runner) — watch / game-title-not-search-demand; source=gamepix-en
+- [slideora number puzzle](https://www.gamepix.com/play/slideora-number-puzzle) — watch / game-title-not-search-demand; source=gamepix-en
+- [water sort puzzle lab](https://www.gamepix.com/play/water-sort-puzzle-lab) — watch / game-title-not-search-demand; source=gamepix-en
+- [bubble pop reef](https://www.gamepix.com/play/bubble-pop-reef) — watch / game-title-not-search-demand; source=gamepix-en
+- [starhaven colony](https://www.gamepix.com/play/starhaven-colony) — watch / game-title-not-search-demand; source=gamepix-en
+- [beanstead](https://www.gamepix.com/play/beanstead) — watch / game-title-not-search-demand; source=gamepix-en
+- [make 24](https://www.gamepix.com/play/make-24) — watch / game-title-not-search-demand; source=gamepix-en
+- [soft yarn flow](https://www.gamepix.com/play/soft-yarn-flow) — watch / game-title-not-search-demand; source=gamepix-en
+- [hidden truth](https://www.gamepix.com/play/hidden-truth) — watch / game-title-not-search-demand; source=gamepix-en
+- [crateworks](https://www.gamepix.com/play/crateworks) — watch / game-title-not-search-demand; source=gamepix-en
+- [turbo racing 3d](https://www.gamepix.com/play/turbo-racing-3d) — watch / game-title-not-search-demand; source=gamepix-en
+- [neon knife hit cyber blade](https://www.gamepix.com/play/neon-knife-hit-cyber-blade) — watch / game-title-not-search-demand; source=gamepix-en
+- [realmworks idle tycoon](https://www.gamepix.com/play/realmworks-idle-tycoon) — watch / game-title-not-search-demand; source=gamepix-en
+- [night courier](https://www.gamepix.com/play/night-courier) — watch / game-title-not-search-demand; source=gamepix-en
+- [salleeny water sort](https://www.gamepix.com/play/salleeny-water-sort) — watch / game-title-not-search-demand; source=gamepix-en
 
 ## Source interpretation
 
