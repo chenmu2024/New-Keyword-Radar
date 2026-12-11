@@ -1,0 +1,75 @@
+{
+  "batch_id": "2026-12-11T07:13:20.272796+00:00-48-49-50-51-52",
+  "generated_at": "2026-12-11T07:13:20.272796+00:00",
+  "local_generated_at": "2026-12-11T15:13:20.272796+08:00",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "seed_batch": [
+    "connector",
+    "cataloger",
+    "responder",
+    "color",
+    "image"
+  ],
+  "seed_indices": [
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "start_index": 48,
+  "discoveries": [
+    {
+      "seed": "color",
+      "query": "tataba color change popz",
+      "rise_value": 950.0,
+      "raw_value": 950
+    },
+    {
+      "seed": "color",
+      "query": "blue is the warmest color",
+      "rise_value": 250.0,
+      "raw_value": 250
+    },
+    {
+      "seed": "connector",
+      "query": "ark connector",
+      "rise_value": 200.0,
+      "raw_value": 200
+    },
+    {
+      "seed": "connector",
+      "query": "lexu connector",
+      "rise_value": 140.0,
+      "raw_value": 140
+    },
+    {
+      "seed": "connector",
+      "query": "bj77 connector manual",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "responder",
+      "query": "servpro first responder bowl",
+      "rise_value": 70.0,
+      "raw_value": 70
+    },
+    {
+      "seed": "image",
+      "query": "sorry, i can't edit images for you yet. can i generate an image instead, or help with something else?",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "color",
+      "query": "olo color",
+      "rise_value": 50.0,
+      "raw_value": 50
+    }
+  ],
+  "status": "ok",
+  "discovery_count": 8
+}

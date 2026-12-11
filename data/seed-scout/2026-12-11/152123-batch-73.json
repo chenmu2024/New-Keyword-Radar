@@ -1,0 +1,75 @@
+{
+  "batch_id": "2026-12-11T07:21:23.828338+00:00-73-0-1-2-3",
+  "generated_at": "2026-12-11T07:21:23.828338+00:00",
+  "local_generated_at": "2026-12-11T15:21:23.828338+08:00",
+  "timezone": "Asia/Shanghai",
+  "timeframe": "now 7-d",
+  "geo": "Worldwide",
+  "seed_batch": [
+    "download",
+    "translator",
+    "generator",
+    "example",
+    "convert"
+  ],
+  "seed_indices": [
+    73,
+    0,
+    1,
+    2,
+    3
+  ],
+  "start_index": 73,
+  "discoveries": [
+    {
+      "seed": "example",
+      "query": "spoonerism example",
+      "rise_value": 2100.0,
+      "raw_value": 2100
+    },
+    {
+      "seed": "example",
+      "query": "habeas corpus for example nyt",
+      "rise_value": 900.0,
+      "raw_value": 900
+    },
+    {
+      "seed": "generator",
+      "query": "wu tang name generator",
+      "rise_value": 120.0,
+      "raw_value": 120
+    },
+    {
+      "seed": "generator",
+      "query": "warp generator",
+      "rise_value": 110.0,
+      "raw_value": 110
+    },
+    {
+      "seed": "example",
+      "query": "a bad example of a perfect curse",
+      "rise_value": 80.0,
+      "raw_value": 80
+    },
+    {
+      "seed": "convert",
+      "query": "youtube to mp3 converter",
+      "rise_value": 60.0,
+      "raw_value": 60
+    },
+    {
+      "seed": "convert",
+      "query": "youtube to mp3 player convert online free",
+      "rise_value": 50.0,
+      "raw_value": 50
+    },
+    {
+      "seed": "convert",
+      "query": "convert youtube to mp3 player",
+      "rise_value": 40.0,
+      "raw_value": 40
+    }
+  ],
+  "status": "ok",
+  "discovery_count": 8
+}
