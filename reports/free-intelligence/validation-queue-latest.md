@@ -1,16 +1,50 @@
-# SaaS / new-keyword validation queue — 2026-12-10
+# SaaS / new-keyword validation queue — 2026-12-11
 
 **RESEARCH ONLY. 0 build-ready opportunities unless separately validated.**
 
-Topics: 6 · Topics with first-person leads: 0 · Ready to build: 0
+Topics: 7 · Topics with first-person leads: 0 · Ready to build: 0
 
 Volume / KD / CPC: **not available**. These discovery queries are not necessarily commercially searched keywords.
 
 History: 13 archived days in the prior 14 days. Observations are not distinct customer reports.
 
-## US · finance_operations
+## US · payroll
 
-Search for user pain: `invoice reconciliation manual`
+Search for user pain: `payroll integration error`
+
+Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
+
+Source limitations: google_news_rss, duckduckgo, reddit
+
+**Firsthand requests**
+- No qualifying public first-person request yet.
+
+**Competitor / context references (not demand validation)**
+- [Shahnawaz1-tech/darearqam](https://github.com/Shahnawaz1-tech/darearqam) (github_repositories)
+- [Payroll, Tax, HR and HCM solutions | ADP](https://www.adp.com/) (bing_rss)
+- [Payroll Services for Small Businesses | QuickBooks](https://quickbooks.intuit.com/payroll) (bing_rss)
+
+**Exact keyword hypotheses to verify (en):**
+- `payroll integration software` — Volume: unknown; KD: unknown; CPC: unknown
+- `payroll integration errors` — Volume: unknown; KD: unknown; CPC: unknown
+- `payroll API integration` — Volume: unknown; KD: unknown; CPC: unknown
+
+Monetization hypothesis: B2B integrations or compliance tool; paid intent unverified
+
+**14-day cross-report observations**
+- Earlier days this research area was covered: 6 (the same topic is not independent demand)
+- Repeated firsthand links (saved sample): 0
+- Repeated context links (saved sample): 1
+
+**Next checks:**
+- Check the exact terms above for US Volume/KD/CPC, noting provider and date.
+- Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
+- Confirm independent, attributable recent problem reports.
+- Test ad/SaaS monetization and zero-fixed-cost feasibility.
+
+## US · retail_operations
+
+Search for user pain: `inventory sync spreadsheet`
 
 Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
 
@@ -20,17 +54,17 @@ Source limitations: duckduckgo, reddit
 - No qualifying public first-person request yet.
 
 **Competitor / context references (not demand validation)**
-- [vivekyadav3-45/reconops](https://github.com/vivekyadav3-45/reconops) (github_repositories)
-- [hoanganh8389/awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan) (github_repositories)
-- [harutoNaiz/reconcile](https://github.com/harutoNaiz/reconcile) (github_repositories)
-- [Real-Time Tax Reporting Is Here. Manual Reconciliation Isn’t Going to Keep Up - Thomson Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExEZWh0bl9ydmNjN2RsSTJtYmRicHhRTzRacHZxTkNKZkVBUnhCNW1LY3d0Ymc4QTZPWmdmdVkwa1ltWlZkem1sendkLWJ2eGk1NFlJMVZGM2JLcFNzMFo4UzRETXFraWRJZjRKczlxU0VucHJOS0NoeHpVUDI3d0NHRFhTS21GWTJRWXd1enc5MFlUamFFQ2laZnpzaElPSGg4SnRoVXpGbmthS2Q0Z0ZNb1o0NUlfV1Bkc05CTzd0S1hRQTUwS01B?oc=5) (google_news_rss)
+- [somrudeebanthao09/OnHand-Inventory-Planner](https://github.com/somrudeebanthao09/OnHand-Inventory-Planner) (github_repositories)
+- [aimNana/casa-inventario](https://github.com/aimNana/casa-inventario) (github_repositories)
+- [dmnktoe/wp-mobile-de-sync](https://github.com/dmnktoe/wp-mobile-de-sync) (github_repositories)
+- [12 Best Inventory Management Software for Resellers in 2026, Ranked - Technology Org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTVpoa1NJTnZRV09JTlVvZXdTVzNlaEJ3VVBEUzllZ05EWDN0N1BrcFlZWHNlSFpfTmJZVzhCYU5ZV0lObDJtSGdmM1IxVWJCM05IVjdNUGRjdDBpM0pvVzl4N1NNbVdjUVgxQjVoWExsWFp3N2RvUEZVYzh5VUFKVTlmYzVxbTlIUm40?oc=5) (google_news_rss)
 
 **Exact keyword hypotheses to verify (en):**
-- `invoice reconciliation software` — Volume: unknown; KD: unknown; CPC: unknown
-- `invoice reconciliation automation` — Volume: unknown; KD: unknown; CPC: unknown
-- `automated invoice matching` — Volume: unknown; KD: unknown; CPC: unknown
+- `inventory sync software` — Volume: unknown; KD: unknown; CPC: unknown
+- `inventory spreadsheet integration` — Volume: unknown; KD: unknown; CPC: unknown
+- `stock synchronization tool` — Volume: unknown; KD: unknown; CPC: unknown
 
-Monetization hypothesis: B2B SaaS: reconciliation workflow; paid intent unverified
+Monetization hypothesis: B2B inventory synchronization; paid intent unverified
 
 **14-day cross-report observations**
 - Earlier days this research area was covered: 6 (the same topic is not independent demand)
@@ -43,9 +77,9 @@ Monetization hypothesis: B2B SaaS: reconciliation workflow; paid intent unverifi
 - Confirm independent, attributable recent problem reports.
 - Test ad/SaaS monetization and zero-fixed-cost feasibility.
 
-## US · payroll
+## BR · finance_operations
 
-Search for user pain: `payroll integration error`
+Search for user pain: `conciliação bancária manual`
 
 Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
 
@@ -55,25 +89,25 @@ Source limitations: duckduckgo, reddit
 - No qualifying public first-person request yet.
 
 **Competitor / context references (not demand validation)**
-- [Shahnawaz1-tech/darearqam](https://github.com/Shahnawaz1-tech/darearqam) (github_repositories)
-- [swayampophale17/Nexstaff](https://github.com/swayampophale17/Nexstaff) (github_repositories)
-- [npisciotti1/payroll-sync-tools](https://github.com/npisciotti1/payroll-sync-tools) (github_repositories)
-- [The 7 Best Payroll Software Providers for Small Businesses in 2026 - ADP](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0o2UU5rZEx2OC1iMkNnd0FOZUY5X2p5U3NMNm5EZFpvRVdtNUJlakM5elRKMTExQVZqYklTNlpfazJVdEoyOUZVT0pCQXhocXo0bW15U2hONG1iSU9iNHYzXzEzWlBWQXc5cWtiSXpNRzRjVC0wM1VhU3lPckFIMjVaUVRjd0ZKSlFISk5jUDJqR3AxM3g5SUZxejdYVkMzOU5GVWY4R3hadTdma1VPdXI1bDFmRW9qQjlj?oc=5) (google_news_rss)
+- [diegomichelsen/bank-reconciliation-automation](https://github.com/diegomichelsen/bank-reconciliation-automation) (github_repositories)
+- [oenzoalmeida/ledgerflow](https://github.com/oenzoalmeida/ledgerflow) (github_repositories)
+- [Sharkduh/auditoria_bancaria](https://github.com/Sharkduh/auditoria_bancaria) (github_repositories)
+- [Gary-Rainer-Chumacero-Vanderlei/ledger-fpa](https://github.com/Gary-Rainer-Chumacero-Vanderlei/ledger-fpa) (github_repositories)
 
-**Exact keyword hypotheses to verify (en):**
-- `payroll integration software` — Volume: unknown; KD: unknown; CPC: unknown
-- `payroll integration errors` — Volume: unknown; KD: unknown; CPC: unknown
-- `payroll API integration` — Volume: unknown; KD: unknown; CPC: unknown
+**Exact keyword hypotheses to verify (pt-BR):**
+- `conciliação bancária online` — Volume: unknown; KD: unknown; CPC: unknown
+- `conciliação bancária automática` — Volume: unknown; KD: unknown; CPC: unknown
+- `planilha conciliação bancária` — Volume: unknown; KD: unknown; CPC: unknown
 
-Monetization hypothesis: B2B integrations or compliance tool; paid intent unverified
+Monetization hypothesis: Brazil bookkeeping reconciliation; paid intent unverified
 
 **14-day cross-report observations**
-- Earlier days this research area was covered: 5 (the same topic is not independent demand)
+- Earlier days this research area was covered: 6 (the same topic is not independent demand)
 - Repeated firsthand links (saved sample): 0
-- Repeated context links (saved sample): 2
+- Repeated context links (saved sample): 3
 
 **Next checks:**
-- Check the exact terms above for US Volume/KD/CPC, noting provider and date.
+- Check the exact terms above for BR Volume/KD/CPC, noting provider and date.
 - Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
 - Confirm independent, attributable recent problem reports.
 - Test ad/SaaS monetization and zero-fixed-cost feasibility.
@@ -90,10 +124,10 @@ Source limitations: duckduckgo, reddit
 - No qualifying public first-person request yet.
 
 **Competitor / context references (not demand validation)**
-- [henriquecoutinho0611-lang/api-folha-pagamento-java](https://github.com/henriquecoutinho0611-lang/api-folha-pagamento-java) (github_repositories)
-- [snleonardo/simples-contabilidade-automacao-folha-contabilidade-front](https://github.com/snleonardo/simples-contabilidade-automacao-folha-contabilidade-front) (github_repositories)
-- [snleonardo/simples-contabilidade-automacao-folha-contabilidade-backend](https://github.com/snleonardo/simples-contabilidade-automacao-folha-contabilidade-backend) (github_repositories)
-- [Folha de S.Paulo](https://www.folha.uol.com.br/) (bing_rss)
+- [klysenhorita-cmyk/folha-de-pagamento](https://github.com/klysenhorita-cmyk/folha-de-pagamento) (github_repositories)
+- [w1esther/folha-pagamentos-PBD](https://github.com/w1esther/folha-pagamentos-PBD) (github_repositories)
+- [aureliocastru/Folha-de-Pagamento-Ilnet-28d8d8f0](https://github.com/aureliocastru/Folha-de-Pagamento-Ilnet-28d8d8f0) (github_repositories)
+- [matheusdiasbarros/folha-de-pagamentos-pix](https://github.com/matheusdiasbarros/folha-de-pagamentos-pix) (github_repositories)
 
 **Exact keyword hypotheses to verify (pt-BR):**
 - `erro folha de pagamento` — Volume: unknown; KD: unknown; CPC: unknown
@@ -103,44 +137,9 @@ Source limitations: duckduckgo, reddit
 Monetization hypothesis: Brazil payroll checker / B2B SaaS; paid intent unverified
 
 **14-day cross-report observations**
-- Earlier days this research area was covered: 5 (the same topic is not independent demand)
-- Repeated firsthand links (saved sample): 0
-- Repeated context links (saved sample): 2
-
-**Next checks:**
-- Check the exact terms above for BR Volume/KD/CPC, noting provider and date.
-- Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
-- Confirm independent, attributable recent problem reports.
-- Test ad/SaaS monetization and zero-fixed-cost feasibility.
-
-## BR · tax_compliance
-
-Search for user pain: `nota fiscal planilha`
-
-Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
-
-Source limitations: duckduckgo, reddit
-
-**Firsthand requests**
-- No qualifying public first-person request yet.
-
-**Competitor / context references (not demand validation)**
-- [joseespiritosanto-boop/-SCANEER-DE-NOTA-FISCAL-](https://github.com/joseespiritosanto-boop/-SCANEER-DE-NOTA-FISCAL-) (github_repositories)
-- [stackin-io/stackin-python-sdk](https://github.com/stackin-io/stackin-python-sdk) (github_repositories)
-- [stackin-io/n8n-nodes-stackin](https://github.com/stackin-io/n8n-nodes-stackin) (github_repositories)
-- [NOTA | M&T Bank - trustnota.com](https://www.mtb.com/business/nota) (bing_rss)
-
-**Exact keyword hypotheses to verify (pt-BR):**
-- `controle de notas fiscais planilha` — Volume: unknown; KD: unknown; CPC: unknown
-- `conciliação de notas fiscais` — Volume: unknown; KD: unknown; CPC: unknown
-- `emissor de nota fiscal online` — Volume: unknown; KD: unknown; CPC: unknown
-
-Monetization hypothesis: Brazil compliance utility or SaaS; applicability unverified
-
-**14-day cross-report observations**
 - Earlier days this research area was covered: 6 (the same topic is not independent demand)
 - Repeated firsthand links (saved sample): 0
-- Repeated context links (saved sample): 1
+- Repeated context links (saved sample): 2
 
 **Next checks:**
 - Check the exact terms above for BR Volume/KD/CPC, noting provider and date.
@@ -171,7 +170,7 @@ Source limitations: duckduckgo, reddit
 Monetization hypothesis: Mexico payroll checker; paid intent unverified
 
 **14-day cross-report observations**
-- Earlier days this research area was covered: 5 (the same topic is not independent demand)
+- Earlier days this research area was covered: 6 (the same topic is not independent demand)
 - Repeated firsthand links (saved sample): 0
 - Repeated context links (saved sample): 2
 
@@ -183,7 +182,7 @@ Monetization hypothesis: Mexico payroll checker; paid intent unverified
 
 ## MX · tax_compliance
 
-Search for user pain: `CFDI conciliación errores`
+Search for user pain: `facturas SAT errores`
 
 Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
 
@@ -193,25 +192,58 @@ Source limitations: duckduckgo, reddit
 - No qualifying public first-person request yet.
 
 **Competitor / context references (not demand validation)**
-- [Fintecia/fintecia-mcp](https://github.com/Fintecia/fintecia-mcp) (github_repositories)
-- [Roque98/Auxiliar-Contable](https://github.com/Roque98/Auxiliar-Contable) (github_repositories)
-- [OrlandoML23/LOTUS](https://github.com/OrlandoML23/LOTUS) (github_repositories)
-- [EduardoPecina/conciliacion-honorarios](https://github.com/EduardoPecina/conciliacion-honorarios) (github_repositories)
+- [epalencia-2025050/AutomatizacionConIA](https://github.com/epalencia-2025050/AutomatizacionConIA) (github_repositories)
+- [Pablo-Gomez-Perez/visor-cfdi-xml](https://github.com/Pablo-Gomez-Perez/visor-cfdi-xml) (github_repositories)
+- [SAT duplica la recaudación por fiscalizar operaciones de comercio exterior - Expansión](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnJPVDFuSlFyLUJFWkVIR2pVVUdwQTFYR0p3ZEhXWTJYckphVjVTelRfN3lzaENrR0dELXBPaXJNa3lsc0lNLUF1TmxFdDZMSmMxWFhpR2hSbDhXOUp3eGFieUlHSGZLcnJDMWdGZmFvOHBxSWtHRzUzc2luZW5mSThR0gGPAUFVX3lxTE5ZQi1rcF83WldUT3JZMnhsT28yRFUxMlhtMmR4UGxJNnlsUy1TZkJUQVVsOEktcF94NGZqVHB2T09lSlh2WktNTnhuWFVPS1Job0psWV80dzdUZ05RWnRMWDRPdG5WVFlHakdvcW5PcGVtT09ZZlNOMEdwR282bXV3Q1hMX3NPdzRGUWlKM3hV?oc=5) (google_news_rss)
+- [Portal de Trámites y Servicios del SAT](https://www.sat.gob.mx/personas/factura-electronica) (bing_rss)
 
 **Exact keyword hypotheses to verify (es-MX):**
-- `conciliación de CFDI` — Volume: unknown; KD: unknown; CPC: unknown
-- `validador CFDI SAT` — Volume: unknown; KD: unknown; CPC: unknown
-- `errores CFDI SAT` — Volume: unknown; KD: unknown; CPC: unknown
+- `validar facturas SAT` — Volume: unknown; KD: unknown; CPC: unknown
+- `errores de facturación SAT` — Volume: unknown; KD: unknown; CPC: unknown
+- `verificador de facturas CFDI` — Volume: unknown; KD: unknown; CPC: unknown
 
-Monetization hypothesis: Mexican CFDI validation/checker; paid intent unverified
+Monetization hypothesis: Mexico invoice compliance utility; paid intent unverified
 
 **14-day cross-report observations**
 - Earlier days this research area was covered: 6 (the same topic is not independent demand)
 - Repeated firsthand links (saved sample): 0
-- Repeated context links (saved sample): 4
+- Repeated context links (saved sample): 3
 
 **Next checks:**
 - Check the exact terms above for MX Volume/KD/CPC, noting provider and date.
+- Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
+- Confirm independent, attributable recent problem reports.
+- Test ad/SaaS monetization and zero-fixed-cost feasibility.
+
+## Worldwide · seed_rising
+
+Search for user pain: `builder cuts roof with chainsaw`
+
+Stage: **needs_firsthand_problem_evidence**; priority: source_research; identifiable originators: 0
+
+Source limitations: duckduckgo, reddit
+
+**Firsthand requests**
+- No qualifying public first-person request yet.
+
+**Competitor / context references (not demand validation)**
+- [Suspended sentence for builder who damaged roof with chainsaw in dispute over payment - The Irish Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNWlCRS14NDFrOXBlalQtUzd1WERqemFNZFNabDNvWlNEc0RzTlR0ejBHeXpiRjVENWh1cTI4cGtMODIxUmRUZEpMeEFtelBLQ1dYWGZnYU1Ma2o1SkQ4dEY3Mm82NGxwYUVxOTBVWW1hSXhOZ1JKcXVPdG9PclQzUnBOcHJLaDRpT0tMakdwbzU4RjN3N3U1cVp5QzBrdXNOQy1qWm1aNFBHdzFEV1hOekI0Q25kdXB6MF9tY2c0SklqbDJOMlY3R2RlMjJsYkc1WXlhaTBRWDk?oc=5) (google_news_rss)
+- [No jail for builder who took chainsaw to roof - The Law Society of Ireland](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeF9xcEpIN1h4a1BGUzJJaDZxTDRGaVhiQnlab3FsTWdkZFFWcVQtby1OeThDNnFqUnc3VXBudV9LNC1JVnl2MzhwcGV1cHlVQ2l1emlTckYzaUU0NnViYmNmcllFb2N1MlJNLU9JOEZHV3YtTFowckhsdWpIdkg1YndhRUU2TVQxb0RIaXQxQVJ2bzE2Tlo1cDBXNGFtUlhjSHBOMW9tOXZUdw?oc=5) (google_news_rss)
+- [Dublin Builder Allegedly Took Chainsaw to Customer’s Roof Over Payment Dispute - Nova.ie](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXoxWVBSYXM3N2d1SHFvd2xQSFdJVjBCdkRoSDFjRjVsTUxqalNvQ19RR0IxZzBiVjNEcWpoakxMR2R1NWNOV2s1ck5hY0NIS1JlU1RDZGxzRkJtRHYxTXJWdEFGWjhuLUcxMzhqUTZJc0swelNNb2s3ZlJzSVJhQlNkR2RrMVJpQ1FQMWJPQS00Rl81eHVuSVNSc05oR00?oc=5) (google_news_rss)
+- [Builder.io: Collaborative Platform to Build With AI Agents](https://www.builder.io/) (bing_rss)
+
+**Exact keyword hypotheses to verify (multi):**
+- No curated exact keywords yet; derive from actual customer wording.
+
+Monetization hypothesis: Undetermined; validate business model
+
+**14-day cross-report observations**
+- Earlier days this research area was covered: 1 (the same topic is not independent demand)
+- Repeated firsthand links (saved sample): 0
+- Repeated context links (saved sample): 0
+
+**Next checks:**
+- Check the exact terms above for Worldwide Volume/KD/CPC, noting provider and date.
 - Verify SERP competitors (ideally 10k–100k monthly traffic evidence).
 - Confirm independent, attributable recent problem reports.
 - Test ad/SaaS monetization and zero-fixed-cost feasibility.
