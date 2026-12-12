@@ -1,58 +1,66 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T19:46:55.595098+08:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T19:58:24.992747+08:00",
   "schema_version": 1,
   "status": "research_queue_not_approved_opportunities",
-  "total_topics": 7,
+  "total_topics": 6,
   "firsthand_qualified_topics": 0,
   "build_ready_count": 0,
-  "independent_discovery_urls": 33,
+  "independent_discovery_urls": 29,
   "market_counts": {
     "BR": 2,
     "MX": 2,
-    "US": 2,
-    "Worldwide": 1
+    "US": 2
   },
   "topics": [
     {
-      "id": "5782333daba9da",
+      "id": "b89d8dc181b4cd",
       "market": "US",
       "language": "en",
-      "research_topic": "payroll",
-      "research_intent": "integration_pain",
-      "query_used_for_discovery": "payroll integration error",
+      "research_topic": "operations",
+      "research_intent": "manual_schedule_pain",
+      "query_used_for_discovery": "scheduling spreadsheet manual",
       "keyword_candidate": null,
       "keyword_is_validated": false,
       "stage": "needs_firsthand_problem_evidence",
       "priority": "source_research",
       "firsthand_evidence_count": 0,
       "attributable_independent_authors": 0,
-      "contextual_reference_count": 3,
+      "contextual_reference_count": 4,
       "firsthand_evidence": [],
       "contextual_references": [
         {
-          "title": "Shahnawaz1-tech/darearqam",
-          "url": "https://github.com/Shahnawaz1-tech/darearqam",
+          "title": "shaodi2026/spreadsheet-automation-pro",
+          "url": "https://github.com/shaodi2026/spreadsheet-automation-pro",
           "source": "github_repositories",
-          "published_at": "2026-11-17T17:42:14Z",
+          "published_at": "2026-12-08T13:53:11Z",
           "author": null,
-          "heuristic_score": 56,
+          "heuristic_score": 51,
           "verified_willingness_to_pay": false
         },
         {
-          "title": "Payroll, Tax, HR and HCM solutions | ADP",
-          "url": "https://www.adp.com/",
+          "title": "Morrisons to Replace Manual Store Planning Spreadsheets with Logile Software - citybiz",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWxGUGtqdU1lMnhrd1h6Rk83b1hMbXc0b2gzODYwdndPeWZlN1MxUC12MV95OWNnR08yaGlFVjlSdzFzZDZhTk8tS1F5NWZaQXpiaDVYODR0YnpuZVdMMG5hbWt2NlNIWXU0eVlzNko4WUNnWTRCUmJUOUdjcVFlNWNKTWs1ZlpMMWF0S29fQzBleUN1THdxQS1Cb0xvLVA4TWVlS2ZDeUNIaXVJRTNqR3JHNmdyQQ?oc=5",
+          "source": "google_news_rss",
+          "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "author": null,
+          "heuristic_score": 34,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "Meeting Scheduling Software and AI Meeting Tools | Calendly",
+          "url": "https://calendly.com/",
           "source": "bing_rss",
-          "published_at": "Thu, 10 Dec 2026 13:40:00 GMT",
+          "published_at": "Fri, 11 Dec 2026 23:18:00 GMT",
           "author": null,
           "heuristic_score": 30,
           "verified_willingness_to_pay": false
         },
         {
-          "title": "Payroll Services for Small Businesses | QuickBooks",
-          "url": "https://quickbooks.intuit.com/payroll",
+          "title": "Acuity Scheduling: Online Booking & Appointment Scheduling Software",
+          "url": "https://acuityscheduling.com/",
           "source": "bing_rss",
-          "published_at": "Thu, 10 Dec 2026 04:14:00 GMT",
+          "published_at": "Fri, 11 Dec 2026 16:52:00 GMT",
           "author": null,
           "heuristic_score": 30,
           "verified_willingness_to_pay": false
@@ -61,13 +69,12 @@
       "source_health": {
         "github_repos": "ok",
         "github_issues": "ok",
-        "google_news_rss": "error",
+        "google_news_rss": "ok",
         "duckduckgo": "degraded",
         "reddit": "degraded",
         "hackernews_ask": "ok"
       },
       "unreliable_sources": [
-        "google_news_rss",
         "duckduckgo",
         "reddit"
       ],
@@ -101,9 +108,9 @@
         "country": "US",
         "language": "en",
         "exact_terms_to_check": [
-          "payroll integration software",
-          "payroll integration errors",
-          "payroll API integration"
+          "employee scheduling spreadsheet",
+          "schedule automation software",
+          "staff rota generator"
         ],
         "hypotheses_only": true,
         "original_website_keywords_unchanged": true,
@@ -112,7 +119,7 @@
         "cpc_values": null,
         "evidence_provider": null,
         "market_serp_checked": false,
-        "monetization_hypothesis": "B2B integrations or compliance tool; paid intent unverified",
+        "monetization_hypothesis": "Staff planning tool / subscription; paid intent unverified",
         "needs_manual_volume_kd_cpc_validation": true
       },
       "history": {
@@ -122,10 +129,10 @@
         "previous_days_with_exact_query": 6,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
-        "new_context_urls_in_saved_sample": 2,
-        "returning_context_urls_in_saved_sample": 1,
+        "new_context_urls_in_saved_sample": 1,
+        "returning_context_urls_in_saved_sample": 3,
         "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 16,
+        "historical_context_urls_in_saved_sample": 6,
         "is_repeat_user_demand_verified": false,
         "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
       }
@@ -147,30 +154,30 @@
       "firsthand_evidence": [],
       "contextual_references": [
         {
+          "title": "roshan-pixel/-ledger_web",
+          "url": "https://github.com/roshan-pixel/-ledger_web",
+          "source": "github_repositories",
+          "published_at": "2026-07-03T12:05:14Z",
+          "author": null,
+          "heuristic_score": 47,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "HackAdnan/Java-StockSync-Inventory",
+          "url": "https://github.com/HackAdnan/Java-StockSync-Inventory",
+          "source": "github_repositories",
+          "published_at": "2026-12-12T10:03:42Z",
+          "author": null,
+          "heuristic_score": 39,
+          "verified_willingness_to_pay": false
+        },
+        {
           "title": "somrudeebanthao09/OnHand-Inventory-Planner",
           "url": "https://github.com/somrudeebanthao09/OnHand-Inventory-Planner",
           "source": "github_repositories",
           "published_at": "2026-10-14T04:34:21Z",
           "author": null,
           "heuristic_score": 38,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "aimNana/casa-inventario",
-          "url": "https://github.com/aimNana/casa-inventario",
-          "source": "github_repositories",
-          "published_at": "2026-12-10T09:10:03Z",
-          "author": null,
-          "heuristic_score": 49,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "dmnktoe/wp-mobile-de-sync",
-          "url": "https://github.com/dmnktoe/wp-mobile-de-sync",
-          "source": "github_repositories",
-          "published_at": "2026-07-30T22:02:41Z",
-          "author": null,
-          "heuristic_score": 47,
           "verified_willingness_to_pay": false
         },
         {
@@ -242,14 +249,14 @@
       "history": {
         "history_window_days": 14,
         "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 6,
-        "previous_days_with_exact_query": 6,
+        "previous_days_in_same_research_area": 7,
+        "previous_days_with_exact_query": 7,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
         "new_context_urls_in_saved_sample": 2,
         "returning_context_urls_in_saved_sample": 2,
         "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 16,
+        "historical_context_urls_in_saved_sample": 18,
         "is_repeat_user_demand_verified": false,
         "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
       }
@@ -276,7 +283,16 @@
           "source": "github_repositories",
           "published_at": "2026-12-04T02:24:31Z",
           "author": null,
-          "heuristic_score": 77,
+          "heuristic_score": 72,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "eclipseelunar/accounts-payable-sql",
+          "url": "https://github.com/eclipseelunar/accounts-payable-sql",
+          "source": "github_repositories",
+          "published_at": "2026-12-12T01:34:34Z",
+          "author": null,
+          "heuristic_score": 65,
           "verified_willingness_to_pay": false
         },
         {
@@ -295,15 +311,6 @@
           "published_at": "2026-06-20T02:02:57Z",
           "author": null,
           "heuristic_score": 51,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "Gary-Rainer-Chumacero-Vanderlei/ledger-fpa",
-          "url": "https://github.com/Gary-Rainer-Chumacero-Vanderlei/ledger-fpa",
-          "source": "github_repositories",
-          "published_at": "2026-10-08T17:37:19Z",
-          "author": null,
-          "heuristic_score": 66,
           "verified_willingness_to_pay": false
         }
       ],
@@ -365,75 +372,75 @@
       "history": {
         "history_window_days": 14,
         "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 6,
-        "previous_days_with_exact_query": 6,
+        "previous_days_in_same_research_area": 7,
+        "previous_days_with_exact_query": 7,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
         "new_context_urls_in_saved_sample": 1,
         "returning_context_urls_in_saved_sample": 3,
         "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 14,
+        "historical_context_urls_in_saved_sample": 15,
         "is_repeat_user_demand_verified": false,
         "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
       }
     },
     {
-      "id": "cc8de5df3779a3",
+      "id": "26b0e8bfc0237f",
       "market": "BR",
       "language": "pt",
-      "research_topic": "payroll",
-      "research_intent": "payroll_error",
-      "query_used_for_discovery": "folha pagamento erro",
+      "research_topic": "inventory",
+      "research_intent": "integration_pain",
+      "query_used_for_discovery": "estoque integração falha",
       "keyword_candidate": null,
       "keyword_is_validated": false,
       "stage": "needs_firsthand_problem_evidence",
       "priority": "source_research",
       "firsthand_evidence_count": 0,
       "attributable_independent_authors": 0,
-      "contextual_reference_count": 9,
+      "contextual_reference_count": 4,
       "firsthand_evidence": [],
       "contextual_references": [
         {
-          "title": "klysenhorita-cmyk/folha-de-pagamento",
-          "url": "https://github.com/klysenhorita-cmyk/folha-de-pagamento",
+          "title": "fabricioran/loja-duno-calcados",
+          "url": "https://github.com/fabricioran/loja-duno-calcados",
           "source": "github_repositories",
-          "published_at": "2026-12-11T02:02:23Z",
+          "published_at": "2026-12-11T12:45:23Z",
           "author": null,
           "heuristic_score": 61,
           "verified_willingness_to_pay": false
         },
         {
-          "title": "w1esther/folha-pagamentos-PBD",
-          "url": "https://github.com/w1esther/folha-pagamentos-PBD",
+          "title": "EduardoSoutello/makerops",
+          "url": "https://github.com/EduardoSoutello/makerops",
           "source": "github_repositories",
-          "published_at": "2026-09-22T11:49:02Z",
+          "published_at": "2026-12-10T09:16:28Z",
           "author": null,
-          "heuristic_score": 40,
+          "heuristic_score": 61,
           "verified_willingness_to_pay": false
         },
         {
-          "title": "aureliocastru/Folha-de-Pagamento-Ilnet-28d8d8f0",
-          "url": "https://github.com/aureliocastru/Folha-de-Pagamento-Ilnet-28d8d8f0",
+          "title": "rodeghierotech/pdv-lhcompany",
+          "url": "https://github.com/rodeghierotech/pdv-lhcompany",
           "source": "github_repositories",
-          "published_at": "2026-08-10T12:17:30Z",
+          "published_at": "2026-11-24T17:22:54Z",
           "author": null,
-          "heuristic_score": 47,
+          "heuristic_score": 56,
           "verified_willingness_to_pay": false
         },
         {
-          "title": "matheusdiasbarros/folha-de-pagamentos-pix",
-          "url": "https://github.com/matheusdiasbarros/folha-de-pagamentos-pix",
+          "title": "MaiconDS28/-SOLUTEC_Management",
+          "url": "https://github.com/MaiconDS28/-SOLUTEC_Management",
           "source": "github_repositories",
-          "published_at": "2026-11-04T01:25:24Z",
+          "published_at": "2026-12-11T16:06:35Z",
           "author": null,
-          "heuristic_score": 40,
+          "heuristic_score": 61,
           "verified_willingness_to_pay": false
         }
       ],
       "source_health": {
         "github_repos": "ok",
         "github_issues": "ok",
-        "google_news_rss": "ok",
+        "google_news_rss": "empty",
         "duckduckgo": "degraded",
         "reddit": "degraded"
       },
@@ -471,9 +478,9 @@
         "country": "BR",
         "language": "pt-BR",
         "exact_terms_to_check": [
-          "erro folha de pagamento",
-          "conferência folha de pagamento",
-          "cálculo folha de pagamento online"
+          "controle de estoque online",
+          "integração de estoque",
+          "sincronização de estoque"
         ],
         "hypotheses_only": true,
         "original_website_keywords_unchanged": true,
@@ -482,7 +489,7 @@
         "cpc_values": null,
         "evidence_provider": null,
         "market_serp_checked": false,
-        "monetization_hypothesis": "Brazil payroll checker / B2B SaaS; paid intent unverified",
+        "monetization_hypothesis": "Inventory integration utility; paid intent unverified",
         "needs_manual_volume_kd_cpc_validation": true
       },
       "history": {
@@ -492,46 +499,64 @@
         "previous_days_with_exact_query": 6,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
-        "new_context_urls_in_saved_sample": 2,
-        "returning_context_urls_in_saved_sample": 2,
+        "new_context_urls_in_saved_sample": 3,
+        "returning_context_urls_in_saved_sample": 1,
         "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 17,
+        "historical_context_urls_in_saved_sample": 12,
         "is_repeat_user_demand_verified": false,
         "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
       }
     },
     {
-      "id": "8d14902a14a01e",
+      "id": "180950c60a8fc7",
       "market": "MX",
       "language": "es",
-      "research_topic": "payroll",
-      "research_intent": "manual_payroll_pain",
-      "query_used_for_discovery": "nómina excel errores",
+      "research_topic": "inventory",
+      "research_intent": "manual_inventory_pain",
+      "query_used_for_discovery": "inventario excel manual",
       "keyword_candidate": null,
       "keyword_is_validated": false,
       "stage": "needs_firsthand_problem_evidence",
       "priority": "source_research",
       "firsthand_evidence_count": 0,
       "attributable_independent_authors": 0,
-      "contextual_reference_count": 2,
+      "contextual_reference_count": 6,
       "firsthand_evidence": [],
       "contextual_references": [
         {
-          "title": "Cumplida/xml-a-excel",
-          "url": "https://github.com/Cumplida/xml-a-excel",
+          "title": "matedor159/almacen-mvp",
+          "url": "https://github.com/matedor159/almacen-mvp",
           "source": "github_repositories",
-          "published_at": "2026-12-02T00:39:48Z",
+          "published_at": "2026-12-11T20:12:46Z",
           "author": null,
-          "heuristic_score": 56,
+          "heuristic_score": 49,
           "verified_willingness_to_pay": false
         },
         {
-          "title": "ngGabriell/Sistema-de-asistencia-y-c-lculo-de-n-mina-Basado-en-almacenes-de-ropa-Herpo-",
-          "url": "https://github.com/ngGabriell/Sistema-de-asistencia-y-c-lculo-de-n-mina-Basado-en-almacenes-de-ropa-Herpo-",
+          "title": "Gabobalfaro/analisis-inventario",
+          "url": "https://github.com/Gabobalfaro/analisis-inventario",
           "source": "github_repositories",
-          "published_at": "2026-11-25T03:19:46Z",
+          "published_at": "2026-12-08T15:48:15Z",
           "author": null,
-          "heuristic_score": 56,
+          "heuristic_score": 49,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "lincemetodico/control-stock-carpas",
+          "url": "https://github.com/lincemetodico/control-stock-carpas",
+          "source": "github_repositories",
+          "published_at": "2026-12-09T17:27:08Z",
+          "author": null,
+          "heuristic_score": 49,
+          "verified_willingness_to_pay": false
+        },
+        {
+          "title": "bellybelly21/stockhub",
+          "url": "https://github.com/bellybelly21/stockhub",
+          "source": "github_repositories",
+          "published_at": "2026-10-20T15:34:33Z",
+          "author": null,
+          "heuristic_score": 50,
           "verified_willingness_to_pay": false
         }
       ],
@@ -576,9 +601,9 @@
         "country": "MX",
         "language": "es-MX",
         "exact_terms_to_check": [
-          "nómina excel",
-          "calculadora de nómina México",
-          "errores de nómina"
+          "control de inventarios excel",
+          "inventario en línea",
+          "sistema de inventarios en excel"
         ],
         "hypotheses_only": true,
         "original_website_keywords_unchanged": true,
@@ -587,7 +612,7 @@
         "cpc_values": null,
         "evidence_provider": null,
         "market_serp_checked": false,
-        "monetization_hypothesis": "Mexico payroll checker; paid intent unverified",
+        "monetization_hypothesis": "Small business inventory tool; paid intent unverified",
         "needs_manual_volume_kd_cpc_validation": true
       },
       "history": {
@@ -597,10 +622,10 @@
         "previous_days_with_exact_query": 6,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
-        "new_context_urls_in_saved_sample": 0,
+        "new_context_urls_in_saved_sample": 2,
         "returning_context_urls_in_saved_sample": 2,
         "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 6,
+        "historical_context_urls_in_saved_sample": 18,
         "is_repeat_user_demand_verified": false,
         "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
       }
@@ -618,7 +643,7 @@
       "priority": "source_research",
       "firsthand_evidence_count": 0,
       "attributable_independent_authors": 0,
-      "contextual_reference_count": 6,
+      "contextual_reference_count": 7,
       "firsthand_evidence": [],
       "contextual_references": [
         {
@@ -652,7 +677,7 @@
           "title": "Portal de Trámites y Servicios del SAT",
           "url": "https://www.sat.gob.mx/personas/factura-electronica",
           "source": "bing_rss",
-          "published_at": "Tue, 08 Dec 2026 11:55:00 GMT",
+          "published_at": "Thu, 10 Dec 2026 20:42:00 GMT",
           "author": null,
           "heuristic_score": 30,
           "verified_willingness_to_pay": false
@@ -716,133 +741,14 @@
       "history": {
         "history_window_days": 14,
         "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 6,
-        "previous_days_with_exact_query": 6,
+        "previous_days_in_same_research_area": 7,
+        "previous_days_with_exact_query": 7,
         "new_firsthand_urls_in_saved_sample": 0,
         "returning_firsthand_urls_in_saved_sample": 0,
-        "new_context_urls_in_saved_sample": 1,
-        "returning_context_urls_in_saved_sample": 3,
+        "new_context_urls_in_saved_sample": 0,
+        "returning_context_urls_in_saved_sample": 4,
         "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 6,
-        "is_repeat_user_demand_verified": false,
-        "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
-      }
-    },
-    {
-      "id": "fa60e41930a90e",
-      "market": "Worldwide",
-      "language": "multi",
-      "research_topic": "seed_rising",
-      "research_intent": "emerging_query",
-      "query_used_for_discovery": "builder cuts roof with chainsaw",
-      "keyword_candidate": "builder cuts roof with chainsaw",
-      "keyword_is_validated": false,
-      "stage": "needs_firsthand_problem_evidence",
-      "priority": "source_research",
-      "firsthand_evidence_count": 0,
-      "attributable_independent_authors": 0,
-      "contextual_reference_count": 5,
-      "firsthand_evidence": [],
-      "contextual_references": [
-        {
-          "title": "Suspended sentence for builder who damaged roof with chainsaw in dispute over payment - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNWlCRS14NDFrOXBlalQtUzd1WERqemFNZFNabDNvWlNEc0RzTlR0ejBHeXpiRjVENWh1cTI4cGtMODIxUmRUZEpMeEFtelBLQ1dYWGZnYU1Ma2o1SkQ4dEY3Mm82NGxwYUVxOTBVWW1hSXhOZ1JKcXVPdG9PclQzUnBOcHJLaDRpT0tMakdwbzU4RjN3N3U1cVp5QzBrdXNOQy1qWm1aNFBHdzFEV1hOekI0Q25kdXB6MF9tY2c0SklqbDJOMlY3R2RlMjJsYkc1WXlhaTBRWDk?oc=5",
-          "source": "google_news_rss",
-          "published_at": "Thu, 10 Dec 2026 07:19:43 GMT",
-          "author": null,
-          "heuristic_score": 34,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "No jail for builder who took chainsaw to roof - The Law Society of Ireland",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeF9xcEpIN1h4a1BGUzJJaDZxTDRGaVhiQnlab3FsTWdkZFFWcVQtby1OeThDNnFqUnc3VXBudV9LNC1JVnl2MzhwcGV1cHlVQ2l1emlTckYzaUU0NnViYmNmcllFb2N1MlJNLU9JOEZHV3YtTFowckhsdWpIdkg1YndhRUU2TVQxb0RIaXQxQVJ2bzE2Tlo1cDBXNGFtUlhjSHBOMW9tOXZUdw?oc=5",
-          "source": "google_news_rss",
-          "published_at": "Fri, 11 Dec 2026 09:04:13 GMT",
-          "author": null,
-          "heuristic_score": 34,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "Dublin Builder Allegedly Took Chainsaw to Customer’s Roof Over Payment Dispute - Nova.ie",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXoxWVBSYXM3N2d1SHFvd2xQSFdJVjBCdkRoSDFjRjVsTUxqalNvQ19RR0IxZzBiVjNEcWpoakxMR2R1NWNOV2s1ck5hY0NIS1JlU1RDZGxzRkJtRHYxTXJWdEFGWjhuLUcxMzhqUTZJc0swelNNb2s3ZlJzSVJhQlNkR2RrMVJpQ1FQMWJPQS00Rl81eHVuSVNSc05oR00?oc=5",
-          "source": "google_news_rss",
-          "published_at": "Wed, 09 Dec 2026 12:16:01 GMT",
-          "author": null,
-          "heuristic_score": 46,
-          "verified_willingness_to_pay": false
-        },
-        {
-          "title": "Builder.io: Collaborative Platform to Build With AI Agents",
-          "url": "https://www.builder.io/",
-          "source": "bing_rss",
-          "published_at": "Thu, 10 Dec 2026 12:00:00 GMT",
-          "author": null,
-          "heuristic_score": 44,
-          "verified_willingness_to_pay": false
-        }
-      ],
-      "source_health": {
-        "github_repos": "empty",
-        "github_issues": "ok",
-        "google_news_rss": "ok",
-        "duckduckgo": "degraded",
-        "reddit": "degraded"
-      },
-      "unreliable_sources": [
-        "duckduckgo",
-        "reddit"
-      ],
-      "evidence_gaps": [
-        "independent_firsthand_user_reports",
-        "exact_local_keyword_search_volume",
-        "keyword_difficulty",
-        "CPC_and_advertiser_demand",
-        "local_SERP_competitor_traffic_and_content_gap",
-        "willingness_to_pay_or_verified_ads_business_model"
-      ],
-      "metrics": {
-        "volume": null,
-        "kd": null,
-        "cpc_usd": null,
-        "country": "Worldwide",
-        "data_source": null,
-        "checked_at": null,
-        "verified_by_human": false
-      },
-      "search_validation_actions": [
-        "Identify exact search query used by customers (not the discovery string).",
-        "Check country-specific Volume, KD, CPC and cite provider and date.",
-        "Verify local SERP type, target competitors, site traffic and feasibility.",
-        "Find >=2 attributable, independent firsthand accounts of the same problem.",
-        "Test ad/SaaS monetization and budget; do not propose a build before validation."
-      ],
-      "may_be_recommended_for_build": false,
-      "note": "No verified keyword or monetization data; query is a research prompt only.",
-      "keyword_research": {
-        "country": "Worldwide",
-        "language": "multi",
-        "exact_terms_to_check": [],
-        "hypotheses_only": true,
-        "original_website_keywords_unchanged": true,
-        "monthly_search_volumes": null,
-        "keyword_difficulties": null,
-        "cpc_values": null,
-        "evidence_provider": null,
-        "market_serp_checked": false,
-        "monetization_hypothesis": "Undetermined; validate business model",
-        "needs_manual_volume_kd_cpc_validation": true
-      },
-      "history": {
-        "history_window_days": 14,
-        "prior_archive_days_scanned": 13,
-        "previous_days_in_same_research_area": 1,
-        "previous_days_with_exact_query": 0,
-        "new_firsthand_urls_in_saved_sample": 0,
-        "returning_firsthand_urls_in_saved_sample": 0,
-        "new_context_urls_in_saved_sample": 4,
-        "returning_context_urls_in_saved_sample": 0,
-        "historical_firsthand_urls_in_saved_sample": 0,
-        "historical_context_urls_in_saved_sample": 3,
+        "historical_context_urls_in_saved_sample": 7,
         "is_repeat_user_demand_verified": false,
         "interpretation": "Observed links in saved, truncated report samples only. Repeated links are not independent demand. A recurring topic may be a rotating query, not recurring customer complaints."
       }
@@ -858,7 +764,6 @@
     "lookback_days": 14,
     "prior_archive_days_found": 13,
     "prior_archive_dates": [
-      "2026-11-27",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
@@ -870,7 +775,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "unreadable_archive_files": [],
     "confidence": "observation_only",

@@ -1,0 +1,3773 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-12T19:58:24.992747+08:00",
+  "mode": "read_only_buyer_pain_research",
+  "keyword_metrics": {
+    "volume": null,
+    "kd": null,
+    "cpc": null
+  },
+  "newness_verified": false,
+  "queries": [
+    {
+      "query": "inventory sync spreadsheet",
+      "captured_at": "2026-12-12T11:58:10.969995+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 3,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 404: Not Found"
+        },
+        "hackernews_ask": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "melusi-k/ack",
+          "url": "https://github.com/melusi-k/ack",
+          "snippet": "Native iOS application for Ackermans, replicating the functionality of www.ackermans.co.za by integrating with the Shopify Storefront API for real-time product feeds, inventory syncing, and checkout.",
+          "published_at": "2026-12-11T06:46:54Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-11T17:31:09Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:11.436280+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "roshan-pixel/-ledger_web",
+          "url": "https://github.com/roshan-pixel/-ledger_web",
+          "snippet": "Ledger God Mode Web App - Cloud-ready invoice generator, inventory management, and live C&F portal sync system",
+          "published_at": "2026-07-03T12:05:14Z",
+          "engagement": {
+            "stars": 1
+          },
+          "metadata": {
+            "updated_at": "2026-11-09T15:06:49Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:11.436324+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "HackAdnan/Java-StockSync-Inventory",
+          "url": "https://github.com/HackAdnan/Java-StockSync-Inventory",
+          "snippet": "",
+          "published_at": "2026-12-12T10:03:42Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T10:04:07Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:11.436341+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "somrudeebanthao09/OnHand-Inventory-Planner",
+          "url": "https://github.com/somrudeebanthao09/OnHand-Inventory-Planner",
+          "snippet": "On-Hand Inventory Planner - H9 Assembly with Kingdee ERP sync and Google Sheets database",
+          "published_at": "2026-10-14T04:34:21Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-09T09:51:25Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:11.436359+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "tool-fleet:test alone loses a 16 GB hosted CI runner (fifteenth lost-runner loss, now attributed)",
+          "url": "https://github.com/Prosperous-Unification/puni-00/issues/963",
+          "snippet": "## What With one CI job per heavy project (#961), main e8e568784's full-mode run 44859286080 (2026-11-21) had every other shard and leaf green: - `gate workspace` 21 min, `gate workspace-heavy (wbs-core)` 5.5 min, `(wbs-store-sqlite)` 11 min, `(tool-devsync)` 17.5 min: success. - `gate workspace-heavy (tool-fleet)`: started 03:05:42Z, failed 04:12:45Z (67 min) with GitHub's annotation \"The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.\" No step conclusion, no log, no artifact. `tool-fleet:test` runs one task at a time in that leaf (`nx run-many -t tes",
+          "published_at": "2026-11-21T04:18:02Z",
+          "engagement": {
+            "comments": 315
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:57:57Z",
+            "state": "closed",
+            "author": "dany-fedorov"
+          },
+          "discovered_at": "2026-12-12T11:58:12.455822+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "The console page has a chat box on the right for asking about a project without giving work",
+          "url": "https://github.com/fagenorn/nix-config/issues/2625",
+          "snippet": "## Problem The owner wants to ask the console about status (\"what happened with the jarbird free trial credits, and is it live?\") without giving a sprint work. The console can already answer such a question: each project's row has an \"Ask a question\" button that opens a box for a **project question**, answered by a short read-only Claude Code session started in that project's folder (see [ADR-console-058](../blob/main/docs/areas/console/adr/058-a-question-about-a-project-is-answered-by-a-read-only-session.md)). But the box is hidden inside each project's row, only opens after a click per project, and nothing on the page points to it, so the owner believes the only way to ask is the goal box ",
+          "published_at": "2026-12-10T17:24:37Z",
+          "engagement": {
+            "comments": 14
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:57:55Z",
+            "state": "closed",
+            "author": "fagenorn"
+          },
+          "discovered_at": "2026-12-12T11:58:12.456130+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[HANDOFF QUEUE][P1] Event Experience Patch — moderator lobby access, navigation, direct invites and event voice",
+          "url": "https://github.com/Duy-Phan96/GamerHQ/issues/503",
+          "snippet": "## CURRENT STATUS — RC26_FULL_OFFLINE_MATRIX_PASS / SOURCE_REVIEW_COMPLETED_FOR_RESTORE_AND_ROLLBACK / FINAL_CI_PENDING — IRM RESERVED Controller #518 exact f2b35d9e41660c13664530aea60b348aa1f7b392 offline 5/5 PASS; Python 3.12 3058 passed, Python 3.14 3056 passed. Scoped installer E2E 48963036167 still running; registration #519 ffb9e63b0f3d5138ea6bd5854a84ef435a53157f registration-only 2/2 PASS, full matrix 4/5 PASS (3.14 pending). Source review of restore/rollback and generation routing recorded #518 comment 7650124297. Real paired restore and post-start recovery evidence remain outstanding. Owner confirmation IRM #478 comment 7650097116. No merge, registration, installation or activation",
+          "published_at": "2026-12-11T20:25:12Z",
+          "engagement": {
+            "comments": 97
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:57:52Z",
+            "state": "open",
+            "author": "Duy-Phan96"
+          },
+          "discovered_at": "2026-12-12T11:58:12.456625+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "How To Set Up Multi-Location Inventory Management (2026) - Shopify",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTbERZTVFIMWl6bThzZ2JYWS1RSTJJSjIxcVFCcmdWaFNVNElicDZXeDFaS2lETEJKbHp2R2VqQUpvUklxVHhLUGdla3pZR0xmX3k4c1hWQkpYSkNEQTlqbzNUbFBqc19TVHgtNE8xWUktMUdHaGc?oc=5",
+          "snippet": "How To Set Up Multi-Location Inventory Management (2026) Shopify",
+          "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-12T11:58:12.938248+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "12 Best Inventory Management Software for Resellers in 2026, Ranked - Technology Org",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTVpoa1NJTnZRV09JTlVvZXdTVzNlaEJ3VVBEUzllZ05EWDN0N1BrcFlZWHNlSFpfTmJZVzhCYU5ZV0lObDJtSGdmM1IxVWJCM05IVjdNUGRjdDBpM0pvVzl4N1NNbVdjUVgxQjVoWExsWFp3N2RvUEZVYzh5VUFKVTlmYzVxbTlIUm40?oc=5",
+          "snippet": "12 Best Inventory Management Software for Resellers in 2026, Ranked Technology Org",
+          "published_at": "Fri, 23 Oct 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-12T11:58:12.938289+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "Commerce Robotics Launches CommerceRobo Shopify Connect for Rakuten-Shopify Sync - The Des Moines Register",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcjNXYmh4bkVfbmtDZWNEUk5HSENkMENFUjA1VVM4R0FtZ2xRNkxpRVNOcnhpem9wQ1lOMFgtZFdFdXRMbFdIZE04Um1TbWFPLXEwcl9wRFVOTGRMSDRuQWhZU1dHeVNNUHUtanFYbHNmbXdCeVF1SV9BQ1JKRllmakVGdjk0SVp4V05DRTRVNFJ2cjFScVd2OXVUaTFIQ0Z4aW9XbjI4R2hYZlN3WUZCdnhPVkJHTlJZMUhYUmNEYTNnOWN5Z3NBckN6VDMwTE9wOWY2M2owMVhvQQ?oc=5",
+          "snippet": "Commerce Robotics Launches CommerceRobo Shopify Connect for Rakuten-Shopify Sync The Des Moines Register",
+          "published_at": "Thu, 01 Oct 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-12T11:58:12.938315+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "How to Sync Google Sheets with Google Calendar - Coursera",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lb19GNlRHQmpCdXd1QjAyRm1CT3ZnSWUwdXdxbHpldlNYNXdtSlJHMmlaakRBdWhhekJhVjdNUXdTT1pxWFdPQ2Y5S1NSbkZjRVRRby1iVHlWUURHaGdUaDdGWXJLYjE0aFVfcE9VY3NuLUNieHB1Zl9ja2hQUQ?oc=5",
+          "snippet": "How to Sync Google Sheets with Google Calendar Coursera",
+          "published_at": "Tue, 18 Aug 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-12T11:58:12.938337+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Understanding Inventory: Key Types, Examples, and ... - Investopedia",
+          "url": "https://www.investopedia.com/terms/i/inventory.asp",
+          "snippet": "Inventory is the vital assets a company has in production and in goods produced that are available for sale. Inventory encompasses raw materials, work-in-progress (WIP), and finished goods.",
+          "published_at": "Sat, 25 Oct 2025 18:05:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:13.276579+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Inventory+ - DealerSocket",
+          "url": "https://inventory.dealersocket.com/login/index.html",
+          "snippet": "Terms of Use | Privacy Notice.",
+          "published_at": "Sat, 12 Dec 2026 05:59:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:13.276607+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "What Is Inventory? Types, Definition, & Examples - NetSuite",
+          "url": "https://www.netsuite.com/portal/resource/articles/inventory-management/inventory.shtml",
+          "snippet": "As an accounting term, inventory is a current asset and represents the value of goods a company holds for sale or use. While having enough on hand is essential, excess inventory can become a liability.",
+          "published_at": "Fri, 11 Dec 2026 18:04:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:13.276628+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Inventory - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Inventory",
+          "snippet": "Inventory or stock is a quantity of the goods and materials that a business holds for the ultimate goal of resale, production or utilisation. Inventory management is a discipline primarily about specifying the shape and placement of stocked goods.",
+          "published_at": "Fri, 11 Dec 2026 13:53:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:13.276646+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "Ask HN: Building KasirCepat, an offline-first POS for Indonesia",
+          "url": "https://news.ycombinator.com/item?id=49692067",
+          "snippet": "I'm building KasirCepat, a POS application for small shops in Indonesia. Many of these businesses have unreliable internet connections, so I started with a local-first architecture instead of cloud-first. The main goal is to make the daily workflow simple: - selling products, - tracking inventory, - viewing sales history. I'm curious how other developers approach: - data synchronization, - multi-device workflows, - handling conflicts, - designing software for non-technical users. Especially interested in lessons from building local-first/offline-first applications.",
+          "published_at": "2026-09-14T04:40:51Z",
+          "engagement": {
+            "points": 1,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "cas8398",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-12T11:58:14.045661+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "A 30 Year OG Application Developer Available",
+          "url": "https://news.ycombinator.com/item?id=48668766",
+          "snippet": "https://www.youtube.com/watch?v=DACtpW9Q-hc That link is the #1 Architectural Interior Design software used by the top firms in the world. What you are looking at is the result of pure architectural discipline. To handle massive global budgets, complex subcontractor workflows, and real-time synchronization with massive enterprise CAD suites, I engineered a closed-loop, self-aware data object model. The data objects carry their own application logic and database schemas. It is a zero-exception, self-contained architecture that eliminates the need for lazy, nested error handling. It runs perfectly because it mathematically cannot run corruptly. It has a bidirectional interface to Revit, the sa",
+          "published_at": "2026-06-25T04:09:52Z",
+          "engagement": {
+            "points": 2,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "MichaelHonohan",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-12T11:58:14.045754+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "Ask HN: Will we ever do something about patent trolls?",
+          "url": "https://news.ycombinator.com/item?id=47718079",
+          "snippet": "Some of you may have seen a project like Mycroft AI (nothing to do with LLMs!) from back in around 2017 or so, it was an open source Alexa alternative, even had skills and everything. I kept wondering why it quietly disappeared, and the repo was archived. Turns out a patent troll hit them hard, drained them of all their funds in court, till they shut down. https://patentprogress.org/2024/05/another-startup-bites-the-dust-courtesy-of-patent-trolls/ https://www.theregister.com/2023/02/13/linux_ai_assistant_killed_off/ Then there's many others, and I'm sure I'm missing some, but here's a list of companies / projects hit by patent trolls with various outcomes: That time some company shut down a ",
+          "published_at": "2026-04-10T13:45:00Z",
+          "engagement": {
+            "points": 2,
+            "comments": 8
+          },
+          "metadata": {
+            "author": "giancarlostoro",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-12T11:58:14.045872+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "Wine Registry Seeks Co-Founder",
+          "url": "https://news.ycombinator.com/item?id=47461759",
+          "snippet": "Seeking technical co-founder | Curated wine registry marketplace | Napa, CA (remote-friendly) | Equity The problem: Wedding registries are a $19B market. Wine is almost entirely absent from it. Nobody has built a purpose-built wine registry that connects couples directly with winery partners. What I'm building: Everwine: a registry and marketplace where couples build a personalized wine registry (guided by a taste/occasion survey), guests purchase through a single unified checkout, and winery partners fulfill directly. The registry occasion solves the wine gifting UX problem: guests aren't browsing a wine shop, they're buying a wedding gift from a pre-curated list. Price sensitivity goes dow",
+          "published_at": "2026-03-20T22:45:14Z",
+          "engagement": {
+            "points": 2,
+            "comments": 1
+          },
+          "metadata": {
+            "author": "Chelper",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-12T11:58:14.045967+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "inventory sync",
+        "github_issues": "inventory sync",
+        "google_news_rss": "inventory sync spreadsheet",
+        "duckduckgo": "inventory sync spreadsheet",
+        "reddit": "inventory sync spreadsheet",
+        "hackernews_ask": "inventory sync"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 19,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 4,
+        "discarded_count": 15,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "roshan-pixel/-ledger_web",
+            "url": "https://github.com/roshan-pixel/-ledger_web",
+            "snippet": "Ledger God Mode Web App - Cloud-ready invoice generator, inventory management, and live C&F portal sync system",
+            "published_at": "2026-07-03T12:05:14Z",
+            "engagement": {
+              "stars": 1
+            },
+            "metadata": {
+              "updated_at": "2026-11-09T15:06:49Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:11.436324+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 47,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:inventory,sync",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "inventory",
+                "sync"
+              ],
+              "published_age_days": 161,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "HackAdnan/Java-StockSync-Inventory",
+            "url": "https://github.com/HackAdnan/Java-StockSync-Inventory",
+            "snippet": "",
+            "published_at": "2026-12-12T10:03:42Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-12T10:04:07Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:11.436341+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 39,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:inventory",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "inventory"
+              ],
+              "published_age_days": 0,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "somrudeebanthao09/OnHand-Inventory-Planner",
+            "url": "https://github.com/somrudeebanthao09/OnHand-Inventory-Planner",
+            "snippet": "On-Hand Inventory Planner - H9 Assembly with Kingdee ERP sync and Google Sheets database",
+            "published_at": "2026-10-14T04:34:21Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-11-09T09:51:25Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:11.436359+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 38,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:inventory,sync",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "inventory",
+                "sync"
+              ],
+              "published_age_days": 59,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "google_news_rss",
+            "title": "12 Best Inventory Management Software for Resellers in 2026, Ranked - Technology Org",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTVpoa1NJTnZRV09JTlVvZXdTVzNlaEJ3VVBEUzllZ05EWDN0N1BrcFlZWHNlSFpfTmJZVzhCYU5ZV0lObDJtSGdmM1IxVWJCM05IVjdNUGRjdDBpM0pvVzl4N1NNbVdjUVgxQjVoWExsWFp3N2RvUEZVYzh5VUFKVTlmYzVxbTlIUm40?oc=5",
+            "snippet": "12 Best Inventory Management Software for Resellers in 2026, Ranked Technology Org",
+            "published_at": "Fri, 23 Oct 2026 07:00:00 GMT",
+            "engagement": {},
+            "metadata": {},
+            "discovered_at": "2026-12-12T11:58:12.938289+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 34,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:inventory",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "inventory"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/melusi-k/ack",
+            "title": "melusi-k/ack",
+            "score": 51,
+            "reasons": [
+              "query_terms:inventory",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/Prosperous-Unification/puni-00/issues/963",
+            "title": "tool-fleet:test alone loses a 16 GB hosted CI runner (fifteenth lost-runner loss, now attributed)",
+            "score": 44,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/fagenorn/nix-config/issues/2625",
+            "title": "The console page has a chat box on the right for asking about a project without giving work",
+            "score": 37,
+            "reasons": [
+              "problem_or_request_language",
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/Duy-Phan96/GamerHQ/issues/503",
+            "title": "[HANDOFF QUEUE][P1] Event Experience Patch — moderator lobby access, navigation, direct invites and event voice",
+            "score": 21,
+            "reasons": [
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTbERZTVFIMWl6bThzZ2JYWS1RSTJJSjIxcVFCcmdWaFNVNElicDZXeDFaS2lETEJKbHp2R2VqQUpvUklxVHhLUGdla3pZR0xmX3k4c1hWQkpYSkNEQTlqbzNUbFBqc19TVHgtNE8xWUktMUdHaGc?oc=5",
+            "title": "How To Set Up Multi-Location Inventory Management (2026) - Shopify",
+            "score": 22,
+            "reasons": [
+              "query_terms:inventory",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcjNXYmh4bkVfbmtDZWNEUk5HSENkMENFUjA1VVM4R0FtZ2xRNkxpRVNOcnhpem9wQ1lOMFgtZFdFdXRMbFdIZE04Um1TbWFPLXEwcl9wRFVOTGRMSDRuQWhZU1dHeVNNUHUtanFYbHNmbXdCeVF1SV9BQ1JKRllmakVGdjk0SVp4V05DRTRVNFJ2cjFScVd2OXVUaTFIQ0Z4aW9XbjI4R2hYZlN3WUZCdnhPVkJHTlJZMUhYUmNEYTNnOWN5Z3NBckN6VDMwTE9wOWY2M2owMVhvQQ?oc=5",
+            "title": "Commerce Robotics Launches CommerceRobo Shopify Connect for Rakuten-Shopify Sync - The Des Moines Register",
+            "score": 22,
+            "reasons": [
+              "query_terms:sync",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lb19GNlRHQmpCdXd1QjAyRm1CT3ZnSWUwdXdxbHpldlNYNXdtSlJHMmlaakRBdWhhekJhVjdNUXdTT1pxWFdPQ2Y5S1NSbkZjRVRRby1iVHlWUURHaGdUaDdGWXJLYjE0aFVfcE9VY3NuLUNieHB1Zl9ja2hQUQ?oc=5",
+            "title": "How to Sync Google Sheets with Google Calendar - Coursera",
+            "score": 22,
+            "reasons": [
+              "query_terms:sync",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://www.investopedia.com/terms/i/inventory.asp",
+            "title": "Understanding Inventory: Key Types, Examples, and ... - Investopedia",
+            "score": 18,
+            "reasons": [
+              "query_terms:inventory",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://inventory.dealersocket.com/login/index.html",
+            "title": "Inventory+ - DealerSocket",
+            "score": 18,
+            "reasons": [
+              "query_terms:inventory",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://www.netsuite.com/portal/resource/articles/inventory-management/inventory.shtml",
+            "title": "What Is Inventory? Types, Definition, & Examples - NetSuite",
+            "score": 18,
+            "reasons": [
+              "query_terms:inventory",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Inventory",
+            "title": "Inventory - Wikipedia",
+            "score": 18,
+            "reasons": [
+              "query_terms:inventory",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=49692067",
+            "title": "Ask HN: Building KasirCepat, an offline-first POS for Indonesia",
+            "score": 45,
+            "reasons": [
+              "query_terms:inventory",
+              "commercial_or_tool_context",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=48668766",
+            "title": "A 30 Year OG Application Developer Available",
+            "score": 33,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "query_terms_not_found",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=47718079",
+            "title": "Ask HN: Will we ever do something about patent trolls?",
+            "score": 21,
+            "reasons": [
+              "problem_or_request_language",
+              "query_terms_not_found",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=47461759",
+            "title": "Wine Registry Seeks Co-Founder",
+            "score": 21,
+            "reasons": [
+              "problem_or_request_language",
+              "query_terms_not_found",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "inventory sync",
+        "market": "US",
+        "topic": "retail_operations",
+        "intent": "manual_sync_pain",
+        "locale": "en",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "scheduling spreadsheet manual",
+      "captured_at": "2026-12-12T11:58:14.048456+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        },
+        "hackernews_ask": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "ReactorcoreGames/BlueskyAutoPoster",
+          "url": "https://github.com/ReactorcoreGames/BlueskyAutoPoster",
+          "snippet": "Automated Bluesky posting tool that schedules and publishes posts from a spreadsheet. Supports recurring posts, link formatting, and fully unattended operation after setup.",
+          "published_at": "2025-05-06T13:46:38Z",
+          "engagement": {
+            "stars": 2
+          },
+          "metadata": {
+            "updated_at": "2026-11-12T05:37:13Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:14.468359+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "bhavadharani5123-collab/Revit-SmartSchedule",
+          "url": "https://github.com/bhavadharani5123-collab/Revit-SmartSchedule",
+          "snippet": "Excel-driven Revit schedule and table graphics automation add-in with batch processing, parameter mapping, and live spreadsheet preview.",
+          "published_at": "2026-12-11T12:15:38Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-11T12:16:23Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:14.468389+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "Sharvani710/Examination_Management_Portal_24f2004428",
+          "url": "https://github.com/Sharvani710/Examination_Management_Portal_24f2004428",
+          "snippet": "Educational institutions require efficient systems to manage examinations involving administrators, examiners, and students. Many institutions still rely on spreadsheets, emails, or manual coordination, making it difficult to manage examination schedules, examiner availability, slot booking, student participation, and evaluation records.",
+          "published_at": "2026-10-28T12:56:43Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-11T08:52:12Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:14.468407+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "shaodi2026/spreadsheet-automation-pro",
+          "url": "https://github.com/shaodi2026/spreadsheet-automation-pro",
+          "snippet": "Spreadsheet automation: merge, clean, pivot, validate, scheduled reports",
+          "published_at": "2026-12-08T13:53:11Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-08T21:45:25Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:14.468418+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Essentials P0/P1 consolidated launch-readiness audit and one-batch implementation (NO DEPLOY)",
+          "url": "https://github.com/adinosassist-stack/botswana-compliance-platform/issues/2735",
+          "snippet": "## Phase 0 scope decision — 9 December 2026 (Botswana) **Owner decision: defer Manager activation until after Phase 0.** Manager staging/hosted acceptance is no longer a Phase 0 launch gate; pause further Manager execution pending an explicit resume decision. Owner access and Employee reporting remain in scope. Regulatory activation remains deferred. Deferral is not acceptance or authorization to bypass review/security gates. Historical evidence follows. --- ## Current launch closure — 6 December 2026 (Botswana time) **Release 710 is live. Full Botswana launch remains HOLD.** This checkpoint supersedes older status tables below; historical evidence is retained. | Work item | Closure status |",
+          "published_at": "2026-11-21T09:56:16Z",
+          "engagement": {
+            "comments": 722
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:58:11Z",
+            "state": "open",
+            "author": "adinosassist-stack"
+          },
+          "discovered_at": "2026-12-12T11:58:15.281249+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "H2 — découverte financière ouverte multi-sources et qualification économique",
+          "url": "https://github.com/fahimahmedb/Quant-Trade/issues/60",
+          "snippet": "# MISSION ACTIVE ACTUELLE — découverte ouverte multi-sources et qualification économique **Décision Owner du 22 novembre 2026 ; cette section actualise le périmètre initial, conservé ci-dessous comme historique.** **Objectif prioritaire :** découverte autonome, large et ouverte de décisions patrimoniales ou de marché susceptibles d'améliorer la croissance **réelle nette** après coûts, risque, impôts et liquidité. La recherche n'est pas réduite au ratio actions/liquidités, à un nombre prédéfini d'indicateurs, ni aux exemples macro/quant/news. Identifier les droits économiques, payeurs, contraintes, interactions et sources réellement complémentaires, y compris hypothèses inédites et difficiles",
+          "published_at": "2026-11-21T10:31:05Z",
+          "engagement": {
+            "comments": 228
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:56:30Z",
+            "state": "open",
+            "author": "fahimahmedb"
+          },
+          "discovered_at": "2026-12-12T11:58:15.281421+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "FIRE Business App release — 9/10 scoped gates; 88/95 accepted; Gate 10 open",
+          "url": "https://github.com/kylebrooks86/first-in-response-website/issues/19",
+          "snippet": "## Nov27 — G4-11 formal scoped Gate 4 acceptance (75/95; 7/10 gates) [Explicit owner approval](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7229599416): formal Gate 4 acceptance on established G4-01 through G4-10 source, hosted version, byte verification, independent database isolation, ingress protection and scoped parity evidence. Retain [G4-10 scoped acceptance](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7229585383), [hosted bytes](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7225074681), [ingress](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-72",
+          "published_at": "2026-10-22T21:37:17Z",
+          "engagement": {
+            "comments": 2437
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:56:06Z",
+            "state": "open",
+            "author": "kylebrooks86"
+          },
+          "discovered_at": "2026-12-12T11:58:15.283869+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Build SEO/GEO discovery for Agent-assembled repair software",
+          "url": "https://github.com/franksunye/runory/issues/29",
+          "snippet": "## Outcome Relevant users and their AI Agents can find Runory, accurately understand its reusable business capabilities, evaluate a working repair-job solution and enter the supported self-serve path. **Primary workstream:** Growth & Adoption **Priority / queue:** P1 / In Progress for the bounded increment below. **Primary acquisition mechanism:** SEO/GEO. Activation and meaningful continued use measure whether discovery creates value. Coordinated delivery: #43. ## Initial customer and intent hypothesis Start with an English-speaking owner, dispatcher or operations builder at a reactive-repair business with roughly 2-10 field technicians, one service area/time zone, and spreadsheet/calendar ",
+          "published_at": "2026-12-12T08:00:39Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:56:04Z",
+            "state": "open",
+            "author": "franksunye"
+          },
+          "discovered_at": "2026-12-12T11:58:15.284086+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "Morrisons to Replace Manual Store Planning Spreadsheets with Logile Software - citybiz",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWxGUGtqdU1lMnhrd1h6Rk83b1hMbXc0b2gzODYwdndPeWZlN1MxUC12MV95OWNnR08yaGlFVjlSdzFzZDZhTk8tS1F5NWZaQXpiaDVYODR0YnpuZVdMMG5hbWt2NlNIWXU0eVlzNko4WUNnWTRCUmJUOUdjcVFlNWNKTWs1ZlpMMWF0S29fQzBleUN1THdxQS1Cb0xvLVA4TWVlS2ZDeUNIaXVJRTNqR3JHNmdyQQ?oc=5",
+          "snippet": "Morrisons to Replace Manual Store Planning Spreadsheets with Logile Software citybiz",
+          "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-12T11:58:15.843550+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "From kegs to cases: the hidden planning complexity in alcohol and beverage supply chains - Kearney",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0lxTXF4S2JnTHpJdTJBYTluQW1pSUNwVkpXZDZ5RE4wQTlMY04tOHlDOG16Ulk4Yi15MlFVaW4xZ2hNTVdQMDBCSzBiSE0xVmNSYVdTU1JiTDFTa0dCWUR4bFh5X1lfUUhHUkRYeHYxdVZsU0JWZVprS2NvYXBtSno0WGlwejEtQVc1WG1LOE90MXVnVDNqdVVBV0V1Y2Vvakd5S1FnWGhZOU5nUm9xYjdYYjk1b3pKeDFWQmNqUngybWlSWnBtTTV1ZmxQeG1la0dhSWNRR0hWYTUtZXc?oc=5",
+          "snippet": "From kegs to cases: the hidden planning complexity in alcohol and beverage supply chains Kearney",
+          "published_at": "Thu, 02 Jul 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-12T11:58:15.843592+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "4 new Info360 Asset capabilities for smarter capital planning - Autodesk",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZjIzZlU0MTlobmpXR01mbWZUZ2ZuZWRWUnNPaGo5cnlzWG1ZcEZmTDRiUjgyNlZIcmh3ZlFTcGFucVdCMTdnc2lDMkROdVNMSUZHYUZIZzhFNlp5VkdkSjQyVzdNZVNYRzg4aVgxaWNyWnZmekpZRTY2UE5WcmZoOUIzRmx3dw?oc=5",
+          "snippet": "4 new Info360 Asset capabilities for smarter capital planning Autodesk",
+          "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-12T11:58:15.843614+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "BulkOffice TMS Planning tool eliminates dispatch spreadsheets - Bulk Transporter",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2t4c1JjQUlNYVFlbmVSRGVmMDNnbUJBbEh3VXlSbWgwbFdTd3E0WjdXV2tHc1lJNFY4QkgxdEFGUEdMUDJsS1p6QWJueGZFTWVBd2xQckNMY2VKRkVDRTFZMjVyMjlBdW9LeGVrSnZkcDdTcmJMaEZCWHFGS1lDUlhVM2lLZ0tlVEFNS3dzYXpJSG14NlNhTS1wNzdvYUFtZjMzcUdaRG9neDdvWnpFM0pLNUJqbkxpSFE?oc=5",
+          "snippet": "BulkOffice TMS Planning tool eliminates dispatch spreadsheets Bulk Transporter",
+          "published_at": "Tue, 21 Jul 2026 07:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-12T11:58:15.843636+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Meeting Scheduling Software and AI Meeting Tools | Calendly",
+          "url": "https://calendly.com/",
+          "snippet": "Calendly connects and simplifies all of the work around meetings, from scheduling, payments, and meeting prep to notetaking, contact management, and follow-up.",
+          "published_at": "Fri, 11 Dec 2026 23:18:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:16.053154+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Acuity Scheduling: Online Booking & Appointment Scheduling Software",
+          "url": "https://acuityscheduling.com/",
+          "snippet": "Book appointments, take payments, and automate the busywork, so you can deliver standout service every time. From solo practitioners to multi-location teams, Acuity adapts to how you work. Set up any type of appointment and let clients easily self-schedule on your branded booking page.",
+          "published_at": "Fri, 11 Dec 2026 16:52:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:16.053191+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "SCHEDULING Definition & Meaning - Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/scheduling",
+          "snippet": "The meaning of SCHEDULE is program; especially : a procedural plan that indicates the time and sequence of each operation. How to use schedule in a sentence.",
+          "published_at": "Fri, 11 Dec 2026 06:36:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:16.053209+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Google Calendar - Easier Time Management, Appointments & Scheduling",
+          "url": "https://calendar.google.com/",
+          "snippet": "Learn how Google Calendar helps you stay on top of your plans - at home, at work and everywhere in between.",
+          "published_at": "Fri, 11 Dec 2026 14:22:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:16.053225+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "Ask HN: What's still broken in SoC 2 readiness and audit prep?",
+          "url": "https://news.ycombinator.com/item?id=46396889",
+          "snippet": "Hi HN, I’m working on a SOC 2 readiness platform and wanted to get perspectives from people who’ve actually been through SOC 2, either in-house or while helping other companies. From what I’ve seen, teams still struggle most with task planning over time, follow-ups, and turning evidence into something that’s actually audit-ready. Many end up with a mix of spreadsheets, shared folders, and last-minute report building, even when they’re using dedicated tools. I’m curious: - Where did SOC 2 preparation break down most for you? - What parts felt overly manual or fragile? - If you’ve used tools like Vanta, Drata, or others, what did they do well and what didn’t they? I recently launched a new ver",
+          "published_at": "2025-12-26T22:13:27Z",
+          "engagement": {
+            "points": 1,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "asdxrfx",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-12T11:58:16.635946+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "AI Agents Are Quietly Taking over Project Management",
+          "url": "https://news.ycombinator.com/item?id=45618229",
+          "snippet": "Project management used to mean spreadsheets, timelines, and endless updates. Now, AI agents built on LLMs and predictive analytics are starting to handle the repetitive work — scheduling, reporting, data entry, even resource allocation. They don’t just automate; they predict. Feed them historical data, and they’ll forecast risks, budgets, and timelines faster (and sometimes more accurately) than humans. We might be close to the first “AI project manager” — one that can plan, assign, and track tasks across teams with minimal oversight. Would you trust an AI to manage your next project if it could outperform a human PM?",
+          "published_at": "2025-10-17T15:58:20Z",
+          "engagement": {
+            "points": 3,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "trustedit",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-12T11:58:16.635991+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "The problem of scheduling life like a spreadsheet",
+          "url": "https://news.ycombinator.com/item?id=45006853",
+          "snippet": "Highly ambitious individuals often have lots of going on in their mind - they want to get things done, train hard, eat well, maintain social life (scientifically this can excel productivity), build relationships and push their limits. And what do they do? They optimize. But then it doesn't work, and it sucks. But why? While optimizing processes like cooking and cleaning can save time and make it look like your schedule is perfectly balanced (X hours working out, Y hours of social life, Z hours of rest...) this doesn't scale, neither work long-term, but why? The concept of Allostatic Load explains it - it's the mental stress, the every day pressure, and the physical load - all combined. It's ",
+          "published_at": "2025-08-24T19:16:59Z",
+          "engagement": {
+            "points": 3,
+            "comments": 0
+          },
+          "metadata": {
+            "author": "mihailyonchev",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-12T11:58:16.636039+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "hackernews_ask",
+          "title": "My Friend Raised Her Seed Round in 17 Days",
+          "url": "https://news.ycombinator.com/item?id=44112008",
+          "snippet": "Hey Hacker News, Quick context: My friend is the founder of an ed-tech company that aims to revolutionize learning experiences. She had to get creative to close her seed round in just 17 days, starting with zero investor contacts. Everyone kept telling her to \"schedule all your investor meetings in a 2-3 week window to create FOMO\" like in that classic YC post. Great advice if you already have a network. She didn't. So she got a bit desperate and tried something unconventional that ended up working: reverse-engineering her competitors' cap tables to build her target list. Here's what she did: First, she started by identifying her real competitors. Not just the obvious ones, but companies sol",
+          "published_at": "2025-05-28T01:17:11Z",
+          "engagement": {
+            "points": 7,
+            "comments": 4
+          },
+          "metadata": {
+            "author": "hgaddipa001",
+            "source": "Ask HN user-authored question",
+            "buyer_intent_verified": false
+          },
+          "discovered_at": "2026-12-12T11:58:16.636144+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "scheduling spreadsheet",
+        "github_issues": "scheduling spreadsheet",
+        "google_news_rss": "scheduling spreadsheet manual",
+        "duckduckgo": "scheduling spreadsheet manual",
+        "reddit": "scheduling spreadsheet manual",
+        "hackernews_ask": "scheduling spreadsheet"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 20,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 4,
+        "discarded_count": 16,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "shaodi2026/spreadsheet-automation-pro",
+            "url": "https://github.com/shaodi2026/spreadsheet-automation-pro",
+            "snippet": "Spreadsheet automation: merge, clean, pivot, validate, scheduled reports",
+            "published_at": "2026-12-08T13:53:11Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-08T21:45:25Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:14.468418+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 51,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:spreadsheet",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "spreadsheet"
+              ],
+              "published_age_days": 3,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "google_news_rss",
+            "title": "Morrisons to Replace Manual Store Planning Spreadsheets with Logile Software - citybiz",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWxGUGtqdU1lMnhrd1h6Rk83b1hMbXc0b2gzODYwdndPeWZlN1MxUC12MV95OWNnR08yaGlFVjlSdzFzZDZhTk8tS1F5NWZaQXpiaDVYODR0YnpuZVdMMG5hbWt2NlNIWXU0eVlzNko4WUNnWTRCUmJUOUdjcVFlNWNKTWs1ZlpMMWF0S29fQzBleUN1THdxQS1Cb0xvLVA4TWVlS2ZDeUNIaXVJRTNqR3JHNmdyQQ?oc=5",
+            "snippet": "Morrisons to Replace Manual Store Planning Spreadsheets with Logile Software citybiz",
+            "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
+            "engagement": {},
+            "metadata": {},
+            "discovered_at": "2026-12-12T11:58:15.843550+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 34,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:manual",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "manual"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Meeting Scheduling Software and AI Meeting Tools | Calendly",
+            "url": "https://calendly.com/",
+            "snippet": "Calendly connects and simplifies all of the work around meetings, from scheduling, payments, and meeting prep to notetaking, contact management, and follow-up.",
+            "published_at": "Fri, 11 Dec 2026 23:18:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-12T11:58:16.053154+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:scheduling",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "scheduling"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Acuity Scheduling: Online Booking & Appointment Scheduling Software",
+            "url": "https://acuityscheduling.com/",
+            "snippet": "Book appointments, take payments, and automate the busywork, so you can deliver standout service every time. From solo practitioners to multi-location teams, Acuity adapts to how you work. Set up any type of appointment and let clients easily self-schedule on your branded booking page.",
+            "published_at": "Fri, 11 Dec 2026 16:52:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-12T11:58:16.053191+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:scheduling",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "scheduling"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/ReactorcoreGames/BlueskyAutoPoster",
+            "title": "ReactorcoreGames/BlueskyAutoPoster",
+            "score": 21,
+            "reasons": [
+              "query_terms:spreadsheet",
+              "commercial_or_tool_context",
+              "stale_over_one_year",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/bhavadharani5123-collab/Revit-SmartSchedule",
+            "title": "bhavadharani5123-collab/Revit-SmartSchedule",
+            "score": 51,
+            "reasons": [
+              "query_terms:spreadsheet",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/Sharvani710/Examination_Management_Portal_24f2004428",
+            "title": "Sharvani710/Examination_Management_Portal_24f2004428",
+            "score": 28,
+            "reasons": [
+              "query_terms:manual",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/adinosassist-stack/botswana-compliance-platform/issues/2735",
+            "title": "Essentials P0/P1 consolidated launch-readiness audit and one-batch implementation (NO DEPLOY)",
+            "score": 16,
+            "reasons": [
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/fahimahmedb/Quant-Trade/issues/60",
+            "title": "H2 — découverte financière ouverte multi-sources et qualification économique",
+            "score": 16,
+            "reasons": [
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/kylebrooks86/first-in-response-website/issues/19",
+            "title": "FIRE Business App release — 9/10 scoped gates; 88/95 accepted; Gate 10 open",
+            "score": 26,
+            "reasons": [
+              "problem_or_request_language",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/franksunye/runory/issues/29",
+            "title": "Build SEO/GEO discovery for Agent-assembled repair software",
+            "score": 58,
+            "reasons": [
+              "query_terms:spreadsheet",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "engineering_task_without_explicit_user_report",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0lxTXF4S2JnTHpJdTJBYTluQW1pSUNwVkpXZDZ5RE4wQTlMY04tOHlDOG16Ulk4Yi15MlFVaW4xZ2hNTVdQMDBCSzBiSE0xVmNSYVdTU1JiTDFTa0dCWUR4bFh5X1lfUUhHUkRYeHYxdVZsU0JWZVprS2NvYXBtSno0WGlwejEtQVc1WG1LOE90MXVnVDNqdVVBV0V1Y2Vvakd5S1FnWGhZOU5nUm9xYjdYYjk1b3pKeDFWQmNqUngybWlSWnBtTTV1ZmxQeG1la0dhSWNRR0hWYTUtZXc?oc=5",
+            "title": "From kegs to cases: the hidden planning complexity in alcohol and beverage supply chains - Kearney",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZjIzZlU0MTlobmpXR01mbWZUZ2ZuZWRWUnNPaGo5cnlzWG1ZcEZmTDRiUjgyNlZIcmh3ZlFTcGFucVdCMTdnc2lDMkROdVNMSUZHYUZIZzhFNlp5VkdkSjQyVzdNZVNYRzg4aVgxaWNyWnZmekpZRTY2UE5WcmZoOUIzRmx3dw?oc=5",
+            "title": "4 new Info360 Asset capabilities for smarter capital planning - Autodesk",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2t4c1JjQUlNYVFlbmVSRGVmMDNnbUJBbEh3VXlSbWgwbFdTd3E0WjdXV2tHc1lJNFY4QkgxdEFGUEdMUDJsS1p6QWJueGZFTWVBd2xQckNMY2VKRkVDRTFZMjVyMjlBdW9LeGVrSnZkcDdTcmJMaEZCWHFGS1lDUlhVM2lLZ0tlVEFNS3dzYXpJSG14NlNhTS1wNzdvYUFtZjMzcUdaRG9neDdvWnpFM0pLNUJqbkxpSFE?oc=5",
+            "title": "BulkOffice TMS Planning tool eliminates dispatch spreadsheets - Bulk Transporter",
+            "score": 9,
+            "reasons": [
+              "commercial_or_tool_context",
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://www.merriam-webster.com/dictionary/scheduling",
+            "title": "SCHEDULING Definition & Meaning - Merriam-Webster",
+            "score": 18,
+            "reasons": [
+              "query_terms:scheduling",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://calendar.google.com/",
+            "title": "Google Calendar - Easier Time Management, Appointments & Scheduling",
+            "score": 18,
+            "reasons": [
+              "query_terms:scheduling",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=46396889",
+            "title": "Ask HN: What's still broken in SoC 2 readiness and audit prep?",
+            "score": 58,
+            "reasons": [
+              "query_terms:manual",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=45618229",
+            "title": "AI Agents Are Quietly Taking over Project Management",
+            "score": 14,
+            "reasons": [
+              "query_terms:scheduling",
+              "stale_over_one_year",
+              "no_explicit_user_pain_in_snippet",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=45006853",
+            "title": "The problem of scheduling life like a spreadsheet",
+            "score": 40,
+            "reasons": [
+              "query_terms:scheduling,spreadsheet",
+              "problem_or_request_language",
+              "stale_over_one_year",
+              "firsthand_date_missing_or_older_than_180_days"
+            ]
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=44112008",
+            "title": "My Friend Raised Her Seed Round in 17 Days",
+            "score": 0,
+            "reasons": [
+              "stale_over_one_year",
+              "query_terms_not_found",
+              "no_explicit_user_pain_in_snippet",
+              "firsthand_date_missing_or_older_than_180_days",
+              "no_topical_title_or_customer_attribution"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "scheduling spreadsheet",
+        "market": "US",
+        "topic": "operations",
+        "intent": "manual_schedule_pain",
+        "locale": "en",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "conciliação bancária manual",
+      "captured_at": "2026-12-12T11:58:16.638839+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "empty",
+          "count": 0,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "diegomichelsen/bank-reconciliation-automation",
+          "url": "https://github.com/diegomichelsen/bank-reconciliation-automation",
+          "snippet": "Conciliação bancária automática: cruza ERP e extrato, classifica divergências por severidade e alerta no Slack.",
+          "published_at": "2026-12-04T02:24:31Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-10T13:34:04Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:17.083871+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "eclipseelunar/accounts-payable-sql",
+          "url": "https://github.com/eclipseelunar/accounts-payable-sql",
+          "snippet": "Contas a pagar e conciliação bancária em SQL: aging, atrasos, pagamentos duplicados e curva ABC (SQLite, window functions, testes)",
+          "published_at": "2026-12-12T01:34:34Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T01:34:42Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:17.083903+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "oenzoalmeida/ledgerflow",
+          "url": "https://github.com/oenzoalmeida/ledgerflow",
+          "snippet": "Plataforma multiorganização de livro-razão em partidas dobradas e conciliação bancária. Java 21, Spring Boot, PostgreSQL e Flyway.",
+          "published_at": "2026-09-10T20:09:02Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-05T01:53:47Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:17.083917+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "Sharkduh/auditoria_bancaria",
+          "url": "https://github.com/Sharkduh/auditoria_bancaria",
+          "snippet": "Pipeline de conciliação bancária e auditoria de custos com Python, DuckDB, Pandas e Streamlit, em arquitetura Medallion (Bronze, Silver e Gold).",
+          "published_at": "2026-06-20T02:02:57Z",
+          "engagement": {
+            "stars": 1
+          },
+          "metadata": {
+            "updated_at": "2026-12-07T20:11:22Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:17.083931+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Conciliação: criar o lançamento na própria tela, ver o motivo da sugestão e banco × Flow lado a lado",
+          "url": "https://github.com/somoslidera/lidera-gestao/issues/338",
+          "snippet": "## Pedido do cliente piloto (grupo de WhatsApp, 08/12) O sócio e a pessoa do financeiro, que faz a conciliação todo dia, pediram três melhorias na tela de conciliação bancária. A referência é o Conta Azul, que eles usavam antes: 1. **Criar o lançamento na própria conciliação.** Hoje, ao clicar em \"Outra\", o Flow só deixa buscar e casar com um lançamento que já existe. Se a despesa ainda não foi cadastrada (por exemplo, um débito pequeno sem nota), não dá para criá-la ali. O pedido é preencher descrição, categoria, fornecedor e o resto sem sair da tela. 2. **Ver mais detalhes da sugestão.** O Flow sugere um lançamento, mas mostra pouca informação. Ela não consegue conferir se a sugestão está ",
+          "published_at": "2026-12-10T13:28:05Z",
+          "engagement": {
+            "comments": 1
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T10:51:07Z",
+            "state": "open",
+            "author": "adventurelabsbrasil"
+          },
+          "discovered_at": "2026-12-12T11:58:17.926028+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[E2] Conciliação bancária",
+          "url": "https://github.com/RafaelFerraz2002/bate-certo/issues/17",
+          "snippet": "## Contexto Extrato bancário vs. movimentos da conta 12 (Depósitos à ordem). ## Requisitos — ## Critérios de aceitação - [ ] Requisitos CB-* validados - [ ] Milestone atribuída pelo ticket da ordem dos épicos - [ ] Partido em tickets quando for o próximo ## Tickets Primeira vaga (inventários da app Gabinete 1.10.30): - [x] #63 Gerador de dados fictícios para os testes - [x] #64 Datas civis e diferença em dias - [x] #65 Validar o NIF - [x] #66 Texto dos descritivos: palavras, afinidade e números de documento - [x] #67 Soma de subconjuntos com limites explícitos - [x] #68 Classificação das contas do SNC - [x] #69 Abrir o SAF-T dentro de um ZIP - [x] #70 Ler o SAF-T de contabilidade: cabeçalho ",
+          "published_at": "2026-10-14T14:05:51Z",
+          "engagement": {
+            "comments": 2
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T05:36:33Z",
+            "state": "open",
+            "author": "RafaelFerraz2002"
+          },
+          "discovered_at": "2026-12-12T11:58:17.926123+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "CISNE ERP + NextCRM — entrega integral do produto, reconciliação global e aceite de release",
+          "url": "https://github.com/rphllljust/teste/issues/578",
+          "snippet": "# Mandato de engenharia do produto — baseline auditado em 11/12/2026 (UTC) **Objetivo:** concluir CISNE ERP Tier 1 Enterprise + NextCRM como um único produto empresarial com aceitação transacional reproduzível. **Não reduzir o release à aprovação de CI nem ao fechamento do PR #571.** ## Fontes e posição verificada por leitura direta - Repositório `rphllljust/teste`; `main=f2b19b42721d1670c2e2aa780adaada4b415444a` (26/11/2026), significativamente defasada da linha de HML e das branches atualmente usadas em produção. Reconciliação por merge/rebase exige revisão de regressão/migrations, jamais merge cego. - PRs abertos relevantes: [#478](https://github.com/rphllljust/teste/pull/478) (operações)",
+          "published_at": "2026-12-11T04:31:21Z",
+          "engagement": {
+            "comments": 9
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T04:37:17Z",
+            "state": "open",
+            "author": "rphllljust"
+          },
+          "discovered_at": "2026-12-12T11:58:17.926250+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Pendentes e mapa de reconciliação a uma data",
+          "url": "https://github.com/RafaelFerraz2002/bate-certo/issues/92",
+          "snippet": "## Contexto Depois do emparelhamento, o que sobra são os **pendentes**: movimentos do banco ainda sem lançamento e lançamentos ainda sem movimento no banco (por exemplo, um cheque passado e ainda não descontado). O **mapa de reconciliação** mostra que, somando os pendentes ao saldo do banco, se chega ao saldo da contabilidade; se não chegar, há uma diferença por explicar. Este ticket porta da app Gabinete a classificação dos pendentes e o mapa, como lógica pura, para `packages/dominio/src/bancaria`. ## Requisitos CB-01 (complementar a conciliação do Primavera), CB-05 ## Decisões - **Regra do dono (2026-12-05, `docs/origem-app-gabinete.md`):** a regra da app porta-se como está, provisória ⚠️,",
+          "published_at": "2026-12-05T18:50:20Z",
+          "engagement": {
+            "comments": 2
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T02:32:04Z",
+            "state": "open",
+            "author": "RafaelFerraz2002"
+          },
+          "discovered_at": "2026-12-12T11:58:17.926346+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Arsenal FC Official Website | Arsenal.com",
+          "url": "https://www.arsenal.com/fixtures/men/fixtures",
+          "snippet": "Please note, fixtures, dates, and kick-off times are subject to change. All times are shown in your local time.",
+          "published_at": "Fri, 11 Dec 2026 17:49:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:18.481218+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Arsenal's 2026/27 Premier League fixture list",
+          "url": "https://www.arsenal.com/news/arsenals-202627-premier-league-fixture-list-aONqx5R7tK9m",
+          "snippet": "November will bring our first meeting with Manchester City, while December sees us head to the Tottenham Hotspur Stadium as part of an eight-game run of league matches played in the capital across the Christmas and New Year period.",
+          "published_at": "Fri, 19 Jun 2026 09:07:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:18.481255+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Arsenal Fixtures, Live Matches & Results 2025/2026 | Premier League",
+          "url": "https://www.premierleague.com/en/clubs/3/arsenal/matches",
+          "snippet": "View Arsenal scores, fixtures and results for matches played in all competitions, on the official website of the Premier League.",
+          "published_at": "Fri, 11 Dec 2026 17:35:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:18.481276+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Arsenal 2026-27 Schedule - ESPN",
+          "url": "https://www.espn.com/soccer/team/fixtures/_/id/359/arsenal",
+          "snippet": "ESPN has the full 2026-27 Arsenal schedule. Includes date, time and tv channel information for all Arsenal games.",
+          "published_at": "Sat, 05 Dec 2026 21:53:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:18.481291+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "conciliação bancária",
+        "github_issues": "conciliação bancária",
+        "google_news_rss": "conciliação bancária manual",
+        "duckduckgo": "conciliação bancária manual",
+        "reddit": "conciliação bancária manual"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 12,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 4,
+        "discarded_count": 8,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "diegomichelsen/bank-reconciliation-automation",
+            "url": "https://github.com/diegomichelsen/bank-reconciliation-automation",
+            "snippet": "Conciliação bancária automática: cruza ERP e extrato, classifica divergências por severidade e alerta no Slack.",
+            "published_at": "2026-12-04T02:24:31Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-10T13:34:04Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:17.083871+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 72,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:bancária,conciliação",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "published_within_30_days",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "bancária",
+                "conciliação"
+              ],
+              "published_age_days": 8,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "eclipseelunar/accounts-payable-sql",
+            "url": "https://github.com/eclipseelunar/accounts-payable-sql",
+            "snippet": "Contas a pagar e conciliação bancária em SQL: aging, atrasos, pagamentos duplicados e curva ABC (SQLite, window functions, testes)",
+            "published_at": "2026-12-12T01:34:34Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-12T01:34:42Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:17.083903+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 65,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:bancária,conciliação",
+                "problem_or_request_language",
+                "published_within_7_days",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "bancária",
+                "conciliação"
+              ],
+              "published_age_days": 0,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "oenzoalmeida/ledgerflow",
+            "url": "https://github.com/oenzoalmeida/ledgerflow",
+            "snippet": "Plataforma multiorganização de livro-razão em partidas dobradas e conciliação bancária. Java 21, Spring Boot, PostgreSQL e Flyway.",
+            "published_at": "2026-09-10T20:09:02Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-05T01:53:47Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:17.083917+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 51,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:bancária,conciliação",
+                "problem_or_request_language",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "bancária",
+                "conciliação"
+              ],
+              "published_age_days": 92,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "Sharkduh/auditoria_bancaria",
+            "url": "https://github.com/Sharkduh/auditoria_bancaria",
+            "snippet": "Pipeline de conciliação bancária e auditoria de custos com Python, DuckDB, Pandas e Streamlit, em arquitetura Medallion (Bronze, Silver e Gold).",
+            "published_at": "2026-06-20T02:02:57Z",
+            "engagement": {
+              "stars": 1
+            },
+            "metadata": {
+              "updated_at": "2026-12-07T20:11:22Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:17.083931+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 51,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:bancária,conciliação",
+                "problem_or_request_language",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "bancária",
+                "conciliação"
+              ],
+              "published_age_days": 175,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/somoslidera/lidera-gestao/issues/338",
+            "title": "Conciliação: criar o lançamento na própria tela, ver o motivo da sugestão e banco × Flow lado a lado",
+            "score": 84,
+            "reasons": [
+              "query_terms:bancária,conciliação",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice"
+            ]
+          },
+          {
+            "url": "https://github.com/RafaelFerraz2002/bate-certo/issues/17",
+            "title": "[E2] Conciliação bancária",
+            "score": 73,
+            "reasons": [
+              "query_terms:bancária,conciliação",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "github_issue_without_explicit_customer_voice"
+            ]
+          },
+          {
+            "url": "https://github.com/rphllljust/teste/issues/578",
+            "title": "CISNE ERP + NextCRM — entrega integral do produto, reconciliação global e aceite de release",
+            "score": 49,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/RafaelFerraz2002/bate-certo/issues/92",
+            "title": "Pendentes e mapa de reconciliação a uma data",
+            "score": 74,
+            "reasons": [
+              "query_terms:conciliação",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://www.arsenal.com/fixtures/men/fixtures",
+            "title": "Arsenal FC Official Website | Arsenal.com",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://www.arsenal.com/news/arsenals-202627-premier-league-fixture-list-aONqx5R7tK9m",
+            "title": "Arsenal's 2026/27 Premier League fixture list",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://www.premierleague.com/en/clubs/3/arsenal/matches",
+            "title": "Arsenal Fixtures, Live Matches & Results 2025/2026 | Premier League",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://www.espn.com/soccer/team/fixtures/_/id/359/arsenal",
+            "title": "Arsenal 2026-27 Schedule - ESPN",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "conciliação bancária",
+        "market": "BR",
+        "topic": "finance_operations",
+        "intent": "manual_reconciliation",
+        "locale": "pt",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "estoque integração falha",
+      "captured_at": "2026-12-12T11:58:18.802089+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "empty",
+          "count": 0,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "fabricioran/loja-duno-calcados",
+          "url": "https://github.com/fabricioran/loja-duno-calcados",
+          "snippet": "Loja virtual de calçados com catálogo, carrinho, integração ViaCEP, painel admin e gestão de estoque.",
+          "published_at": "2026-12-11T12:45:23Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-11T13:35:42Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:19.256184+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "EduardoSoutello/makerops",
+          "url": "https://github.com/EduardoSoutello/makerops",
+          "snippet": "Aplicativo desktop local (Electron + React + SQLite) para gestão de estoque, filamentos em gramas, cálculo de kW/h, precificação 3D, integração Bambu Studio/Lab, acesso LAN via QR Code e Lab 3D Tentak.",
+          "published_at": "2026-12-10T09:16:28Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-10T15:47:14Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:19.256220+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "rodeghierotech/pdv-lhcompany",
+          "url": "https://github.com/rodeghierotech/pdv-lhcompany",
+          "snippet": "PDV offline-first desenvolvido com React, Fastify e PostgreSQL/Supabase, com gestão de vendas, caixa, estoque, fiado, relatórios, sincronização e integração Nuvemshop, preparado para deploy na Vercel.",
+          "published_at": "2026-11-24T17:22:54Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-02T16:53:08Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:19.256237+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "MaiconDS28/-SOLUTEC_Management",
+          "url": "https://github.com/MaiconDS28/-SOLUTEC_Management",
+          "snippet": "Sistema Full Stack (FastAPI, SQLite, HTML/CSS/JS) para gestão de oficina automotiva e site público da SOLUTEC, com controle de permissões, agenda, estoque e integração WhatsApp/Maps/Instagram.",
+          "published_at": "2026-12-11T16:06:35Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-11T16:11:37Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:19.256251+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[DBU 2.0][OFICIAL] Reinício autoral do zero — cronograma 24/11/2026 a 26/04/2027 e gates",
+          "url": "https://github.com/heitorvirgilio011-rgb/DBU/issues/30",
+          "snippet": "# Dragon Ball Ultimate 2.0 — NOVO PROJETO AUTORAL | decisão do fundador (23/11/2026) > **STATUS: APROVADO O REINÍCIO DO DESENVOLVIMENTO / PLANEJAMENTO EM EXECUÇÃO.** > O fundador aprovou a **opção A**: criar o **DBU 2.0 com código próprio do zero**, usando Dragon Mine Z (**DMZ**) exclusivamente como **laboratório de estudo/experimentos separado**. **Não é continuação da r4 nem um fork do DMZ.** O código antigo, PRs, branches, artefatos, decisões e saves ficam preservados como histórico de aprendizado — **não apagar, sobrescrever ou mesclar**. > > Esta issue é a **fonte oficial de planejamento da nova geração DBU 2.0**, substituindo a prioridade de execução definida anteriormente na issue #28",
+          "published_at": "2026-11-24T01:32:05Z",
+          "engagement": {
+            "comments": 287
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:20:43Z",
+            "state": "open",
+            "author": "heitorvirgilio011-rgb"
+          },
+          "discovered_at": "2026-12-12T11:58:19.968804+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "#130 · Assistente: lançar compra por foto da nota (OCR) ou texto, com correspondência de insumos (RF-806)",
+          "url": "https://github.com/Alorencatto/pratio/issues/178",
+          "snippet": "## Problema O produtor compra no mercado/atacado e só lança a compra depois, no painel, digitando item por item (ou usando a foto da nota no painel). Pelo chat ele quer **mandar a foto da nota** (ou escrever \"comprei 10 kg de frango a 18 no Atacadão\") e ter a compra registrada, com estoque e custo atualizados. É o caso 3 da #130 (Fase 3 lá), e a parte mais difícil é o **OCR** da nota e a correspondência de cada linha com um insumo cadastrado. ## Para quem Dono e Gerente (quem edita catálogo e compras); negócio com módulo Estoque. ## Como está hoje (conferido na `main`, 07/12/2026) | Peça | Situação | |---|---| | Leitura da nota | `POST /api/v1/ia/importar-nota` → `extrairItensDaNota` (`lib/s",
+          "published_at": "2026-12-07T14:27:34Z",
+          "engagement": {
+            "comments": 2
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:04:35Z",
+            "state": "open",
+            "author": "devin-ai-integration[bot]"
+          },
+          "discovered_at": "2026-12-12T11:58:19.969009+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "E2E integral V9 DEV: integrar Runner ao HTTP→Gold, gabarito independente e rampas governadas (etapas 7–9)",
+          "url": "https://github.com/lucianox777/Jornada/issues/1851",
+          "snippet": "## Origem e autorização Decisão expressa do PO em 22/11/2026: plano original do E2E do sistema inteiro **com ajustes técnicos obrigatórios**. Documento canônico integrado à master pela PR #1849: `Solution/docs/Decisao_GOV_DEV_E2E_Integral_V9_Plano_Aprovado_20261122.md`. Esta issue **não** substitui #1584 (Runner), #1488 (contrato/MASTER) nem #1345 (matriz a–m); rastreia apenas as etapas **7–9** e seu aceite específico, ainda não coberto por issue de implementação dedicada na reconciliação inicial. ## Pré-condições bloqueantes - #1584: Runner V9 com equivalência operacional e oráculo independente; negativos de publicação, proveniência, reexecução e rollback. - #1488: seleção controlada pelo O",
+          "published_at": "2026-11-22T07:07:54Z",
+          "engagement": {
+            "comments": 635
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T10:56:21Z",
+            "state": "open",
+            "author": "lucianox777"
+          },
+          "discovered_at": "2026-12-12T11:58:19.969077+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Cliente piloto (grupo 04–06/12): 8 pedidos do estoque e da produção, qual o melhor caminho",
+          "url": "https://github.com/somoslidera/lidera-gestao/issues/248",
+          "snippet": "Pedidos que o cliente piloto mandou no grupo de WhatsApp entre 04/12 e 06/12, cruzados com o código da `main` (`671b0db`) e com as issues abertas. A pergunta para o `/ask-matt` é **qual o melhor caminho para resolver os 8 itens**: o que corrigir já, o que entra em issue existente, o que é só orientação, e em que ordem. Pessoas citadas pelo papel. O bruto da conversa fica fora do repo, em `_dados-restritos`. ## Os 8 itens ### 1. Bug: \"A produzir\" absurdo na Produção - **O que aparece:** um preparado porcionado (hambúrguer de 180 g, \"receita rende 1 unidade\") mostra **A produzir 98.610 unidades** na Produção. Na Posição, o mesmo item tem saldo 220, mínimo 550 e crítico 270. A ordem está como *",
+          "published_at": "2026-12-06T15:34:09Z",
+          "engagement": {
+            "comments": 12
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T10:51:52Z",
+            "state": "open",
+            "author": "adventurelabsbrasil"
+          },
+          "discovered_at": "2026-12-12T11:58:19.969182+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Microsoft - Official Home Page",
+          "url": "https://www.microsoft.com/en-us",
+          "snippet": "At Microsoft our mission and values are to help people and businesses throughout the world realize their full potential.",
+          "published_at": "",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:20.484988+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+          "url": "https://www.microsoft.com/",
+          "snippet": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
+          "published_at": "Sat, 12 Dec 2026 04:19:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:20.485041+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Microsoft account | Sign In or Create Your Account Today – Microsoft",
+          "url": "https://account.microsoft.com/account",
+          "snippet": "A Microsoft account does not need a Microsoft email The email address used to sign into your Microsoft account can be from Outlook.com, Hotmail.com, Gmail, Yahoo, or other providers.",
+          "published_at": "Sat, 12 Dec 2026 04:26:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:20.485064+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Sign in to Microsoft 365",
+          "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+          "snippet": "For Microsoft 365 or Office apps installed on a Windows PC: If you're not already in a Microsoft 365 or Office file or document, open an app such as Word or Excel, and open an existing file, or create a new one. Select File > Account (or Office Account if you're using Outlook). If you're not already signed in, click Sign In. In the Sign in window, type the email address and password you use ...",
+          "published_at": "Fri, 11 Dec 2026 10:18:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:20.485090+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "estoque integração",
+        "github_issues": "estoque integração",
+        "google_news_rss": "estoque integração falha",
+        "duckduckgo": "estoque integração falha",
+        "reddit": "estoque integração falha"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 12,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 4,
+        "discarded_count": 8,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "fabricioran/loja-duno-calcados",
+            "url": "https://github.com/fabricioran/loja-duno-calcados",
+            "snippet": "Loja virtual de calçados com catálogo, carrinho, integração ViaCEP, painel admin e gestão de estoque.",
+            "published_at": "2026-12-11T12:45:23Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-11T13:35:42Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:19.256184+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 61,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:estoque,integração",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "estoque",
+                "integração"
+              ],
+              "published_age_days": 0,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "EduardoSoutello/makerops",
+            "url": "https://github.com/EduardoSoutello/makerops",
+            "snippet": "Aplicativo desktop local (Electron + React + SQLite) para gestão de estoque, filamentos em gramas, cálculo de kW/h, precificação 3D, integração Bambu Studio/Lab, acesso LAN via QR Code e Lab 3D Tentak.",
+            "published_at": "2026-12-10T09:16:28Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-10T15:47:14Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:19.256220+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 61,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:estoque,integração",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "estoque",
+                "integração"
+              ],
+              "published_age_days": 2,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "rodeghierotech/pdv-lhcompany",
+            "url": "https://github.com/rodeghierotech/pdv-lhcompany",
+            "snippet": "PDV offline-first desenvolvido com React, Fastify e PostgreSQL/Supabase, com gestão de vendas, caixa, estoque, fiado, relatórios, sincronização e integração Nuvemshop, preparado para deploy na Vercel.",
+            "published_at": "2026-11-24T17:22:54Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-02T16:53:08Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:19.256237+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 56,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:estoque,integração",
+                "commercial_or_tool_context",
+                "published_within_30_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "estoque",
+                "integração"
+              ],
+              "published_age_days": 17,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "MaiconDS28/-SOLUTEC_Management",
+            "url": "https://github.com/MaiconDS28/-SOLUTEC_Management",
+            "snippet": "Sistema Full Stack (FastAPI, SQLite, HTML/CSS/JS) para gestão de oficina automotiva e site público da SOLUTEC, com controle de permissões, agenda, estoque e integração WhatsApp/Maps/Instagram.",
+            "published_at": "2026-12-11T16:06:35Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-11T16:11:37Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:19.256251+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 61,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:estoque,integração",
+                "commercial_or_tool_context",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "estoque",
+                "integração"
+              ],
+              "published_age_days": 0,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/heitorvirgilio011-rgb/DBU/issues/30",
+            "title": "[DBU 2.0][OFICIAL] Reinício autoral do zero — cronograma 24/11/2026 a 26/04/2027 e gates",
+            "score": 32,
+            "reasons": [
+              "problem_or_request_language",
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/Alorencatto/pratio/issues/178",
+            "title": "#130 · Assistente: lançar compra por foto da nota (OCR) ou texto, com correspondência de insumos (RF-806)",
+            "score": 74,
+            "reasons": [
+              "query_terms:estoque",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/lucianox777/Jornada/issues/1851",
+            "title": "E2E integral V9 DEV: integrar Runner ao HTTP→Gold, gabarito independente e rampas governadas (etapas 7–9)",
+            "score": 32,
+            "reasons": [
+              "problem_or_request_language",
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/somoslidera/lidera-gestao/issues/248",
+            "title": "Cliente piloto (grupo 04–06/12): 8 pedidos do estoque e da produção, qual o melhor caminho",
+            "score": 74,
+            "reasons": [
+              "query_terms:estoque",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "github_issue_without_explicit_customer_voice"
+            ]
+          },
+          {
+            "url": "https://www.microsoft.com/en-us",
+            "title": "Microsoft - Official Home Page",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://www.microsoft.com/",
+            "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+            "score": 5,
+            "reasons": [
+              "commercial_or_tool_context",
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://account.microsoft.com/account",
+            "title": "Microsoft account | Sign In or Create Your Account Today – Microsoft",
+            "score": 9,
+            "reasons": [
+              "problem_or_request_language",
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+            "title": "Sign in to Microsoft 365",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "estoque integração",
+        "market": "BR",
+        "topic": "inventory",
+        "intent": "integration_pain",
+        "locale": "pt",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "facturas SAT errores",
+      "captured_at": "2026-12-12T11:58:20.742261+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "ok",
+          "count": 1,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "epalencia-2025050/AutomatizacionConIA",
+          "url": "https://github.com/epalencia-2025050/AutomatizacionConIA",
+          "snippet": "Es un proyecto que utilizara una IA local para hacer una automatización, Descarga facturas del SAT y las procesa en orden y conjuntos para subirlas a otro portal",
+          "published_at": "2026-11-06T13:22:53Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-10T14:39:57Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:21.260773+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "Pablo-Gomez-Perez/visor-cfdi-xml",
+          "url": "https://github.com/Pablo-Gomez-Perez/visor-cfdi-xml",
+          "snippet": "Soy un contador publico en mexico usando linux, así que me hice esta cosa para ver las facturas que descargo del sat y poder clasificar pagos y toda esa chamba aburrida.",
+          "published_at": "2026-11-05T07:36:47Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-15T22:40:01Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:21.260807+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "Avsamo/cfdi-resumen",
+          "url": "https://github.com/Avsamo/cfdi-resumen",
+          "snippet": "Resumen de facturas CFDI 4.0 en Excel",
+          "published_at": "2026-11-13T00:37:22Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-11-13T00:48:50Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:21.260821+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "FiscalAPI/fiscalapi-net",
+          "url": "https://github.com/FiscalAPI/fiscalapi-net",
+          "snippet": "Crea facturas CFDI en .NET consumiendo el api de fiscalapi. Factura sin dolor!!",
+          "published_at": "2024-11-24T20:44:19Z",
+          "engagement": {
+            "stars": 70
+          },
+          "metadata": {
+            "updated_at": "2026-11-29T15:23:06Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:21.260834+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Migration: what the opening loses (the receivables' IVA, the foreign-currency origin, the prior system's files)",
+          "url": "https://github.com/sedecim-com/Accounting/issues/1078",
+          "snippet": "## Goal A company that moves in with open documents keeps three things it loses today: the IVA inside each open customer invoice, so collecting it causes the tax; the currency its foreign documents were born in; and the files of the prior system the opening was built from, with their fingerprint. ## Tasks | Task | What it delivers | Priority | First part, lines | Depends on | |---|---|---|---:|---| | MNE-001-865 | La apertura carga con su origen los saldos en otra divisa: bancos, clientes y proveedores entran con importe de origen y tipo de cambio | Must | 350 | MNE-001-864 | | MNE-001-877 | Decisión: la balanza del primer mes tras una migración, ¿declara la apertura como movimiento del mes ",
+          "published_at": "2026-11-27T05:35:38Z",
+          "engagement": {
+            "comments": 8
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T05:56:46Z",
+            "state": "open",
+            "author": "vic2099"
+          },
+          "discovered_at": "2026-12-12T11:58:22.001048+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Inventory at cost in 1.0: items, cost layers and the cost of sales when the invoice is issued, planned first",
+          "url": "https://github.com/sedecim-com/Accounting/issues/1464",
+          "snippet": "## Goal A client that keeps perpetual inventory gets its cost of sales out of the inventory account when its invoice is issued, by a formula its books allow, and the item subledger ties to its control account at every close. The first deliverable is a plan the owner approves before any code, because the work changes invoice issue (a critical path) and needs migrations. ## Tranche and context - **Tranche:** new 1.0 issue under #1071, by the owner's answer of 12 Dec 2026, recorded on #1289 (comment 7645483272): Q5 = B, «the engine enters 1.0». It answers the decision MNE-001-893 with option (B) of its own acceptance («un motor de costo entra a la liberación: artículos, movimientos y capas, el ",
+          "published_at": "2026-12-12T05:54:38Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T05:54:38Z",
+            "state": "open",
+            "author": "vic2099"
+          },
+          "discovered_at": "2026-12-12T11:58:22.001260+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "The firm decides where its clients' documents may go: an allowed-providers list per firm, a «no model» or «local only» setting per client, and a record of every refusal",
+          "url": "https://github.com/sedecim-com/Accounting/issues/1460",
+          "snippet": "## Goal The firm decides where its clients' documents may go: an allowed-providers list per firm, a «no model» or «local only» setting per client, and a record of every refusal. ## Tranche and context - **Tranche:** new (review of 12 December 2026) · theme «An agent you can review» - **Why now:** Which model receives a client's invoices is decided today on each accountant's own machine, by a file in their home directory or a flag. The firm that signed a confidentiality clause with a client has no place to say «this client's documents go only to our own server» and no record that the rule was kept. PRD-003 asks for exactly this and no task carries it. RF-45 of PRD-003 has no task: it enters w",
+          "published_at": "2026-12-12T05:44:45Z",
+          "engagement": {
+            "comments": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T05:44:45Z",
+            "state": "open",
+            "author": "vic2099"
+          },
+          "discovered_at": "2026-12-12T11:58:22.001390+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[T18] Stamping and cancelling for real, with Sovos first (epic of five ordered sub-issues)",
+          "url": "https://github.com/sedecim-com/Accounting/issues/105",
+          "snippet": "## Tramo `T18` — Vía A (ver `docs/archive/claude-artifacts/plan-maestro-v6.1.html`, §4) ## Qué debe ser cierto al terminar CAPACIDAD NUEVA, la más grande y cara del expediente, y una FALTA sabida y dicha. Orden interno forzoso y con un atajo: PRIMERO el puente que escribe `cfdi_status='cancelled'`, porque enciende un control BLOQUEANTE que hoy informa 'ninguna' sobre cuarenta facturas canceladas con saldo abierto —ar-controls.ts:299-306 sonda `WHERE cfdi_status = 'cancelled' AND amount_due > 0`, `estadoParaPersistir` sólo devuelve 'stamped' o 'failed' (simulacion.ts:63-72), y el espejo del SAT aprende la cancelación en `xml_documents.sat_estado` (cfdi-status.ts:228-231) sin puente hacia `inv",
+          "published_at": "2026-09-06T21:27:04Z",
+          "engagement": {
+            "comments": 8
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T05:43:58Z",
+            "state": "open",
+            "author": "vic2099"
+          },
+          "discovered_at": "2026-12-12T11:58:22.001472+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "google_news_rss",
+          "title": "SAT duplica la recaudación por fiscalizar operaciones de comercio exterior - Expansión",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnJPVDFuSlFyLUJFWkVIR2pVVUdwQTFYR0p3ZEhXWTJYckphVjVTelRfN3lzaENrR0dELXBPaXJNa3lsc0lNLUF1TmxFdDZMSmMxWFhpR2hSbDhXOUp3eGFieUlHSGZLcnJDMWdGZmFvOHBxSWtHRzUzc2luZW5mSThR0gGPAUFVX3lxTE5ZQi1rcF83WldUT3JZMnhsT28yRFUxMlhtMmR4UGxJNnlsUy1TZkJUQVVsOEktcF94NGZqVHB2T09lSlh2WktNTnhuWFVPS1Job0psWV80dzdUZ05RWnRMWDRPdG5WVFlHakdvcW5PcGVtT09ZZlNOMEdwR282bXV3Q1hMX3NPdzRGUWlKM3hV?oc=5",
+          "snippet": "SAT duplica la recaudación por fiscalizar operaciones de comercio exterior Expansión",
+          "published_at": "Wed, 28 Feb 2024 08:00:00 GMT",
+          "engagement": {},
+          "metadata": {},
+          "discovered_at": "2026-12-12T11:58:22.369768+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Portal de Trámites y Servicios del SAT",
+          "url": "https://www.sat.gob.mx/personas/factura-electronica",
+          "snippet": "Accede al portal del SAT para gestionar trámites y servicios relacionados con la factura electrónica de manera sencilla y eficiente.",
+          "published_at": "Thu, 10 Dec 2026 20:42:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:22.558470+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Portal de Trámites y Servicios del SAT",
+          "url": "https://www.sat.gob.mx/portal/public/tramites/factura-electronica",
+          "snippet": "Accede al portal del SAT para realizar trámites relacionados con la factura electrónica y obtener información sobre su emisión y recuperación.",
+          "published_at": "Wed, 09 Dec 2026 18:35:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:22.558512+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Facturas - Wikipedia",
+          "url": "https://en.m.wikipedia.org/wiki/Facturas",
+          "snippet": "Facturas (sing.: factura) is the name used in Argentina to describe any type of pastry, sweet bread, viennoiserie or cake [1], but also used for salty baked snacks. [2] The different types of facturas were originally introduced by immigrants from the Italian, German and French confectionery industry. [3]",
+          "published_at": "Wed, 09 Dec 2026 16:11:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:22.558541+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Facturas Argentinas: 20+ Names, Types & Where to Buy (2026)",
+          "url": "https://vamospanish.com/discover/ultimate-guide-argentine-facturas-names-types-history",
+          "snippet": "See every type of factura argentina, from medialunas to vigilantes and canoncitos, with names, meanings and where to buy them in Buenos Aires.",
+          "published_at": "Thu, 10 Dec 2026 04:00:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:22.558561+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "facturas SAT",
+        "github_issues": "facturas SAT",
+        "google_news_rss": "facturas SAT errores",
+        "duckduckgo": "facturas SAT errores",
+        "reddit": "facturas SAT errores"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 13,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 7,
+        "discarded_count": 6,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "epalencia-2025050/AutomatizacionConIA",
+            "url": "https://github.com/epalencia-2025050/AutomatizacionConIA",
+            "snippet": "Es un proyecto que utilizara una IA local para hacer una automatización, Descarga facturas del SAT y las procesa en orden y conjuntos para subirlas a otro portal",
+            "published_at": "2026-11-06T13:22:53Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-11-10T14:39:57Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:21.260773+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 66,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:facturas,sat",
+                "problem_or_request_language",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "facturas",
+                "sat"
+              ],
+              "published_age_days": 35,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "Pablo-Gomez-Perez/visor-cfdi-xml",
+            "url": "https://github.com/Pablo-Gomez-Perez/visor-cfdi-xml",
+            "snippet": "Soy un contador publico en mexico usando linux, así que me hice esta cosa para ver las facturas que descargo del sat y poder clasificar pagos y toda esa chamba aburrida.",
+            "published_at": "2026-11-05T07:36:47Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-11-15T22:40:01Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:21.260807+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 50,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:facturas,sat",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "facturas",
+                "sat"
+              ],
+              "published_age_days": 37,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "google_news_rss",
+            "title": "SAT duplica la recaudación por fiscalizar operaciones de comercio exterior - Expansión",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnJPVDFuSlFyLUJFWkVIR2pVVUdwQTFYR0p3ZEhXWTJYckphVjVTelRfN3lzaENrR0dELXBPaXJNa3lsc0lNLUF1TmxFdDZMSmMxWFhpR2hSbDhXOUp3eGFieUlHSGZLcnJDMWdGZmFvOHBxSWtHRzUzc2luZW5mSThR0gGPAUFVX3lxTE5ZQi1rcF83WldUT3JZMnhsT28yRFUxMlhtMmR4UGxJNnlsUy1TZkJUQVVsOEktcF94NGZqVHB2T09lSlh2WktNTnhuWFVPS1Job0psWV80dzdUZ05RWnRMWDRPdG5WVFlHakdvcW5PcGVtT09ZZlNOMEdwR282bXV3Q1hMX3NPdzRGUWlKM3hV?oc=5",
+            "snippet": "SAT duplica la recaudación por fiscalizar operaciones de comercio exterior Expansión",
+            "published_at": "Wed, 28 Feb 2024 08:00:00 GMT",
+            "engagement": {},
+            "metadata": {},
+            "discovered_at": "2026-12-12T11:58:22.369768+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 34,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:sat",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "sat"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Portal de Trámites y Servicios del SAT",
+            "url": "https://www.sat.gob.mx/personas/factura-electronica",
+            "snippet": "Accede al portal del SAT para gestionar trámites y servicios relacionados con la factura electrónica de manera sencilla y eficiente.",
+            "published_at": "Thu, 10 Dec 2026 20:42:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-12T11:58:22.558470+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:sat",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "sat"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Portal de Trámites y Servicios del SAT",
+            "url": "https://www.sat.gob.mx/portal/public/tramites/factura-electronica",
+            "snippet": "Accede al portal del SAT para realizar trámites relacionados con la factura electrónica y obtener información sobre su emisión y recuperación.",
+            "published_at": "Wed, 09 Dec 2026 18:35:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-12T11:58:22.558512+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:sat",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "sat"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Facturas - Wikipedia",
+            "url": "https://en.m.wikipedia.org/wiki/Facturas",
+            "snippet": "Facturas (sing.: factura) is the name used in Argentina to describe any type of pastry, sweet bread, viennoiserie or cake [1], but also used for salty baked snacks. [2] The different types of facturas were originally introduced by immigrants from the Italian, German and French confectionery industry. [3]",
+            "published_at": "Wed, 09 Dec 2026 16:11:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-12T11:58:22.558541+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:facturas",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "facturas"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Facturas Argentinas: 20+ Names, Types & Where to Buy (2026)",
+            "url": "https://vamospanish.com/discover/ultimate-guide-argentine-facturas-names-types-history",
+            "snippet": "See every type of factura argentina, from medialunas to vigilantes and canoncitos, with names, meanings and where to buy them in Buenos Aires.",
+            "published_at": "Thu, 10 Dec 2026 04:00:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-12T11:58:22.558561+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 30,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:facturas",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "facturas"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/Avsamo/cfdi-resumen",
+            "title": "Avsamo/cfdi-resumen",
+            "score": 46,
+            "reasons": [
+              "query_terms:facturas",
+              "commercial_or_tool_context",
+              "published_within_30_days",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/FiscalAPI/fiscalapi-net",
+            "title": "FiscalAPI/fiscalapi-net",
+            "score": 21,
+            "reasons": [
+              "query_terms:facturas",
+              "commercial_or_tool_context",
+              "stale_over_one_year",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://github.com/sedecim-com/Accounting/issues/1078",
+            "title": "Migration: what the opening loses (the receivables' IVA, the foreign-currency origin, the prior system's files)",
+            "score": 28,
+            "reasons": [
+              "commercial_or_tool_context",
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/sedecim-com/Accounting/issues/1464",
+            "title": "Inventory at cost in 1.0: items, cost layers and the cost of sales when the invoice is issued, planned first",
+            "score": 49,
+            "reasons": [
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/sedecim-com/Accounting/issues/1460",
+            "title": "The firm decides where its clients' documents may go: an allowed-providers list per firm, a «no model» or «local only» setting per client, and a record of every refusal",
+            "score": 33,
+            "reasons": [
+              "commercial_or_tool_context",
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/sedecim-com/Accounting/issues/105",
+            "title": "[T18] Stamping and cancelling for real, with Sovos first (epic of five ordered sub-issues)",
+            "score": 70,
+            "reasons": [
+              "query_terms:facturas,sat",
+              "problem_or_request_language",
+              "commercial_or_tool_context",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "facturas SAT",
+        "market": "MX",
+        "topic": "tax_compliance",
+        "intent": "invoice_rejection",
+        "locale": "es",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    },
+    {
+      "query": "inventario excel manual",
+      "captured_at": "2026-12-12T11:58:22.836786+00:00",
+      "sources": {
+        "github_repos": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "github_issues": {
+          "status": "ok",
+          "count": 4,
+          "warning": null
+        },
+        "google_news_rss": {
+          "status": "empty",
+          "count": 0,
+          "warning": null
+        },
+        "duckduckgo": {
+          "status": "degraded",
+          "count": 4,
+          "warning": "ValueError: Unexpected HTTP status: 202",
+          "fallback": "bing_rss"
+        },
+        "reddit": {
+          "status": "degraded",
+          "count": 0,
+          "warning": "HTTPError: HTTP Error 429: Too Many Requests"
+        }
+      },
+      "items": [
+        {
+          "platform": "github_repositories",
+          "title": "matedor159/almacen-mvp",
+          "url": "https://github.com/matedor159/almacen-mvp",
+          "snippet": "Gestión de almacén para Windows de MVP Labs. Inventario, movimientos, vales y Excel con uso local gratuito.",
+          "published_at": "2026-12-11T20:12:46Z",
+          "engagement": {
+            "stars": 343
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:22:45Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:23.267719+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "Gabobalfaro/analisis-inventario",
+          "url": "https://github.com/Gabobalfaro/analisis-inventario",
+          "snippet": "Proyecto de análisis de inventario utilizando Excel, SQL y Power BI.",
+          "published_at": "2026-12-08T15:48:15Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-08T15:48:18Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:23.267747+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "lincemetodico/control-stock-carpas",
+          "url": "https://github.com/lincemetodico/control-stock-carpas",
+          "snippet": "Control local de inventario y revisiones de carpas con importación y exportación de Excel.",
+          "published_at": "2026-12-09T17:27:08Z",
+          "engagement": {
+            "stars": 0
+          },
+          "metadata": {
+            "updated_at": "2026-12-11T13:03:49Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:23.267763+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_repositories",
+          "title": "bellybelly21/stockhub",
+          "url": "https://github.com/bellybelly21/stockhub",
+          "snippet": "Sistema ERP de inventario multibodega y Punto de Venta (POS) con control atómico de stock, RBAC, dashboard de KPIs y exportación a Excel. Prueba la demo interactiva en el enlace.",
+          "published_at": "2026-10-20T15:34:33Z",
+          "engagement": {
+            "stars": 1
+          },
+          "metadata": {
+            "updated_at": "2026-12-11T14:33:30Z",
+            "state": null,
+            "author": null
+          },
+          "discovered_at": "2026-12-12T11:58:23.267780+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "[ROADMAP] Multi-LLM Development Framework — plano global e continuidade v1.0.0",
+          "url": "https://github.com/ajmeireles/engineering-lab/issues/10",
+          "snippet": "## Orientação permanente — LLMs globais e neutralidade de fornecedores A investigação do Multi-LLM Development Framework é global, sem exclusão ou preferência prévia por origem geográfica, fornecedor, licença ou preço. Abrange modelos proprietários, open-weight e open-source, APIs, agentes e plataformas cloud de qualquer região, incluindo Ásia, Europa, Américas e restantes mercados. Avaliar primeiro capacidades técnicas, autonomia cloud, interoperabilidade, qualidade e adequação a cada função (incluindo Coordinator); comparar por evidências e testes, sem atribuir posições garantidas. Segurança, privacidade, licenças, elegibilidade e custos são critérios obrigatórios de adoção/execução, não f",
+          "published_at": "2026-12-08T23:42:27Z",
+          "engagement": {
+            "comments": 466
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:53:37Z",
+            "state": "open",
+            "author": "ajmeireles"
+          },
+          "discovered_at": "2026-12-12T11:58:24.182269+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "P0: verify full automatic White List transformation and governed publication loop",
+          "url": "https://github.com/colazeta/italian-anti-mafia-whitelist/issues/225",
+          "snippet": "## Goal Complete the entire *operational* White List update chain with explicit evidence: daily robots → immutable archive → reviewed parser → private source observations → automated QA → controlled frozen public candidate → single approved Pages publication. ## Latest verified checkpoint — 8 November 2026, 00:28 CET [Executed source-only acceptance and remaining controls](https://github.com/colazeta/italian-anti-mafia-whitelist/issues/225#issuecomment-6714470291). Main `ccfac360` (#243). Owner-authorised six INSERT privileges applied and verified. Production now contains2,661 rich relational source records,18,627 field values,2,661 mentions from two verified historical Cosenza originals. Bo",
+          "published_at": "2026-11-07T11:14:50Z",
+          "engagement": {
+            "comments": 438
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T11:21:48Z",
+            "state": "open",
+            "author": "colazeta"
+          },
+          "discovered_at": "2026-12-12T11:58:24.182410+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Piano operativo UX e navigazione civica — home, grafo, iter e fonti",
+          "url": "https://github.com/colazeta/Lamezia-Trasparente-Monitor/issues/1951",
+          "snippet": "## Obiettivo Richiesta del 29/11/2026: consolidare Lamezia Trasparente come osservatorio civico navigabile, migliorando l'esperienza di consultazione. Collegata a #296 (grafo civico), #343 (navigazione pubblica) e #342 (media e documentazione delle sedute); non sostituisce tali epic. ## Evidenza sul main `pages/Home.tsx` offre tre percorsi principali (sedute, spesa, amministratori); proposte civiche sono sotto una disclosure chiusa. `HomeInstitutionalSessions` mostra tre esempi d'archivio, dichiaratamente non un calendario. Le convocazioni ufficiali 30/11–03/12 sono presenti nel dataset (#1948). ## Prima iterazione - [ ] Accessi visibili e descrittivi alle proposte civiche e agli impegni pro",
+          "published_at": "2026-11-29T18:12:22Z",
+          "engagement": {
+            "comments": 36
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T10:51:19Z",
+            "state": "open",
+            "author": "colazeta"
+          },
+          "discovered_at": "2026-12-12T11:58:24.183263+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "github_issues",
+          "title": "Data Hub 593: completar sincronización de PDF, banners, SIGNATURE y canales externos",
+          "url": "https://github.com/conectatech-ec/conectatech-ec.github.io/issues/91",
+          "snippet": "## Requisito del propietario — 22/10/2026 **Una sola entrada de Excel debe refrescar todo el ecosistema CONECTATECH**. Usar únicamente la carpeta empresarial Google Drive `01_SUBIR_AQUI_EXCEL_593` (ID `1lclGRDnMld4s_IyBBlH7kQH604NAi3GL`) y reutilizar el motor Data Hub/Disponibilidad Inteligente. Revisión horaria ya configurada. Costo adicional $0. ### Ya implementado - PR #89: corte del 21/10; stock+fecha en fichas web, 1170 SKU, validado. - PR #90: ejecución conjunta de exportaciones de ventas y CSV piloto Meta con la web, fecha/huella del corte, sin publicar anuncios. - Feed aislado de Google Merchant existente, publicación comercial todavía no autorizada. ### Trabajo pendiente (sin declar",
+          "published_at": "2026-10-23T03:33:11Z",
+          "engagement": {
+            "comments": 134
+          },
+          "metadata": {
+            "updated_at": "2026-12-12T10:42:26Z",
+            "state": "open",
+            "author": "joservv"
+          },
+          "discovered_at": "2026-12-12T11:58:24.183338+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Inventario - Wikipedia, la enciclopedia libre",
+          "url": "https://es.m.wikipedia.org/wiki/Inventario",
+          "snippet": "El inventario es una relación detallada, ordenada y valorada de los elementos que componen el patrimonio de una empresa o persona en un momento determinado.",
+          "published_at": "Fri, 11 Dec 2026 07:55:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:24.696236+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "¿Qué es el inventario? Tipos, ejemplos y consejos para gestionarlo",
+          "url": "https://economipedia.com/definiciones/inventario.html",
+          "snippet": "¿Qué es el inventario? El inventario es el conjunto de bienes y mercancías que pertenecen a una empresa o persona, así como el documento detallado que los registra y cuantifica. Su principal objetivo es llevar un control preciso de estas existencias para fines contables, logísticos o de gestión.",
+          "published_at": "Thu, 28 May 2020 18:15:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:24.696275+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Plantillas de lista de inventario personalizables gratuitas | Microsoft ...",
+          "url": "https://excel.cloud.microsoft/create/es/inventory-templates",
+          "snippet": "Realice un inventario de sus productos y posesiones con plantillas de inventario gratuitas en Microsoft Excel. Personalice estas plantillas para realizar un seguimiento y contar los elementos de su hogar o empresa.",
+          "published_at": "Fri, 11 Dec 2026 00:53:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:24.696296+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        },
+        {
+          "platform": "bing_rss",
+          "title": "Inventory - Wikipedia",
+          "url": "https://en.m.wikipedia.org/wiki/Inventory",
+          "snippet": "Inventory or stock is a quantity of the goods and materials that a business holds for the ultimate goal of resale, production or utilisation. Inventory management is a discipline primarily about specifying the shape and placement of stocked goods.",
+          "published_at": "Thu, 10 Dec 2026 05:12:00 GMT",
+          "engagement": {},
+          "metadata": {
+            "fallback_for": "duckduckgo"
+          },
+          "discovered_at": "2026-12-12T11:58:24.696313+00:00",
+          "volume": null,
+          "kd": null,
+          "cpc": null
+        }
+      ],
+      "cost_model": "no paid API",
+      "source_queries": {
+        "github_repos": "inventario excel",
+        "github_issues": "inventario excel",
+        "google_news_rss": "inventario excel manual",
+        "duckduckgo": "inventario excel manual",
+        "reddit": "inventario excel manual"
+      },
+      "keyword_metrics": {
+        "volume": null,
+        "kd": null,
+        "cpc": null
+      },
+      "total": 12,
+      "quality_screen": {
+        "method": "heuristic source/text triage; not SEO volume, paid intent, or actual user demand",
+        "review_count": 0,
+        "reference_count": 6,
+        "discarded_count": 6,
+        "review_leads": [],
+        "competitor_references": [
+          {
+            "platform": "github_repositories",
+            "title": "matedor159/almacen-mvp",
+            "url": "https://github.com/matedor159/almacen-mvp",
+            "snippet": "Gestión de almacén para Windows de MVP Labs. Inventario, movimientos, vales y Excel con uso local gratuito.",
+            "published_at": "2026-12-11T20:12:46Z",
+            "engagement": {
+              "stars": 343
+            },
+            "metadata": {
+              "updated_at": "2026-12-12T11:22:45Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:23.267719+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 49,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:excel,inventario",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "excel",
+                "inventario"
+              ],
+              "published_age_days": 0,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "Gabobalfaro/analisis-inventario",
+            "url": "https://github.com/Gabobalfaro/analisis-inventario",
+            "snippet": "Proyecto de análisis de inventario utilizando Excel, SQL y Power BI.",
+            "published_at": "2026-12-08T15:48:15Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-08T15:48:18Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:23.267747+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 49,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:excel,inventario",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "excel",
+                "inventario"
+              ],
+              "published_age_days": 3,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "lincemetodico/control-stock-carpas",
+            "url": "https://github.com/lincemetodico/control-stock-carpas",
+            "snippet": "Control local de inventario y revisiones de carpas con importación y exportación de Excel.",
+            "published_at": "2026-12-09T17:27:08Z",
+            "engagement": {
+              "stars": 0
+            },
+            "metadata": {
+              "updated_at": "2026-12-11T13:03:49Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:23.267763+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 49,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:excel,inventario",
+                "published_within_7_days",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "excel",
+                "inventario"
+              ],
+              "published_age_days": 2,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "github_repositories",
+            "title": "bellybelly21/stockhub",
+            "url": "https://github.com/bellybelly21/stockhub",
+            "snippet": "Sistema ERP de inventario multibodega y Punto de Venta (POS) con control atómico de stock, RBAC, dashboard de KPIs y exportación a Excel. Prueba la demo interactiva en el enlace.",
+            "published_at": "2026-10-20T15:34:33Z",
+            "engagement": {
+              "stars": 1
+            },
+            "metadata": {
+              "updated_at": "2026-12-11T14:33:30Z",
+              "state": null,
+              "author": null
+            },
+            "discovered_at": "2026-12-12T11:58:23.267780+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 50,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:excel,inventario",
+                "commercial_or_tool_context",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "excel",
+                "inventario"
+              ],
+              "published_age_days": 52,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "¿Qué es el inventario? Tipos, ejemplos y consejos para gestionarlo",
+            "url": "https://economipedia.com/definiciones/inventario.html",
+            "snippet": "¿Qué es el inventario? El inventario es el conjunto de bienes y mercancías que pertenecen a una empresa o persona, así como el documento detallado que los registra y cuantifica. Su principal objetivo es llevar un control preciso de estas existencias para fines contables, logísticos o de gestión.",
+            "published_at": "Thu, 28 May 2020 18:15:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-12T11:58:24.696275+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 34,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:inventario",
+                "problem_or_request_language",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand"
+              ],
+              "matched_query_terms": [
+                "inventario"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          },
+          {
+            "platform": "bing_rss",
+            "title": "Plantillas de lista de inventario personalizables gratuitas | Microsoft ...",
+            "url": "https://excel.cloud.microsoft/create/es/inventory-templates",
+            "snippet": "Realice un inventario de sus productos y posesiones con plantillas de inventario gratuitas en Microsoft Excel. Personalice estas plantillas para realizar un seguimiento y contar los elementos de su hogar o empresa.",
+            "published_at": "Fri, 11 Dec 2026 00:53:00 GMT",
+            "engagement": {},
+            "metadata": {
+              "fallback_for": "duckduckgo"
+            },
+            "discovered_at": "2026-12-12T11:58:24.696296+00:00",
+            "volume": null,
+            "kd": null,
+            "cpc": null,
+            "quality": {
+              "score": 40,
+              "screening": "reference",
+              "reasons": [
+                "query_terms:excel,inventario",
+                "commercial_or_tool_context",
+                "publication_date_unverified",
+                "context_only_not_first_person_demand",
+                "no_explicit_user_pain_in_snippet"
+              ],
+              "matched_query_terms": [
+                "excel",
+                "inventario"
+              ],
+              "published_age_days": null,
+              "verified_volume": null,
+              "verified_kd": null,
+              "verified_cpc": null,
+              "is_verified_opportunity": false
+            }
+          }
+        ],
+        "discarded": [
+          {
+            "url": "https://github.com/ajmeireles/engineering-lab/issues/10",
+            "title": "[ROADMAP] Multi-LLM Development Framework — plano global e continuidade v1.0.0",
+            "score": 21,
+            "reasons": [
+              "published_within_7_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/colazeta/italian-anti-mafia-whitelist/issues/225",
+            "title": "P0: verify full automatic White List transformation and governed publication loop",
+            "score": 26,
+            "reasons": [
+              "problem_or_request_language",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/colazeta/Lamezia-Trasparente-Monitor/issues/1951",
+            "title": "Piano operativo UX e navigazione civica — home, grafo, iter e fonti",
+            "score": 16,
+            "reasons": [
+              "published_within_30_days",
+              "query_terms_not_found",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://github.com/conectatech-ec/conectatech-ec.github.io/issues/91",
+            "title": "Data Hub 593: completar sincronización de PDF, banners, SIGNATURE y canales externos",
+            "score": 35,
+            "reasons": [
+              "query_terms:excel",
+              "github_issue_without_explicit_customer_voice",
+              "no_explicit_user_pain_in_snippet",
+              "no_topical_title_or_customer_attribution"
+            ]
+          },
+          {
+            "url": "https://es.m.wikipedia.org/wiki/Inventario",
+            "title": "Inventario - Wikipedia, la enciclopedia libre",
+            "score": 18,
+            "reasons": [
+              "query_terms:inventario",
+              "publication_date_unverified",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          },
+          {
+            "url": "https://en.m.wikipedia.org/wiki/Inventory",
+            "title": "Inventory - Wikipedia",
+            "score": 0,
+            "reasons": [
+              "publication_date_unverified",
+              "query_terms_not_found",
+              "context_only_not_first_person_demand",
+              "no_explicit_user_pain_in_snippet",
+              "off_topic_contextual_reference"
+            ]
+          }
+        ],
+        "next_validation": [
+          "Check exact query Google Trends history",
+          "Check Volume/KD/CPC using real source",
+          "Inspect local country SERP",
+          "Verify independent user pain and payability"
+        ]
+      },
+      "research_scope": {
+        "issue_query": "inventario excel",
+        "market": "MX",
+        "topic": "inventory",
+        "intent": "manual_inventory_pain",
+        "locale": "es",
+        "kind": "specific_buyer_problem"
+      },
+      "repeat_links_across_queries": []
+    }
+  ],
+  "unique_evidence_links_across_queries": 88,
+  "warnings": [
+    "Search occurrences, heuristic scores and user issues do not prove search volume or willingness to pay.",
+    "Article/news hits and competitor repositories are contextual leads, not verified buyer demand.",
+    "Do not modify existing keyword lists or bypass exact-query Trends gates."
+  ]
+}
